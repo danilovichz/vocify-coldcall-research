@@ -1,0 +1,90 @@
+{
+  "call_id": "485285274818",
+  "hubspot": {
+    "call_title": "Call with Xavier Salas",
+    "contact_id": "747122668731",
+    "firstname": "Xavier",
+    "lastname": "Salas",
+    "email": "xsalas@girbau.com",
+    "jobtitle": "International Sales Director",
+    "company_name": "Girbau",
+    "industry_raw": "machinery",
+    "domain": "girbau.com",
+    "website": "girbau.com",
+    "company_object_id": "423723579587"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha derivado la decisión a un tercero y no ha mostrado interés en el problema de la carga de datos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra poco interés inicial, confirma el uso de Salesforce y delega la evaluación técnica a un tercero sin profundizar en su operativa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues la verdad es que no mucho, pero dime, dime.",
+        "note": "Fricción inicial por falta de tiempo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "si me puedes enviar esto, si lo envío a quien lleva el Salesforce y se lo mira, que yo no entiendo de estos temas.",
+        "function": "handoff",
+        "note": "Típica excusa de delegación para cerrar la llamada sin comprometerse."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tema de Salesforce",
+        "type": "stack_crm",
+        "note": "Confirma que utilizan Salesforce como CRM principal."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "girbau.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://girbau.com/",
+    "title": "Professional Laundry Equipment & Technology Solutions | Girbau\n\t\t\t\t\tProfessional Laundry Equipment & Technology Solutions | Girbau",
+    "meta": "Commercial laundry equipment and smart solutions built to reduce costs, improve productivity, and help laundry businesses grow.",
+    "what_they_sell_llm": "Girbau diseña y fabrica equipos profesionales de lavandería, sistemas de secado, planchado y soluciones tecnológicas para empresas.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Professional Laundry Equipment & Technology Solutions",
+      "Commercial laundry equipment and smart solutions",
+      "Industrial Laundry Sorting Systems",
+      "Commercial Laundry Solutions for Hotels, Self-service Laundry, Industrial Laundry"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2744,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, ¿Xavier?\n\nSPEAKER: S1\nSí, yo mismo.\n\nSPEAKER: S2\nHola, Xavier. Soy Dani, fundador de Vocify. Quería intentar hablar hace un par de días, estaba liado, no sé si te cojo un poco mejor ahora.\n\nSPEAKER: S1\nSí, sí, sí. Pues la verdad es que no mucho, pero dime, dime.\n\nSPEAKER: S2\nVale. Eh, bueno, Xavier, eh, nada, o sea, te llamo completamente en frío, ¿vale? No hemos hablado antes. Eh, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Lo que, bueno, si tienes 30 segunditos ahora te cuento muy rápido y si no pues cortamos, ¿te parece?\n\nSPEAKER: S1\nDime.\n\nSPEAKER: S2\nVale. Eh, básicamente, Xavier, te llamo porque me estoy reuniendo con directores comerciales, ¿vale? Del sector, sobre todo, pues manufacturación, industrial, más que nada porque nos encontramos con un problema muy común, ¿vale? Porque nosotros también hemos sido comerciales y que, que es que después de cada visita con clientes, pues cada interacción de venta, etc., eh, los comerciales, eh, o no actualizan el CRM o solo dejan para luego o pierden mucho tiempo en ello. El típico, o sea, algo muy típico que nos hemos encontrado, no sé si si es el caso contigo, Xavier, o con tu equipo.\n\nSPEAKER: S1\nBueno, lo que pasa que, a ver, tema de Salesforce, Sí. exactamente, ¿cuál es vuestra propuesta?\n\nSPEAKER: S2\nTe cuento la propuesta. Quería saber si había problema y ahora te cuento lo lo que hacemos. Básicamente, nosotros lo que hacemos, Xavier, eh, trabajamos con Salesforce, ¿vale? Directamente y con HubSpot. Eh, y lo que hacemos es que cada comercial, ¿vale? En vez de estar pues manualmente rellenando el CRM y demás, eh, lo que hace es, eh, envía una nota de WhatsApp, o sea, una una audio, un audio de WhatsApp a un contacto, al estilo, he hablado con Xavier, tiene este presupuesto, próximo paso es tal, y esto se coge y directamente se pasa al Salesforce. O sea, básicamente controlas el Salesforce a través de de voz, a través de audio. Básicamente, esto es lo que hemos hecho.\n\nSPEAKER: S1\nVale, haz una, tenéis, si me puedes enviar esto, si lo envío a quien lleva el Salesforce y se lo mira, ¿vale? Que yo no entiendo de estos temas.\n\nSPEAKER: S2\nVale. No, no, no, es que está detrás del equipo, ¿no? Básicamente, dándoles dándoles caña para que lo rellenen por los datos.\n\nSPEAKER: S1\nNo, no, no.\n\nSPEAKER: S2\nVale. Vale, si, eh, ¿a qué correo lo lo podría pasar, Xavier, porfa?\n\nSPEAKER: S1\nPásalo, mira, xsalas@yerbau.com.\n\nSPEAKER: S2\nyerbau.com. Vale, perfecto. Vale.\n\nSPEAKER: S1\nVale, ya lo ya lo he dado a la persona.\n\nSPEAKER: S2\nDe acuerdo. Xavier, perfecto, pues muchísimas gracias.\n\nSPEAKER: S1\nMuchas gracias, hasta luego.\n\nSPEAKER: S2\nDe nada, sí. Un saludo, buen día. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

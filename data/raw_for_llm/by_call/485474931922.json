@@ -1,0 +1,107 @@
+{
+  "call_id": "485474931922",
+  "hubspot": {
+    "call_title": "Call with Miguel Reina",
+    "contact_id": "747119148262",
+    "firstname": "Miguel",
+    "lastname": "Reina",
+    "email": "miguel.reina@solfy.net",
+    "jobtitle": "Sales Director",
+    "company_name": "Solfy",
+    "industry_raw": "renewables & environment",
+    "domain": "solfy.net",
+    "website": "solfy.net",
+    "company_object_id": "423765491905"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto es amable y facilita contactos internos y externos, pero carece de autoridad para decidir sobre la herramienta al estar en operaciones y delegar la técnica en un partner.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite haber tenido problemas de adopción de CRM en el pasado, confirma el uso de HubSpot y deriva la decisión técnica a un partner externo (Atomic) y la operativa a un responsable comercial."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues la verdad es que no.",
+        "note": "No reconoce al vendedor ni a la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Sería buena opción. Es es es interesante.",
+        "function": "polite_exit",
+        "note": "Respuesta genérica para cerrar la conversación sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "ya hemos pasado esa fase de de estar detrás de ellos y ahora ya lo lo gestionan bien. Pero me ha costado mucho, la verdad.",
+        "type": "pain",
+        "note": "Confirma dolor histórico en la adopción del CRM por parte del equipo comercial."
+      },
+      {
+        "quote": "yo ya no soy el director comercial, yo ahora estoy en operaciones",
+        "type": "team_structure",
+        "note": "Clarificación de su rol actual y falta de autoridad directa sobre el proceso comercial."
+      },
+      {
+        "quote": "deberías de de hablarlo con con Atomic, que son los que nos llevan todas las automatizaciones.",
+        "type": "process_control",
+        "note": "Identifica a un tercero externo como el decisor técnico/implementador."
+      },
+      {
+        "quote": "Con HubSpot.",
+        "type": "stack_crm",
+        "note": "Confirmación del stack tecnológico."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Dificultad histórica para lograr que el equipo comercial mantenga el CRM actualizado, requiriendo supervisión constante."
+    ]
+  },
+  "web_enrich": {
+    "domain": "solfy.net",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://solfy.net/",
+    "title": "Instalación de Placas Solares Fotovoltaicas y Aerotermia | Solfy",
+    "meta": "Solicita tu estudio de placas solares y aerotermia personalizado para tu hogar y uno de nuestros asesores contactará contigo para informarte de todo el proceso",
+    "what_they_sell_llm": "Instalación de placas solares fotovoltaicas, sistemas de aerotermia, baterías solares y cargadores eléctricos para hogares y empresas.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Instalación de Placas Solares Fotovoltaicas y Aerotermia",
+      "Placas solares para casas unifamiliar",
+      "Placas solares para empresas",
+      "uno de nuestros asesores contactará contigo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4548,
+    "text": "SPEAKER: S1\nHola, Miguel.\n\nSPEAKER: S2\nHola, Miguel. ¿Con quién hablo?\n\nSPEAKER: S1\nHola, Miguel, hablas con Dani, el fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S2\nPues la verdad es que no.\n\nSPEAKER: S1\nNo, vale. Nada, es completamente normal. Eh, bueno, primero todo, Miguel, te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes eh 30 segundos y si no, pues cortamos.\n\nSPEAKER: S2\nVenga, cuéntame.\n\nSPEAKER: S1\nTe cuento. Eh, básicamente, Miguel, me estoy riendo con directores comerciales del sector, ¿vale? Sobre todo solar, o más que nada porque nosotros también hemos sido comerciales ahí. Y claro, nos dimos cuenta de un problema muy común eh que es básicamente que después de cada interacción con cliente, una visita, una llamada, eh bueno, al menos yo como comercial y los equipos con lo con lo que hemos visto, o no rellenan el CRM o se dejan para luego. No sé si es el caso con tu equipo y tienes que estar detrás de ellos.\n\nSPEAKER: S2\nPues no, porque ya hemos pasado esa fase de de estar detrás de ellos y ahora ya lo lo gestionan bien. Pero me ha costado mucho, la verdad.\n\nSPEAKER: S1\nHa costado, el problema estaba ahí, ¿no? El problema estaba.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nVale. Entonces, ahí claro, nos encontrábamos con el segundo problema, que es básicamente que cuando ya el equipo lo hace, a veces, pues claro, suele perder eh cierta cantidad de tiempo. Entonces, nosotros lo que pensamos es, oye, ahora que estamos con el tiempo de la IA, eh ¿qué tal si en vez de que el comercial coja y entre manualmente al HubSpot, Salesforce, bueno, el CRM que sea, eh y directamente con una nota de voz eh a un contacto de WhatsApp o hablando por el ordenador, eh hable al estilo, he hablado con Miguel, tiene este presupuesto, está en esta zona y esto directamente se coge y rellene los campos del CRM y haga pues todas las acciones, pues como enviar correos, crear propuestas y demás, como a través de voz.\n\nSPEAKER: S2\nSería buena opción. Es es es interesante. Ahora que que esto deberías hablarlo, yo ya no soy el director comercial, yo ahora estoy en operaciones, ¿vale? Esto eh creo que deberías de de hablarlo con con Atomic, que es eh bueno, son son inversores nuestros, Vale, sí. eh que que yo son los que nos llevan todas las automatizaciones.\n\nSPEAKER: S1\nMmm, vale, okay. Eh, porque de curiosidad, ¿estáis vosotros con HubSpot, Salesforce, Zoho, algo de de los típicos o tenéis un CRM interno?\n\nSPEAKER: S2\nCon HubSpot.\n\nSPEAKER: S1\nAh, HubSpot, perfecto. Justamente es es nuestro fit ideal. O sea, es con HubSpot no lo ponemos fácil. Vale, entonces hablaría con con Atomic, que os llevan como esa parte más más técnica. ¿Alguien en específico? No sé si Yauma, que lo estoy viendo ahora por LinkedIn, Ferran, Sergi. Hay mucha gente en Atomic.\n\nSPEAKER: S2\nPues mira, eh eh realmente con quien tendrías que hablar, ayer cogió la baja por paternidad porque tiene tiene gemelos, pero le está sustituyendo Álvaro Barrigón.\n\nSPEAKER: S1\nÁlvaro, vale.\n\nSPEAKER: S2\nVale, vale, vale. Okay.\n\nSPEAKER: S1\nDéjame un un segundito a ver si si a través de Teams, porque al ser eh semi externos, no sé si Claro. Si lo tengo. Álvaro Barrigón, sí lo tengo. Mira, eh ¿te puedo decir el correo?\n\nSPEAKER: S2\nMhm. Sí, porfa.\n\nSPEAKER: S1\nÁlvaro.barrigón@solfy.net.\n\nSPEAKER: S2\nÁlvaro.barrigón@solfy.net.\n\nSPEAKER: S1\nPerfecto. Perfecto. Okay, le escribo le escribo a Álvaro entonces. Y bueno, eh lo que te quería comentar es que claro, nosotros primero lo que hacemos es hablamos con alguien del equipo comercial, porque al final son los que lo tocan y están pues en el proceso y después ya si encaja el equipo comercial, eh lo pasamos más al equipo de automatizaciones, el equipo técnico. Por eso, claro, te llamaba primero a ti, Miguel, como bueno, vienes ahora estás en operaciones.\n\nSPEAKER: S2\nVale, pues entonces, entonces escribe a a Juan Carlos.Moreno.\n\nSPEAKER: S1\nJuan Carlos.Moreno, okay.\n\nSPEAKER: S2\n@solfy.net.\n\nSPEAKER: S1\nAh, okay, perfecto. Hablo con Juan Carlos entonces, sí, que me dé el feedback. Y y así encaja pues con equipo técnico. Perfecto. Fenomenal. Pues nada, muchísimas gracias, Miguel, te agradezco mucho mucho el feedback y nada, estamos en contacto, ojalá trabajemos juntos. A ver qué tal.\n\nSPEAKER: S2\nOkay, a ver si en el futuro nos nos vemos.\n\nSPEAKER: S1\nA ver si, a ver si pasa. Eso es.\n\nSPEAKER: S2\nUn saludo, gracias.\n\nSPEAKER: S1\nUn saludo, un abrazo, chao chao, que vaya genial, buen día.\n\nSPEAKER: S2\nAdiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

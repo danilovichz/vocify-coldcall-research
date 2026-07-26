@@ -1,0 +1,83 @@
+{
+  "call_id": "485258985700",
+  "hubspot": {
+    "call_title": "Call with Philippe Mean",
+    "contact_id": "747076371659",
+    "firstname": "Philippe",
+    "lastname": "Mean",
+    "email": "philippe.m@h2site.eu",
+    "jobtitle": "Deputy Director Business Development and Sales",
+    "company_name": "H2SITE",
+    "industry_raw": "machinery",
+    "domain": "h2site.eu",
+    "website": "h2site.eu",
+    "company_object_id": "423651814641"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "energy_renewables",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto cierra la conversación de forma definitiva sin dar espacio a la exploración de necesidades.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra desinterés inmediato, alegando que ya han hablado anteriormente y que la solución no es una prioridad actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De qué empresa es?",
+        "note": "Fricción inicial típica de no reconocer la llamada o la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "la verdad es que no no estaríamos demasiado interesados en ese en ese tipo de solución ahora mismo",
+        "function": "kill",
+        "note": "Respuesta estándar de rechazo sin aportar contexto operativo o razones específicas."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "h2site.eu",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://h2site.eu/",
+    "title": "Enabling Hydrogen Transportation for a Sustainable Future | H2SITE Industrial Company",
+    "meta": "At H2SITE, we enable the sustainable transport of hydrogen by converting it to high purity prior to use.",
+    "what_they_sell_llm": "H2SITE provides membrane reactor technology to extract and purify hydrogen from carriers like ammonia, methanol, or existing gas pipelines.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "H2SITE Industrial Company",
+      "membrane reactor technology allows hydrogen to be separated from molecules",
+      "decarbonize hard to abate industrial sectors, heavy duty mobility"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 987,
+    "text": "SPEAKER: S1\nHola, buenas.\n\nSPEAKER: S2\nSí, dígame.\n\nSPEAKER: S1\nHablo con Philip.\n\nSPEAKER: S2\nSí, soy yo.\n\nSPEAKER: S1\nEncantado, soy Dani, fundador de Vocify. No sé si igual te suena de LinkedIn o de mail.\n\nSPEAKER: S2\n¿De qué empresa es?\n\nSPEAKER: S1\nVocify.\n\nSPEAKER: S2\nSí, ¿qué tal estás?\n\nSPEAKER: S1\nMuy bien, todo bien. Pues bueno, a ver, o sea, decirte de primeras que te estoy llamando en frío, que igual, o sea, sí que te habíamos mandado por LinkedIn, por mail un mensaje, pero si me dejas 30 segundos te explico rápido el motivo de la llamada.\n\nSPEAKER: S2\nSí, es que yo creo que ya hemos hablado, pero la verdad es que no no estaríamos demasiado interesados en ese en ese tipo de solución ahora mismo, que que muchísimas gracias por tu interés, pero no no es algo que nos planteamos ahora mismo.\n\nSPEAKER: S1\nOkay, vale, pues ya descarto tu número para no molestarte más, ¿vale?\n\nSPEAKER: S2\nMuchísimas gracias, buen día, hasta luego.\n\nSPEAKER: S1\nVale, hasta luego. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

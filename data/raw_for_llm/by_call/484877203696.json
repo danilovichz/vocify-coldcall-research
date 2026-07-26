@@ -1,0 +1,94 @@
+{
+  "call_id": "484877203696",
+  "hubspot": {
+    "call_title": "Call with Ramon Porcar",
+    "contact_id": "747153548497",
+    "firstname": "Ramon",
+    "lastname": "Porcar",
+    "email": "rporcar@deltatecnic.com",
+    "jobtitle": "Sales Director. Plastics Trading Division",
+    "company_name": "Delta Tecnic",
+    "industry_raw": "chemicals",
+    "domain": "deltatecnic.com",
+    "website": "deltatecnic.com",
+    "company_object_id": "423669759179"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "unknown",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto se posiciona como alguien sin capacidad de decisión técnica y redirige la venta hacia el responsable de IT.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra fricción inicial por no conocer al emisor y estar ocupado, derivando finalmente la decisión técnica al departamento de IT."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "es que estoy comiendo.",
+        "note": "Fricción por interrupción en momento inoportuno."
+      },
+      {
+        "quote": "no no sé quién eres.",
+        "note": "Fricción por falta de reconocimiento del emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo soy responsable comercial, no no me no no no no no no podré hacer nada conmigo, o hablas con el departamento de IT",
+        "function": "handoff",
+        "note": "Uso de la jerarquía como barrera para evitar la conversación comercial."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "todo esto se se canaliza a través de informática.",
+        "type": "process_control",
+        "note": "El prospecto identifica que el proceso de decisión/implementación de software depende de IT."
+      },
+      {
+        "quote": "Busca Carlos Martín, el el el responsable de informática.",
+        "type": "team_structure",
+        "note": "Identificación del decisor técnico/gatekeeper en la organización."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "deltatecnic.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://deltatecnic.com/",
+    "title": "Masterbatch - Color concentrate for plastics | Delta Tecnic",
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1567,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nHola, buenas, Ramón. Soy David, fundador de Vocify.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nHola, buenas, ¿hablo con Ramón?\nSPEAKER: S1\nSí, yo mismo.\nSPEAKER: S2\nHola, encantado, Ramón. Soy David, soy fundador de Vocify. No sé si ahora me ubicas de LinkedIn o de mail.\nSPEAKER: S1\n¿Eres quién?\nSPEAKER: S2\nEh, no no me ubicas o...\nSPEAKER: S1\nSí, no no, es que no sé no sé quién eres. Dime, dime, es que estoy comiendo.\nSPEAKER: S2\nVale, vale, pues disculpa, bueno. Mira, antes que nada decirte que te llamo en frío, pero te lo explico rápido, ¿te parece?\nSPEAKER: S1\nSí, pero ¿quién eres? Que no no sé quién eres.\nSPEAKER: S2\nEh, soy fundador de Vocify, que es una herramienta de inteligencia artificial para CRMs.\nSPEAKER: S1\nSí, pero es que yo yo soy responsable comercial, no no me no no no no no no podré hacer nada conmigo, o hablas con el departamento de IT o o no.\nSPEAKER: S2\nClaro, o sea, yo, a ver, yo suelo reunirme con directores comerciales.\nSPEAKER: S1\nSí, pero es que no, todo esto se se canaliza a través de informática.\nSPEAKER: S2\nVale. A ver, pues y y ¿cómo podría contactar?\nSPEAKER: S1\nBusca Carlos Martínez, el el el responsable de informática.\nSPEAKER: S2\nCarlos Martínez, vale.\nSPEAKER: S1\nCarlos Martín Martín, perdona, Carlos Martín. Lo buscas por LinkedIn y sí, sí.\nSPEAKER: S2\nVale, vale.\nSPEAKER: S1\n¿Sí?\nSPEAKER: S2\nPues nada, muchas gracias.\nSPEAKER: S1\nPues venga, de nada, buenos días, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "call_id": "482237873381",
+  "hubspot": {
+    "call_title": "Call with Jose Sanchez Inchausti",
+    "contact_id": "747115632886",
+    "firstname": "Jose",
+    "lastname": "Sanchez Inchausti",
+    "email": null,
+    "jobtitle": "Executive Sales Director and Business Development",
+    "company_name": "Rankia",
+    "industry_raw": "financial services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": null,
+    "sector_final": "financial_insurance",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto cerró la comunicación de forma abrupta antes de entender la propuesta, mostrando una postura de rechazo total a la prospección.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva desde el inicio, cuestionando la identidad del vendedor y rechazando la propuesta de forma tajante sin permitir la explicación del valor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién es?",
+        "note": "Fricción inicial por llamada en frío no identificada."
+      },
+      {
+        "quote": "No te puedo atender ahora, discúlpame.",
+        "note": "Fricción operativa por falta de tiempo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Que no nos interesa. Que no nos interesan estos servicios, ¿vale?",
+        "function": "kill",
+        "note": "Rechazo genérico sin conocer el producto ni haber escuchado la propuesta de valor."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1021,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, José.\nSPEAKER: S1\nSí, ¿quién es?\nSPEAKER: S2\nBuenas, José, ¿qué tal? Soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\n¿Fundador de qué?\nSPEAKER: S2\nDe Vocify.\nSPEAKER: S1\nMira, Romeo, no te puedo atender ahora, discúlpame.\nSPEAKER: S2\nAh, no, no te preocupes, José, te llamo en otro momento, ¿de acuerdo?\nSPEAKER: S1\nDe Vocify, ¿qué es eso? Es que no lo sé qué es.\nSPEAKER: S2\nNo, no te preocupes, si quieres te llamo en una horita, si te va mejor, te lo explico mejor.\nSPEAKER: S1\nEs que dime exactamente qué es lo que necesitas.\nSPEAKER: S2\nMira, nada, eh, quería, básicamente me estoy reuniendo últimamente con directores comerciales de tu sector, porque nos estamos encontrando con un problema bastante común, que es que los comerciales, eh, a la hora de tener,\nSPEAKER: S1\nQue no nos interesa, discúlpame, que no nos interesa. Que no nos interesan estos servicios, ¿vale?\nSPEAKER: S2\nEh, de acuerdo, José, pues ya te,\nSPEAKER: S1\nDiscúlpame, gracias, eh, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

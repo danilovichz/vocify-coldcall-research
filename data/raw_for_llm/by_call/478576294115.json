@@ -1,0 +1,91 @@
+{
+  "call_id": "478576294115",
+  "hubspot": {
+    "call_title": "Call with Pol Girbal Rubí",
+    "contact_id": "735902364861",
+    "firstname": "Pol",
+    "lastname": "Girbal Rubí",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "By Demes Group",
+    "industry_raw": "Security and Investigations",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión de 30 minutos incluyendo a su controller, lo que indica una apertura real a evaluar la eficiencia del proceso.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto inicialmente rechaza la propuesta alegando que ya tienen un controller comercial dedicado a supervisar la entrada de datos, pero accede a una reunión de feedback tras la insistencia del vendedor en que es un piloto sin coste."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No sé si me ubicas ahora mismo. Pues ahora mismo no. La verdad no.",
+        "note": "Fricción inicial de llamada en frío."
+      },
+      {
+        "quote": "disculpa que vaya tan atropellado, pero es que estoy estoy muy liado",
+        "note": "Justificación de falta de tiempo operativa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Es un problema que ya estamos en vías de solución y ya se ha invertido en ello, así que ahora mismo no me interesaría.",
+        "function": "kill",
+        "note": "Intento de cierre inicial sin evaluar la propuesta."
+      },
+      {
+        "quote": "No, no me permiten más inversión en en este tipo de cosas. Te lo digo porque no no tengo autorización ahora para invertir",
+        "function": "status_protect",
+        "note": "Escudo de presupuesto para evitar la venta, aunque luego acepta la reunión."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Tenemos un controller comercial en plantilla que se dedica con reuniones estructuradas de verificar con los comerciales que se hace",
+        "type": "process_control",
+        "note": "El proceso actual es manual y basado en supervisión humana (reuniones)."
+      },
+      {
+        "quote": "Pásalo a Ferran... que él también le vea la utilidad que al final está más controlando esto él ahora mismo.",
+        "type": "team_structure",
+        "note": "Identificación del decisor técnico/operativo (Ferran, el controller)."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se integra la solución con el CRM actual?",
+      "¿Es realmente menos intrusivo que el proceso de control manual actual?"
+    ],
+    "business_pain_evidence": [
+      "Necesidad de asegurar que los comerciales introduzcan datos en el CRM.",
+      "Dependencia de un rol humano (controller) para auditar la actividad comercial."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 6337,
+    "text": "SPEAKER: S1\nOtros dos días. Sí.\nSPEAKER: S2\nHola, Paul. Sí, soy yo. De parte. Hola, Paul. De parte de Danny, fundador de Vocify. No sé si me ubicas ahora mismo. Pues ahora mismo no. La verdad no. Vale, no hay problema. Bueno, primero de todo, te llamo en frío. Vale. Te lo digo de entrada porque no sé que no te gusta recibir estas llamadas, igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos y si no te encaja, pues cortamos sin compromiso alguno. Dime.\nSPEAKER: S1\nSí, dime, dime, Dime. Sí, dime. Dime. Hola.\nSPEAKER: S2\nMe escuchas bien? No.\nSPEAKER: S1\nAhora Sí. Ahora Sí.\nSPEAKER: S2\nAhora Sí. Vale. He llamado. Más que nada porque estoy reuniéndome con directores comerciales. Vale. De uno de vuestro sector. Porque nos encontramos con un problema que parece bastante común. Vale. Básicamente. Pues, cuando hay una visita, una llamada, una demo, básicamente los comerciales se olvidan de actualizar el CRM o directamente no lo actualizan porque, bueno, porque da pereza, porque nosotros hemos sido comerciales y lo conocemos. Entonces no sé si es un problema que resuena contigo o Contigo, con tu equipo?\nSPEAKER: S1\nSí, ya estamos con ello. Con. Con otras por otras vías. Es un problema que ya estamos en vías de solución y ya se ha invertido en ello, así que ahora mismo no me interesaría.\nSPEAKER: S2\nAjá. Entendido? No te digo más que nada porque mi intención. Porque producto es completamente nuevo. No hemos intentado. O sea, no, no tenemos un cliente. Estamos recolectando feedback por ahora, eh, de curiosidad, cómo lo estáis gestionando este tema? Es decir, es con una automatización o al acabar de hacer una demo?\nSPEAKER: S1\nTenemos un controller, tenemos un controller comercial en plantilla que se dedica con reuniones eh estructuradas de de de verificar con con los comerciales que se hace y se hace en la en el tiempo y forma que lo que se que se pide desde la dirección comercial, desde la dirección comercial a con lo cual ya hemos invertido en ello. Tenemos 1111 controller comercial en en plantilla y una de sus funciones mediante reuniones programadas. Pues ese es el el el el la cumplimentación del CRM.\nSPEAKER: S2\nAjá.\nSPEAKER: S1\nVale, por eso te lo digo.\nSPEAKER: S2\nSí que hay que rellenar básicamente todos esos campos, me imagino.\nSPEAKER: S1\nY de que lo hagan los comerciales. No, no, no. De que lo hagan los comerciales.\nSPEAKER: S2\nAh, vale, vale. No está bien que lo diga porque simplemente es totalmente complementario a lo que estás comentando. Porque lo que en vez de escribir básicamente lo que hemos hecho nosotros, que el comercial mande un audio de WhatsApp o apriete un botón en el ordenador. Habrá 30 segundos. Tipo he hablado con Paul, tiene equis presupuesto, próximo paso es tal y el CRM se actualiza solo. Es básicamente no para obligar al comercial a hacerlo, sino facilitar la la vida.\nSPEAKER: S1\nAhora, Ahora mismo. No, no, no me permiten más inversión en en este tipo de cosas. Te lo digo porque no no tengo autorización ahora para invertir en en en, en software o con o nada de esto.\nSPEAKER: S2\nVale. Entendido.\nSPEAKER: S1\nVale. Que tiene buena. Tiene buena pinta, eh? Lo que. Lo que hablas. Sí tiene buena pinta. Es que. Es que no estoy en momento de de poder. Ya te digo, si no estoy en momento de poder invertir ni nada de esto, pues.\nSPEAKER: S2\nMe me va bien que digas que no puedes invertir ni nada y que digas que diga buena pinta, más que nada porque nosotros no sirven. Feedback buenísimo. Y ahora literalmente estamos lanzando con pilotos, es decir, con gente con empresas nuevas, porque hay productos que están en fase inicial y está tu feedback. Nos vale más que cualquier dinero que que podamos hacer. Te lo digo sinceramente. O sea, si está la intención de vender, evidentemente, pero es que nosotros estamos en fase muy inicial y nos que más me gustaría contigo puedes agendar 15 30 minutos cuando te venga mejor simplemente escucharte cuando te venga bien. Y ya te digo que el número no sea un tema que no sea para trabajar. Si lanzamos con un piloto de seis meses, pues lo lanzamos. O sea, nosotros no, no estamos buscando dinero. Ahora estamos buscando más validación de mercado básicamente.\nSPEAKER: S1\nPues. Mañana si os va bien en algún hueco de. Eh, eh, eh, eh, eh. Media mañana, 30 minutos.\nSPEAKER: S2\nMañana, 30 minutos. Perfecto. Eh. Te iría bien por las. Te digo porque tengo justo una llamada, creo. Eh. A las 12 Te iría bien.\nSPEAKER: S1\nSí, Bueno. Las 12. Las 12. Sí. Sí, A las 12 me va bien. Sí, Es 12 en punto. Sí. Sí, es 12 en punto. Sí.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nTengo una reunión a la una, pero vaya que sí. De 12 a 12:30.\nSPEAKER: S2\n20, 30 minutos.\nSPEAKER: S1\nNo. Ya te digo. Sí, sí. No hace falta tampoco correr si estamos de 12 a 12:30. Perfecto. Vale.\nSPEAKER: S2\nVale, perfecto. Vale. Fenomenal. A qué mil? Te lo. Te lo puedo pasar por.\nSPEAKER: S1\nMira, pásalo a pal arroba.\nSPEAKER: S2\nPaul arroba.\nSPEAKER: S1\nVeure, que es v i griega de m.\nSPEAKER: S2\nSí, Te tengo por aquí.\nSPEAKER: S1\nPunto com.\nSPEAKER: S2\nSí. Ok.\nSPEAKER: S1\nSí. Y luego pásaselo. Que esté el el controller que te digo. Vale. Que él también le vea la la utilidad que que al final está más controlando esto él ahora mismo. Y es Ferrari. Ferran es comercial bcn tiene este este correo comercial BCN.\nSPEAKER: S2\nOkay perfecto.\nSPEAKER: S1\nArroba gmail punto com punto com.\nSPEAKER: S2\nVale. Y ese será Ferran. Vale, perfecto.\nSPEAKER: S1\nY este es Ferran. Vale, ya le digo que acepte la la reunión.\nSPEAKER: S2\nPerfecto.\nSPEAKER: S1\nY y nada. Lo. Lo vemos. Media horita. Okay. A ver, a ver qué podemos hacer.\nSPEAKER: S2\nSerá fenomenal. Pues perfecto. Pues te te mando el invite ahora y hasta hablamos mañana con Ferran. Invito también a mi socio y hasta lo vemos juntos. Pero eh, nos da también tu perspectiva o tu feedback y ya está. Tenemos así.\nSPEAKER: S1\nVale, perfecto. Y disculpa que vaya tan atropellado, pero es que estoy estoy muy liado, eh?\nSPEAKER: S2\nNo hay problema, estamos todos hasta arriba. No te preocupes, te entiendo completamente.\nSPEAKER: S1\nPero mañana hablamos, mañana hablamos. Yo bloqueo esa media hora para estar concentrado en esto. Vale, vale, Perfecto.\nSPEAKER: S2\nVale. Hacemos así entonces.\nSPEAKER: S1\nDe acuerdo.\nSPEAKER: S2\nGracias.\nSPEAKER: S1\nGracias a ti. Hasta luego.\nSPEAKER: S2\nChao. Chao. Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "call_id": "484260333754",
+  "hubspot": {
+    "call_title": "Call with Sergio Pablos Rodriguez",
+    "contact_id": "747153907944",
+    "firstname": "Sergio",
+    "lastname": "Pablos Rodriguez",
+    "email": "spablos@caldereriarovira.com",
+    "jobtitle": "Director Comercial / Sales Manager",
+    "company_name": "GRUPO CALDERERIA ROVIRA",
+    "industry_raw": "mechanical or industrial engineering",
+    "domain": "caldereriarovira.com",
+    "website": "caldereriarovira.com",
+    "company_object_id": "423659050177"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha mostrado interés real, ha validado el problema y ha agendado una llamada específica para coordinar con el decisor (CEO).",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de actualización del CRM, confirma el uso de HubSpot y un equipo comercial de 4 personas, y solicita una llamada de seguimiento tras consultar con su CEO."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues la verdad es que ahora mismo por el nombre me pillas, ¿no?",
+        "note": "Fricción inicial por no reconocer la marca o el contacto previo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Entonces, bueno, todo lo que sea ayudar al departamento siempre vendría bien. Entonces, yo no sé si es posible que me puedas mandar la información, en vez de por LinkedIn, me la puedes mandar por correo electrónico",
+        "function": "delay",
+        "note": "Intento de desviar la llamada hacia un email para evitar el compromiso inmediato."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros tenemos un CRM, trabajamos con HubSpot",
+        "type": "stack_crm",
+        "note": "Identificación clara del stack tecnológico actual."
+      },
+      {
+        "quote": "somos solamente cuatro personas en el departamento en el departamento comercial",
+        "type": "team_structure",
+        "note": "Tamaño del equipo comercial definido."
+      },
+      {
+        "quote": "yo se lo hago llegar también a Mar Rubira, que es nuestro CEO",
+        "type": "buying_process",
+        "note": "Identificación del decisor final (CEO)."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se integraría la solución con HubSpot?",
+      "¿Cómo encaja la herramienta en un equipo pequeño de 4 personas?"
+    ],
+    "business_pain_evidence": [
+      "Reconocimiento explícito de que los comerciales no actualizan el CRM por pereza o falta de tiempo."
+    ]
+  },
+  "web_enrich": {
+    "domain": "caldereriarovira.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://caldereriarovira.com/",
+    "title": "Caldereria Rovira – Caldereria Rovira, muntatges, equips, estructures i escultures en ferro i acerTeléfonoCorreo electrónicoAmpliarTeléfonoAlternar el menúAmpliar",
+    "meta": "",
+    "what_they_sell_llm": "Diseño, fabricación e instalación de equipos metálicos, depósitos, reactores y estructuras para procesos industriales.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Diseño y fabricación de equipos para procesos industriales",
+      "Trabajamos bajo pedido según las necesidades de nuestros clientes",
+      "construcciones de equipos metálicos, instalaciones industriales, mantenimiento industrial y montajes mecánicos"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3467,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, buenas. ¿Hablo con Sergio?\n\nSPEAKER: S1\nSí, yo mismo.\n\nSPEAKER: S2\nBuenas, Sergio. Soy David, fundador de Vocify. No sé si igual me ubicas de LinkedIn o de mail.\n\nSPEAKER: S1\n¿Fundador de?\n\nSPEAKER: S2\nDe Vocify.\n\nSPEAKER: S1\nPues la verdad es que ahora mismo por el nombre me pillas, ¿no?\n\nSPEAKER: S2\nVale, no te preocupes. Igual, o sea, te habrá llegado un mensaje, pero igual no lo has leído, no no te preocupes.\n\nSPEAKER: S1\nNo lo sé ahora mismo, sí.\n\nSPEAKER: S2\nAntes que nada decirte que te estoy llamando en frío, que es que en verdad no me gusta hacer estas llamadas, pero bueno, si me dejas 30 segundos te explico.\n\nSPEAKER: S1\nSí, sí, cuéntame, hombre, cuéntame.\n\nSPEAKER: S2\nPues mira, yo ahora me estoy reuniendo con directores comerciales porque nos hemos encontrado un problema que cuando hay una visita, una demo, una llamada, pues los comerciales a veces se olvidan de actualizar el CRM o muchas veces a veces ni lo actualizan porque les da pereza. No sé si te suena esto.\n\nSPEAKER: S1\nSí, sí me suena, sí. Claro que me suena.\n\nSPEAKER: S2\nClaro, pues mira, nosotros, que lo hemos traído de Estados Unidos, lo que estamos haciendo es que en vez de escribir, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador hablando 30 segundos, o sea, por ejemplo, me lo invento, después de una llamada dices, he hablado con Sergio, tiene de presupuesto 3.000 €, el próximo paso es quedar con él el viernes. Y el CRM se actualiza solo.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nEntonces, es estamos trabajando ahora con varias empresas y ya lo estamos implementando, entonces, si tú dices que eso te pasa, pues yo creo que podría ser una una buena solución. No sé cómo lo ves.\n\nSPEAKER: S1\nHombre, la solución no suena mal, quiero decir, al final nosotros tenemos un CRM, trabajamos con HubSpot, ¿vale? CRM normalito, ¿vale? Porque al final somos solamente cuatro personas en el departamento en el departamento comercial. Sí. Entonces, bueno, todo lo que sea ayudar al departamento siempre vendría bien. Entonces, yo no sé si es posible que me puedas mandar la información, en vez de por LinkedIn, me la puedes mandar por correo electrónico, te doy mi email.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\n¿Vale? Y yo se lo hago llegar también a Mar Rubira, que es nuestro CEO, y bueno, lo puedo comentar con él a ver qué a ver qué qué le parece.\n\nSPEAKER: S2\nVale, a ver, de todas formas, o sea, nosotros en vez de trabajar mandando emails y tal, que que si quieres me parece perfecto, lo que solemos hacer es cuadrar una llamada de una videollamada de 10 minutos en la que te lo explico, vamos, te lo explicamos muy rápido, que no es una videollamada de 40 minutos. Lo explicamos muy rápido y así lo podéis entender mejor y también eso, ver cómo se aplicaría en HubSpot y y cómo os podríamos ayudar. No sé cómo lo ves.\n\nSPEAKER: S1\nVale, pues déjame, pasa que necesito verlo, me gustaría que estuviera Mar Rubira, ¿vale? Déjame que lo voy a comentar con él. Eh, ¿me podrías llamar mañana? Yo tengo una reunión mañana, ¿me podrías llamar mañana a media mañana, hacia las 11:30, 12:00?\n\nSPEAKER: S2\nVale, perfecto.\n\nSPEAKER: S1\nSí, llámame mañana, ya te digo, sobre 11:30, 12:00, que yo mañana lo comento con él y y con lo que sea te digo.\n\nSPEAKER: S2\nVale, perfecto, Sergio.\n\nSPEAKER: S1\nVenga, estupendo, muchas gracias por tu llamada, ¿eh?\n\nSPEAKER: S2\nVale, muy amable, que tengas un día.\n\nSPEAKER: S1\nIgual, igual, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

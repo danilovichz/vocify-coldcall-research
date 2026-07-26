@@ -1,0 +1,76 @@
+{
+  "call_id": "481653890289",
+  "hubspot": {
+    "call_title": "Call with Carlos R. Artacho",
+    "contact_id": "735902364862",
+    "firstname": "Carlos",
+    "lastname": "R. Artacho",
+    "email": null,
+    "jobtitle": "Gerente de ventas",
+    "company_name": "Prime Invest",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no percibe fricción en su proceso actual y utiliza la derivación a un tercero como método para finalizar la interacción.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto niega tener problemas con la actualización del CRM, argumentando que su sistema actual ya les obliga a realizar el seguimiento y registro de datos mediante recordatorios automáticos. Finalmente, deriva la decisión a otra persona de marketing y solicita un email informativo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, pues la verdad que no.",
+        "note": "No reconoce al vendedor ni a la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no es el caso. En este caso no, porque porque el CRM mismamente les recuerda que tienen que hacer seguimiento.",
+        "function": "status_protect",
+        "note": "El prospecto confunde la automatización de recordatorios de seguimiento con la carga manual de datos, usando el sistema actual como escudo para evitar el cambio."
+      },
+      {
+        "quote": "te voy a pedir un favor, si me puedes mandar un un pequeño email con vuestra propuesta, y yo lo hablo con la persona que se encarga de estas cosas",
+        "function": "handoff",
+        "note": "Típica táctica de evasión para terminar la llamada delegando la responsabilidad a un tercero (marketing)."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nuestro CRM está preparado para que cuando ya han tenido la visita, el CRM automáticamente les les recuerda que tienen que hacer seguimiento",
+        "type": "process_control",
+        "note": "El prospecto describe un proceso de control basado en recordatorios automáticos del CRM para asegurar que los comerciales no olviden el seguimiento."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4241,
+    "text": "SPEAKER: S1\nDía.\n\nSPEAKER: S2\nHola, ¿Carlos?\n\nSPEAKER: S1\nSoy yo.\n\nSPEAKER: S2\nHola, Carlos. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nEh, pues la verdad que no.\n\nSPEAKER: S2\nNo, vale, nada, no hay problema. Eh, bueno, primero de todo, te llamo en frío, ¿vale, Carlos? Sé que no eres muy fan de recibir estas llamadas, igual que yo tampoco soy de hacerlas. Lo que no sé si tienes 30 segundos y si no, en caso, cortamos.\n\nSPEAKER: S1\nEh, dime, ¿de qué se trata?\n\nSPEAKER: S2\nSí, te comento. Eh, básicamente te llamo, Carlos, porque me estoy reuniendo con directores comerciales del sector, ¿vale? Eh, o sobre todo pues inmobiliaria, porque básicamente nos dimos cuenta de un problema brutalmente común, ¿vale? Porque nosotros también hemos trabajado ahí, eh, que es que los comerciales después de cada visita, cada interacción con cliente, cada, pues cada reunión, o no actualiza el CRM, o lo dejan para luego, o pierden mucho tiempo en ello. No sé si si es el caso con tu equipo, Carlos.\n\nSPEAKER: S1\nNo, no es el caso. En este caso no, porque porque el CRM mismamente les recuerda que tienen que hacer seguimiento. Y si te refieres a hacer seguimiento, ahí tienen y tienen que tener una respuesta, si no sigue dándole la lata toda la semana.\n\nSPEAKER: S2\nAjá. Eh, exacto. Lo, perdón, si me he explicado mal, eh, no es el seguimiento, sino es referente al tema de después de cada interacción, actualizar todos los campos que Después de la qué, perdón?\n\nSPEAKER: S1\nDespués de cada interacción con un cliente, no es el tema de seguimiento, sino es el hecho de actualizar eh el CRM pues con los datos que estén al día. Básicamente, eh nosotros lo que lo que pensamos es, eh, oye, en vez de hacerlo manualmente, que los comerciales tengan que estar ahí apretando botones y demás, pensamos, ¿y si con una nota de voz a un contacto de WhatsApp o apretando un botón del ordenador, hablan por 30 segundos, al estilo de hablado con Carlos, tiene este presupuesto, está en esta zona y pam, directamente se coge y se actualiza el CRM y bueno, se harán todas todas las acciones.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\nNo, no, es que eso lo tienen que hacer. O sea, que es que es lo que te digo, nuestro CRM está preparado para que cuando ya han tenido la visita, el CRM automáticamente les les eh les recuerda que tienen que hacer seguimiento y si no ponen nada de seguimiento, pues entonces se lo vuelve a recordar.\n\nSPEAKER: S2\nExactamente. Entonces, eh la la idea es, o sea, no solo seguimiento, sino hacer pues toda esa parte de eh para tener los datos eh listos, básicamente nuestra idea es hacerlo más fácil. El tema de pues de actualizar el CRM y todo este tema, pues tenerlo eh como más al día, más referente a este estilo, no simplemente la parte del seguimiento, sino pues todas las cosas que pueden estar detrás. La parte administrativa, en vez de hacerlo pues manualmente apretando botones, hacerlo a través de de voz. Entonces, bueno, Carlos, mi mi única propuesta era básicamente eh saber si sería mala idea cuadrar eh 20 minutos contigo, simplemente para tener tu feedback, escucharte, tener tu opinión y ver, oye, sigamos trabajando juntos por lo que sea, por por mí es fenomenal, pero sobre todo tener tu tu opinión. Más que nada porque está teniendo mucha tracción en el sector inmobiliario lo que estamos haciendo.\n\nSPEAKER: S1\nMhm. Eh, pues si me puedes, mira, te voy a pedir un favor, si me puedes mandar un un pequeño email eh con vuestra propuesta, ¿vale? Y yo lo hablo con la persona que se encarga de estas cosas, que yo no me encargo de estas cosas normalmente, se encarga más la persona de de de marketing y demás, ¿vale? Ah, vale. Eh, entonces si si me puedes enviar un un pequeño email, yo te digo, mi mi correo es muy fácil, es carlos@premindes.es.\n\nSPEAKER: S2\nVale, okay. carlos@premindes.es. Vale, perfecto.\n\nSPEAKER: S1\nEso es.\n\nSPEAKER: S2\nOkay. Y yo se lo se lo ya se lo comentaré ahora, ¿vale? Pero si me puedes enviar para yo trasladárselo a ella y que ella te te diga, ¿vale? ¿Te parece?\n\nSPEAKER: S1\nVale. Okay. De acuerdo, perfecto. Lo hacemos así entonces, Carlos. Lo hacemos así. Gracias. Venga, genial, que tengas una buena tarde. Hasta luego. Chao, chao.\n\nSPEAKER: S2\nVale. Gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

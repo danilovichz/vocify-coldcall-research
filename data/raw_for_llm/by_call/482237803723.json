@@ -1,0 +1,93 @@
+{
+  "call_id": "482237803723",
+  "hubspot": {
+    "call_title": "Call with Xavier Cortes",
+    "contact_id": "747192593595",
+    "firstname": "Xavier",
+    "lastname": "Cortes",
+    "email": "xcortes@qdqmedia.com",
+    "jobtitle": "Sales & Partner Director (CSO)",
+    "company_name": "QDQmedia",
+    "industry_raw": "marketing & advertising",
+    "domain": "qdqmedia.com",
+    "website": "qdqmedia.com",
+    "company_object_id": "423651814643"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El modelo de negocio del prospecto (ventas indirectas vía distribuidores) no encaja con la propuesta de valor de Vocify, enfocada en comerciales internos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que no gestiona un equipo comercial directo, sino que opera a través de una red de distribuidores externos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Fundador de qué, perdón?",
+        "note": "Fricción inicial por no reconocer la marca o el motivo de la llamada."
+      },
+      {
+        "quote": "Cuéntame, es que no sé muy bien por qué me llamas, pero suéltalo.",
+        "note": "Resistencia típica de cold call, aceptando escuchar el pitch por cortesía."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "no a mí directamente, sino a los distribuidores que trabajan para mí.",
+        "type": "team_structure",
+        "note": "El prospecto define su modelo de negocio: ventas indirectas a través de distribuidores."
+      },
+      {
+        "quote": "O sea, ahora mismo no, o sea, me refiero directamente no, de forma indirecta.",
+        "type": "process_control",
+        "note": "Confirma que no tiene control directo sobre la operativa de CRM de los comerciales."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "qdqmedia.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://qdqmedia.com/",
+    "title": "Tu equipo de marketing digital | Grupo qdq",
+    "meta": "",
+    "what_they_sell_llm": "Servicios de marketing digital, presencia online y soluciones publicitarias para empresas.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Tu equipo de marketing digital",
+      "Marketing digital para empresas",
+      "Planes digitales",
+      "Soluciones corporativas"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1619,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, ¿Xavier?\nSPEAKER: S1\nSí, soy yo, dime.\nSPEAKER: S2\nBuenas, Xavier. Mira, eh, soy Tony, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nFundador de qué, perdón?\nSPEAKER: S2\nFundador de Vocify.\nSPEAKER: S1\nSí, dime.\nSPEAKER: S2\nMira, eh, antes de nada te quería decir que es la primera vez que hablamos, eh, eh, te llamo en frío, sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero, Xavier, no sé si tienes 30 segunditos, si no encaja cortamos.\nSPEAKER: S1\nCuéntame, es que no sé muy bien por qué me llamas, pero suéltalo.\nSPEAKER: S2\nMira, mira, te explico muy rápido, ¿de acuerdo? Eh, últimamente me estoy reuniendo con diferentes directores comerciales, eh, porque es que nos estamos encontrando con un problema bastante común, eh, y es que cuando hay una visita, una llamada, una demo o cualquier tipo de interacción con algún cliente, los comerciales o bien se olvidan de actualizar el CRM, no lo hacen por pereza o pierden muchísimo tiempo en ello. No sé si estos problemas te pueden llegar a sonar.\nSPEAKER: S1\nSeguro que me pillan, pero no a mí directamente, sino a los distribuidores que trabajan para mí.\nSPEAKER: S2\nAh, entonces no tenéis vosotros comerciales, por así decirlo, en vuestra empresa.\nSPEAKER: S1\nO sea, ahora mismo no, o sea, me refiero directamente no, de forma indirecta.\nSPEAKER: S2\nVale, o sea, lo tenéis como delegado.\nSPEAKER: S1\nEso es.\nSPEAKER: S2\nVale. Vale, perfecto, Xavier, pues, pues nada, no te molesto más.\nSPEAKER: S1\nNada, a ti, no te preocupes.\nSPEAKER: S2\nMuchas gracias por tu tiempo. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

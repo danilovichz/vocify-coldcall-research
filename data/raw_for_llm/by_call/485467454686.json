@@ -1,0 +1,79 @@
+{
+  "call_id": "485467454686",
+  "hubspot": {
+    "call_title": "Call with Alejandro Biagini",
+    "contact_id": "735897697495",
+    "firstname": "Alejandro",
+    "lastname": "Biagini",
+    "email": null,
+    "jobtitle": "Director comercial Exportacion",
+    "company_name": "Sonpura",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto no tiene un CRM implementado, lo cual es un requisito técnico indispensable para que el producto de Vocify funcione.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite que su equipo tiene problemas de actualización de datos, pero revela que actualmente operan sin CRM, utilizando únicamente hojas de cálculo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "si me puedes mandar una presentación por email y y lo y lo conversamos más adelante",
+        "function": "delay",
+        "note": "El prospecto usa el envío de información como una forma de cerrar la llamada al reconocer que no tienen la infraestructura necesaria para el producto."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "donde estoy ahora no tenemos ni CRM, imagínate.",
+        "type": "stack_crm",
+        "note": "Evidencia operativa clara: carecen de software de gestión comercial."
+      },
+      {
+        "quote": "estamos considerando hacer algo, pero pero no tenemos ni CRM.",
+        "type": "process_control",
+        "note": "Indica que están en una fase de evaluación interna para implementar herramientas de gestión."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Falta de centralización de datos comerciales (uso de Excel/Sheets).",
+      "Dificultad para que el equipo mantenga la información actualizada."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2862,
+    "text": "SPEAKER: S1\nSí, llámame.\nSPEAKER: S2\nHola, Alejandro.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Alejandro. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, vale. Es normal. Eh, bueno, primero de todo, Alejandro, te llamo completamente en frío. Vale, sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas, pero bueno, no sé, 30 segundillos y si no, caja, cortamos.\nSPEAKER: S1\nSí, dime.\nSPEAKER: S2\nPerfecto. Olvida nada, Alejandro. Eh, me estoy reuniendo ahora con directores comerciales, ¿vale? Más que nada porque nosotros también lo lo lo hemos sido. Y, claro, nos dimos cuenta de un problema muy común, ¿vale? Sobre todo, pues, sector, pues, manufacturación y demás, que el equipo, después de cada visita, cada reunión, cada llamada con cliente, o no actualiza el CRM o se lo deja para luego. No sé si esto te pasa con el equipo, que tienes que estar detrás de ellos.\nSPEAKER: S1\nMe ha pasado, sí. Ambas, eh, lo que pasa es que donde estoy ahora no tenemos ni CRM, imagínate.\nSPEAKER: S2\nOstras. Qué traes, ¿de Google Sheets y notas, no? ¿Y Excel?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nOstras.\nSPEAKER: S1\nEstamos, eh, estamos considerando hacer algo, pero pero no tenemos ni CRM.\nSPEAKER: S2\nMmm, ostras, vale, entendido. Vale, no, claro, yo te llamaba más que nada por si ya teníais, o sea, HubSpot o Salesforce, que bueno, son los los principales. Más que nada, bueno, que no sé si ahora sería buen momento para hablar, pero básicamente, Alejandro, que tú y el equipo, en vez de que estéis a mano rellenando el CRM y demás, que lo hagáis a través de voz, básicamente, con un WhatsApp, eh, hablando al estilo, \"He hablado con Alejandro, tiene este presupuesto, está en esta zona\" y pam, esto directamente se coge, se pasa al CRM y se rellenan los campos.\nSPEAKER: S1\nPues me parece interesante, pero si me puedes mandar una presentación por email y y lo y lo conversamos más adelante, ¿vale? Porque porque estoy bastante más atrás de lo que de lo que tú me planteas.\nSPEAKER: S2\nMmm, claro. Primero hay que tener el CRM y después de ahí avanzar, ¿verdad?\nSPEAKER: S1\nYa. Efectivamente.\nSPEAKER: S2\nTotal, total. Bueno, yo como recomendación personal, Alejandro, no sé vuestro caso, pero yo igual os recomendaría mirar en HubSpot. Eh, suele ser de las mejores opciones. Es muy versátil y demás. Así que si le queréis echar un vistazo, HubSpot suele ser bastante bueno. Lo estoy encontrando bastante en España, sobre todo. Así que así como consejo, consejo de buena venta.\nSPEAKER: S1\nVale. Consejo bienvenido.\nSPEAKER: S2\nPerfecto, Alejandro. Pues nada, muchísimas gracias y estamos en contacto más más adelante, cualquier cosa.\nSPEAKER: S1\nGracias a ti, no te preocupes, eh, estamos en contacto.\nSPEAKER: S2\nEstamos en contacto. Un abrazo, cuídate.\nSPEAKER: S1\nVenga, adiós.\nSPEAKER: S2\nAdiós, chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

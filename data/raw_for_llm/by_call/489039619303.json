@@ -1,0 +1,85 @@
+{
+  "call_id": "489039619303",
+  "hubspot": {
+    "call_title": "Call with Diana Sanchez-Beato Nozal",
+    "contact_id": "747035335913",
+    "firstname": "Diana",
+    "lastname": "Sanchez-Beato Nozal",
+    "email": "diana.sanchez-beatonozal@now-health.com",
+    "jobtitle": "Head of Sales Europe & General Manager - Spain",
+    "company_name": "Now Health",
+    "industry_raw": "insurance",
+    "domain": "now-health.com",
+    "website": "now-health.com",
+    "company_object_id": "423651815610"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "unknown",
+    "sector_final": "financial_insurance",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "La prospecto carece de autoridad sobre el proceso de CRM al estar centralizado en otra sede internacional.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto confirma que la gestión del CRM está centralizada internacionalmente desde Dubái y que ella no tiene capacidad de decisión sobre el proceso."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De parte de quién?",
+        "note": "Fricción inicial de identificación."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "lo tenemos todo centralizado, somos una empresa internacional y lo llevan desde Dubái, yo no tengo nada que que ver con esto.",
+        "function": "handoff",
+        "note": "Aunque menciona Dubái, es una excusa estándar para desviar la responsabilidad y cerrar la llamada sin entrar en detalles operativos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "lo tenemos todo centralizado, somos una empresa internacional y lo llevan desde Dubái",
+        "type": "team_structure",
+        "note": "Indica que la toma de decisiones y la gestión del stack tecnológico no reside en la oficina local."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "now-health.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://now-health.com/",
+    "title": "International Health Insurance in 200 Territories Worldwide - Now Health",
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1038,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, buenas. ¿Hablo con Diana?\nSPEAKER: S1\n¿De parte de quién?\nSPEAKER: S2\nMira, te llamé ayer y me dijiste que estás ocupada, que te llamara sobre las 5:30 por la tarde. No sé si te acuerdas.\nSPEAKER: S1\nSí, sí.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nSí, ¿de qué de qué empresa eras, perdona?\nSPEAKER: S2\nSí, de de Vocify, que es una empresa de CRM.\nSPEAKER: S1\nVale, mhm.\nSPEAKER: S2\nMira, te explico rápido el motivo de la llamada. Yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay muchos comerciales que directamente no actualizan el CRM o pierden mucho tiempo actualizándolo. No sé si esto te suena.\nSPEAKER: S1\nSí, mira, lo que pasa es que lo tenemos todo centralizado, somos una empresa internacional y lo llevan desde Dubái, yo no tengo nada que que ver con esto.\nSPEAKER: S2\nVale, vale, vale.\nSPEAKER: S1\nPero venga, gracias por la llamada, ¿eh?\nSPEAKER: S2\nNada, a ti, buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

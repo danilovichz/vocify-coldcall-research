@@ -1,0 +1,95 @@
+{
+  "call_id": "482238690535",
+  "hubspot": {
+    "call_title": "Call with Raquel Hidalgo Pastor",
+    "contact_id": "747192718548",
+    "firstname": "Raquel",
+    "lastname": "Hidalgo Pastor",
+    "email": "rhidalgo@irtagroup.com",
+    "jobtitle": "International Sales Director",
+    "company_name": "IRTA Group",
+    "industry_raw": "machinery",
+    "domain": "irtagroup.com",
+    "website": "irtagroup.com",
+    "company_object_id": "423694976222"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "unknown",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "HubSpot | Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "La prospecto se desentiende de la evaluación técnica y redirige al vendedor hacia la persona encargada del CRM.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "Raquel muestra resistencia inicial por la naturaleza de la llamada en frío y, ante la propuesta de valor, delega la decisión técnica a un responsable de CRM sin mostrar interés personal."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿quién es?",
+        "note": "Desconocimiento inicial del interlocutor."
+      },
+      {
+        "quote": "No, no, no, no te ubico, la verdad.",
+        "note": "Fricción por falta de contexto previo."
+      },
+      {
+        "quote": "dime qué, cuál es el propósito, el, no sé, por un, un número que no sé de dónde sale mi número y alguien que tampoco conozco.",
+        "note": "Cuestionamiento sobre la procedencia del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, mira, yo yo yo no puedo, si quieres te me dejas un teléfono y le paso a la persona que lleva toda la parte de de CRM y y que mire su agenda, yo no no me puedo reunir por esto ahora.",
+        "function": "handoff",
+        "note": "Uso de la delegación como táctica para finalizar la llamada sin evaluar la propuesta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Pues depende de las personas, depende de las personas.",
+        "type": "pain",
+        "note": "Reconocimiento implícito de que la actualización del CRM es un problema inconsistente en su equipo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Inconsistencia en la actualización del CRM por parte de los miembros del equipo comercial."
+    ]
+  },
+  "web_enrich": {
+    "domain": "irtagroup.com",
+    "fetch_ok": false,
+    "fetch_error": "HTTP Error 403: Forbidden",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2739,
+    "text": "SPEAKER: S1\nYa, amén.\nSPEAKER: S2\nHola, Raquel.\nSPEAKER: S1\nSí, soy yo, ¿quién es?\nSPEAKER: S2\nHola, Raquel. Soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nFundador de de qué, perdón?\nSPEAKER: S2\nFundador de Vocify, no sé si me ubicas de LinkedIn o de mail.\nSPEAKER: S1\nNo, no, no, no te ubico, la verdad.\nSPEAKER: S2\nVale, no hay problema. Bueno, Raquel, primero de todo, te voy a entrar que te estoy llamando en frío, ¿vale? No hemos hablado antes, eh, yo tampoco soy muy fan de recibir, pues, yo.\nSPEAKER: S1\n¿Perdón?\nSPEAKER: S1\nQue soy un poco intrusivo esto, ¿no?\nSPEAKER: S2\nBueno, eh, ¿por qué razón lo dices? Perdona.\nSPEAKER: S1\nEh, dime, dime qué, cuál es el propósito, el, no sé, por un, un número que no sé de dónde sale mi número y alguien que tampoco conozco.\nSPEAKER: S2\nSi, no, no, a ver, te entiendo totalmente. O sea, te soy totalmente sincero, ¿vale? Soy Dani, fundador de Vocify, estoy empezando una startup, ¿vale? Y estoy hablando con directores comerciales, ¿de acuerdo? Eh, más que nada porque bueno, yo también he sido comercial, eh, dentro del sector, ¿vale? Sé que estás en Irta y nada, básicamente porque nos encontramos con un problema brutalmente común, que es básicamente, pues de cada demo, reunión con cliente, interacción, eh, los comerciales o no actualizan el CRM o solo lo dejan para luego, eh, o directamente pierden mucho tiempo en ello. No sé si es el caso con tu equipo, Raquel, por eso te lo preguntaba.\nSPEAKER: S1\nPues depende de las personas, depende de las personas.\nSPEAKER: S2\nVale. Okay, perfecto. Y aquí nosotros lo que pensamos es, oye, y si en vez de estar ahí manualmente porrinando el CRM, eh, pues imagino que estaréis con HubSpot, Salesforce, vosotros, nosotros lo que pensamos es, oye, y si con una nota de voz grabo algo al estilo, he hablado con Raquel, tiene este presupuesto, está en esta zona y pam, eso directamente se coge y se actualiza dentro del CRM que estés utilizando, más que nada para ahorrarle tiempo al comercial y que tú al final pues tengas todos los datos al final del día. Básicamente esta es la la la idea. Eh, y lo que te quería quería proponer, Raquel, no sé si es mala idea, cuadrar un huequito de 15 minutos cuando te venga bien, simplemente para escuchar y tener tu feedback.\nSPEAKER: S1\nNo, mira, yo yo yo no puedo, si quieres te me dejas un teléfono y le paso a la persona que lleva toda la parte de de CRM y y que mire su agenda, yo no no me puedo reunir por esto ahora.\nSPEAKER: S2\nVale, claro, para que no sea hasta arriba, vale. Vale, perfecto, pues sí, este teléfono mismo, si le puedes pasar, pues llámame, me conviene. Muchísimas gracias.\nSPEAKER: S1\nVenga, hasta luego.\nSPEAKER: S2\nA ti, hasta luego, Raquel. Gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

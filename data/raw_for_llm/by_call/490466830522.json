@@ -1,0 +1,91 @@
+{
+  "call_id": "490466830522",
+  "hubspot": {
+    "call_title": "Call with Elena Cabrera Pérez",
+    "contact_id": "735868385528",
+    "firstname": "Elena",
+    "lastname": "Cabrera Pérez",
+    "email": null,
+    "jobtitle": "Sales Manager - Digital SMB",
+    "company_name": "Exclusive Networks España",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto reconoce el valor y el dolor, pero está bloqueado por una migración corporativa centralizada que pospone cualquier decisión de compra hasta el próximo año.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "Elena confirma que están en proceso de migración a Salesforce desde un CRM interno manual, pero aclara que no tienen capacidad de decisión local y que cualquier inversión está congelada hasta el próximo año."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no te ubico. No, perdóname.",
+        "note": "Fricción inicial estándar al no reconocer al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo lo voy a comentar, porque nosotros al final somos parte de un grupo y este tipo de cosas al final nos las suelen decidir a nivel grupo.",
+        "function": "handoff",
+        "note": "Uso de la estructura corporativa para delegar la responsabilidad de la decisión."
+      },
+      {
+        "quote": "Si me mandas un LinkedIn, pues me lo apuntaré.",
+        "function": "polite_exit",
+        "note": "Cierre social para finalizar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Estamos moviéndonos a, a Salesforce.",
+        "type": "stack_crm",
+        "note": "Evidencia clara de migración tecnológica en curso."
+      },
+      {
+        "quote": "El que tenemos se hace todo muy manual.",
+        "type": "pain",
+        "note": "Identificación del problema operativo actual (carga manual de datos)."
+      },
+      {
+        "quote": "No van a invertir ni van a comprar nada... nos iríamos al año que viene.",
+        "type": "budget",
+        "note": "Restricción presupuestaria y temporal confirmada por el ciclo de decisión del grupo."
+      }
+    ],
+    "eval_questions": [
+      "¿Esta solución ya se está planteando dentro de la implementación de Salesforce?",
+      "¿La herramienta es compatible con la nueva infraestructura de Salesforce?"
+    ],
+    "business_pain_evidence": [
+      "Proceso de actualización de CRM actual es totalmente manual y genera ineficiencia."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 6699,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, muy buenas, ¿hablo con Elena?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nElena, encantado, soy David, fundador de Vocify. No sé si igual me ubicas de LinkedIn o de mail.\nSPEAKER: S1\nFundador de, perdón.\nSPEAKER: S2\nVocify.\nSPEAKER: S1\nEh, no te ubico. No, perdóname.\nSPEAKER: S2\nNada, no te preocupes. Igual, realmente te estoy llamando en frío, ¿eh? O sea, igual sí que te suena de LinkedIn, pero bueno, si me das 30 segundos te explico y si no te encaja cortamos, ¿te parece?\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPues mira, eh, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es muy común, que cuando hay una visita, una llamada, una demo, hay muchos comerciales que se olvidan de actualizar el CRM o a veces pierden mucho tiempo, directamente no lo actualizan porque les da pereza. No sé si esto te suena.\nSPEAKER: S1\nSí, me suena.\nSPEAKER: S2\nPerfecto. Pues mira, lo nosotros lo que estamos haciendo es que en vez de tener que escribir, en, o sea, en vez de tener que rellenar el CRM manualmente, el comercial manda un audio a través de una nota de voz y habla 30 segundos, por ejemplo, dice, eh, he hablado con Elena, el próximo paso es quedar con ella el viernes, el presupuesto que tiene son 3.000 euros. Y el CRM con la nota de voz, eh, se actualiza solo y además manda tareas, porque hay CRMs que mandan emails.\nSPEAKER: S1\nMhm.\nSPEAKER: S2\nEntonces sería eso y soluciona el problema básicamente.\nSPEAKER: S1\nYa, el, vale, pero, pero esta solución que me la estás ofreciendo como cliente, como distribuidor, o sea, te pierdo un poco, no sé si me estás vendiendo una solución o, o qué. Vale, porque yo trabajo en un mayorista, entonces no sé muy bien.\nSPEAKER: S2\nAh, pero, o sea, tú trabajas con, o sea, en tu empresa tenéis comerciales, imagino, ¿no?\nSPEAKER: S1\nSí, sí, sí.\nSPEAKER: S2\nClaro. Pues mira, si utilizáis un CRM que yo no sé, igual utilizáis HubSpot, Salesforce, o tenéis uno interno.\nSPEAKER: S1\nNo, estamos, es que tenemos uno interno, pero estamos moviéndonos a, a Salesforce.\nSPEAKER: S2\nAh, vale, perfecto. A ver, nosotros, o sea, lo que, lo que te ofrecemos es una herramienta que se, bueno, se puede adaptar a cualquier CRM, tanto eso como Salesforce, uno interno, HubSpot, cualquiera. Y, y es una herramienta que se, se incorpora con cualquier CRM y eso, el comercial después de cada llamada o cada visita, eh, lo hace de manera automática, porque es con una inteligencia artificial y manda una nota de voz, entonces el CRM se actualiza solo y se pierde muchísimo menos tiempo y, y bueno, al fin y al cabo es, es básicamente eso.\nSPEAKER: S1\nYa. Eh, vale, yo lo voy a comentar, porque nosotros al final somos parte de un grupo y este tipo de cosas al final nos las suelen, se suelen decidir a nivel grupo, ¿sabes? No es que yo vaya a ser la única, yo estoy en España, pero estamos muchos países. Vale. Mhm. Entonces lo voy a consultar, pero vamos, no, no te puedo confirmar nada, sinceramente. Vale. Vale, porque no tengo nada de poder de decisión en ese sentido. Vale, pues mira, eh, de todas formas, si quieres, lo que podemos hacer, si te parece bien, es que no sé, igual la semana que viene podemos, para que lo veas mejor y lo puedas explicar mejor, eh, podemos hacer una videollamada con mis socios de 10 minutos, solo para que tengas el feedback y veas cómo realmente sí que podría ayudar, porque estamos trabajando ahora con varias empresas y así por llamada, sinceramente, es complicado que veas el valor, pero una videollamada que nada, serían 10, 15 minutos, no te, o sea, no te quitaría mucho tiempo. Sí, pero, pero primero quiero saber si este tipo de solución ya se está planteando, ¿vale? Porque nosotros ahora mismo, ya te digo, como nos estamos migrando, sé que hay diferentes herramientas que se van a, se van a activar, entonces no te puedo decir, porque a lo mejor me dicen, \"No, ya es que solo tenemos\", ¿sabes? Y va a ser parte del CRM. Entonces es lo que no te sé decir. Pues nosotros también desarrollamos y en función de la necesidad. Entonces, como no sé si la vamos a tener, me parece como muy, me parece que no me hace, o sea, entiendo perfectamente lo que me estás diciendo y me suena súper bien, porque justo es uno de los problemas, pero eso se ha reportado y se ha pedido, por eso nos vamos a un CRM en condiciones, porque el que tenemos se hace todo muy manual. Entonces estamos diciendo, \"Joder, aquí lo lo chulo es justamente lo que me estás diciendo, que grabo una voz o grabo tal para que se me guarde y me quede la tarea\", ¿no? Mhm. Entonces, yo sé que se está trabajando en esa línea, entonces no te puedo decir, porque como no todavía no está montado, no te sé decir, \"Mira, pues sí, seguimos teniendo la deficiencia o ya se ha completado\". Vale. Vale, entonces por eso no me quiero comprometer, porque ya es que este año seguramente vamos a estar con la implantación y este año que viene no tendré Salesforce. Vale, y en el, en el antiguo no van a implantar nada, ya te lo digo yo, porque estas cosas está todo parado. Mhm. Entonces por eso te digo que ya nos, nos iríamos al año que viene, entonces no, no te, no me voy a liar a mirar algo que no, no, no va a ser inminente, ¿vale? Entonces yo simplemente, si me mandas un LinkedIn, pues me lo apuntaré y y voy a indagar de, oye, como mucho te contestaría de, oye, no se está valorando y cuando lo tengamos implementado te puedo avisar, pero ahora mismo no es algo que sea para ya. Vale, o sea, te entiendo perfectamente, pero de todas formas, lo último que te quiero decir es que, aunque os queráis cambiar de CRM, o sea, esta herramienta cuando os que, cuando os queráis cambiar de CRM, puedes traspasarla al siguiente, ¿sabes? Que no es Sí, sí, pero que no vamos a implementar nada ahora en el antiguo. Es lo que te quiero decir, o sea, no van a invertir ni van a comprar nada, porque somos un única, o sea, date cuenta que yo esto estoy en España, pero hay muchos países por detrás, ¿vale? Vale. Entonces, por eso vamos a empezar el piloto, vamos a tal, entonces yo lo puedo decir de, oye, me han dicho de esta herramienta que puede ser interesante, porque se valore, pero estamos todavía en un, en un proceso de terminar de decidir. Vale. Entonces no, vale, esto es un añadido. Vale. Vale, si, si quieres de todas formas te puedo pasar por email la información. Sí, mándame la información por tenerla, pero vamos, eh, ya te digo, yo si quieres te contesto con lo que con lo que me digo, ¿vale? Pero que no, si en tal caso de animarnos sería para el año que viene, también te digo, para que tú también manejes expectativas, ¿vale? Vale, okay. Venga, muy bien, muchísimas gracias. Hasta luego, buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

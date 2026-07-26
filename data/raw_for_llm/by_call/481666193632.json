@@ -1,0 +1,103 @@
+{
+  "call_id": "481666193632",
+  "hubspot": {
+    "call_title": "Call with Emilio Rivas Lozano",
+    "contact_id": "747113013448",
+    "firstname": "Emilio",
+    "lastname": "Rivas Lozano",
+    "email": "emilio@ucademy.com",
+    "jobtitle": "Head of Sales",
+    "company_name": "Ucademy",
+    "industry_raw": "e-learning",
+    "domain": "ucademy.com",
+    "website": "ucademy.com",
+    "company_object_id": "423765491907"
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": "education_training",
+    "sector_final": "education_training",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto utiliza la excusa de tener el proceso 'automatizado' y no ser su foco para evitar evaluar la solución, manteniendo una postura defensiva pero educada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "Emilio rechaza la propuesta argumentando que su equipo es pequeño, que ya tienen el proceso automatizado y que no es su foco actual, cerrando la conversación de forma educada."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De parte?",
+        "note": "Fricción inicial estándar de filtro."
+      },
+      {
+        "quote": "Me puedes llamar en otro momento",
+        "note": "Fricción de disponibilidad inmediata."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "tengo un equipazo increíble y trabajan bastante bien",
+        "function": "status_protect",
+        "note": "Afirmación genérica sin evidencia de cómo miden esa eficiencia."
+      },
+      {
+        "quote": "tenemos súper automatizada esta parte y la verdad que poco rellenan el comercial en el CRM hoy en día",
+        "function": "delay",
+        "note": "Afirmación vaga sobre automatización sin especificar herramientas o flujo real."
+      },
+      {
+        "quote": "no es mi principal foco",
+        "function": "polite_exit",
+        "note": "Cierre social para terminar la llamada sin entrar en detalles operativos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tampoco somos tantos",
+        "type": "team_structure",
+        "note": "El prospecto admite un tamaño de equipo reducido (confirmado por el vendedor como 9 personas)."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "ucademy.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://ucademy.com/",
+    "title": "Ucademy | Academia de Formación Online",
+    "meta": "Tu academia online para acceder a la universidad, preparar oposiciones o estudiar FP. Con Atlas, Polaris y Explora, encuentra el camino hacia tu futuro.",
+    "what_they_sell_llm": "Ucademy ofrece formación online para el acceso a la universidad, preparación de oposiciones y estudios de Formación Profesional.",
+    "sector_web_llm": "education_training",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Academia de Formación Online",
+      "acceder a la universidad, preparar oposiciones o estudiar FP",
+      "Centro Oficial autorizado por el Ministerio de Educación"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3905,
+    "text": "SPEAKER: S1\nBuenas, Emilio.\n\nSPEAKER: S2\n¿De parte?\n\nSPEAKER: S1\nBuenas, Emilio. Soy Tony, fundador de Vocify. No sé si me ubicas.\n\nSPEAKER: S2\nNo, tío, te ubico. Cuéntame.\n\nSPEAKER: S1\nAh, mira, nada, no te preocupes. Antes de nada te decía que esto es una llamada en frío. Es la primera vez que hablamos. Lo digo porque sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas, pero no sé si tienes 30 segunditos, Emilio.\n\nSPEAKER: S2\nSí, cuéntame.\n\nSPEAKER: S1\nMira, perfecto. Eh, mira, te llamaba porque últimamente eh me estoy reuniendo con diferentes directores comerciales de tu sector porque eh estamos encontrándonos que hay un problema que parece bastante común y es que cuando hay una visita, una llamada, una demo o al final eh cualquier tipo de interacción con algún cliente, a los comerciales o bien se les olvida actualizar el CRM o directamente no lo hacen por pereza. No sé si esto, Emilio, a ti te suena.\n\nSPEAKER: S2\nMe puedes llamar en otro momento, pero ahora mismo, la verdad que tengo un equipazo increíble y trabajan bastante bien, sí, sí, macho. Hemos ampliado nuestro CRM y demás, entonces, bueno, estamos muy contentos.\n\nSPEAKER: S1\nAh, perfecto, entonces entiendo que que miráis por el problema, ¿no?\n\nSPEAKER: S2\nSí, en cuanto a que esté todo bien actualizado y demás.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nPerfecto, entonces es que aquí es donde nos hemos encontrado con el segundo problema y es que los comerciales pues pasan muchísimo tiempo al final del día rellenando el CRM. Entonces, aunque parezca nada, 5 minutos después de cada llamada, 5 minutos después de cada reunión, eh parece un tiempo muy pequeñito, pero al final del día y al final de la semana y al final del mes, pues todo eso va sumando, ¿no? Por las estadísticas que nosotros tenemos, eh ahorramos de media a la semana 5 horas por cada comercial. Entonces, no sé si esto sería un problema que tú crees que sí que se podría llegar a presentar en tu situación.\n\nSPEAKER: S2\nPues, tío, sinceramente, actualmente no, porque tampoco somos tantos, pero por no perder ¿Cuántos comerciales seríais ahora mismo?\n\nSPEAKER: S1\nAhorita somos nueve.\n\nSPEAKER: S2\nNueve, pues mira, la estadística esta no la hemos hecho con un con un grupo que son 10 comerciales.\n\nSPEAKER: S1\nSí, nada, pero como te digo, tenemos súper automatizada esta parte y la verdad que poco rellenan el comercial en el CRM hoy en día, entonces, si quieres dejármelo por por ahí por tenerlo y le echo un vistazo, pero.\n\nSPEAKER: S2\nMira, si quieres te lo explico muy rápidamente nuestra solución, ¿vale? Así ya la sabes tú también, Emilio. Venga, vale. No te hago perder el tiempo ni nada. Lo que estamos haciendo es, mira, como estamos hoy en día con toda la tecnología a tope, hemos dicho, ¿por qué tienen que estar rellenándolo automáticamente, ahí automáticamente, manualmente, pudiendo enviar un audio de WhatsApp después de una llamada, una reunión o apretando un botón en el ordenador y hablando 30 segundos al estilo, mira, acabo de hablar con Emilio, eh tiene X presupuesto, está en esta zona, los próximos pasos son estos. Quiero enviarle un mail el martes de seguimiento y quiero llamarle el jueves que viene. Todo esto se te actualiza solo en el CRM, si te hacen las reuniones, si te rellenan todos los campos y al final pues el comercial no tiene ni que abrir el CRM, que al final es, tú y yo sabemos, para ventas, Emilio, y cuanto menos fricción le pongas a una persona para hacer algo, más fácil se va a hacer.\n\nSPEAKER: S1\nSí, no, te entiendo, pero vamos, ahora mismo, de verdad, no no no es mi principal foco y te agradezco mucho tu llamada, pero vamos, estoy interesado.\n\nSPEAKER: S2\nGenial, Emilio, pues nada, encantado de hablar contigo, muchísimas gracias por tu tiempo.\n\nSPEAKER: S1\nIgualmente, tío, mucha suerte.\n\nSPEAKER: S2\nMuchas gracias, Emilio.\n\nSPEAKER: S1\nUn abrazo.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

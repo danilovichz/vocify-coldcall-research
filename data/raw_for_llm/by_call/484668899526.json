@@ -1,0 +1,94 @@
+{
+  "call_id": "484668899526",
+  "hubspot": {
+    "call_title": "Call with Jesus Benito Arranz",
+    "contact_id": "747120945340",
+    "firstname": "Jesus",
+    "lastname": "Benito Arranz",
+    "email": "jba@gabriel.dk",
+    "jobtitle": "Sales Director at Gabriel Ibérica S.L (subsidiary of Gabriel A/S)",
+    "company_name": "Gabriel",
+    "industry_raw": "textiles",
+    "domain": "gabriel.dk",
+    "website": "gabriel.dk",
+    "company_object_id": "423748355288"
+  },
+  "sector": {
+    "sector_hs": "other",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto es consciente de la herramienta pero confirma explícitamente que no tiene capacidad de decisión ni influencia sobre la operativa de la empresa matriz.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que su equipo local es pequeño y disciplinado con el CRM, pero aclara que la toma de decisiones y la estructura mayor residen en la sede central en Dinamarca, fuera de su alcance."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si lo ubica de LinkedIn/email."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "creo que tenemos las herramientas adecuadas",
+        "function": "status_protect",
+        "note": "Afirmación genérica para cerrar la puerta a la propuesta sin entrar en detalles técnicos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "la estructura es muy pequeña en España, somos tres personas y y trabajamos muy coordinados y y muy y sí que seguimos el CRM a la rajatabla.",
+        "type": "team_structure",
+        "note": "Define tamaño de equipo local y nivel de cumplimiento de CRM."
+      },
+      {
+        "quote": "la empresa es una empresa danesa y sí que el equipo es mucho mayor, pero las decisiones se toman en otro sitio",
+        "type": "buying_process",
+        "note": "Identifica que el poder de decisión y la escala real están en la sede central (Dinamarca)."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "gabriel.dk",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://gabriel.dk/",
+    "title": "Leading supplier to the global furniture industry - Gabriel",
+    "meta": "Gabriel Group offers products and solutions for the global furniture industry, including development, design, and manufacturing of fabrics, furniture, and components. Additionally, we provide customized sample solutions, acoustic comfort solutions, and expertise in knitting, embossing, and lamination services.",
+    "what_they_sell_llm": "Gabriel provides fabrics, furniture components, and specialized manufacturing services like knitting, embossing, and lamination for the global furniture industry.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Leading supplier to the global furniture industry",
+      "development, design, and manufacturing of fabrics, furniture, and components",
+      "provide customized sample solutions, acoustic comfort solutions, and expertise in knitting, embossing, and lamination services"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3075,
+    "text": "SPEAKER: S1\nHola, buenas, ¿hablo con Jesús?\n\nSPEAKER: S2\nSí, soy yo.\n\nSPEAKER: S1\nBuenas, Jesús, encantado. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo de mail o de LinkedIn.\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\nBueno, no no te preocupes, es normal. Bueno, y antes que nada decirte que te estoy llamando en frío, que no me gusta hacer estas llamadas y te digo la verdad, igual que a ti no te gusta recibirlas, pero si me das 30 segundos te explico, ¿te parece?\n\nSPEAKER: S2\nVenga.\n\nSPEAKER: S1\nMira, pues ahora yo estoy reuniéndome con directores comerciales porque cuando hay una visita, una llamada o una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente pues no lo actualizan porque o les da pereza, se olvidan o o pierden demasiado tiempo rellenándolo manualmente. No sé si si te suena esto.\n\nSPEAKER: S2\nSí, sí, sí.\n\nSPEAKER: S1\nVale. Pues mira, nosotros lo que estamos haciendo para solucionar eso o hacerlo más llevadero, por así decirlo, es que en vez de escribir, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador hablando 30 segundos, o sea, por notas de voz, que mira, te pongo un ejemplo, sería, por ejemplo, he hablado con Daniel, tiene 3000 € de presupuesto, el próximo paso es quedar con él el viernes y el CRM con nuestra herramienta se actualiza solo y manda tareas.\n\nSPEAKER: S2\nAjá.\n\nSPEAKER: S1\nEntonces, yo no sé ahora con cuántos comerciales estás trabajando para ver si te podríamos ayudar.\n\nSPEAKER: S2\nA ver, es que la la estructura es muy pequeña en España, somos tres personas y y trabajamos muy coordinados y y muy y sí que seguimos el CRM a la rajatabla. Eh la la la empresa es una empresa danesa y sí que el equipo es mucho mayor, pero las decisiones se toman en otro sitio y y y creo que tenemos las herramientas adecuadas, pero no no es mi responsabilidad o nuestra responsabilidad eh influenciar la manera como trabajan otros equipos.\n\nSPEAKER: S1\nClaro, que eso sería más ya con hablar con la gente de Dinamarca, ¿no?\n\nSPEAKER: S2\nExactamente, exactamente.\n\nSPEAKER: S1\nVale. Pues nada, sin sin problema entonces.\n\nSPEAKER: S2\nDe todas maneras, di dime quién quién eres y porque no no lo he cogido, no lo he pillado, la y la empresa.\n\nSPEAKER: S1\nEh, mira, somos, o sea, nos llamamos Vocify. Si quieres Vocify. Vale, vale, vale, vale. Sí, creo que de LinkedIn me suena, sí, sí, sí. Sí. Mucho paid content habéis hecho, creo.\n\nSPEAKER: S2\nSí, sí, la verdad que sí. Estamos ahora a tope ahí.\n\nSPEAKER: S1\nJajaja.\n\nSPEAKER: S2\nMuy bien. Pues nada, pues suerte.\n\nSPEAKER: S1\nVale, si en un futuro pues oye, te interesa por cualquier cosa, pues no dudes en contactarnos y y te podemos ayudar, ¿vale?\n\nSPEAKER: S2\nDe acuerdo. ¿Cómo se escribe Vocify? Espera que voy a echar un vistazo.\n\nSPEAKER: S1\nSí, mira, te lo digo. V Sí. O de Oviedo, Sí. C de casa, I F Y, Vocify.\n\nSPEAKER: S2\nVale, ahora lo veo, Vocify.\n\nSPEAKER: S1\nPerfecto.\n\nSPEAKER: S2\nPues pues nada, pues gracias.\n\nSPEAKER: S1\nNada, a ti, que tengas buen día.\n\nSPEAKER: S2\nVenga, muy bien. Venga, igualmente, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

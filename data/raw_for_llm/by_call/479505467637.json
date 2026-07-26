@@ -1,0 +1,65 @@
+{
+  "call_id": "479505467637",
+  "hubspot": {
+    "call_title": "Call with Jose Manuel Melero Alcudia",
+    "contact_id": "735814127848",
+    "firstname": "Jose Manuel",
+    "lastname": "Melero Alcudia",
+    "email": null,
+    "jobtitle": "Director Comercial - Desarrollo de Negocio",
+    "company_name": "ICCA",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en medio de una tarea crítica y ha pospuesto la conversación sin mostrar interés ni rechazo definitivo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada inmediatamente debido a una carga de trabajo urgente y solicita posponer el contacto para el lunes."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Te agradecería otro momento porque estoy terminando. Tengo entregado un tema en 20 minutos y y era por si era el cliente",
+        "note": "El prospecto está ocupado con una entrega inminente y confundió la llamada con un cliente."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Mejor el lunes.",
+        "function": "delay",
+        "note": "Es una técnica de postergación estándar ante una llamada en frío inoportuna."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 719,
+    "text": "SPEAKER: S1\nHola, Manuel.\nSPEAKER: S2\nBuenos días. Hola, buenos días. José Manuel. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. No, no es normal. Bueno, primero de todo, te llamo en frío. Vale. Aún no hemos hablado. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerla. Lo que no sé si ahora tienes 30 segundos. Y si no encaja, cortamos. Pues te digo. Te agradecería otro momento porque estoy terminando. Tengo entregado un tema en 20 minutos y y era por si era el cliente, o sea que hablamos en otro momento. Vale. Muchas gracias. Vale, perfecto. Hablamos por la tarde. Con ese día mejor. Perdona. Mejor el lunes. Vale, fenomenal. Hablamos el lunes entonces. Venga, Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

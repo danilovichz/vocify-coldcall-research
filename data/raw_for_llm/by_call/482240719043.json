@@ -1,0 +1,103 @@
+{
+  "call_id": "482240719043",
+  "hubspot": {
+    "call_title": "Call with Paul Nightingale",
+    "contact_id": "747122668739",
+    "firstname": "Paul",
+    "lastname": "Nightingale",
+    "email": "pnightingale@ampt.com",
+    "jobtitle": "Sales Director - EMEA & India",
+    "company_name": "Ampt",
+    "industry_raw": "semiconductors",
+    "domain": "ampt.com",
+    "website": "ampt.com",
+    "company_object_id": "423624262894"
+  },
+  "sector": {
+    "sector_hs": "other",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite que no tiene capacidad de decisión sobre el stack tecnológico al estar centralizado en su oficina de EE. UU.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta alegando que no tienen problemas de gestión de CRM debido a su enfoque en proyectos de gran escala y delega la responsabilidad de decisión a su oficina central en EE. UU."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De de quién, perdón?",
+        "note": "Falta de reconocimiento inicial de la marca o el interlocutor."
+      },
+      {
+        "quote": "Da igual.",
+        "note": "Indiferencia sobre el idioma de la llamada, denotando falta de interés en la conversación."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "En realidad no, no, ningún problema.",
+        "function": "kill",
+        "note": "Respuesta automática para cerrar la puerta a la prospección sin profundizar en su operativa real."
+      },
+      {
+        "quote": "No estamos buscando, you know, más recursos ahora mismo porque que lo tenemos, funciona muy bien.",
+        "function": "status_protect",
+        "note": "Afirmación genérica para evitar el cambio, sin evidencia de cómo miden esa eficiencia."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Estamos trabajando en un una mercado muy nicho y al final, eh eh porque solo eh eh solo a ver de de gran escala.",
+        "type": "process_control",
+        "note": "El prospecto justifica su operativa basándose en el volumen de negocio (gran escala) y el nicho, lo que implica ciclos de venta largos y menos volumen de reuniones."
+      },
+      {
+        "quote": "Este tipo de cosas no es mi responsabilidad, porque al final este tipo de cosas está gestionado por eh de la oficina central en Estados Unidos.",
+        "type": "buying_process",
+        "note": "Identifica claramente que la toma de decisiones sobre herramientas y stack tecnológico está centralizada en EE. UU."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "ampt.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://ampt.com/",
+    "title": "Ampt",
+    "meta": "",
+    "what_they_sell_llm": "Ampt vende optimizadores de potencia de CC y unidades de comunicación para sistemas fotovoltaicos y de almacenamiento de energía.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Ampt DC power management to optimize new and existing PV systems",
+      "String Optimizers Lower the cost and improve performance of new PV systems",
+      "Utility solar + storage in LATAM’s largest solar installation"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3579,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, ¿Paul?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nHola, Paul. Eh, soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\n¿De de quién, perdón?\n\nSPEAKER: S2\nEh, fundador de Vocify. No sé si si me ubicas.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\nNo, vale, nada, no no hay problema, es normal. Eh, bueno, primero de todo, Paul, te llamo en frío, ¿vale? No hemos hablado antes, eh sé que no te gusta recibir estas llamadas, yo no soy muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundillos y si no encaja, pues cortamos.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\n¿Te parece?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nVale. Perfecto. Eh, básicamente te llamo, Paul, porque me estoy reuniendo con directores comerciales, ¿vale? Sobre todo pues sector sector solar, sector pues renovables. Eh, bueno, más que nada porque yo también he sido comercial, ahí. Eh, y porque nos dimos cuenta de un problema que suele ser brutalmente común, que es básicamente después de cada reunión con clientes, interacciones, demos, eh los comerciales o no actualizan el CRM o lo dejan para luego. No sé si es el caso con tu equipo y tienes que estar detrás de ellos para eso.\n\nSPEAKER: S1\nEh, en realidad no, no, ningún problema.\n\nSPEAKER: S2\nNingún problema, todo está correcto con ellos, ¿no?\n\nSPEAKER: S1\nWell, yeah, no, ya, sí, sí, sí, sí, mantenemos muchos procesos y ah y y al final, y también estamos trabajando en un una mercado muy nicho y al final, eh eh porque solo eh eh solo a ver de de gran escala, entonces, ah no tenemos ningún problema de ah con reuniones o o seguimiento de de de de los reuniones.\n\nSPEAKER: S2\nAh, claro. Ah, por por por eso, si si quieres puedo pasar el inglés. If you want I can speak in English, if it is easier for you to for me to understand or I assume you speak in Spanish perfectly also. So, where is easier for you?\n\nSPEAKER: S1\nAh, da igual.\n\nSPEAKER: S2\nDa igual, vale. Eh, vale, más que nada te lo comentaba porque nosotros lo lo que pensamos, como pueden tenerlo al día, lo que suelen perder tiempo, nosotros con la base de clientes que tenemos del sector solar, eh lo que hemos visto es que pierden eh hasta 5 horas a la semana en tareas admin. Entonces, lo que pensamos es, oye, y si en vez de eh estar ahí manualmente con el HubSpot o el Salesforce eh rellenando todos los campos, eh nosotros lo que pensamos es, ¿y si con un eh audio, básicamente grabar la voz en un botón en el navegador o enviando un audio de WhatsApp, en los comerciales directamente pueden hablar al estilo, he hablado con Paul, tiene este presupuesto, quiere esta instalación y pam, se coge y se actualiza todo el CRM y se envía los correos de seguimiento, se crean las tareas, todo eso. No sé si esto tendría algún sentido para verlo.\n\nSPEAKER: S1\nEh, pues pues en realidad este tipo de cosas no es mi responsabilidad, porque al final este tipo de cosas está gestionado por eh de la oficina central en Estados Unidos.\n\nSPEAKER: S2\nMmm, claro, desde Colorado se toma todo, ¿no? Imagino.\n\nSPEAKER: S1\nEh, sí, sí, sí, solo es que con este tipo de cosas eh hay hay una persona que tiene tiene muy claro y ah eh y y en realidad yo creo que no estamos buscando, you know, ex, you know, más recursos ahora mismo porque que lo tenemos, funciona muy bien.\n\nSPEAKER: S2\nClaro, vale, okay, entendido, entendido, de acuerdo. Vale, pues pues pues nada, oye, muchísimas gracias y y que vaya que vaya todo genial, te agradezco la atención.\n\nSPEAKER: S1\nVale. Vale, sí, gracias.\n\nSPEAKER: S2\nQue bien, buen día, hasta luego.\n\nSPEAKER: S1\nAdiós, adiós. Chao, chao, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

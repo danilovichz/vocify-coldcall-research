@@ -1,0 +1,73 @@
+{
+  "call_id": "479632183496",
+  "hubspot": {
+    "call_title": "Call with Jorge A.",
+    "contact_id": "735897697494",
+    "firstname": "Jorge",
+    "lastname": "A.",
+    "email": null,
+    "jobtitle": "Director Comercial y Marketing",
+    "company_name": "BITON CONSULTORES",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma cortés pero firme debido a una interrupción en su agenda, sin mostrar interés ni rechazo definitivo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada de forma directa debido a falta de tiempo y contexto, posponiendo cualquier interacción a la semana siguiente sin entrar en detalles operativos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no sé quién eres.",
+        "note": "Fricción inicial por desconocimiento del emisor."
+      },
+      {
+        "quote": "No, no los tengo, no.",
+        "note": "Rechazo directo a la propuesta de tiempo de la llamada."
+      },
+      {
+        "quote": "ahora no, porque estoy a punto de entrar en otra reunión y voy por la calle súper tranquilo, no tengo ganas de hablar con nadie.",
+        "note": "Contexto situacional que impide la conversación."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "A partir de la semana que viene, pero sobre la marcha",
+        "function": "delay",
+        "note": "Respuesta evasiva estándar para finalizar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1106,
+    "text": "SPEAKER: S1\nSí, diga.\nSPEAKER: S2\nHola, Jorge.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nSí, ¿qué hay?\nSPEAKER: S1\nHola, Jorge. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S2\n¿Perdón?\nSPEAKER: S1\nDani, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S2\nNo, no sé quién eres.\nSPEAKER: S1\nNo, vale, nada, no hay problema. Bueno, de entrada te comento que te estoy llamando en frío, ¿vale? No hemos hablado antes. Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, lo que no sé si tienes 30 segundos y si no, pues nada, cortamos.\nSPEAKER: S2\nNo, no los tengo, no.\nSPEAKER: S1\nNo los tengo, vale. ¿Cuándo sería mejor momento?\nSPEAKER: S2\nA partir de la semana que viene, pero sobre la marcha, ahora no, porque estoy a punto de entrar en otra reunión y voy por la calle súper tranquilo, no tengo ganas de hablar con nadie.\nSPEAKER: S1\nBueno, disfruta, disfruta ese momento, Jorge. Vale, perfecto. Pues te llamo la semana que viene.\nSPEAKER: S2\nPues hablamos más adelante.\nSPEAKER: S1\nVale, perfecto, hacemos así. Que vaya bien. Disfruta el paseo.\nSPEAKER: S2\nGracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

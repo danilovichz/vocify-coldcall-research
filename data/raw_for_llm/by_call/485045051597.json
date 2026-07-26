@@ -1,0 +1,75 @@
+{
+  "call_id": "485045051597",
+  "hubspot": {
+    "call_title": "Call with Joaquín Cebrián Sánchez",
+    "contact_id": "735814127847",
+    "firstname": "Joaquín",
+    "lastname": "Cebrián Sánchez",
+    "email": null,
+    "jobtitle": "Solutions Manager & Regional Sales Manager",
+    "company_name": "Evolf, a Merkle solution",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en una transición laboral, lo que lo inhabilita para evaluar soluciones en su rol actual o futuro inmediato.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no conoce al vendedor y que se encuentra en un proceso de transición profesional, lo que dificulta la conversación."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no, no, no te ubico ahora mismo, perdona.",
+        "note": "Fricción inicial estándar de cold call."
+      },
+      {
+        "quote": "Es que te he dejado de oír, no sé si.",
+        "note": "Problemas técnicos de conexión durante la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Pues la verdad es que me pillas en un momento un poco raro porque estoy en el tema profesional cambiando, así que igual no es el mejor momento para ti, yo creo.",
+        "function": "delay",
+        "note": "Uso de su situación laboral como excusa para evitar la prospección."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "estoy en el tema profesional cambiando",
+        "type": "other",
+        "note": "El prospecto confirma que está en un proceso de cambio de empresa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1301,
+    "text": "SPEAKER: S1\nBuenas, Joaquín.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nHola, Joaquín, soy Dani, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S2\nEh, no, no, no te ubico ahora mismo, perdona.\nSPEAKER: S1\nBueno, era por si me habías visto por LinkedIn o por algún mail que te haya mandado, Joaquín, no, no hay problema. Eh, bueno, antes de nada, Joaquín, eh te quería decir que esto es una llamada en frío.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nTe lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero bueno. Eh, no sé si tienes 30 segunditos y en un cajé cortamos sin compromiso.\nSPEAKER: S2\nPues la verdad es que me pillas en un momento un poco raro porque estoy en el tema profesional cambiando, así que igual no es el mejor momento para ti, yo creo.\nSPEAKER: S1\nSí, bueno, igual no, igual no, no lo sé. Eh, bueno, porque ahora te estás cambiando de empresa o algo, ¿no? Entiendo.\nSPEAKER: S2\nSí, eso es.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nPerdona, ¿me oyes?\nSPEAKER: S1\nSí, sí, te oigo, te oigo.\nSPEAKER: S2\nEs que te he dejado de oír, no sé si.\nSPEAKER: S1\nAh, ¿tú tú me oyes a mí?\nSPEAKER: S2\nAhora sí.\nSPEAKER: S1\n¿Ahora sí? Ah, vale, perfecto.\nSPEAKER: S2\nNo sé, sí, creo que se había cortado o algo.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nEs que no sé si se entrecorta porque te oí."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "call_id": "484980098264",
+  "hubspot": {
+    "call_title": "Call with Albert Marti Monsalve",
+    "contact_id": "735876991174",
+    "firstname": "Albert",
+    "lastname": "Marti Monsalve",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "INBISA",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma tajante y no ha mostrado apertura a explorar el problema planteado.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva desde el inicio, desconoce la marca y rechaza la propuesta alegando que gestionan el CRM internamente sin dar detalles."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "No reconoce al vendedor ni la empresa."
+      },
+      {
+        "quote": "Es que estoy en el trabajo y ahora mismo no sé de qué me hablas.",
+        "note": "Fricción típica de interrupción en horario laboral."
+      },
+      {
+        "quote": "Es que no tengo mucho tiempo.",
+        "note": "Fricción de tiempo para evitar el pitch."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "esto son temas que solucionamos internamente y no, la verdad es que no me interesa.",
+        "function": "kill",
+        "note": "Respuesta genérica para cerrar la conversación sin explicar el proceso o herramienta actual."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1845,
+    "text": "SPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Albert.\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nHola, Albert. Eh, soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\n¿De qué se trata, por favor? Es que estoy en el trabajo y ahora mismo no sé de qué me hablas.\n\nSPEAKER: S1\nEh, te llamo, vale, te comento, Albert. Te llamo completamente en frío, ¿vale? Eh, soy fundador de Vocify.\n\nSPEAKER: S2\n¿De qué me llamas? ¿De, de, de?\n\nSPEAKER: S1\nDe Vocify. De Vocify, mi startup.\n\nSPEAKER: S2\nSí, pero es que es, ¿de qué se trata? ¿De qué se trata? Dime, por favor, que es que no tengo mucho tiempo. Dime.\n\nSPEAKER: S1\nVale, por eso te preguntaba si tenías 30 segundos y si no, pues podemos cuadrar en otro momento, que te vaya mejor.\n\nSPEAKER: S2\nPero, ¿de qué se trata?\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, se trata, te estoy llamando porque me estoy reuniendo con directores comerciales, ¿vale? Del sector inmobiliario, más que nada porque nosotros hemos trabajado aquí, eh, y nos dimos cuenta de un problema muy común, ¿vale? Que básicamente que los comerciales, eh, o no actualizan el CRM o se lo dejan para luego o pierden mucho tiempo en ello. Entonces, te quería preguntar, Albert, si esto es un problema que resuena contigo, ¿vale? O con tu equipo.\n\nSPEAKER: S1\nEh, mira, es que ahora no, no, esto son temas que solucionamos internamente y no, la verdad es que no me interesa. No sé qué me vas a ofrecer, pero te lo agradezco, pero no, no me interesa. Ahora, por favor, es que estoy aquí liado con un diferentes temas y y te rogaría, digamos, de que acabásemos la conversación, ¿de acuerdo?\n\nSPEAKER: S2\nSí, no, sin problema, por eso podemos hablar en otro momento que sea mejor para ti, entonces.\n\nSPEAKER: S1\nVenga, muchas gracias.\n\nSPEAKER: S2\nA ti, muchísimas gracias, Albert, que vaya genial. Un saludo, buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

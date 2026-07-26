@@ -1,0 +1,82 @@
+{
+  "call_id": "478577730774",
+  "hubspot": {
+    "call_title": "Call with Maceo Pedro Garcia Gimenez",
+    "contact_id": "735876991179",
+    "firstname": "Maceo Pedro",
+    "lastname": "Garcia Gimenez",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "NCS Software",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "HubSpot | Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una llamada de seguimiento específica para el jueves a las 17:00, solicitando un recordatorio telefónico previo.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto muestra escepticismo inicial sobre la identidad del vendedor y la procedencia de su contacto, pero termina aceptando una llamada de seguimiento tras entender que la solución automatiza la actualización de CRMs mediante voz."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te ubico.",
+        "note": "Fricción inicial típica de cold call."
+      },
+      {
+        "quote": "No es mi teléfono. No está en LinkedIn, seguro.",
+        "note": "Cuestionamiento sobre la fuente de datos (prospección)."
+      },
+      {
+        "quote": "Es que es alergia. Perdona.",
+        "note": "Interrupción operativa menor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Y eso en qué me beneficia a mí?",
+        "function": "status_protect",
+        "note": "El prospecto desafía el valor antes de comprometerse, buscando justificar si vale la pena su tiempo."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "O sea que lo que que lo que queréis es desarrollar un sistema para poder gestionar que los CRM se actualicen directamente a través de un mensaje de voz",
+        "type": "process_control",
+        "note": "El prospecto confirma entender el flujo operativo de la solución (input de voz a CRM)."
+      }
+    ],
+    "eval_questions": [
+      "¿Es una especie de agente de IA o un bot?",
+      "¿En qué me beneficia a mí?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 5207,
+    "text": "SPEAKER: S1\nHola, Mateo. Sí. Hola, Mateo. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Fundador de. Fundador de Vocify. No, no te ubico. Vale, tranquilo. No, no hay problema. Ehm. Bueno, te llamo en frío. Vale. Te lo digo de entrada porque sé que no te gusta recibir estas llamadas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja? Pues cortamos. Sin compromiso alguno. Dime. Perdón. Sí, sí. Dime. Dime. Ah, sí. Vale, vale. Te lo digo más que nada porque estoy reuniéndome con comerciales. Vale. Del sector de. De Haití. Porque, bueno, nosotros también lo hemos ido aquí. Y porque nos encontramos con un problema que es bastante común. Vale. Pues, básicamente, cuando hay una demo, una visita, una reunión con cualquier cliente, básicamente los comerciales o se olvidan de actualizar el CRM o directamente no actualizan porque da pereza. Entonces no sé si te suena esto. Sí, claro. Sí. Vale, perfecto. Entonces, básicamente, lo que nosotros pensamos es Oye, y si en vez de escribir y manualmente entrar a la HubSpot o Salesforce un comercial coge, manda un audio de WhatsApp o aprieta un botón en el ordenador, habla por 30 segundos y dice Oye, he hablado con Maceo, tiene X presupuesto. El próximo paso es tal y pam! El CRM se actualiza solo. Entonces. Sí. Y te quería preguntar si si te parece mala idea, eh? Cuadrar nada 20 minutos. Ya digo, la idea es sobre todo recolectar tu feedback. Vale, si acabamos trabajando juntos. Oye, yo. Por mí encantado. Pero sobre todo, lo que más me interesa es escucharte. No sé si tenías un hueco o mañana o miércoles, simplemente para tener tu feedback.\nSPEAKER: S2\nPues es jueves, pero es para eso, porque queréis implantarlo en dentro de de vuestra herramienta.\nSPEAKER: S1\nO sea, principalmente. A ver, eh, La La idea sería enseñártelo, tener tu feedback, ver un poquito de.\nSPEAKER: S2\nDe tal forma es que antes de seguir. O sea, si. O sea, perdona, pero es que quiero centrar. Yo hablé contigo anteriormente. Correcto.\nSPEAKER: S1\nEh, No, no, no, no, no Hemos hablado anteriormente. No, no.\nSPEAKER: S2\nO sea, es una empresa nueva que me. Que me quieres contactar para un tema. Un tema nuevo?\nSPEAKER: S1\nEh? Sí.\nSPEAKER: S2\nQuiero saber quién eres sin saber quién eres. No te puedo. No puedo quedar contigo. Para. Dime La empresa. Es que no te he oído, pero no he entendido el sí.\nSPEAKER: S1\nEh? Bueno, si quieres te lo paso ahora con el. Con el mail te lo paso por ahí, eh? Básicamente somos una empresa nueva en la fase inicial y por eso, o sea, la idea es lo lo que te he comentado.\nSPEAKER: S2\nO sea que lo que que lo que queréis es desarrollar un sistema para poder gestionar que los CRM se actualicen directamente a través de un mensaje de voz, eh, de un parte vocal que que dé el comercial.\nSPEAKER: S1\nEso es. Y el producto ya está hecho, o sea, ya está hecha la la solución. Básicamente la idea es ahora pues eh, hacer una llamada contigo, enviar tu feedback y.\nSPEAKER: S2\nY eso en qué me beneficia a mí?\nSPEAKER: S1\nPues principalmente en que no te. No hay que estar detrás de los comerciales para que lo utilicen. Segundo, que tengas datos más e más claros y reducir al final, pues todo el el la carga manual de que en vez de que el comercial esté diez o 15 minutos después de cada interacción actualizándolo, pues que dediquen ese tiempo a hacer otra cosa, que al final vender más y te beneficia a ti, les beneficia a ellos y a todo el mundo.\nSPEAKER: S2\nPero básicamente es un una especie de agente de IA, no? Que un bot o algo Así que si se conecte. Vaya por Dios. Espera. Oye, dame un segundo.\nSPEAKER: S1\nSí. No, no. Sin problema. Claro. Está bien.\nSPEAKER: S2\nEs que es alergia. Perdona. Vale.\nSPEAKER: S1\nAhora con la primavera y el polen.\nSPEAKER: S2\nBueno, pues entonces. Hazme el favor. Llámame el jueves. Vale. Si me llamas el jueves y. Y lo. Y lo vemos. Vale. El miércoles reunión y tengo que prepararlo.\nSPEAKER: S1\nVale. Perfecto.\nSPEAKER: S2\nVale. Lo mejor. A lo mejor te puede. Me puede llamar por la tarde. Me ha llamado al móvil.\nSPEAKER: S1\nSí, sí, sí. Sobre las cuatro o cinco. Te iría bien.\nSPEAKER: S2\nQué? Quién te ha pasado? Mi móvil. Por curiosidad.\nSPEAKER: S1\nEh. Pues me lo ha pasado mi equipo de marketing, que suele venir de LinkedIn o de Apolo. Básicamente son contactos B2B. O sea, de empresa a empresa.\nSPEAKER: S2\nNo es mi teléfono. No está en LinkedIn, seguro. Pero bueno, Eh. Vale. Me contactas a partir de las cinco?\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPues el jueves, por ejemplo.\nSPEAKER: S1\nEl jueves a las cinco. Vale. Te. Te parece que. Que te envía la la invitación y hacemos una reunión ahí directamente? Vale.\nSPEAKER: S2\nSí, pero. Pero me llamas por teléfono antes de. Es que si no, no me voy a acordar.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, Tú mándamela y yo lo veo y me. Ya me lo. Eso es.\nSPEAKER: S1\nVale, aquí. Correo. Te lo. Te lo paso a Mateo. Perdona.\nSPEAKER: S2\nMaceo arroba NCS punto es.\nSPEAKER: S1\nVale, perfecto. Arroba nss punto es. Ya está listo. Jueves a las cinco. Te pego un toque antes y ahí ya está. Fenomenal. Hacemos bien entonces? Muchísimas gracias, Mateo. Que tengas muy buen día. Hablamos. Hasta luego. Chao. Chao.\nSPEAKER: S3\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "call_id": "485468002517",
+  "hubspot": {
+    "call_title": "Call with Alfonso Reillo",
+    "contact_id": "747076371656",
+    "firstname": "Alfonso",
+    "lastname": "Reillo",
+    "email": "alfonso.reillo@jscingenium.com",
+    "jobtitle": "Sales and Alliance Director",
+    "company_name": "JSC Ingenium",
+    "industry_raw": "telecommunications",
+    "domain": "jscingenium.com",
+    "website": "jscingenium.com",
+    "company_object_id": "423694976228"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "unknown",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la puerta activamente citando falta de encaje estratégico y redirigiendo a un proceso burocrático de compras.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce haber tenido contacto previo pero rechaza la propuesta alegando que no es una prioridad estratégica actual y deriva el proceso hacia un departamento de compras y licitaciones."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Sí, dígame.",
+        "note": "Apertura estándar de llamada."
+      },
+      {
+        "quote": "Pues me suena, eh, hablamos, hablamos, hablamos hace tiempo, ¿no?",
+        "note": "Fricción de reconocimiento inicial."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Lo que pasa es que es que ahora mismo no está en la estrategia de la compañía hacer ese ese cambio en cuanto a parte de de CRM.",
+        "function": "kill",
+        "note": "Excusa genérica de alineación estratégica sin profundizar en el stack actual o problemas operativos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "me imagino que aquí no sé si habría algún tipo de pliego, RCP o similar, ¿vale? Para que os consideren, ¿vale? Para futuras licitaciones.",
+        "type": "buying_process",
+        "note": "El prospecto revela que su empresa opera bajo procesos de compra corporativos rígidos (licitaciones/pliegos)."
+      }
+    ],
+    "eval_questions": [
+      "¿Existe un proceso de licitación o pliego de condiciones para la adopción de nuevas herramientas de software?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "jscingenium.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://jscingenium.com/",
+    "title": "Praise The Sun",
+    "meta": "",
+    "what_they_sell_llm": "El texto proporcionado es una instalación genérica de WordPress sin contenido comercial específico.",
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": "unknown",
+    "b2b_or_b2c_llm": "unknown",
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": [
+      "Welcome to WordPress",
+      "This is your first post",
+      "Diseñado con WordPress"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2104,
+    "text": "SPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nHola, buenas. ¿Hablo con Alfonso?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nAlfonso, soy David, fundador de Vocify. No sé si ahora mismo me ubicas de LinkedIn o de mail.\nSPEAKER: S1\nPues me suena, eh, hablamos, hablamos, hablamos hace tiempo, ¿no?\nSPEAKER: S2\nPuede ser, pues igual con algún compañero mío.\nSPEAKER: S1\nSí. Dime, dime, ¿cómo te puedo ayudar?\nSPEAKER: S2\nPues mira, si si hablaste conmigo igual, o sea, con nosotros, igual te acuerdas que nosotros teníamos una herramienta, o sea, que a través de notas de voz se actualizaba el CRM, no sé si te suena ahora más.\nSPEAKER: S1\nMe me suena, me suena ahora que lo dices, pero bueno, dime, ¿cómo te cómo te puedo ayudar?\nSPEAKER: S2\nPues mira, o sea, nosotros lo que estamos haciendo es que como hemos visto que hay un problema que es bastante claro, que hay comerciales pues que pierden mucho tiempo actualizando el CRM o a veces se olvidan de poner datos en el CRM, pues a través de notas de voz, es una forma muy automática que cada vez que terminas una reunión, una llamada, una demo, pues el CRM se actualiza solo porque a través de la inteligencia artificial con un audio que le mandes a través de WhatsApp o de la web que se implementa con cualquier CRM, pues se actualiza solo y manda tareas. Es es esto básicamente.\nSPEAKER: S1\nVale, vale. Lo que pasa es que es que ahora mismo no está en la estrategia de la compañía hacer ese ese cambio en cuanto a parte de de CRM. Vale, eso se se toma cada cierto tiempo hacer decisiones y lo siento, pero no ahí no te puedo no te puedo ayudar, ¿vale?\nSPEAKER: S2\nY y sabes, o sea, cuando igual te podría volver a llamar para que os vuelva a interesar cuando toméis esta decisión.\nSPEAKER: S1\nNo lo sé, yo si quieres lo me apuntaré tu contacto y la parte de compras, ¿vale? Para que os os consideren, ¿vale? Porque me imagino que aquí no sé si habría algún tipo de pliego, RCP o similar, ¿vale? Para que os consideren, ¿vale? Para futuras licitaciones.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nPerfecto, vale.\nSPEAKER: S2\nMuy amable.\nSPEAKER: S1\nVenga, gracias. Nada, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

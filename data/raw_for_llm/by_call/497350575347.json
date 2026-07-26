@@ -1,0 +1,81 @@
+{
+  "call_id": "497350575347",
+  "hubspot": {
+    "call_title": "Call with Manuel Hernández acacio",
+    "contact_id": "735868691691",
+    "firstname": "Manuel",
+    "lastname": "Hernández acacio",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "Comprarcasa la Red Inmobiliaria",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto tiene una solución propietaria o integrada (Inmovilla) y un sistema de formación masiva que considera suficiente, cerrando la puerta a cualquier cambio.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta desde el inicio alegando que tienen sus procesos de CRM controlados a través de Inmovilla y formación interna para sus 1,600 comerciales."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si lo ubica."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "nuestra empresa está cubierto de todo",
+        "function": "status_protect",
+        "note": "Afirmación genérica para cerrar la puerta sin entrar en detalles operativos."
+      },
+      {
+        "quote": "a mí me da igual escucharte 2 minutos porque por por cortesía yo te te escucho, pero que no no necesitamos nada",
+        "function": "polite_exit",
+        "note": "Uso de la cortesía como barrera para evitar una venta real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros somos una empresa donde somos casi 500 personas... tenemos nuestro departamento, es decir, con Inmovilla, que aparte soy socio fundador",
+        "type": "stack_crm",
+        "note": "Identifica el CRM (Inmovilla) y su rol como socio fundador, lo cual valida su autoridad."
+      },
+      {
+        "quote": "tenemos cada semana... para todos los comerciales de la red, que están entre 1,500, 1,600 comerciales... tenemos cursos que le hacemos para ellos",
+        "type": "team_structure",
+        "note": "Aporta datos reales sobre el tamaño del equipo comercial y su metodología de formación interna."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4080,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Manuel.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, Manuel, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\n¿No? Bueno, no pasa nada, era por si me habías visto por LinkedIn o al menos por algún mail que te haya mandado.\nSPEAKER: S1\nNo, no.\nSPEAKER: S2\nVale, pues nada, bueno, antes de nada, antes de nada, Manuel, te lo digo de entrada, esto es una llamada en frío. Te lo digo porque sé que no te gusta recibir este tipo de llamadas, yo tampoco soy muy fan de hacerlas, pero no sé si tienes 30 segunditos, si no encaja cortamos.\nSPEAKER: S1\nNo, te te comento, ¿vale? Es decir, me estarás llamando por algún tema de ofrecerme algo, pero que nosotros ahora mismo nuestra empresa está cubierto de todo y si no te quieres molestar y no perder el tiempo, a mí me da igual escucharte 2 minutos porque por por cortesía yo te te escucho, pero que no no necesitamos nada, ya te lo digo de antemano, si te quieres ahorrar para, vale, decir yo, pues mejor, que tú me lo quieres explicar, yo te escucho por cortesía, pero que no vamos a hacer nada.\nSPEAKER: S2\nVale, bueno, a ver, yo yo también te digo, estamos nosotros, bueno, yo te llamo personalmente, soy el fundador, estamos en una fase súper inicial del proyecto. Lo que queremos es gente pues que igual que se ve identificada con el problema con el que o la solución con la que nosotros estamos ofreciendo y que lo último que pensamos ahora mismo es en igual hacer aquí eh una venta de de miles, ¿me entiendes? O sea, que podemos empezar con un piloto, podemos estar 3 meses con un piloto. Eh, darme, a ver si me puedes dar tu feedback, pues perfecto, yo no necesito mucho más para que me entiendas tú también, ¿sabes? Es decir, entiendo que No, te entiendo perfectamente, pero eh yo yo te comento, ¿vale? No sé ni de qué va lo que me estás hablando porque no no lo he escuchado realmente, si es qué es realmente lo que lo que hacéis.\nSPEAKER: S1\nMira, básicamente nosotros lo que hacemos es eh hacerle la tarea más fácil al comercial a la hora de rellenar el CRM. Hemos visto que en el mundo de la venta, cualquier equipo de comerciales siempre se encuentra el mismo problema y es que Pero no, pero nosotros el el CRM lo tenemos controlado. Nosotros somos una empresa donde somos casi 500 personas, no sé si conoces comprar casa, ¿vale? Es a nivel nacional y Portugal y nosotros tenemos nuestro departamento, es decir, con Inmovilla, que aparte eh soy eh eh socio fundador, es decir, yo tengo en ahí y lo tenemos controladísimo eso.\nSPEAKER: S2\nQué guay. Sí, pero de hecho, o sea, nosotros no no estamos somos una solución de CRM ni simplemente lo que te he dicho, hacemos que el comercial actualice el CRM que tú ya tienes de una forma más sencilla, sin tener que teclear, es decir, él envía un audio de WhatsApp o un audio Sí, pero mira, pero para que pero para que tú entiendas lo que te he dicho, nosotros eh Inmovilla es nuestro, ¿vale? Entonces, en colaboración con otra empresa. Entonces, nosotros tenemos cada semana, ¿vale? Eh online, ¿vale? Para todos los comerciales de la red, que están entre 1,500, 1,600 comerciales, ¿vale? Tenemos cursos que le hacemos para ellos, que es gratuito porque lo pone la casa, la empresa, ¿vale? Y todo eso, por eso te he dicho que lo tenemos controlado. Al ser una marca fuerte a nivel nacional y y Portugal también, pues tenemos todo esto. Entonces, yo por cortesía me da igual, yo escucho a las personas, pero que tampoco te quiero hacer perder el tiempo que tú me expliques porque no vamos a hacer nada, esa es la realidad.\nSPEAKER: S1\nVale. Vale, vale, pues pues bueno, más que nada era eso, si nosotros lo que nos dedicamos es a hacer un poquito la tarea más fácil a los comerciales para rellenar el CRM, pero sí. Muy bien. Veo que que aquí no tenemos hueco, pues yo tampoco te quiero molestar a ti ni hacerte perder el tiempo. Por eso, por eso, pues nada, hombre. Pues que tengas buen día y mucha suerte.\nSPEAKER: S2\nMuchas gracias, Manuel, muy amable.\nSPEAKER: S1\nVale, bien. Chao, adiós, adiós.\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

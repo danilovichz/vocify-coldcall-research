@@ -1,0 +1,88 @@
+{
+  "call_id": "484667175118",
+  "hubspot": {
+    "call_title": "Call with Salvador Sanchez Taboada",
+    "contact_id": "747144710370",
+    "firstname": "Salvador",
+    "lastname": "Sanchez Taboada",
+    "email": "salvador.sanchez@cyberproof.com",
+    "jobtitle": "Head of Sales Iberia & Latam",
+    "company_name": "CyberProof",
+    "industry_raw": "computer & network security",
+    "domain": "cyberproof.com",
+    "website": "cyberproof.com",
+    "company_object_id": "423748399328"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cortado la comunicación al identificar que se trata de una llamada duplicada por error del vendedor.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que ya han hablado previamente hace poco tiempo y finaliza la llamada de forma abrupta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, hemos hablado ya.",
+        "note": "El prospecto identifica una llamada previa reciente, lo cual es una fricción operativa de gestión de leads."
+      },
+      {
+        "quote": "Hace un rato, ¿no?",
+        "note": "Confirmación de la fricción de contacto duplicado."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Nada, hasta luego.",
+        "function": "kill",
+        "note": "Cierre definitivo de la comunicación tras detectar el error del vendedor."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "cyberproof.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://cyberproof.com/",
+    "title": "Threat-Led Defense | Asset, Exposure and Defense Management",
+    "meta": "Delivering a threat-led defense strategy offering asset estate visibility, understanding your threat exposure and optimized defenses,",
+    "what_they_sell_llm": "CyberProof ofrece una plataforma de gestión de exposición a amenazas y servicios de consultoría en ciberseguridad, incluyendo IA, gestión de vulnerabilidades y seguridad en la nube.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "CyberProof Threat Exposure Management Platform",
+      "Transforming business to a modern, cloud first, AI powered, cost-effective security architecture",
+      "Request a Demo",
+      "GRC and Audit Consulting"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 608,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nBuenas, Salvador, soy David, fundador de Vocify. Si tienes 30 segundos,\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nSí. Buenas, Salvador. Soy David, no sé si me ubicas ahora, de Vocify.\nSPEAKER: S1\nEh, hemos hablado ya.\nSPEAKER: S2\nAh, hemos hablado, pero ¿cuándo te he llamado?\nSPEAKER: S1\nHace un rato, ¿no?\nSPEAKER: S2\nHace un rato, vale, pues, uy, se me ha vuelto a poner aquí el número de teléfono, ha sido un error entonces. Discúlpame, eh.\nSPEAKER: S1\nNada, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "call_id": "482236425445",
+  "hubspot": {
+    "call_title": "Call with Alicia Fernandez Oteo",
+    "contact_id": "747078128826",
+    "firstname": "Alicia",
+    "lastname": "Fernandez Oteo",
+    "email": null,
+    "jobtitle": "Sales and Marketing Director Iberia",
+    "company_name": "Thomson Electronic",
+    "industry_raw": "electrical/electronic manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha bloqueado el acceso al decisor final sin dar oportunidad de presentar la propuesta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto (S1) actúa como filtro de entrada, primero solicitando identificación y luego informando que la persona buscada no está disponible."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Lleva tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.",
+        "note": "Filtro estándar de recepción o asistente para filtrar llamadas en frío."
+      },
+      {
+        "quote": "Lo siento, pero esta persona no está disponible.",
+        "note": "Respuesta estándar de gatekeeper para finalizar la interacción."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 322,
+    "text": "SPEAKER: S1\nLleva tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nMi nombre es Dani y quiero hablar con Alicia.\nSPEAKER: S1\nNo te preocupes, admin.\nSPEAKER: S2\nLo siento.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nLo siento, pero esta persona no está disponible."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

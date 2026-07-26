@@ -1,0 +1,65 @@
+{
+  "call_id": "490344399056",
+  "hubspot": {
+    "call_title": "Call with Sergi Playà",
+    "contact_id": "735839884497",
+    "firstname": "Sergi",
+    "lastname": "Playà",
+    "email": null,
+    "jobtitle": "Head of Sales Iberia",
+    "company_name": "Amenitiz",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una cita específica, lo que indica una disposición a escuchar la propuesta a pesar de la interrupción inicial.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto interrumpe la llamada por falta de tiempo, pero reconoce conocer la marca y accede a reprogramar la llamada para el día siguiente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "ahora mismo me pillas fatal. No puedo ahora mismo.",
+        "note": "Fricción típica de interrupción en cold call."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Os os conozco, creo, ¿eh?",
+        "type": "other",
+        "note": "El prospecto indica conocimiento previo de la marca, lo cual es un dato operativo relevante para el seguimiento."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1064,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nBuenas tardes, Sergi, soy David, fundador de Vocify.\nSPEAKER: S1\nGracias, no cuelgues, por favor.\nSPEAKER: S1\nHola, muy buenas.\nSPEAKER: S2\nHola.\nSPEAKER: S1\n¿Quién es?\nSPEAKER: S2\nBuenas, Sergi, soy David, fundador de Vocify y bueno, de entrada te digo que te estoy llamando en frío, la verdad, que sé que seguramente no te gusta recibir estas llamadas y pero bueno, si me dejas 30 segundos te explico rápido y si no te encaja cortamos, ¿te parece?\nSPEAKER: S1\nEh, ahora mismo me pillas fatal.\nSPEAKER: S2\nAh, vale.\nSPEAKER: S1\nNo puedo ahora mismo.\nSPEAKER: S2\n¿Y cuándo te viene bien que te llame?\nSPEAKER: S1\nEh, eh, a ver.\nSPEAKER: S1\nOs os conozco, creo, ¿eh? Eh, llámame llámame mañana mañana a las 2:00.\nSPEAKER: S2\nVale, perfecto.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPues nada, y disculpa si te si te he interrumpido algo, ¿vale?\nSPEAKER: S1\nNo, tranquilo.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVenga.\nSPEAKER: S2\nHasta luego.\nSPEAKER: S1\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "call_id": "482237912251",
+  "hubspot": {
+    "call_title": "Call with Alfonso Martinez Fischer",
+    "contact_id": "747113013445",
+    "firstname": "Alfonso",
+    "lastname": "Martinez Fischer",
+    "email": "alfonso@nihi.com",
+    "jobtitle": "Sales Director",
+    "company_name": "NIHI Sumba",
+    "industry_raw": "hospitality",
+    "domain": "nihi.com",
+    "website": "nihi.com",
+    "company_object_id": "423669759190"
+  },
+  "sector": {
+    "sector_hs": "healthcare_pharma",
+    "sector_web": "travel_leisure",
+    "sector_final": "healthcare_pharma",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto cierra la conversación de forma tajante negando la existencia de cualquier problema operativo sin dar detalles.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta alegando que su sistema actual de gestión de CRM y protocolos funciona correctamente y que no tiene el problema de actualización que plantea el vendedor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, pues sinceramente no, no, no te ubico.",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "Tengo, estoy en un evento ahora mismo en Alemania",
+        "note": "Contexto de disponibilidad limitada por evento profesional."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no creo que me interese lo que me estás ofreciendo, en nuestro caso funcionamos muy bien, tenemos todo al día y tenemos un sistema.",
+        "function": "kill",
+        "note": "Respuesta estándar de rechazo sin aportar detalles sobre qué sistema usan o cómo miden la eficiencia."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "nihi.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://nihi.com/",
+    "title": "NIHI | Edge of Wildness",
+    "meta": "Discover wild nature and ancient traditions at NIHI resorts. From Sumba’s cascading waterfalls to Rote’s pristine surf.",
+    "what_they_sell_llm": "NIHI ofrece experiencias de alojamiento de lujo, retiros de bienestar y actividades recreativas en resorts situados en Sumba y Rote, Indonesia.",
+    "sector_web_llm": "travel_leisure",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "NIHI resorts",
+      "Villas Experiences Offers",
+      "Secluded Island Escape",
+      "The Soul of Barefoot Luxury"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2355,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, ¿Alfonso?\nSPEAKER: S1\nSí, ¿quién es?\nSPEAKER: S2\nHola, Alfonso, soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nEh, pues sinceramente no, no, no te ubico.\nSPEAKER: S2\nNo, vale, nada, no, no hay problema, no hay problema alguno. Eh, bueno, primero de todo, Alfonso, eh te comento que te llamo completamente en frío, ¿vale? No me has hablado antes, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero bueno, es es lo es lo que toca cuando te has tu propio negocio. Entonces, no sé si tienes 30 segundos y si no encaja, pues cortamos.\nSPEAKER: S1\nEs que no sé, no sé cuál es el motivo de la llamada, o sea, qué es lo que ofreces, no tengo.\nSPEAKER: S2\nSí, por eso por eso te preguntaba si tenías 30 segundos, más que nada para no enviarte liado.\nSPEAKER: S1\nTengo, estoy en un evento ahora mismo en Alemania, eh, entonces, si me dices en 30 segundos lo que es, eh, pues no, decir, no colgarte, te que no.\nSPEAKER: S2\nVale, vale, vale, perfecto. Vale, voy voy a grano. Eh, básicamente, mira, me estoy reuniendo con directores comerciales, Alfonso, vale, sé que estás como freelance, ¿vale? Niji, bueno, sé que también pues tienes tu propio negocio. Y bueno, básicamente, eh me estoy reuniendo con directores comerciales, más que nada porque nos dimos cuenta de un problema brutalmente común, eh que es básicamente que después de cada interacción con clientes, cada visita, pues cada reunión, eh los comerciales o no actualizan el CRM o se lo dejan para luego. No sé si es el caso con tu equipo y no sé si es una preocupación.\nSPEAKER: S1\nPues mira, no no no es el caso, no creo que me interese lo que me estás ofreciendo, en nuestro caso funcionamos muy bien, tenemos todo al día y tenemos un sistema. El sistema funciona y los protocolos también, o sea que sinceramente pues yo creo que así que nada, te agradezco la llamada, ¿eh?\nSPEAKER: S2\nExacto, gracias a ti. Y aquí es donde claro, donde encontramos el segundo problema, que bueno, básicamente que los comerciales tardan mucho tiempo en actualizar su CRM.\nSPEAKER: S1\nNo, pues no, no es el caso, no es el caso, no es.\nSPEAKER: S2\nNo, no, no.\nSPEAKER: S1\nMira, te agradezco la llamada, ¿eh? Gracias por todo.\nSPEAKER: S2\nYo a ti, Alfonso, que vaya todo genial, que tengas buena tarde. Hasta luego, chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

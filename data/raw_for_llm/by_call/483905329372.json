@@ -1,0 +1,88 @@
+{
+  "call_id": "483905329372",
+  "hubspot": {
+    "call_title": "Call with Manuel Cano",
+    "contact_id": "747035335912",
+    "firstname": "Manuel",
+    "lastname": "Cano",
+    "email": null,
+    "jobtitle": "Head of Sales // Board Member",
+    "company_name": "Talenom España",
+    "industry_raw": "management consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto reconoce la funcionalidad faltante pero la califica como una mejora marginal frente al coste de cambiar un sistema recién implementado.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto afirma tener un sistema de transcripción con IA ya implementado y optimizado, rechazando la propuesta por considerar que la funcionalidad de actualización automática del CRM es una mejora marginal que no justifica un cambio de stack actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no, ahora mismo no caigo.",
+        "note": "Fricción inicial por no reconocer al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, la verdad que en este momento no y tenemos, digamos, el trabajo bastante bien afinado de de CRM",
+        "function": "status_protect",
+        "note": "Afirmación genérica sin evidencia operativa inicial para cerrar la puerta."
+      },
+      {
+        "quote": "En este momento no no nos interesaría.",
+        "function": "kill",
+        "note": "Cierre definitivo de la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "trabajamos con una aplicación de de llamada que automáticamente va haciendo la la transcripción eh y con inteligencia artificial no solo nos da la transcripción, sino que nos va recomendando eh preguntas",
+        "type": "stack_crm",
+        "note": "El prospecto detalla su stack actual: herramienta de transcripción con IA que sugiere preguntas en tiempo real."
+      },
+      {
+        "quote": "lo único que no nos hace es generar el el siguiente evento dentro del CRM.",
+        "type": "process_control",
+        "note": "Identifica claramente la brecha operativa: la falta de automatización en la creación de eventos/tareas en el CRM."
+      },
+      {
+        "quote": "es muy reciente el sistema que utilizamos, no podemos estar haciendo cambios permanentemente.",
+        "type": "fit_break",
+        "note": "Barrera de adopción: el sistema actual es nuevo y hay resistencia al cambio por fatiga de implementación."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Falta de automatización en la creación de eventos o siguientes pasos en el CRM tras la llamada."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3261,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, buenas. ¿Hablo con Manuel?\n\nSPEAKER: S1\nSoy yo.\n\nSPEAKER: S2\nEncantado, soy David, fundador de Vocify. No sé si ahora mismo me ubicas, igual de LinkedIn o de email.\n\nSPEAKER: S1\nNo, no, ahora mismo no caigo.\n\nSPEAKER: S2\nBueno, no te preocupes, es normal, igual no te ha llegado. Bueno, antes que nada decir que no me gusta hacer estas llamadas, pero bueno, te estoy llamando en frío, si me das 30 segundos te explico rápido y si no te encaja cortamos, ¿te parece?\n\nSPEAKER: S1\nNo te preocupes, yo tengo un montón de gente en el equipo haciendo cold calling, no te preocupes, cuéntame.\n\nSPEAKER: S2\nVale. Pues mira, ahora mismo estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es pues bastante común, que tipo cuando hay una visita, una llamada, una demo, pues hay comerciales como los que tienes que que pues a veces se olvidan de actualizar el CRM, no lo actualizan o tardan igual más tiempo de de lo que podrían. No sé si te pasa esto.\n\nSPEAKER: S1\nNo, la verdad que en este momento no y tenemos, digamos, el trabajo bastante bien afinado de de CRM, es el punto más fuerte, digamos, de nuestra estrategia comercial.\n\nSPEAKER: S2\nAh, vaya. Pues a ver, nosotros, no sé si vosotros lo hacéis de forma manual, o sea, si rellenáis los datos de forma manual o lo hacéis a través de ¿Lo hacéis a través de notas de voz?\n\nSPEAKER: S1\nLo después de cada reunión, ¿dices?\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nSí, sí, nos lo transcribe un un robotito, nos lo nos lo hace de manera automática.\n\nSPEAKER: S2\nAh, ¿os lo hace de manera automática? Vale, perfecto. A ver, nosotros es que lo que estamos haciendo es que, o sea, a través de una nota de voz, porque no sé si siempre será de forma automática, a través de una nota de voz tú dices, por ejemplo, he hablado con Daniel, eh tiene 3000 € de presupuesto, el próximo paso es quedar con él el viernes y el CRM se actualiza solo, solo con una nota de voz.\n\nSPEAKER: S1\nNo, no, nosotros no nos no nos genera eh los la siguiente etapa, digamos, en el en el ciclo de vida de la oportunidad dentro del CRM, pero lo que es la nota, sí, nosotros eh trabajamos con una aplicación de de llamada que automáticamente va haciendo la la transcripción eh y con inteligencia artificial no solo nos da la transcripción, sino que nos va recomendando eh preguntas o cómo continuar la conversación con el prospecto. Ya te digo, lo tenemos bastante controlado, no sería ahora mismo una cuestión que exploraríamos porque aparte es es muy reciente el sistema que utilizamos, no podemos estar haciendo cambios permanentemente.\n\nSPEAKER: S2\nPero ¿y después de la llamada, o sea, luego los datos también la inteligencia artificial que tenéis como que?\n\nSPEAKER: S1\nSí, sí, sí, lo lo único que no nos hace es generar el el siguiente evento dentro del CRM.\n\nSPEAKER: S2\nClaro, pues nosotros con la herramienta que tenemos eso sí que os lo podríamos cubrir.\n\nSPEAKER: S1\nSí, pero es es es una mejora muy muy pequeña como para plantearnos cambios en este momento. En este momento no no nos interesaría.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, pues nada, sin problema.\n\nSPEAKER: S1\nMil gracias por la llamada.\n\nSPEAKER: S2\nVale, que tengas buen día, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

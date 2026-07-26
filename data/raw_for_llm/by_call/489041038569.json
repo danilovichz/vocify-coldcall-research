@@ -1,0 +1,99 @@
+{
+  "call_id": "489041038569",
+  "hubspot": {
+    "call_title": "Call with Monica Fernandez Madueno",
+    "contact_id": "747066734797",
+    "firstname": "Monica",
+    "lastname": "Fernandez Madueno",
+    "email": "m.fernandez@gosbi.com",
+    "jobtitle": "Responsable de Ventas Zona Centro",
+    "company_name": "Gosbi Pet Food",
+    "industry_raw": "mechanical or industrial engineering",
+    "domain": "gosbi.com",
+    "website": "gosbi.com",
+    "company_object_id": "423656949977"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "other",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "La prospecto admite tener un equipo comercial pero se posiciona explícitamente fuera del proceso de decisión, derivando la responsabilidad a otros departamentos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra reticencia inicial por ser llamada en frío y declina la oportunidad de evaluar la herramienta, delegando la decisión a otros departamentos y sugiriendo un canal genérico de contacto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién es?",
+        "note": "Fricción inicial por desconocimiento del interlocutor."
+      },
+      {
+        "quote": "rápido porque me pone no deseado, llamada no deseada.",
+        "note": "Resistencia a la interrupción de la llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo pertenezco a una organización y nada de esto decido yo.",
+        "function": "handoff",
+        "note": "Uso de la falta de autoridad para cerrar la conversación."
+      },
+      {
+        "quote": "Escribe a info@vocify.com y quizá te derivan a IT, a dirección comercial o no lo sé.",
+        "function": "polite_exit",
+        "note": "Desvío hacia un canal genérico para finalizar la interacción sin compromiso."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "soy responsable de un pequeño equipo comercial en Madrid",
+        "type": "team_structure",
+        "note": "Define su rol y alcance dentro de la organización."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "gosbi.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://gosbi.com/",
+    "title": "Gosbi | Comida Natural para Perros y Gatos · Mediterranean Instinct",
+    "meta": "Alimentación natural para perros y gatos. Ingredientes de calidad, bienestar animal y recetas inspiradas en la dieta mediterránea.",
+    "what_they_sell_llm": "Alimentación natural para perros y gatos basada en ingredientes de calidad y dieta mediterránea.",
+    "sector_web_llm": "other",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Comida Natural para Perros y Gatos",
+      "Puntos de venta",
+      "Envío gratuito en pedidos superiores a 30 €",
+      "Las dietas veterinarias Gosbi proporcionan un apoyo nutricional"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1990,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nBuenos días, ¿hablo con Mónica?\n\nSPEAKER: S1\n¿Quién es?\n\nSPEAKER: S2\nMónica, soy David, fundador de Vocify. Y bueno, te llamo en frío, que supongo que no te gustará recibir estas llamadas. Yo tampoco soy muy fan de hacerlas.\n\nSPEAKER: S1\n¿Pero de quién eres?\n\nSPEAKER: S2\nEh, fundador de Vocify. Mira, si si me dejas 30 segundos te explico rápido para lo que te llamo.\n\nSPEAKER: S1\nEh, rápido porque me pone no deseado, llamada no deseada.\n\nSPEAKER: S2\nAh, pues bueno, disculpa. Es mi mi teléfono de trabajo. Mira, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada, una demo, hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza y pierden mucho tiempo. No sé si esto te suena.\n\nSPEAKER: S1\nSí, pero bueno, yo pertenezco a una organización y nada de esto decido yo.\n\nSPEAKER: S2\nAh, no, es que es tu. ¿Y a quién y a quién podría contactar?\n\nSPEAKER: S1\nMmm, podrías contactar con, no sé, llama, escribe a info@vocify.com y te derivarán al departamento correspondiente. Vale. Ah, trabajo en una empresa grande y yo soy responsable de un pequeño equipo comercial en Madrid, pero no no llevo la dirección comercial.\n\nSPEAKER: S2\nVale, a ver, de todas formas, es que lo que, o sea, lo que estamos haciendo es que eh nosotros tenemos una herramienta que actualizamos el CRM a través de notas de voz y estamos trabajando con varias empresas en España. Entonces, es algo muy interesante, es con inteligencia artificial.\n\nSPEAKER: S1\nNo, tienes que que hablar con IT, con con qué tipo de departamento, es que no lo sé.\n\nSPEAKER: S2\nVale, vale, vale, perfecto. Pues nada, no te hago perder más tiempo.\n\nSPEAKER: S1\nEscribe a info, escribe a info@vocify.com y quizá te derivan a IT, a dirección comercial o no lo sé.\n\nSPEAKER: S2\nVale, vale, pues nada, muchas gracias, Mónica.\n\nSPEAKER: S1\nHasta luego, buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

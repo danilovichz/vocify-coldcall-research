@@ -1,0 +1,76 @@
+{
+  "call_id": "478594158838",
+  "hubspot": {
+    "call_title": "Call with JAVIER OLIVERA FRAILE",
+    "contact_id": "735902013664",
+    "firstname": "JAVIER",
+    "lastname": "OLIVERA FRAILE",
+    "email": null,
+    "jobtitle": "Director de posventa",
+    "company_name": "GRUPO VELASCO",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la conversación de forma tajante negando la necesidad de mejora a pesar de admitir que el proceso manual es obligatorio.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto niega tener problemas con la actualización del CRM, afirmando que lo hacen tras cada entrevista, y rechaza la propuesta alegando que no necesitan nada al respecto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, Sí. Eh, yo creo que sí. Pero dime en qué te puedo ayudar.",
+        "note": "Fricción inicial típica de no reconocer al interlocutor pero aceptar la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no es un problema.",
+        "function": "status_protect",
+        "note": "Negación directa sin explicar el proceso, probablemente para evitar la venta."
+      },
+      {
+        "quote": "tenemos un cuello de botella y no tenemos claro. No, no necesitamos nada al respecto.",
+        "function": "kill",
+        "note": "Contradicción interna (menciona un cuello de botella pero niega necesitar ayuda) usada como cierre definitivo."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Después de cada. En cada entrevista, tenemos que actualizar los datos de nuestros clientes.",
+        "type": "process_control",
+        "note": "Confirma que tienen un proceso manual estricto de actualización post-reunión."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2234,
+    "text": "SPEAKER: S1\nDígame. Hola, Javier. Sí, dígame. Hola, Javier. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Eh. Fundador de Vocify. No sé si me ubicas de LinkedIn o de email.\nSPEAKER: S2\nEh, Sí. Eh, yo creo que sí. Pero dime en qué te puedo ayudar.\nSPEAKER: S1\nVale, perfecto. Eh, Básicamente. Bueno, te llamo primero. Todo en frío. Vale. Sé que no te gusta recibir estas llamadas. A mí tampoco hacerlas. Lo que no sé si ahora tienes 30 segundos. Y si no encaja? Pues. Oye, cortamos sin. Sin problema.\nSPEAKER: S2\nPues dime.\nSPEAKER: S1\nVale, perfecto. Básicamente te llamo porque ahora estoy reuniéndome con directores comerciales. Vale. Sobre todo de vuestro sector. Y básicamente porque estamos un problema que es bastante común. Yo también vengo de ser comercial, que era sobre todo que al acabar cualquier interacción con clientes, tener reuniones, etc, eh, simplemente el CRM no se actualizaba o por falta de tiempo o por pereza. No sé si esto te suene, tienes que lidiar con eso, con con tus comerciales.\nSPEAKER: S2\nEh? No, no es un problema.\nSPEAKER: S1\nNo es un problema. Vale. Imagino que soléis actualizar el CRM rápidamente después de cada reunión o lo que sea. Sí.\nSPEAKER: S2\nDespués de cada. En cada entrevista, tenemos que actualizar los datos de nuestros clientes.\nSPEAKER: S1\nVale. Ahí es cuando entra justamente el segundo problema que detectamos, que es cada comercial tarda de media, según la base de clientes que tenemos del sector, cuatro horas a la semana en tareas admin. Entonces nosotros lo que pensamos es oye, y si en vez de directamente estar ahí manualmente picando teclas y apretando botones, por qué no con una nota de WhatsApp de voz o simplemente en el ordenador apretando cualquier tecla? El comercial habla durante 30 segundos al estilo oye, que hablaré con Javier. Tiene presupuesto, quiere trabajar tal y el CRM está actualizado. No sé si esto lo habías planteado.\nSPEAKER: S2\nEh? Sí, pero tenemos un cuello de botella y no tenemos claro. No, no necesitamos nada al respecto. Agradezco la llamada, pero lo tenemos. Lo tenemos claro. Vale.\nSPEAKER: S1\nVale. Ok. Entendido, Javier. Vale. Muchísimas gracias.\nSPEAKER: S2\nBuenas tardes. Hasta luego.\nSPEAKER: S1\nHasta luego. Qué bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

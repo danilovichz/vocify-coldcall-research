@@ -1,0 +1,83 @@
+{
+  "call_id": "485249624266",
+  "hubspot": {
+    "call_title": "Call with Angel Valls",
+    "contact_id": "747116773568",
+    "firstname": "Angel",
+    "lastname": "Valls",
+    "email": "a.valls@innovamaquinaria.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Innova",
+    "industry_raw": "machinery",
+    "domain": "innovamaquinaria.com",
+    "website": "innovamaquinaria.com",
+    "company_object_id": "423656949974"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot | Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "unclear",
+    "posture_reason": "El prospecto ha cerrado la puerta al problema principal sin dar detalles, pero no ha colgado ni rechazado explícitamente la conversación tras la pregunta sobre el CRM.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma su identidad, acepta escuchar el pitch por cortesía y rechaza la existencia del problema planteado alegando que ya lo tienen resuelto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a si conoce al vendedor o la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, lo tenemos bastante resuelto.",
+        "function": "kill",
+        "note": "Afirmación genérica sin aportar detalles sobre cómo lo resuelven o qué herramientas usan."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "innovamaquinaria.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://innovamaquinaria.com/",
+    "title": "Sistemas de embalaje para palets. Fabricante español líder | INNOVA",
+    "meta": "Innova es fabricante líder español en sistemas de embalaje para palets y soluciones de final de línea. Ahorro, eficiencia, innovación tecnológica y sostenibilidad son posibles.",
+    "what_they_sell_llm": "Innova fabrica sistemas de embalaje de final de línea, incluyendo maquinaria de enfundado, enfardado y flejado para palets.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Innova es fabricante líder español en sistemas de embalaje para palets y soluciones de final de línea",
+      "Diseñamos todo lo que necesitas para proteger tus cargas en el transporte y almacenaje",
+      "Acompañamos a nuestros clientes con un servicio técnico especializado"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1019,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, buenas. ¿Hablo con Ángel?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nBuenas, encantado. Soy Dani, fundador de Vocify. No sé si me ubicas ahora de LinkedIn o de mail.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nVa, no, no te preocupes, es normal, igual no te ha llegado o no has leído el mensaje. Bueno, y antes que nada decirte que te estoy llamando en frío, que no me gusta hacer estas llamadas, seguro que a ti tampoco recibirlas, pero si me dejas 30 segundos, te lo explico y si no cortamos, ¿te parece?\nSPEAKER: S1\nOkay.\nSPEAKER: S2\nPues mira, Ángel, ahora yo estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que parece bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza. No sé si te suena eso.\nSPEAKER: S1\nNo, lo tenemos bastante resuelto.\nSPEAKER: S2\nLo tenéis bastante resuelto, pero vosotros, o sea, que trabajáis con HubSpot o Salesforce."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

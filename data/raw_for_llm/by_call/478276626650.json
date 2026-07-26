@@ -1,0 +1,84 @@
+{
+  "call_id": "478276626650",
+  "hubspot": {
+    "call_title": "Call with Fernando Romojaro Pèrez",
+    "contact_id": "735815812319",
+    "firstname": "Fernando",
+    "lastname": "Romojaro Pèrez",
+    "email": null,
+    "jobtitle": "Jefe de ventas",
+    "company_name": "Automoviles Axel (Lexus Madrid)",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado agendar una reunión para abril, mostrando interés en validar la solución una vez pase su pico de trabajo.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto admite inconsistencia en la calidad de los datos del CRM según el comercial, pero pospone la reunión debido a una carga de trabajo operativa alta (onboarding y cierre de trimestre) y dudas sobre la integración técnica."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "la semana que viene de una semana bastante complicada porque además incorpora gente en el equipo y pues se coloca on boarding y demás",
+        "note": "Fricción operativa temporal por carga de trabajo."
+      },
+      {
+        "quote": "la que viene con el cierre de CU",
+        "note": "Fricción por cierre de trimestre."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no tengo yo muy claro que vuestro sistema funcione con nuestras herramientas",
+        "function": "delay",
+        "note": "Duda técnica genérica usada para justificar el retraso de la reunión."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "hay gente que le lleva mucho tiempo porque me reporta muchas, muchas cosas, sabes? O le dedica mucho tiempo a dejarlo todo muy bien y hay gente que pues que le dedica 30 segundos o 60 segundos",
+        "type": "process_control",
+        "note": "Evidencia clara de falta de estandarización en el reporte de datos al CRM."
+      },
+      {
+        "quote": "además incorpora gente en el equipo",
+        "type": "team_structure",
+        "note": "El equipo está en fase de crecimiento/expansión."
+      }
+    ],
+    "eval_questions": [
+      "¿Funciona vuestro sistema con nuestras herramientas?"
+    ],
+    "business_pain_evidence": [
+      "Inconsistencia en la calidad y tiempo dedicado a la actualización del CRM por parte del equipo comercial."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4271,
+    "text": "SPEAKER: S1\nPerdóname, que no sé qué ha pasado. Que se ha cortado la llamada. Me escucha bien?\nSPEAKER: S2\nAhora sí, ahora escucho bien. Tú me escuchas bien?\nSPEAKER: S1\nSí, sí. Perfecto. Vale, sin problema. Vale.\nSPEAKER: S2\nPerfecto. Y si te había. Se había quedado lo que había escuchado de que es un dato bastante abstracto, pero que me decías que.\nSPEAKER: S1\nClaro, porque depende mucho de la persona. O sea, depende de la persona que haga la gestión. O sea, hay gente que le lleva mucho tiempo porque me reporta muchas, muchas cosas, sabes? O le dedica mucho tiempo a dejarlo todo muy bien y hay gente que pues que le dedica 30 segundos o 60 segundos. Claro, total, depende de la persona, es no hay algo definido, concreto, sabes?\nSPEAKER: S2\nSí, total. Y eso justamente lo que estoy escuchando estos días. Bueno, nosotros principalmente lo que hemos hecho, como nosotros también teníamos este problema de a veces o llegó el CRM, no está limpio o alguien se deja cosas y demás. Y básicamente la idea que hemos hecho es literalmente que el comercial tenga o un botón en el en el ordenador o directamente un contacto de WhatsApp, que se puede pasar un audio o mensaje de voz diciendo Oye, acabo de hablar con Fernando, Tiene tanto para invertir, quiere este modelo y quiere comprar en los próximos tres meses. Y a esta nota de voz se pasa y directamente se actualiza el CRM, que básicamente Pues este trabajo que lo puede hacer pues en como en 15 o 30 segundos. Entonces básicamente es esta la idea que hemos hecho y y nada. O sea, no sé si sería mala idea. Fernando, tú me dices de cuadrar un hueco la semana que viene en el que tienes 20, 20, 30 minutillos simplemente para que lo veas, nos des tu opinión, tu perspectiva. Ya te digo, si trabajamos perfecto, pero sobre todo escucharte es lo que vale mucho la pena.\nSPEAKER: S1\nYa, pues es que eh, a ver, la semana que viene de una semana bastante complicada porque además incorpora gente en el equipo y pues se coloca on boarding y demás. Pues va a ser un poco complejo, pero.\nSPEAKER: S2\nImagino.\nSPEAKER: S1\nA ver.\nSPEAKER: S2\nMe da otro día.\nSPEAKER: S1\nAdemás, es que no tengo yo muy claro que vuestro sistema funcione con nuestras herramientas. Sabe lo que quiero decir? Sí, esa es otra. Otra cosa importante que no sé si lo tienes tan claro que vaya a funcionar. Sabes.\nSPEAKER: S2\nSi nosotros lo hemos hecho. Ahora, con arrancar, hemos hecho con HubSpot, con Next, con los principales CRMs. Y claro, yo creo que esto sería más nosotros hablar con el equipo técnico e informáticos y básicamente les digan vale, se conecta así, ya está, porque el proceso es bastante sencillo. De nuestro lado, integrar cualquier CRM nuevo por la parte técnica no es una preocupación ya.\nSPEAKER: S1\nPues. Es que es la semana que viene. La tengo complicada, pues los boarding de estas personas y la que viene con el cierre de CU.\nSPEAKER: S2\nEs verdad, es verdad.\nSPEAKER: S1\nEh?\nSPEAKER: S2\nY no para abril, eh? Y puedo poner algo a nivel tentativo ya conforme estoy acercando la fecha.\nSPEAKER: S1\nSi quieres pones algo para. Mira algo para mi mente. Tipo la semana del seis.\nSPEAKER: S2\nEso es perfecto.\nSPEAKER: S1\nYa está. De momento sería guay. Sabes?\nSPEAKER: S2\nPerfecto. Pues te paso hoy. Mira algo por aquí para esta semana. Oye, conforme decía acercando la fecha, te pego un toque. Y oye, confirmamos, Movemos Ya. Ya me dices si quieres.\nSPEAKER: S1\nEntre. Mira entre el siete y el nueve. El seis no, porque tengo reivindicación del siete, el ocho, el nueve. Esos tres días, el principio, los tengo todo al mismo tiempo. Tengo niveles.\nSPEAKER: S2\nVale, fenomenal. Perfecto. Perfecto. Pues hacemos así. Vale, pues te paso. Perdona, Fernando. Aquí te lo puedo mandar.\nSPEAKER: S1\nEr. El de trabajo. Fernando. Punto. Romo. Aro.\nSPEAKER: S2\nFernando. Punto. Romo. Aro. Ok. Arroba arroba.\nSPEAKER: S1\nLexus Madrid punto es.\nSPEAKER: S2\nLexus Madrid Punto es. Vale, fenomenal. Perfecto. Vale, perfecto. Pues te lo paso. Eso por esas. Por esas fechas. Y nada. Oye, mucha suerte con el onboarding, con el cierre. A ver si acabáis bien el trimestre y hablamos en abril.\nSPEAKER: S1\nGenial. Muchísimas gracias. Vale.\nSPEAKER: S2\nA ti, Fernando, Queda genial. Un saludo.\nSPEAKER: S1\nHasta ahí bien. Hasta luego. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

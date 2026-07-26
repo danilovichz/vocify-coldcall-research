@@ -1,0 +1,83 @@
+{
+  "call_id": "483903936707",
+  "hubspot": {
+    "call_title": "Call with Alberto Prieto",
+    "contact_id": "747130596576",
+    "firstname": "Alberto",
+    "lastname": "Prieto",
+    "email": "alberto.prieto@presstour.es",
+    "jobtitle": "Sales Director",
+    "company_name": "Presstour",
+    "industry_raw": "leisure, travel & tourism",
+    "domain": "presstour.es",
+    "website": "presstour.es",
+    "company_object_id": "423767257336"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "travel_leisure",
+    "sector_final": "travel_leisure",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la puerta de forma definitiva alegando tener ya una solución, sin dar pie a profundizar en su stack actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite estar ocupado, reconoce la propuesta de valor de Vocify pero declina la oferta alegando que ya tienen una solución implementada para la actualización del CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Vale, sí, me me pillas un poco liado, pero cuéntame.",
+        "note": "Fricción típica de interrupción en horario laboral."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ya tenemos una herramienta de eso, ya sé de de qué va el tema. La tenemos en marcha ya. Así que nada, te agradezco muchísimo la llamada, pero pero no estoy interesado",
+        "function": "kill",
+        "note": "Respuesta estándar de rechazo sin especificar qué herramienta usan, cómo funciona o por qué no necesitan mejorarla."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "presstour.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://presstour.es/",
+    "title": "Presstour – Presstour es una agencia de viajes especializada en incentivos, eventos, congresos y viajes de negocios.",
+    "meta": "",
+    "what_they_sell_llm": "Agencia de viajes especializada en la organización de viajes de negocios, incentivos, eventos, congresos y servicios de DMC.",
+    "sector_web_llm": "travel_leisure",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "agencia de viajes especializada en incentivos, eventos, congresos y viajes de negocios",
+      "planificación y desarrollo de viajes de negocios, eventos e incentivos",
+      "colaboramos con nuestros clientes para crear experiencias memorables"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1819,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S1\nBuenos días, Alberto, soy David, fundador de Vocify.\n\nSPEAKER: S1\nGracias. No cuelgues, por favor.\n\nSPEAKER: S2\nSí, dígame.\n\nSPEAKER: S1\nHola, buenas. ¿Hablo con Alberto?\n\nSPEAKER: S2\nHola, buenas tardes. ¿Qué tal?\n\nSPEAKER: S1\nMuy bien. Mira, soy David, fundador de Vocify, no sé si te suena de email o de LinkedIn, puede ser.\n\nSPEAKER: S2\nPues, la verdad que no.\n\nSPEAKER: S1\nBueno, no te preocupes, es normal, igual no te ha llegado, no lo has leído. Pues bueno, antes que nada decirte que te estoy llamando en frío, pero bueno, si me das 30 segundos te explico que en verdad no me gusta hacer estas llamadas, pero bueno.\n\nSPEAKER: S2\nVale, sí, me me pillas un poco liado, pero cuéntame.\n\nSPEAKER: S1\nNo tardo nada. Mira, ahora mismo pues estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan, porque les da pereza o a veces tardan mucho tiempo. No sé si te ha pasado esto, ¿te suena?\n\nSPEAKER: S2\nVale, sí, sí, ya ya tenemos una herramienta de eso, ya sé de de qué va el tema. La tenemos en marcha ya. Así que nada, te agradezco muchísimo la llamada, pero pero no estoy interesado, que ya tenemos un sistema, ¿vale?\n\nSPEAKER: S1\nDe todas formas, mira, nosotros lo que hacemos es que a través de notas de voz,\n\nSPEAKER: S2\nSí, sí, sí, lo tengo claro, lo tengo claro. Ahora cuando te he oído el tema, ya sé de de lo que va el tema. Así que nada, te agradezco muchísimo la llamada, pero pero no te quiero hacer perder más tiempo, ¿vale?\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nMil gracias. Hasta luego. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

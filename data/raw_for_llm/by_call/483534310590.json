@@ -1,0 +1,98 @@
+{
+  "call_id": "483534310590",
+  "hubspot": {
+    "call_title": "Call with Helena Tuni",
+    "contact_id": "747066734788",
+    "firstname": "Helena",
+    "lastname": "Tuni",
+    "email": "htuni@firabarcelona.com",
+    "jobtitle": "Head of Sales of the Stand Design Department (BuildUp by Fira)",
+    "company_name": "Fira de Barcelona",
+    "industry_raw": "events services",
+    "domain": "firabarcelona.com",
+    "website": "firabarcelona.com",
+    "company_object_id": "423801691334"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "other",
+    "sector_final": "travel_leisure",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "La prospecto afirma explícitamente que no utiliza CRM en su rol y que la estructura de la empresa es demasiado grande y departamentalizada para su solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra confusión inicial por la procedencia de su número personal y declina el interés argumentando que trabaja en una empresa muy grande (Fira) donde no utiliza CRM y los procesos dependen de departamentos de IT/procesos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Cómo has conseguido mi número? Es que ahora no entiendo esto. ¿Cómo tienes mi número personal?",
+        "note": "Fricción por privacidad y origen del contacto."
+      },
+      {
+        "quote": "Bueno, whatever.",
+        "note": "Desinterés por continuar la conversación tras la aclaración del origen."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo trabajo en una empresa muy grande, yo no no no no gestiono temas de CRM, o sea, tenemos departamentos de TIC, de informática, de procesos, de mil cosas.",
+        "function": "status_protect",
+        "note": "Uso de la burocracia corporativa para desviar la venta sin entrar en detalles operativos."
+      },
+      {
+        "quote": "Yo no llevo mi pero es en plan, yo no no no, de hecho no trabajo con CRM yo.",
+        "function": "kill",
+        "note": "Afirmación de falta de uso de la herramienta para cerrar la puerta a la propuesta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "somos tres socios",
+        "type": "team_structure",
+        "note": "Mención a la estructura de propiedad/gestión de su unidad o empresa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "firabarcelona.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://firabarcelona.com/",
+    "title": "Fira de Barcelona",
+    "meta": "Coneix quins són els pròxims esdeveniments de Fira de Barcelona i les últimes notícies. Descobreix tota la informació sobre els seus recintes…",
+    "what_they_sell_llm": "Fira de Barcelona organiza ferias, congresos y eventos profesionales en sus recintos feriales.",
+    "sector_web_llm": "other",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Organitzador Expositor Visitant Serveis firals",
+      "Coneix quins són els pròxims esdeveniments de Fira de Barcelona",
+      "Descobreix tota la informació sobre els seus recintes"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3247,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, muy buenas, ¿hablo con Elena?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nEncantada, Elena. Mira, soy David, fundador de Vocify.\nSPEAKER: S1\n¿De qué?\nSPEAKER: S2\nDe Vocify. No sé si te suena igual de email o de LinkedIn.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNada, no te preocupes, es normal, eh. Mira, y bueno, antes que nada, Elena, decirte que te estoy llamando en frío, que es que no me gusta hacer estas llamadas, pero si me das 30 segundos, te explico muy rápido, ¿te parece bien?\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale. Pues mira, ahora mismo yo estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que, tipo, cuando hay una visita, una llamada, una demo, pues hay muchos comerciales que se olvidan de actualizar el CRM o a veces no lo actualizan porque les da pereza, pierden demasiado tiempo. No sé si te suena esto.\nSPEAKER: S1\nSí, sí, me suena, sí.\nSPEAKER: S2\nPues mira, eh nosotros lo que estamos haciendo, estamos implementando un nuevo método que es que en vez de escribir en el CRM, pues el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador, habla 30 segundos diciendo, por ejemplo, he hablado con Daniel, el presupuesto son 3.000 €, el próximo paso es quedar el viernes, como estoy inventando. Y el CRM, solo con la nota de voz, ya se actualiza solo.\nSPEAKER: S1\nMhm.\nSPEAKER: S2\nEntonces, yo no sé ¿Cómo has conseguido mi número? Es que ahora no entiendo esto. ¿Cómo tienes mi número personal?\nSPEAKER: S1\nPues pues a través de de LinkedIn, o sea, yo mira, tengo hay otro chico que se dedica a esto porque somos tres socios. Entonces, otro chico, o sea, yo la verdad que supongo que habrá sido a través de LinkedIn, ¿eh?\nSPEAKER: S1\nPero no tengo publicado mi número.\nSPEAKER: S2\nPues pues no sé, si no desde otra plataforma. Porque no sé, disculpa, eh, si te molesta, pero vamos, yo no tengo ni idea, es que no te lo puedo decir.\nSPEAKER: S1\nPues sí lo tengo, ahora no lo sé, eh, a lo mejor sí que lo tengo. Bueno, whatever. El tema es que yo trabajo en una empresa muy grande, yo no no no no gestiono temas de CRM, o sea, tenemos departamentos de TIC, de informática, de procesos, de mil cosas.\nSPEAKER: S1\nMhm.\nSPEAKER: S2\nEntonces, esto es a una escala mucho superior a la mía.\nSPEAKER: S1\nClaro, y no sabes con quién podría contactar para comentárselo.\nSPEAKER: S2\nPues eh pues no lo sé, a ver, no sé quién es, es que no sé quién es responsable de CRM en Fira. Es que esto es una empresa muy grande. Ya, ya, ya, ya. Yo no llevo mi pero es en plan, yo no no no, de hecho no trabajo con CRM yo. Yo trabajé hace muchos años, pero nosotros no utilizamos CRM como departamento. Vale.\nSPEAKER: S2\nEntonces, de Fira, pues eh pues no no sé, que a lo mejor hay un mail genérico, espérate. Pero ya te digo que aquí vamos a cosa muy, mira, crm@firabarcelona.com, hay un mail aquí, pero esto es de clientes, no, es que tampoco, esto es para los clientes, no nos sirve. No, no, no, no sé qué darte, eh, pero No, no, no te preocupes, no te preocupes, sin problema. Ya No sé la persona de de esto, porque ni lo uso además.\nSPEAKER: S2\nVale.\nSPEAKER: S1\n¿Vale?\nSPEAKER: S2\nAh, sin problema, ¿vale?\nSPEAKER: S1\nVale, okay, gracias, hasta luego.\nSPEAKER: S2\nHasta luego, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

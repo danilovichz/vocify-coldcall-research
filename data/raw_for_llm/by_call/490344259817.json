@@ -1,0 +1,63 @@
+{
+  "call_id": "490344259817",
+  "hubspot": {
+    "call_title": "Call with Ceferino Agüeros",
+    "contact_id": "735902929096",
+    "firstname": "Ceferino",
+    "lastname": "Agüeros",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha mostrado disposición a hablar pero el contexto actual (conduciendo) obliga a reprogramar la llamada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto atiende la llamada mientras conduce a través de su reloj, lo que impide una conversación fluida y solicita posponer el contacto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdón, es que no te oigo porque estoy conduciendo, te he cogido por el reloj, dime.",
+        "note": "Fricción operativa: el prospecto está en tránsito y no puede atender la llamada adecuadamente."
+      },
+      {
+        "quote": "Eh, bueno, perdón, a ver, sí, mejor en otro momento porque.",
+        "note": "El prospecto solicita posponer la llamada debido a su situación actual."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1077,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nBuenas tardes, Ceferino, soy David, fundador de Vocify.\n\nSPEAKER: S1\nGracias, no cuelgues, por favor.\n\nSPEAKER: S2\nHola, ¿bueno?\n\nSPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, ¿bueno?\n\nSPEAKER: S1\nHola, hola.\n\nSPEAKER: S2\nSí, buenas, encantado, Ceferino, soy David, fundador de Vocify, no sé si me puedes hablar ahora de mail o de LinkedIn.\n\nSPEAKER: S1\nPerdón, es que no te oigo porque estoy conduciendo, te he cogido por el reloj, dime.\n\nSPEAKER: S2\nAh, vale, eh, si quieres te llamo en otro momento que te pille mejor.\n\nSPEAKER: S1\nEh, bueno, perdón, a ver, sí, mejor en otro momento porque.\n\nSPEAKER: S2\nNo, es que te he cogido por el reloj, no por el teléfono, ¿sabes?\n\nSPEAKER: S1\nSí, sí, vale, no te preocupes, ¿cuándo te viene bien que te vuelva a llamar?\n\nSPEAKER: S2\nMañana.\n\nSPEAKER: S1\nVale, ¿mañana por la mañana?\n\nSPEAKER: S2\nMañana por la mañana, perfecto.\n\nSPEAKER: S1\nVale, perfecto, venga, que vaya bien.\n\nSPEAKER: S2\nVenga, igualmente, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

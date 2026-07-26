@@ -1,0 +1,76 @@
+{
+  "call_id": "484668258500",
+  "hubspot": {
+    "call_title": "Call with Bjoern Baumgaertner",
+    "contact_id": "747158182125",
+    "firstname": "Bjoern",
+    "lastname": "Baumgaertner",
+    "email": null,
+    "jobtitle": "Sales Director Southern Europe",
+    "company_name": "mediasmart",
+    "industry_raw": "marketing & advertising",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot | Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto carece de autoridad para implementar cambios debido a la centralización de procesos en su multinacional.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta alegando que ya tienen el proceso cubierto y que, al ser parte de una multinacional con sede en Asia, no tiene capacidad de decisión ni autonomía sobre el stack tecnológico."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, eh, perdona, no no no no sé quién eres.",
+        "note": "Fricción inicial por llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "el paso es que solo tenemos lo tenemos cubierto y de momento no necesitamos ahí ayuda con eso.",
+        "function": "kill",
+        "note": "Respuesta estándar de rechazo sin especificar qué herramienta usan o cómo lo resuelven."
+      },
+      {
+        "quote": "De momento además no tengo yo mucho equipo, entonces eh nosotros lo estamos gestionando con las herramientas que tenemos ya por parte de la de la compañía.",
+        "function": "kill",
+        "note": "Argumento de cierre para evitar profundizar, escudándose en la estructura corporativa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "pertenecemos a una multinacional en Asia, entonces ahí yo ahí no puedo meter mano",
+        "type": "buying_process",
+        "note": "El prospecto confirma que la decisión tecnológica está centralizada en la matriz internacional."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2663,
+    "text": "SPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nHola, Bjorn.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Bjorn. Soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, eh, perdona, no no no no sé quién eres.\nSPEAKER: S2\nNada, no hay problema, es la primera vez que hablamos. Eh, te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundillos y si no, pues cortamos.\nSPEAKER: S1\nEh, venga, 30 segundos, por favor.\nSPEAKER: S2\nPerfecto.\nSPEAKER: S1\nEspera que cronometro.\nSPEAKER: S2\nBásicamente te llamo Bjorn porque me estoy reuniendo con directores comerciales del sector, ¿vale? Más que nada porque nosotros también hemos sido comerciales y nos encontramos con un problema brutalmente común, que es básicamente que después de cada reunión, cada demo, cada llamada con un cliente, los comerciales o no actualizan el CRM o se lo dejan para luego o pierden mucho tiempo en ello. No sé si si es el caso con tu equipo.\nSPEAKER: S1\nEh, sí, el paso es que solo tenemos lo tenemos cubierto y de momento no necesitamos ahí ayuda con eso.\nSPEAKER: S2\nVale. Lo lo tenéis cubierto, eh, que está perfecto, ¿vale? Básicamente imagino que estaréis con HubSpot, Salesforce, directamente se, pues es automático. Nosotros, ¿vale? Eh, lo que pensamos es, oye, en vez de estar manualmente apretando botones, rellenando campos, ¿qué tal si eh los comerciales lo hacen a través de voz, ¿vale? Básicamente, por enviando un mensaje de WhatsApp o apretando un botón en Google Chrome. Lo que pasa es que hablo eh puedo hacer una nota de voz, he hablado con Bjorn, tiene este presupuesto, está en esta zona y eso se coge y directamente eh se pasa al CRM, se rellenan los campos, se crean las tareas, se envían los mails. Básicamente a través del CRM. Es que es que además nosotros pertenece eh toda esa parte no depende de mí, o sea, es decir, que nosotros pertenecemos a una multinacional eh en Asia, entonces ahí yo ahí no puedo meter mano, o sea que creo lo veo lo veo muy complicado.\nSPEAKER: S1\nClaro.\nSPEAKER: S2\nVale, te agradezco te agradezco la llamada, pero creo que no no te voy a poder ayudar.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nAún aunque no estuviera en Asia, ¿crees que es algo que podría llegar a encajar? ¿Sería útil para ti?\nSPEAKER: S1\nEh, de momento no, de momento no. De momento además no tengo yo mucho equipo, entonces eh nosotros lo estamos gestionando con las herramientas que tenemos ya por parte de la de la compañía.\nSPEAKER: S2\nVale, okay, entendido. Entendido. Vale, Bjorn. Bueno, pues muchísimas gracias. ¿Vale?\nSPEAKER: S1\nBueno, muchas gracias, hasta luego. Chao.\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

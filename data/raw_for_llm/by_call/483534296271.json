@@ -1,0 +1,83 @@
+{
+  "call_id": "483534296271",
+  "hubspot": {
+    "call_title": "Call with Jose Verdial Valencia",
+    "contact_id": "747097673928",
+    "firstname": "Jose",
+    "lastname": "Verdial Valencia",
+    "email": null,
+    "jobtitle": "Director de Ventas / Sales Manager",
+    "company_name": "KNAUF INDUSTRIES ESPAÑA",
+    "industry_raw": "plastics",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "La empresa utiliza un CRM propietario desarrollado internamente por su departamento de IT global, lo que bloquea cualquier integración externa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la carga administrativa en el CRM, pero confirma que ya tienen una solución interna desarrollada por su departamento de IT en Alemania/Chicago y que él no tiene capacidad de decisión."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, Vocify no, no, no lo conozco.",
+        "note": "Fricción inicial por desconocimiento de la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "deberías contactar con la gente de marketing o de IT de la compañía.",
+        "function": "handoff",
+        "note": "Intento de desviar la llamada hacia otros departamentos tras confirmar que ya tienen la solución."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos un un departamento de IT que está hay dos, de hecho, uno en Berlín y otro en Chicago, y ellos son los que establecen un poco las aplicaciones, desde el CRM que lo hemos hecho nosotros",
+        "type": "stack_crm",
+        "note": "Evidencia de CRM propietario y centralización de decisiones tecnológicas en IT internacional."
+      },
+      {
+        "quote": "lo implementamos el año pasado precisamente porque encontrábamos muchos problemas a la hora de que los el equipo comercial, pues bueno, es un tiempo que no tienen",
+        "type": "pain",
+        "note": "Validación de que el dolor de la carga administrativa era real y fue resuelto internamente."
+      },
+      {
+        "quote": "Yo las implemento, digamos, pero no soy el que decide.",
+        "type": "buying_process",
+        "note": "Clarificación de su rol: ejecutor sin autoridad de compra."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Carga administrativa excesiva para el equipo comercial al actualizar el CRM."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3344,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con José?\n\nSPEAKER: S1\nEl mismo, sí. Muy buenas.\n\nSPEAKER: S2\nSí, buenas. Encantado, soy David, el fundador de Vocify.\n\nSPEAKER: S1\nEl fundador, perdona, ¿de?\n\nSPEAKER: S2\nDe Vocify. No sé si te suena igual de email o de LinkedIn.\n\nSPEAKER: S1\nNo, Vocify no, no, no lo conozco.\n\nSPEAKER: S2\nBueno, no te preocupes, igual no te ha llegado a ti nada. Vale, pues bueno, antes que nada decirte que te estoy llamando en frío, eh, que si me das 30 segundos te explico así rápido.\n\nSPEAKER: S1\nVale. Dime, dime, dime.\n\nSPEAKER: S2\nMira, ahora mismo estoy reuniéndome con directores comerciales porque bueno, nos hemos encontrado con un problema que cuando hay una visita, una llamada, una demo, pues los comerciales se olvidan de actualizar el CRM o directamente no lo no lo actualizan porque les da pereza. No sé si te suena eso.\n\nSPEAKER: S1\nBueno, tenemos CRM, pero hombre, es una cosa que es a veces pesada para los comerciales, para qué vamos a engañarnos, pero pero bueno, lo tenemos implementado eh en el móvil, por ejemplo, de manera que cuando hacen una visita lo graban por voz y ya se traslada directamente al CRM. Ah, lo graban. Es más fácil, ¿sabes? Porque a veces a ellos se les hace un poquito pesado.\n\nSPEAKER: S2\nClaro, o sea, lo graban por voz ellos con notas de voz y ya se actualiza el CRM.\n\nSPEAKER: S1\nSí, tenemos eh sí, mira, nosotros, a ver, si si el motivo de tu llamada es por algún tipo de de aplicación, yo te explico. Nosotros somos una multinacional, ¿vale? Eh, Nau, la compañía Nau, es una empresa alemana bastante grande. Tenemos un un departamento de IT que está hay dos, de hecho, uno en Berlín y otro en Chicago, y ellos son los que establecen un poco las eh las aplicaciones, desde el CRM que lo hemos hecho nosotros, que es nuestro, digamos, que no que no es un CRM externo, hasta hay distintas aplicaciones. Entonces, no sé exactamente qué es lo que propones, pero yo no voy a poder, primero, no soy la persona, eh y segundo, lo generalmente tenemos departamento interno que lo trabajan. No no trabajamos con empresas externas.\n\nSPEAKER: S2\nYo te llamaba porque también nosotros tenemos una inteligencia artificial que por notas de voz pues actualiza el CRM y manda tareas. Pero bueno, si ya lo tenéis.\n\nSPEAKER: S1\nSí, de hecho lo lo lo implementamos el año pasado precisamente porque encontrábamos muchos problemas a la hora de que los el equipo comercial, pues bueno, es un tiempo que no tienen, ¿no? Entonces, bueno, ya la compañía pues lo tenemos en el móvil y con, digamos, que que grabas la visita con voz, pues esto lo que sea y y pasa directamente al CRM. Ya ya lo estamos trabajando así.\n\nSPEAKER: S2\nPues es justo lo que lo que te estaba, por lo que te estaba llamando, así que nada.\n\nSPEAKER: S1\nNo, pero la idea no es mala, eh, porque es verdad que los CRM para el equipo comercial son una pesadilla. Eh, y es, pero bueno, lo tenemos ya en todo caso y en todo caso, caso que no lo tuviéramos, no soy yo la persona adecuada, deberías contactar con la gente de marketing o de IT de la compañía. Vale. Que no tengo la capacidad de actuar sobre ese tipo. Yo las implemento, digamos, pero no soy el que decide.\n\nSPEAKER: S2\nVale, pues sin problema. Vale, pues nada, que tengas un buen día y muy amable, ¿eh?\n\nSPEAKER: S1\nVenga, gracias, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

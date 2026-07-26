@@ -1,0 +1,88 @@
+{
+  "call_id": "481663975667",
+  "hubspot": {
+    "call_title": "Call with Juan Diego Garcia",
+    "contact_id": "747157897411",
+    "firstname": "Juan Diego",
+    "lastname": "Garcia",
+    "email": "juan.garcia@graphtecamerica.com",
+    "jobtitle": "Director de Ventas y Atención al Cliente",
+    "company_name": "Graphtec America",
+    "industry_raw": "education management",
+    "domain": "graphtecamerica.com",
+    "website": "graphtecamerica.com",
+    "company_object_id": "423656949967"
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": "unknown",
+    "sector_final": "education_training",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma tajante negando la existencia del problema sin dar pie a profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva desde el inicio, negando tener el problema de actualización de CRM y cortando la comunicación de forma abrupta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De qué?",
+        "note": "Desconocimiento total del emisor y la marca."
+      },
+      {
+        "quote": "No, no tengo, estoy estoy ahora mismo trabajando, lo siento, perdona.",
+        "note": "Fricción operativa típica de una llamada en frío inoportuna."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no lo tengo, vale, no lo tengo, lo siento.",
+        "function": "kill",
+        "note": "Negación genérica del problema sin aportar contexto sobre su flujo de trabajo real."
+      },
+      {
+        "quote": "No, no, no, tengo CRM, tengo, vamos, no tengo ningún problema en ese sentido, ¿vale?",
+        "function": "kill",
+        "note": "Respuesta evasiva para finalizar la llamada sin entrar en detalles operativos."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "graphtecamerica.com",
+    "fetch_ok": false,
+    "fetch_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1711,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nBuenas, ¿Juan?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nBuenas, Juan, soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\n¿De qué?\nSPEAKER: S2\nDe Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, no sé quién eres.\nSPEAKER: S2\nAh, vale, bueno, no hay ningún problema, era por si me habías visto por LinkedIn o por algún mail que te haya mandado. Eh, mira, antes antes de nada te quería decir que esto es una llamada en frío, te lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos.\nSPEAKER: S1\nNo, no tengo, estoy estoy ahora mismo trabajando, lo siento, perdona.\nSPEAKER: S2\nSí, de hecho te llamo en referencia a eso, para ver cómo si si te podríamos ayudar en centro norteamericano.\nSPEAKER: S1\nEh, claro, era para el tema de de qué, de redes sociales y cosas de esas.\nSPEAKER: S2\nEh, no, no, no, no, mira, si si te lo explico muy brevemente, ¿de acuerdo? Si no te encaja cortamos sin ningún problema. Últimamente te está llamando porque me estoy reuniendo con diferentes direcciones comerciales de tu sector, porque es que nos estamos encontrando con un problema bastante común, ¿vale? Eh, cuando hay una visita, una llamada, una demo, cualquier interacción con algún cliente, eh los comerciales se olvidan de actualizar el CRM, no lo no lo actualizan por pereza, eh o lo dejan para luego. No sé si este problema a ti te suena.\nSPEAKER: S1\nNo, no, no lo tengo, vale, no lo tengo, lo siento.\nSPEAKER: S2\n¿Vosotros no tenéis este? ¿Sí?\nSPEAKER: S1\nNo, no, no, tengo CRM, tengo, vamos, no tengo ningún problema en ese sentido, ¿vale? Venga, gracias, lo siento, hasta luego.\nSPEAKER: S2\nOkay."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

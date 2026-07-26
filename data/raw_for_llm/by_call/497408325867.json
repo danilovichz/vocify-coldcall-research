@@ -1,0 +1,93 @@
+{
+  "call_id": "497408325867",
+  "hubspot": {
+    "call_title": "Call with James Kinnersly",
+    "contact_id": "747142964457",
+    "firstname": "James",
+    "lastname": "Kinnersly",
+    "email": "james@airdna.co",
+    "jobtitle": "Sales Director",
+    "company_name": "AirDNA",
+    "industry_raw": "information services",
+    "domain": "airdna.co",
+    "website": "airdna.co",
+    "company_object_id": "423748399329"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto afirma explícitamente no tener responsabilidad sobre el área comercial y redirige a otra persona (Valerie Taylor).",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor, intenta finalizar la llamada rápidamente y deriva la responsabilidad de la gestión comercial a otra persona (Valerie Taylor) alegando falta de competencia en el área."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, perdón, ¿quién es?",
+        "note": "Fricción inicial por llamada en frío no esperada."
+      },
+      {
+        "quote": "Okay, perdón, no no sé quién es, lo siento.",
+        "note": "Fricción por falta de reconocimiento de marca o contacto previo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "creo que no soy la persona correcta para para para quien hablar",
+        "function": "handoff",
+        "note": "Intento de desviar la llamada antes de conocer la propuesta de valor."
+      },
+      {
+        "quote": "tengo mi tengo mi propio como rol y no estoy involucrado con esto.",
+        "function": "status_protect",
+        "note": "Cierre social para evitar profundizar en la operativa de ventas."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "airdna.co",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://airdna.co/",
+    "title": "AirDNA | Short-Term Rental Data Analytics | Vrbo & Airbnb Data",
+    "meta": "AirDNA tracks 10M+ Airbnb and Vrbo rentals across 120K markets. The original STR data platform since 2015, trusted by 1.3M+ users. Start exploring free.",
+    "what_they_sell_llm": "AirDNA provides a SaaS platform offering data analytics and market insights for short-term rental properties.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Short-Term Rental Data Analytics",
+      "The original STR data platform since 2015",
+      "Enterprise Solutions",
+      "Start for Free"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2220,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, James.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nBuenas, James, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nEh, perdón, ¿quién es?\n\nSPEAKER: S2\nTony, fundador de Vocify. Bueno, era por si me habías visto por LinkedIn o por algún mail que te haya mandado, pero bueno, si no me ubicas no no hay ningún problema.\n\nSPEAKER: S1\nOkay, perdón, no no sé quién es, lo siento.\n\nSPEAKER: S2\nNo, sin problema. Mira, antes de nada, James, te lo digo de entrada, esta es una llamada en frío. Te lo digo de entrada porque sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero mira, si tienes 30 segunditos, te lo explico muy rápido y si no, pues cortamos.\n\nSPEAKER: S1\nOkay, creo que creo que no soy la persona correcta para para para quien hablar, pero bueno, está bien.\n\nSPEAKER: S2\n¿Te lo explico súper rápido?\n\nSPEAKER: S1\nSí, dime.\n\nSPEAKER: S2\nMira, eh las últimas dos, tres semanas eh me he estado reuniendo con diferentes eh directores comerciales, sales directors, eh y demás directores de equipos comerciales, porque bueno, nosotros también hemos trabajado en tu en tu industria, hemos sido comerciales, hemos sido directores, y en todas las empresas por las que hemos pasado siempre nos hemos encontrado con un problema que nos ha parecido bastante común en todas las empresas. Y es que los comerciales ahora de o no lo acaban de hacer bien, o lo dejan para luego, o se olvidan. Entonces, James, yo te quería preguntar si es un problema que tú has podido ver en tu empresa.\n\nSPEAKER: S1\nMmm, sí, pero mira, yo creo que la persona adecuada en este caso será Valerie Taylor en este caso, porque no manejo este lado, así que ya tienes un nombre para buscar ahí en LinkedIn.\n\nSPEAKER: S2\n¿Cómo me has dicho, perdona?\n\nSPEAKER: S1\nValerie Taylor.\n\nSPEAKER: S2\nValerie Taylor.\n\nSPEAKER: S1\nSí, ahí en la empresa.\n\nSPEAKER: S2\nOkay. Entonces, tú no estás en el apartado de ventas o...\n\nSPEAKER: S1\nSí, trabajo ahí, pero tengo mi tengo mi propio como rol y no estoy involucrado con esto.\n\nSPEAKER: S2\nVale, vale, perfecto, pues pues nada, pues muchas gracias por tu información.\n\nSPEAKER: S1\nNada, nada, que vaya bien.\n\nSPEAKER: S2\nQue vaya bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

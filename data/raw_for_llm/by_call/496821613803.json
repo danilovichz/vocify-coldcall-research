@@ -1,0 +1,92 @@
+{
+  "call_id": "496821613803",
+  "hubspot": {
+    "call_title": "Call with Eneko De Irala",
+    "contact_id": "747122668738",
+    "firstname": "Eneko",
+    "lastname": "De Irala",
+    "email": "edeirala@nomadsolar.energy",
+    "jobtitle": "VP of Sales",
+    "company_name": "Nomad Solar",
+    "industry_raw": "environmental services",
+    "domain": "nomadsolar.energy",
+    "website": "nomadsolar.energy",
+    "company_object_id": "423651814642"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma definitiva sin mostrar interés en profundizar en su operativa actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada de forma cortés pero firme, alegando que su proceso de CRM ya está cubierto y que se encuentra en un mal momento."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor."
+      },
+      {
+        "quote": "además me pillas en mal momento",
+        "note": "Fricción estándar de llamada en frío para finalizar la interacción."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo en el grupo en el que trabajo tenemos todo eso bien cubierto.",
+        "function": "status_protect",
+        "note": "Afirmación genérica sin evidencia operativa que busca cerrar la conversación sin entrar en detalles."
+      },
+      {
+        "quote": "es algo que que no me interesa.",
+        "function": "kill",
+        "note": "Cierre directo de la oportunidad sin justificación técnica."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "nomadsolar.energy",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://nomadsolar.energy/",
+    "title": "Nomad Solar Energy | Generadores Solares Móviles Off-Grid",
+    "meta": "Energía solar autónoma, robusta y sostenible para minería, construcción, defensa y más. Nomad Energy Box: potencia fotovoltaica plug & play donde la red no llega.",
+    "what_they_sell_llm": "Generadores solares móviles y soluciones de energía autónoma off-grid para sectores industriales y críticos.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Generadores Solares Móviles Off-Grid",
+      "potencia fotovoltaica plug & play donde la red no llega",
+      "socio de autonomía energética móvil que permite a organizaciones industriales y operaciones críticas disponer de energía limpia"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1978,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nHola, Neco.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nBuenas, Neco, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\n¿No? Bueno, mira, no no te preocupes, era por si me habías visto por LinkedIn o por algún mail que te haya mandado, Neco. Eh, mira, antes de nada te te quiero decir de entrada que esto es una llamada en frío. Te lo digo de entrada porque sé que no te gusta recibir estas llamadas. Yo tampoco sé.\n\nSPEAKER: S1\nA ver.\n\nSPEAKER: S2\nA ver.\n\nSPEAKER: S1\nA ver.\n\nSPEAKER: S2\n¿Sí?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nPerfecto, mira, te lo explico súper rápido. Eh, más que nada te llamaba porque hace más o menos dos, tres semanas que me estoy reuniendo con diferentes eh directores comerciales, BPs de ventas y en general, pues eh directores del sector comercial eh porque bueno, nosotros también hemos sido directores, hemos sido comerciales y en eh y hay un problema que parece bastante común en todas las empresas con las que hemos estado trabajando y es que los comerciales, ya sea por pereza, eh porque lo dejan para luego, porque lo dejan para el fin de semana, pues al final no acaban de rellenar bien el CRM, ¿no? Y el CRM pues al final siempre acaba siendo un problema eh en todas las empresas con las que hemos estado trabajando. Entonces,\n\nSPEAKER: S1\nTony, Tony, de verdad, no es por eh pero es que o sea, yo en el grupo en el que trabajo tenemos todo eso bien cubierto. Te agradezco la llamada, el interés, pero es algo que que no me interesa. Bueno, además me pillas en mal momento, eh pero pero bueno, te agradezco la la llamada, ¿vale?\n\nSPEAKER: S2\nGenial, Neco, para para despejar dudas, eh no vendemos ningún tipo de CRM, es decir, nosotros no no queremos cambiar nada de tu sistema, ¿eh?\n\nSPEAKER: S1\nVale, de verdad, vale, y es que pero pero pero muchísimas gracias, ¿vale?\n\nSPEAKER: S2\nGenial, Neco. Pues que pases un buen fin de semana. Hasta luego, gracias.\n\nSPEAKER: S1\nIgualmente, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

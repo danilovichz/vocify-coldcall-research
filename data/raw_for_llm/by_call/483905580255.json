@@ -1,0 +1,78 @@
+{
+  "call_id": "483905580255",
+  "hubspot": {
+    "call_title": "Call with Ana Pomares Lopez",
+    "contact_id": "747152235745",
+    "firstname": "Ana",
+    "lastname": "Pomares Lopez",
+    "email": "ana.pomares@larimarcity.com",
+    "jobtitle": "Directora Ejecutiva de Ventas",
+    "company_name": "Larimar City & Resort",
+    "industry_raw": "construction",
+    "domain": "larimarcity.com",
+    "website": "larimarcity.com",
+    "company_object_id": "423808936130"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "real_estate",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha solicitado explícitamente posponer la llamada por falta de tiempo, sin rechazar la propuesta de valor.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor y solicita posponer la llamada debido a una reunión inmediata."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Me puedes llamar dentro de media horita? Es que tengo una reunión.",
+        "note": "Fricción operativa estándar de una llamada en frío; el prospecto está ocupado en ese momento."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "larimarcity.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://larimarcity.com/",
+    "title": "Larimar City & Resort: Proyectos Inmobiliarios en Punta Cana",
+    "meta": "Propiedades inmobiliarias en Punta Cana en una ciudad de lujo para inversionistas. Sofisticación caribeña y oportunidades exclusivas invertir.",
+    "what_they_sell_llm": "Venden propiedades inmobiliarias y oportunidades de inversión en un complejo residencial y turístico de lujo en Punta Cana.",
+    "sector_web_llm": "real_estate",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Proyectos Inmobiliarios en Punta Cana",
+      "Propiedades inmobiliarias en Punta Cana en una ciudad de lujo para inversionistas",
+      "Registrarse como Broker",
+      "3.000 viviendas Fase I"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 914,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nBuenos días, Ana, soy David, fundador de Vocify.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nDígame.\nSPEAKER: S1\nBuenos días, Ana.\nSPEAKER: S2\nBuenos días.\nSPEAKER: S1\nSoy, bueno, encantada, soy David, fundador de Vocify, no sé si igual te suena de LinkedIn o de mail.\nSPEAKER: S2\nEh, no. Eh, dime.\nSPEAKER: S1\nNada, bueno, no te preocupes, es normal, eh. Pues mira, yo, antes que nada, bueno, decirte que no me gusta hacer estas llamadas porque te estoy llamando en frío, pero si me das 30 segundos, te explico rápido, ¿te parece?\nSPEAKER: S2\n¿Me puedes llamar dentro de media horita? Es que tengo una reunión.\nSPEAKER: S1\nEn media hora.\nSPEAKER: S2\nSin problema, sin problema, pues disculpa, en media hora te llamo, ¿vale?\nSPEAKER: S1\nVale, gracias, David. Hasta ahora, chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

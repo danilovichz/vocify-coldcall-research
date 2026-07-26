@@ -1,0 +1,89 @@
+{
+  "call_id": "489040849128",
+  "hubspot": {
+    "call_title": "Call with Jhoanna Medina",
+    "contact_id": "747115259087",
+    "firstname": "Jhoanna",
+    "lastname": "Medina",
+    "email": "jmedina@fedepulverizadores.com",
+    "jobtitle": "Head of Sales and Export Manager",
+    "company_name": "Pulverizadores Fede",
+    "industry_raw": "machinery",
+    "domain": "fedepulverizadores.com",
+    "website": "fedepulverizadores.com",
+    "company_object_id": "423744766147"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto declara no utilizar CRM, lo que hace que la propuesta de valor de Vocify sea irrelevante para su operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que ya han recibido llamadas previas de la empresa y afirma que no utilizan ningún CRM en su operativa actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que yo ya creo que me habéis llamado otra vez de esta empresa.",
+        "note": "Queja sobre la frecuencia de contacto (prospección repetida)."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no tenemos CRM y no no no estamos trabajando con eso.",
+        "function": "kill",
+        "note": "Afirmación categórica para cerrar la llamada, aunque podría ser real, se usa como escudo ante la insistencia de la prospección."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "no tenemos CRM y no no no estamos trabajando con eso.",
+        "type": "stack_crm",
+        "note": "El prospecto declara explícitamente la ausencia de un sistema de gestión de clientes, lo cual invalida el fit del producto."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "fedepulverizadores.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://fedepulverizadores.com/",
+    "title": "Pulverizadores Fede | Connected to agriculture",
+    "meta": "En Pulverizadores Fede nos dedicamos única y exclusivamente al diseño y fabricación de atomizadores y nebulizadores para la protección de cultivos y campos",
+    "what_they_sell_llm": "Diseñan y fabrican atomizadores y nebulizadores para la protección de cultivos y campos agrícolas.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "nos dedicamos única y exclusivamente al diseño y fabricación de atomizadores y nebulizadores",
+      "Connected to agriculture",
+      "protección de cultivos y campos"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1303,
+    "text": "SPEAKER: S1\nBuenos días.\nSPEAKER: S2\nBuenos días.\nSPEAKER: S1\n¿Hablo con Yoana?\nSPEAKER: S2\nSí, con ella. ¿Con quién hablo?\nSPEAKER: S1\nEncantado, Yoana. Soy David, fundador de Vocify. Y bueno, te llamo en frío, te lo digo de entrada, que supongo que no te gustará recibir estas llamadas y yo tampoco soy muy fan de hacerlas. Pero bueno, si me dejas 30 segundos, te explico rápido, ¿te parece?\nSPEAKER: S2\nSí, dime.\nSPEAKER: S1\nPues mira, eh, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada o una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza y pierden mucho tiempo. No sé si esto te suena.\nSPEAKER: S2\nEs que yo ya creo que me habéis llamado otra vez de esta empresa.\nSPEAKER: S1\nAh, ¿ya te hemos llamado?\nSPEAKER: S2\nSí.\nSPEAKER: S1\nAh, y, o sea, ¿que era de notas de voz para actualizar el CRM?\nSPEAKER: S2\nSí, sí, y no tenemos CRM y no no no estamos trabajando con eso. Entonces, nada, que actualizarlo en vuestro sistema, que porque me habéis llamado ya tres veces.\nSPEAKER: S1\nVale, vale, pues nada, ya ya te te pongo aquí que no te vuelvan a llamar, ¿vale?\nSPEAKER: S2\nVale, gracias.\nSPEAKER: S1\nBuen día, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

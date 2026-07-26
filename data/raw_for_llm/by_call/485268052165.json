@@ -1,0 +1,65 @@
+{
+  "call_id": "485268052165",
+  "hubspot": {
+    "call_title": "Call with Jaime Roig Rodríguez",
+    "contact_id": "735840243926",
+    "firstname": "Jaime",
+    "lastname": "Roig Rodríguez",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "CON&SEL15, Consultoría y Selección",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está interesado pero su prioridad actual es la gestión de su agenda, usando la incertidumbre de un viaje para posponer el compromiso.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce la llamada, admite estar muy ocupado y pospone la reunión para la semana siguiente debido a un posible viaje, solicitando seguimiento el viernes."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "ya esta semana imposible porque porque tengo ya todo todo cerrado",
+        "note": "Fricción operativa estándar por falta de agenda."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "estoy pendiente de un posible viaje, ¿vale? Entonces, que me tienen que confirmar.",
+        "function": "delay",
+        "note": "Excusa clásica para patear la decisión de agenda sin comprometerse a una fecha concreta."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1862,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, Jaime.\n\nSPEAKER: S1\nSí, soy yo, dígame.\n\nSPEAKER: S2\nHola, Jaime. Eh, soy Dani de de Vocify. No sé si me ubicas, que teníamos una reunión agendada hace unas dos semanitas.\n\nSPEAKER: S1\nEh, sí, sí, ¿qué tal? ¿Cómo estás?\n\nSPEAKER: S2\nTodo genial, todo genial. ¿Tú qué tal? ¿Cómo va todo?\n\nSPEAKER: S1\nPues bien, bien, ya sabes, aquí con con vos como tú, con mucho con mucho lío por todos los lados.\n\nSPEAKER: S2\nCon mucho lío, como siempre.\n\nSPEAKER: S1\nYa ves, siempre. Eso es.\n\nSPEAKER: S2\nPues nada, mira, te pegaba un toque, Jaime, porque bueno, imagino que la que te has reunido porque estabas liado hasta arriba, que bueno, imagino. Sí. Sí. Que es lo más normal. Entonces, nada, quería saber qué qué hueco tendrías más eh más cómodo para para vernos. Ya te digo, 15, 20 minutillos, enseñarte eso que te comenté, eh básicamente de actualizar el CRM por voz y tener un poco tu opinión y demás, básicamente.\n\nSPEAKER: S1\nVale. Sí, pues mira, a ver, eh ya esta semana imposible porque porque tengo ya todo todo cerrado, entonces, si quieres, a ver, es que estoy esperando, estoy pendiente, la semana que viene estoy pendiente de un posible viaje, ¿vale? Entonces, Ah, bueno, bien. que me tienen que confirmar. Entonces, si te parece, escríbeme el viernes si te si puedes. Me escribes el viernes, yo ya sabré el me escribes o me llamas, como quieras. Eh, yo ya el viernes lo sabré para ver si tengo un hueco para la la próxima semana o tendríamos que dejarla para la siguiente.\n\nSPEAKER: S2\nPara el el 20 eh okay, si no el 20 o el 27, vale, perfecto. Pues te tengo un toque el este viernes 17, entonces. Venga, perfecto. Muy bien.\n\nSPEAKER: S1\nVenga, perfecto. Fenomenal. Pues, Jaime, mil gracias y que vaya genial la tarde.\n\nSPEAKER: S2\nVenga, igualmente. Hasta luego. Chao. Hasta luego. Hasta luego. Que vaya bien. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

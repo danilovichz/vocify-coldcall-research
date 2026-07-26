@@ -1,0 +1,80 @@
+{
+  "call_id": "478276705499",
+  "hubspot": {
+    "call_title": "Call with Alberto Arroyo",
+    "contact_id": "735902991564",
+    "firstname": "Alberto",
+    "lastname": "Arroyo",
+    "email": null,
+    "jobtitle": "Head of Sales at SferaOne (Grupo Diggia)",
+    "company_name": "SferaOne",
+    "industry_raw": "Renewable Energy Semiconductor Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto opera bajo un modelo de licitación pública que no requiere gestión de CRM tradicional, invalidando el caso de uso de Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que su modelo de negocio se basa en licitación pública, por lo que no utiliza CRM, sino Excel, y su proceso de ventas es automatizado mediante plataformas de licitación."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "De qué? De dónde?",
+        "note": "Fricción inicial por no reconocer la llamada."
+      },
+      {
+        "quote": "A ver cómo. Cómo has conseguido mi contacto?",
+        "note": "Cuestionamiento sobre el origen de los datos."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Me parece interesante lo que cuentas, pero bueno.",
+        "function": "polite_exit",
+        "note": "Cierre social para finalizar la llamada sin intención de avanzar."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "hacemos licitación pública, tenemos contratado pues plataformas y nos llegan las oportunidades. Así de una manera automática.",
+        "type": "process_control",
+        "note": "Explica su modelo de captación de leads y operativa de ventas."
+      },
+      {
+        "quote": "no tenemos un CRM. Si no el CRM se llama Excel.",
+        "type": "stack_crm",
+        "note": "Confirma la ausencia de software de gestión comercial y el uso de hojas de cálculo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2497,
+    "text": "SPEAKER: S1\nHola, Alberto. Sí. Hola. Buenas, Alberto. Soy Tony de Vocify. No sé si me ubicas.\nSPEAKER: S2\nDe qué? De dónde?\nSPEAKER: S1\nDe Vocify.\nSPEAKER: S2\nAh.\nSPEAKER: S1\nBueno. No, no te preocupes. Lo primero de todo, te quería decir que esto es una llamada en frío. Lo digo porque sé que no te suele gustar recibirlas. A mí tampoco hacerlas. Pero simplemente te quería pedir 20 segunditos. Y si no te encaja? Cortamos.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nDe acuerdo, Perfecto. Mira, estoy hablando últimamente con directores comerciales como tú porque estamos construyendo un producto nuevo que ayuda a los equipos de venta mediante mensajes de voz a actualizar su CRM. De acuerdo. Esto es básicamente lo que ayuda. Es a optimizar muchísimo más el tiempo de los comerciales, ya que quita todas las tareas de admin, por así decirlo, y pueden estar más bien haciendo su trabajo de comercial.\nSPEAKER: S2\nSí, sí.\nSPEAKER: S1\nDe acuerdo, entonces entiendo que tenéis un equipo comercial y CRM, verdad?\nSPEAKER: S2\nPues no.\nSPEAKER: S1\nNo, no, Em. Ninguna de las dos o.\nSPEAKER: S2\nNinguna de las dos.\nSPEAKER: S1\nOstras. Vale, entonces el tema de ventas. Cómo lo. Cómo lo estás llamando ahora mismo.\nSPEAKER: S2\nA ver cómo. Cómo has conseguido mi contacto?\nSPEAKER: S1\nEh? Mira, me lo ha pasado el equipo de marketing, pero normalmente lo sacan de de aplicaciones como Apolo.\nSPEAKER: S2\nSistemas así o LinkedIn o eso no?\nSPEAKER: S1\nSí, efectivamente, supongo.\nSPEAKER: S2\nA ver, yo. Ahí. Eso está desactualizado. Yo estoy en una empresa. En la que hacemos licitación pública, tenemos contratado principalmente hacemos licitación pública, tenemos contratado pues plataformas y nos llegan las oportunidades. Así de una manera automática.\nSPEAKER: S1\nVale, pero entiendo que igualmente os tendréis que dar un proceso de venta con estas oportunidades que os llegan.\nSPEAKER: S2\nSí, pero el proceso de venta es muy particular, es licitación, sabes? No hay una relación, la relación comercial es un poco más diferente y por supuesto, no tenemos un CRM.\nSPEAKER: S1\nVale no utilizar este RM.\nSPEAKER: S2\nSi no el CRM se llama Excel.\nSPEAKER: S1\nDe acuerdo.\nSPEAKER: S2\nEn este caso. Vale, bueno, yo lo siento, eh. Me parece interesante lo que cuentas, pero bueno.\nSPEAKER: S1\nGenial. Alberto pues siento haberte robado estos dos minutitos.\nSPEAKER: S2\nNada, no te preocupes.\nSPEAKER: S1\nQue pases un buen viernes y un buen fin de semana.\nSPEAKER: S2\nIgualmente. Hasta luego. Gracias.\nSPEAKER: S1\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

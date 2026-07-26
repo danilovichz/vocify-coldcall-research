@@ -1,0 +1,498 @@
+[
+  {
+    "call_id": "478133113059",
+    "company": "Grupo Cuatrogasa",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "evaluate",
+    "quote": "Falta de reporte en CRM por parte de los comerciales externos (que son la mayoría del equipo)."
+  },
+  {
+    "call_id": "478276626650",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "Inconsistencia en la calidad y tiempo dedicado a la actualización del CRM por parte del equipo comercial."
+  },
+  {
+    "call_id": "478279585017",
+    "company": "Aresol Renovables",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "Carga administrativa y fricción al volcar acuerdos y reuniones al CRM."
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Necesidad de asegurar que los comerciales introduzcan datos en el CRM."
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Dependencia de un rol humano (controller) para auditar la actividad comercial."
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Dificultad para mantener los datos actualizados debido a la alta rotación de personal y cambios constantes en los concesionarios del grupo."
+  },
+  {
+    "call_id": "478670175418",
+    "company": "Logalty",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "El equipo comercial está bajo presión por parte de la nueva dirección para mejorar la actualización del CRM."
+  },
+  {
+    "call_id": "479339960526",
+    "company": "ICONO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "quote": "Fricción en el reporte de visitas: utiliza notas personales en el móvil porque no hay un proceso de reporte eficiente o integrado."
+  },
+  {
+    "call_id": "479551563999",
+    "company": "Roibos",
+    "sector": "it_saas_consulting",
+    "outcome": null,
+    "posture": "evaluate",
+    "quote": "Pelea constante con la actualización del CRM tras reuniones e interacciones."
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "quote": "Necesidad de reducir la carga administrativa manual en el CRM para enfocarse en la calidad de la exportación."
+  },
+  {
+    "call_id": "479555558645",
+    "company": "ACTIVE BUSINESS AND TECHNOLOGY",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "Necesidad de supervisar constantemente al equipo comercial para que mantengan el CRM actualizado."
+  },
+  {
+    "call_id": "479628015813",
+    "company": "Construsoft España y Latinoamérica",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "Falta de un sistema automático para centralizar información en el CRM tras las interacciones comerciales."
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "La carga administrativa en el CRM es el 'pan nuestro de cada día' y es la tarea que menos gusta a los comerciales."
+  },
+  {
+    "call_id": "479631297745",
+    "company": "Atlantis Technology",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Reconocimiento explícito de que la actualización manual del CRM es un problema común en su día a día."
+  },
+  {
+    "call_id": "479632101586",
+    "company": null,
+    "sector": "unknown",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "quote": "El equipo comercial no actualiza el CRM o lo deja para después, perdiendo tiempo en tareas administrativas."
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "El prospecto admite que su sistema actual no tiene inteligencia para extraer pasos siguientes o datos clave de la conversación, limitándose a un registro manual de texto."
+  },
+  {
+    "call_id": "481651032305",
+    "company": "Infinitum Resort",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Reconocimiento de que los comerciales olvidan o evitan actualizar el CRM por pereza."
+  },
+  {
+    "call_id": "481651084499",
+    "company": "What's Up! Living English",
+    "sector": "education_training",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "quote": "Reconocimiento explícito de que la falta de actualización o la pereza al rellenar el CRM es un problema habitual en su equipo."
+  },
+  {
+    "call_id": "481664193781",
+    "company": "Scientific Products",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "quote": "Reconocimiento de que la actualización del CRM es un problema recurrente en su operativa."
+  },
+  {
+    "call_id": "481665007841",
+    "company": "Ukio",
+    "sector": "real_estate",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "Reconocimiento de que la falta de actualización del CRM ocurre en su equipo."
+  },
+  {
+    "call_id": "481665804535",
+    "company": "Morgan Philips Executive Search",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "Los comerciales olvidan actualizar el CRM a pesar de tener una herramienta de voz implementada."
+  },
+  {
+    "call_id": "481666138350",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "quote": "Reconocimiento implícito de ineficiencia en la actualización del CRM: 'Pudiera sonarme, sí'."
+  },
+  {
+    "call_id": "482236434638",
+    "company": "Inibsa Grupo",
+    "sector": "healthcare_pharma",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Los comerciales no rellenan el CRM o lo dejan para después."
+  },
+  {
+    "call_id": "482236434638",
+    "company": "Inibsa Grupo",
+    "sector": "healthcare_pharma",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Uso de un CRM actual (MicroStrategy) descrito como 'pedestre' y básico."
+  },
+  {
+    "call_id": "482237641949",
+    "company": "Now Health",
+    "sector": "financial_insurance",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "Desorganización del equipo comercial en la gestión y actualización del CRM."
+  },
+  {
+    "call_id": "482238182597",
+    "company": "LetMeShip",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "La prospecto confirma con un 'Sí' que el problema de que los comerciales no actualicen el CRM por pereza le resulta familiar."
+  },
+  {
+    "call_id": "482238690535",
+    "company": "IRTA Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "quote": "Inconsistencia en la actualización del CRM por parte de los miembros del equipo comercial."
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "Reconocimiento de que la actualización del CRM es vital para predicciones de ventas y que, aunque han mejorado, sigue costando esfuerzo mantener la disciplina del equipo."
+  },
+  {
+    "call_id": "483534296271",
+    "company": "KNAUF INDUSTRIES ESPAÑA",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Carga administrativa excesiva para el equipo comercial al actualizar el CRM."
+  },
+  {
+    "call_id": "483535330519",
+    "company": "Clearview",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Resistencia del equipo comercial a actualizar el CRM manualmente."
+  },
+  {
+    "call_id": "483537884370",
+    "company": "Vitrolife",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "handoff",
+    "quote": "El prospecto admite implícitamente que el proceso actual requiere entrar manualmente a la aplicación de Salesforce, lo cual es una fricción operativa."
+  },
+  {
+    "call_id": "483538098367",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Baja adopción del CRM por parte del equipo comercial"
+  },
+  {
+    "call_id": "483538098367",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "El CRM se utiliza como repositorio pasivo (backup) en lugar de herramienta de gestión activa"
+  },
+  {
+    "call_id": "483905329372",
+    "company": "Talenom España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Falta de automatización en la creación de eventos o siguientes pasos en el CRM tras la llamada."
+  },
+  {
+    "call_id": "483938583766",
+    "company": "INDIBA",
+    "sector": "healthcare_pharma",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "Heterogeneidad en la actualización del CRM: algunos comerciales van rápido y otros lento, dependiendo de su rol (empleado vs agente vs distribuidor)."
+  },
+  {
+    "call_id": "483943910618",
+    "company": "Fiction Express",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "Admite que los comerciales tienen problemas con la actualización del CRM (pereza/tiempo)."
+  },
+  {
+    "call_id": "484252900590",
+    "company": "Sequra",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "Reconocimiento implícito de la fricción en el CRM al no negar el problema planteado por el vendedor."
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "Gestión de datos comercial ineficiente basada en memoria y Excel (prehistoria)."
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "Reconocimiento explícito de que los comerciales no actualizan el CRM por pereza o falta de tiempo."
+  },
+  {
+    "call_id": "484665579715",
+    "company": "Secuoya Studios",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "Reconocimiento de que, a pesar de tener pocos clientes, existe la necesidad de gestionar mejor la información de las interacciones."
+  },
+  {
+    "call_id": "484667119828",
+    "company": "Nordy",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Fricción potencial en la actualización de datos durante la fase de account management con partners."
+  },
+  {
+    "call_id": "484668420294",
+    "company": "Betterfly",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "Los comerciales olvidan actualizar el CRM o lo hacen por pereza/falta de tiempo."
+  },
+  {
+    "call_id": "484961150154",
+    "company": "Nomad Solar",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "Reconocimiento de que los comerciales no actualizan el CRM o pierden tiempo en ello."
+  },
+  {
+    "call_id": "485267121344",
+    "company": "V-Valley España - enhancing your business",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "El prospecto reconoce que la actualización del CRM es un 'mal endémico' en su sector, pero ya lo tiene resuelto internamente."
+  },
+  {
+    "call_id": "485267621053",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Dificultad para estandarizar procesos comerciales debido a la fragmentación de 25 CRMs y DMS distintos."
+  },
+  {
+    "call_id": "485267621053",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Falta de visibilidad y control sobre la actividad comercial por la opacidad de los sistemas impuestos por las marcas."
+  },
+  {
+    "call_id": "485269554398",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "Comerciales que olvidan rellenar el CRM o lo hacen por pereza/falta de tiempo."
+  },
+  {
+    "call_id": "485467454686",
+    "company": "Sonpura",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "quote": "Falta de centralización de datos comerciales (uso de Excel/Sheets)."
+  },
+  {
+    "call_id": "485467454686",
+    "company": "Sonpura",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "quote": "Dificultad para que el equipo mantenga la información actualizada."
+  },
+  {
+    "call_id": "485474931922",
+    "company": "Solfy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "Dificultad histórica para lograr que el equipo comercial mantenga el CRM actualizado, requiriendo supervisión constante."
+  },
+  {
+    "call_id": "486484709621",
+    "company": "Bizneo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "Necesidad de automatizar el volcado de información de llamadas a campos del CRM tras finalizar la comunicación."
+  },
+  {
+    "call_id": "486677178586",
+    "company": "Valley Advanced Solutions España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Falta de actualización del CRM por parte de los comerciales debido a la pereza o carga de trabajo manual."
+  },
+  {
+    "call_id": "487973665990",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "El prospecto admite que el problema de la falta de actualización del CRM le suena y es real en su entorno."
+  },
+  {
+    "call_id": "487973686471",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Reconocimiento explícito de que los comerciales no actualizan el CRM por pereza o falta de tiempo."
+  },
+  {
+    "call_id": "487975557339",
+    "company": "Paymentology",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "Dependencia de un tercero (miembro del equipo) para transcribir y volcar notas de voz de eventos al CRM."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "Pérdida de información crítica por falta de frescura en el dato al concatenar reuniones."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "Ineficiencia operativa al dedicar tiempo manual a copiar y pegar debriefs en plantillas y canales de Teams."
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "quote": "Dificultad para que el personal de servicio técnico reporte partes de trabajo sin interrumpir su flujo de trabajo en campo."
+  },
+  {
+    "call_id": "489801151707",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "Reconocimiento de que los comerciales no actualizan el CRM por pereza: 'Eso pasa en todas partes. Es un clásico'."
+  },
+  {
+    "call_id": "490347052231",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "quote": "Reconocimiento explícito de que los comerciales no actualizan el CRM correctamente: 'Bueno, ocurre'."
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "Proceso de actualización de CRM actual es totalmente manual y genera ineficiencia."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "quote": "Reconocimiento de que la actualización del CRM es una lucha constante con los comerciales."
+  }
+]

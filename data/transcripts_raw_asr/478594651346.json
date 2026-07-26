@@ -1,0 +1,2839 @@
+{
+  "format": "2.9",
+  "job": {
+    "created_at": "2026-07-21T12:39:03.437Z",
+    "data_name": "dl_478594651346.mp3",
+    "duration": 56,
+    "id": "led4wo85t4"
+  },
+  "metadata": {
+    "created_at": "2026-07-21T12:39:05.647679Z",
+    "language_pack_info": {
+      "adapted": false,
+      "itn": true,
+      "language_description": "Spanish",
+      "word_delimiter": " ",
+      "writing_direction": "left-to-right"
+    },
+    "orchestrator_version": "2026.07.10+d3875410b2+15.15.0",
+    "transcription_config": {
+      "additional_vocab": [
+        {
+          "content": "Vocify",
+          "sounds_like": [
+            "bo sifai",
+            "bo zifai",
+            "vos ifai",
+            "bo ci fai"
+          ]
+        },
+        {
+          "content": "Piper AI",
+          "sounds_like": [
+            "paiper ai",
+            "pai per ei"
+          ]
+        },
+        {
+          "content": "Apollo",
+          "sounds_like": [
+            "a polo",
+            "a po lo"
+          ]
+        },
+        {
+          "content": "Lusha",
+          "sounds_like": [
+            "lu sha",
+            "lu sa"
+          ]
+        },
+        {
+          "content": "HubSpot",
+          "sounds_like": [
+            "hab spot",
+            "jabs pot"
+          ]
+        },
+        {
+          "content": "Pipedrive",
+          "sounds_like": [
+            "paip draiv"
+          ]
+        },
+        {
+          "content": "Salesforce"
+        },
+        {
+          "content": "LinkedIn",
+          "sounds_like": [
+            "lin ked in"
+          ]
+        },
+        {
+          "content": "Genesys",
+          "sounds_like": [
+            "ye ne sis"
+          ]
+        },
+        {
+          "content": "Aircall",
+          "sounds_like": [
+            "er col"
+          ]
+        },
+        {
+          "content": "CRM"
+        },
+        {
+          "content": "SDR",
+          "sounds_like": [
+            "ese de erre"
+          ]
+        },
+        {
+          "content": "BDR",
+          "sounds_like": [
+            "be de erre"
+          ]
+        },
+        {
+          "content": "WhatsApp",
+          "sounds_like": [
+            "guats ap"
+          ]
+        },
+        {
+          "content": "outbound"
+        }
+      ],
+      "diarization": "speaker",
+      "language": "es"
+    },
+    "type": "transcription"
+  },
+  "results": [
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "No",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 0.83,
+      "start_time": 0.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 0.83,
+      "is_eos": true,
+      "start_time": 0.83,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Bueno",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 1.59,
+      "start_time": 1.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 1.59,
+      "is_eos": false,
+      "start_time": 1.59,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Sí",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 2.79,
+      "start_time": 2.31,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 2.79,
+      "is_eos": true,
+      "start_time": 2.79,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Hola",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 3.43,
+      "start_time": 3.11,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 3.43,
+      "is_eos": false,
+      "start_time": 3.43,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Gino",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 3.91,
+      "start_time": 3.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 3.91,
+      "is_eos": true,
+      "start_time": 3.91,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Sí",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 5.07,
+      "start_time": 4.87,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 5.07,
+      "is_eos": false,
+      "start_time": 5.07,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "soy",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 5.23,
+      "start_time": 5.07,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "yo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 5.55,
+      "start_time": 5.23,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 5.55,
+      "is_eos": true,
+      "start_time": 5.55,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Buenas",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 6.27,
+      "start_time": 5.79,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 6.27,
+      "is_eos": true,
+      "start_time": 6.27,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Soy",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 6.67,
+      "start_time": 6.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Tony",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 6.95,
+      "start_time": 6.67,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 6.95,
+      "is_eos": false,
+      "start_time": 6.95,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "fundador",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 7.31,
+      "start_time": 6.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "de",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 7.39,
+      "start_time": 7.31,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Vocify",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 7.79,
+      "start_time": 7.39,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 7.79,
+      "is_eos": true,
+      "start_time": 7.79,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "No",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 7.91,
+      "start_time": 7.83,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "sé",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 8.03,
+      "start_time": 7.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "si",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 8.15,
+      "start_time": 8.03,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "me",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 8.23,
+      "start_time": 8.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "ubicas",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 8.63,
+      "start_time": 8.23,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 8.63,
+      "is_eos": true,
+      "start_time": 8.63,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "No",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 10.71,
+      "start_time": 10.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 10.71,
+      "is_eos": true,
+      "start_time": 10.71,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Mira",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 11.79,
+      "start_time": 11.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 11.79,
+      "is_eos": false,
+      "start_time": 11.79,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "no",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 12.11,
+      "start_time": 11.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "hay",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 12.19,
+      "start_time": 12.11,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "ningún",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 12.43,
+      "start_time": 12.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "problema",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 12.79,
+      "start_time": 12.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 12.79,
+      "is_eos": true,
+      "start_time": 12.79,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Antes",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.11,
+      "start_time": 12.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "de",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.19,
+      "start_time": 13.11,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "nada",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.35,
+      "start_time": 13.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 13.35,
+      "is_eos": false,
+      "start_time": 13.35,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.43,
+      "start_time": 13.35,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "quería",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.63,
+      "start_time": 13.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "decir",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.83,
+      "start_time": 13.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "que",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.91,
+      "start_time": 13.83,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 13.99,
+      "start_time": 13.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 13.99,
+      "is_eos": true,
+      "start_time": 13.99,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Que",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 14.15,
+      "start_time": 14.03,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 14.23,
+      "start_time": 14.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "llamo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 14.47,
+      "start_time": 14.23,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "en",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 14.55,
+      "start_time": 14.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "frío",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 14.99,
+      "start_time": 14.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 14.99,
+      "is_eos": true,
+      "start_time": 14.99,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Lo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 15.79,
+      "start_time": 15.67,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "digo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 15.95,
+      "start_time": 15.79,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "porque",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 16.19,
+      "start_time": 15.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "sé",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 16.27,
+      "start_time": 16.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "que",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 16.35,
+      "start_time": 16.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "no",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 16.43,
+      "start_time": 16.35,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 16.51,
+      "start_time": 16.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "gusta",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 16.75,
+      "start_time": 16.51,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "recibir",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 17.03,
+      "start_time": 16.75,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "estas",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 17.23,
+      "start_time": 17.03,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "llamadas",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 17.51,
+      "start_time": 17.23,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 17.51,
+      "is_eos": true,
+      "start_time": 17.51,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "A",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 17.55,
+      "start_time": 17.51,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "mí",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 17.67,
+      "start_time": 17.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "tampoco",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 17.95,
+      "start_time": 17.67,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "hacerlas",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 18.27,
+      "start_time": 17.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 18.27,
+      "is_eos": true,
+      "start_time": 18.27,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Pero",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 18.59,
+      "start_time": 18.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "no",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 18.79,
+      "start_time": 18.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "sé",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 18.91,
+      "start_time": 18.79,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "si",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 18.99,
+      "start_time": 18.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "me",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 19.07,
+      "start_time": 18.99,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "das",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 19.27,
+      "start_time": 19.07,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "30",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 19.55,
+      "start_time": 19.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "segunditos",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 19.99,
+      "start_time": 19.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 19.99,
+      "is_eos": true,
+      "start_time": 19.99,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Y",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 20.07,
+      "start_time": 19.99,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "si",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 20.15,
+      "start_time": 20.07,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "no",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 20.27,
+      "start_time": 20.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "cortamos",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 20.91,
+      "start_time": 20.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 20.91,
+      "is_eos": false,
+      "start_time": 20.91,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "es",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 21.67,
+      "start_time": 21.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "que",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 21.91,
+      "start_time": 21.67,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "estoy",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 22.35,
+      "start_time": 21.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 22.35,
+      "is_eos": true,
+      "start_time": 22.35,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Reunido",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 22.83,
+      "start_time": 22.35,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "en",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 22.99,
+      "start_time": 22.83,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Teams",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 23.43,
+      "start_time": 22.99,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 23.43,
+      "is_eos": true,
+      "start_time": 23.43,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Eh",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 24.07,
+      "start_time": 23.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "?",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 24.07,
+      "is_eos": true,
+      "start_time": 24.07,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Vamos",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 25.15,
+      "start_time": 24.75,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 25.19,
+      "start_time": 25.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "hablar",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 25.43,
+      "start_time": 25.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "un",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 25.55,
+      "start_time": 25.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "poco",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 25.71,
+      "start_time": 25.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "más",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 25.91,
+      "start_time": 25.71,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "tarde",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 26.35,
+      "start_time": 25.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 26.35,
+      "is_eos": true,
+      "start_time": 26.35,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Y",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 26.75,
+      "start_time": 26.59,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "tanto",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 27.03,
+      "start_time": 26.75,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 27.03,
+      "is_eos": true,
+      "start_time": 27.03,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 27.15,
+      "start_time": 27.07,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "llamo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 27.43,
+      "start_time": 27.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Vocify",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 29.67,
+      "start_time": 28.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 29.67,
+      "is_eos": true,
+      "start_time": 29.67,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Y",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 31.47,
+      "start_time": 31.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "de",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 31.63,
+      "start_time": 31.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "qué",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 31.91,
+      "start_time": 31.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "?",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 31.91,
+      "is_eos": true,
+      "start_time": 31.91,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Mira",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 32.83,
+      "start_time": 32.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 32.83,
+      "is_eos": false,
+      "start_time": 32.83,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 32.91,
+      "start_time": 32.83,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "llamo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 33.19,
+      "start_time": 32.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "en",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 33.47,
+      "start_time": 33.23,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 33.47,
+      "is_eos": true,
+      "start_time": 33.47,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "En",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 33.63,
+      "start_time": 33.51,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "referencia",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 34.03,
+      "start_time": 33.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 34.07,
+      "start_time": 34.03,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Industrias",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 34.55,
+      "start_time": 34.07,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Dolls",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 34.83,
+      "start_time": 34.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 34.83,
+      "is_eos": true,
+      "start_time": 34.83,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Eh",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 35.75,
+      "start_time": 35.35,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "?",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 35.75,
+      "is_eos": true,
+      "start_time": 35.75,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Básicamente",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 36.99,
+      "start_time": 36.07,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 36.99,
+      "is_eos": false,
+      "start_time": 36.99,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "estamos",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 37.43,
+      "start_time": 36.99,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "ayudando",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 37.95,
+      "start_time": 37.43,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 38.35,
+      "start_time": 37.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 38.95,
+      "start_time": 38.75,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "equipos",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 39.27,
+      "start_time": 38.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "comerciales",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 39.87,
+      "start_time": 39.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 40.15,
+      "start_time": 39.91,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "mejorar",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 40.51,
+      "start_time": 40.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "su",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 40.63,
+      "start_time": 40.51,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "flujo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 40.87,
+      "start_time": 40.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "de",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 40.95,
+      "start_time": 40.87,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "trabajo",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 41.27,
+      "start_time": 40.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 41.27,
+      "is_eos": true,
+      "start_time": 41.27,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Si",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 41.35,
+      "start_time": 41.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "quieres",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 41.59,
+      "start_time": 41.35,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 41.59,
+      "is_eos": false,
+      "start_time": 41.59,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "te",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 41.71,
+      "start_time": 41.59,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "comento",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 42.23,
+      "start_time": 41.71,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "rápido",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 42.91,
+      "start_time": 42.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 42.91,
+      "is_eos": true,
+      "start_time": 42.91,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Vale",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 44.03,
+      "start_time": 43.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 44.03,
+      "is_eos": true,
+      "start_time": 44.03,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "No",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 44.31,
+      "start_time": 44.03,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 44.31,
+      "is_eos": true,
+      "start_time": 44.31,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "De",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 44.47,
+      "start_time": 44.35,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "igual",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 44.71,
+      "start_time": 44.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "forma",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 44.99,
+      "start_time": 44.71,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 44.99,
+      "is_eos": false,
+      "start_time": 44.99,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "yo",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 45.15,
+      "start_time": 44.99,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "no",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 45.27,
+      "start_time": 45.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "soy",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 45.47,
+      "start_time": 45.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "la",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 45.63,
+      "start_time": 45.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "persona",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 45.95,
+      "start_time": 45.63,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "adecuada",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 46.79,
+      "start_time": 45.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "para",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 47.27,
+      "start_time": 46.79,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "para",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 47.55,
+      "start_time": 47.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "este",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 47.75,
+      "start_time": 47.55,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "tipo",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 48.03,
+      "start_time": 47.75,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "de",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 48.27,
+      "start_time": 48.03,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "este",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 48.47,
+      "start_time": 48.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "tipo",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 48.67,
+      "start_time": 48.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "de",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 48.75,
+      "start_time": 48.67,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "llamadas",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 49.11,
+      "start_time": 48.75,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 49.11,
+      "is_eos": true,
+      "start_time": 49.11,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Si",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 49.23,
+      "start_time": 49.11,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "quieres",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 49.47,
+      "start_time": 49.23,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 49.47,
+      "is_eos": false,
+      "start_time": 49.47,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "vuelve",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 49.71,
+      "start_time": 49.47,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 49.79,
+      "start_time": 49.71,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "ponerme",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 50.27,
+      "start_time": 49.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "a",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 50.39,
+      "start_time": 50.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "llamar",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 50.59,
+      "start_time": 50.39,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "en",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 50.71,
+      "start_time": 50.59,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "dos",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 50.87,
+      "start_time": 50.71,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "horas",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 51.11,
+      "start_time": 50.87,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ",",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 51.11,
+      "is_eos": false,
+      "start_time": 51.11,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "por",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 51.27,
+      "start_time": 51.11,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "favor",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 51.83,
+      "start_time": 51.27,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 51.83,
+      "is_eos": true,
+      "start_time": 51.83,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Perfecto",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 52.71,
+      "start_time": 52.15,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 52.71,
+      "is_eos": true,
+      "start_time": 52.71,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Perfecto",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 53.91,
+      "start_time": 53.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 53.91,
+      "is_eos": true,
+      "start_time": 53.91,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Muchas",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 54.19,
+      "start_time": 53.95,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "gracias",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 54.63,
+      "start_time": 54.19,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 54.63,
+      "is_eos": true,
+      "start_time": 54.63,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Hasta",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 54.87,
+      "start_time": 54.67,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "luego",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "end_time": 55.31,
+      "start_time": 54.87,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S2"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 55.31,
+      "is_eos": true,
+      "start_time": 55.31,
+      "type": "punctuation"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": "Chao",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "end_time": 55.95,
+      "start_time": 55.59,
+      "type": "word"
+    },
+    {
+      "alternatives": [
+        {
+          "confidence": 1.0,
+          "content": ".",
+          "language": "es",
+          "speaker": "S1"
+        }
+      ],
+      "attaches_to": "previous",
+      "end_time": 55.95,
+      "is_eos": true,
+      "start_time": 55.95,
+      "type": "punctuation"
+    }
+  ]
+}

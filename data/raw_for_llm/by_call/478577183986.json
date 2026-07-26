@@ -1,0 +1,71 @@
+{
+  "call_id": "478577183986",
+  "hubspot": {
+    "call_title": "Call with Ignacio  Loureiro",
+    "contact_id": "736234837210",
+    "firstname": "Ignacio ",
+    "lastname": "Loureiro",
+    "email": null,
+    "jobtitle": null,
+    "company_name": null,
+    "industry_raw": null,
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": null,
+    "sector_final": "unknown",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "wrong_person",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto no es el perfil objetivo (error de contacto) y la llamada termina por falta de relevancia.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que no conoce al vendedor, no reconoce la referencia mencionada y corrige que su nombre es Ignacio pero de Marketing, no de Sistemas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Fundador de qué?",
+        "note": "Fricción inicial por falta de reconocimiento de marca."
+      },
+      {
+        "quote": "No, no te ubico.",
+        "note": "Fricción estándar de cold call."
+      },
+      {
+        "quote": "No, no sé de qué estás hablando. Perdona.",
+        "note": "Desconexión total con la referencia del vendedor."
+      },
+      {
+        "quote": "No soy Ignacio. Soy otro Ignacio. Soy de Marketing.",
+        "note": "Error de cualificación del vendedor, el prospecto corrige su identidad y rol."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 967,
+    "text": "SPEAKER: S1\nSí. Hola, Ignacio. Sí. Hola, Ignacio. Ignacio. Soy Danny, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S2\nFundador de qué?\nSPEAKER: S1\nDe Vocify.\nSPEAKER: S2\nNo, no te ubico.\nSPEAKER: S1\nNo vale nada. No hay problema. Bueno, te llamo en frío. Vale. Te lo digo de entrada. Sé que no te gusta recibir estas llamadas. Igual que a mí tampoco hacerlas, pero sí que conozco de vosotros. Vale. De redes. Sistemas más que nada porque estoy en contacto hace tiempo con Alberto. Vale, el que ha ocupado tu puesto. Y bueno, no sé.\nSPEAKER: S2\nNo, no sé de qué estás hablando. Perdona.\nSPEAKER: S1\nPerdón. Creo que Ignacio de de Red de Sistemas o Ignacio. No estoy hablando.\nSPEAKER: S2\nNo soy Ignacio. Soy otro Ignacio.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nSoy de Marketing.\nSPEAKER: S1\nA de marketing. Vale, vale, vale. Pues nada. Ignacio. Discúlpame. Eh, perdona.\nSPEAKER: S2\nNada.\nSPEAKER: S1\nVenga, Adiós. Un saludo.\nSPEAKER: S2\nHasta luego. Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "call_id": "481666184382",
+  "hubspot": {
+    "call_title": "Call with Javier Irazoqui",
+    "contact_id": "735875609834",
+    "firstname": "Javier",
+    "lastname": "Irazoqui",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "Oreka IT",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no ha mostrado interés ni ha compartido información operativa, simplemente ha declinado la llamada por falta de tiempo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra rechazo inicial por desconocimiento y falta de tiempo, cerrando la conversación de forma cortés pero firme."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no sé quién eres.",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "es que ahora no te puedo atender por este tema",
+        "note": "Fricción de disponibilidad inmediata."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Te agradezco la llamada.",
+        "function": "polite_exit",
+        "note": "Cierre social estándar para finalizar la llamada sin entrar en detalles."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1126,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Javier.\nSPEAKER: S1\nSí, ¿quién es?\nSPEAKER: S2\nHola, Javier, soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, no sé quién eres.\nSPEAKER: S2\nNo, vale. Bueno, primero de todo, te llamo en frío, vale, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundos y si no encaja, acordamos.\nSPEAKER: S1\nPues tú me dirás.\nSPEAKER: S2\nPerfecto. Pues básicamente, Javier, te llamo porque me estoy reuniendo ahora con directores comerciales, vale, del sector pues IT y software, eh, bueno, más que nada porque también hemos trabajado aquí, y nos dimos cuenta de un problema brutalmente común, que es básicamente, pues de cada reunión con cliente, interacción o demo, eh, los comerciales o no actualizan el CRM o se lo dejan para luego, simplemente por o por pereza o porque no hay tiempo. No sé si si es el caso con tu equipo.\nSPEAKER: S1\nEh, bueno, no lo sé, pero es que ahora no te puedo atender por este tema, eh. Te agradezco la llamada.\nSPEAKER: S2\nVale, ¿cuándo sería el mejor momento para hablar, Javier?"
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

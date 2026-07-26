@@ -1,0 +1,69 @@
+{
+  "call_id": "478132911301",
+  "hubspot": {
+    "call_title": "Call with Lorenzo Rioja",
+    "contact_id": "735897697496",
+    "firstname": "Lorenzo",
+    "lastname": "Rioja",
+    "email": null,
+    "jobtitle": "Sales Director Spain",
+    "company_name": "GIGAS",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en medio de una jornada laboral intensa y utiliza la promesa de devolver la llamada para finalizar la interacción de forma educada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor, muestra urgencia por terminar la llamada debido a reuniones consecutivas y pospone la conversación para más tarde."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te ubico.",
+        "note": "Fricción inicial típica de cold call."
+      },
+      {
+        "quote": "Tengo reuniones ahora tengo one to one. Estaba haciendo un break y justo te he cogido.",
+        "note": "El prospecto justifica la brevedad por falta de tiempo real en su agenda."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Te lo devuelvo. David. Dani, perdona, te devuelvo la llamada más tarde.",
+        "function": "delay",
+        "note": "Táctica de evasión para terminar la llamada sin comprometerse a nada, usando la excusa de la agenda."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1697,
+    "text": "SPEAKER: S1\nDígame. Dígame.\nSPEAKER: S2\nHola, Lorenzo, soy yo. Hola, Lorenzo. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nDani, Fundador. No te ubico.\nSPEAKER: S2\nNo, tranquilo. No, no pasa nada. Es completamente normal. Lorenzo, esto es la llamada en frío. Vale. Que sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 20 segundos. Si no te encaja, cortamos.\nSPEAKER: S1\nPues tengo una cosa. Te. De qué va? De qué va la llamada? Cuéntame un poco.\nSPEAKER: S2\nTe lo cuento sin problema. Eh? Básicamente llamo Lorenzo porque. Bueno, he visto que has aterrizado hace poquito en Gigas, en enero, eh? Y básicamente lo que estoy haciendo ahora es. Me estoy riendo con directores comerciales porque hemos lanzado un producto básicamente para que los comerciales después de cada reunión o cada interacción con los clientes, pues ahorren tiempo en vez de rellenar manualmente, pues todos los campos y todo ese proceso tedioso, que lo hagan de forma más, más sencilla y ahorrando democracia. Entonces imagino que tenéis tanto equipo comercial como CRM, verdad? En Gigas.\nSPEAKER: S1\nBueno, te comento, yo te puedo atender la llamada, la llamada para devolver la llamada, te llamo esta tarde. Te importa cuando termines que tengo reuniones ahora tengo one to one. Estaba haciendo un break y justo te te he cogido, pero te llamo, te guardo como me has dicho, no.\nSPEAKER: S2\nVocify Vocify como Spotify, pero Vocify. Sí, sí, sí, sí. De voz.\nSPEAKER: S1\nVocify. Vale, perfecto. Te lo devuelvo. David. Dani, perdona, te devuelvo la llamada más tarde. Vale.\nSPEAKER: S2\nVale. Perfecto. Fenomenal. Venga, fenomenal. Que vaya genial. Hablamos luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "call_id": "478278262993",
+  "hubspot": {
+    "call_title": "Call with Alex Aymerich Azpeitia",
+    "contact_id": "735875676396",
+    "firstname": "Alex",
+    "lastname": "Aymerich",
+    "email": "aaymerich@dibal.com",
+    "jobtitle": "Gerente Senior de Ventas Regional",
+    "company_name": "DIBAL",
+    "industry_raw": "Machinery Manufacturing",
+    "domain": "dibal.com",
+    "website": "dibal.com",
+    "company_object_id": "422227170547"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "unknown",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "Dynamics",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite explícitamente que no tiene poder de decisión sobre el CRM y que su rol actual es de alianzas, no comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que ha cambiado de rol a alianzas, no tiene poder de decisión sobre el CRM y menciona que la empresa está en proceso de implantación de Dynamics."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no, ahora no caigo.",
+        "note": "Fricción inicial al no reconocer al vendedor."
+      },
+      {
+        "quote": "Bueno, aquí son fallas en Valencia no es la mejor semana",
+        "note": "Contexto local que dificulta la agenda."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo ahora no estaría en esa posición de de tomar la decisión o lo que sea.",
+        "function": "status_protect",
+        "note": "El prospecto se desvincula de la responsabilidad de compra tras el cambio de rol."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "he dejado el rol de dirección comercial que tenía en otras empresas y ahora soy el más de responsable de área, pero luego un tema de de de nuevas alianzas.",
+        "type": "team_structure",
+        "note": "Cambio de rol operativo a estratégico/alianzas."
+      },
+      {
+        "quote": "tenemos aquí en debate? Tenemos Dynamics de como CRM. Lleva como un año, un año, algo así, año y pico, y. Y todavía están. Todavía están implantando cosas",
+        "type": "stack_crm",
+        "note": "Uso de Microsoft Dynamics con un proceso de implementación largo y en curso."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "dibal.com",
+    "fetch_ok": false,
+    "fetch_error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4355,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Alex. Disculpa que te había colgado. Justo me acabas de llamar, verdad? Sí. Dime.\nSPEAKER: S1\nDime.\nSPEAKER: S2\nSí. Vale, perfecto. Eh, Alex, que te comentaba antes, que soy Dani, el fundador de Vocify y que no sé si me ubicas o de LinkedIn o de Gmail o algún lado.\nSPEAKER: S1\nEh. Eres Dani D, de donde.\nSPEAKER: S2\nSe fundador fundador de Vocify. No sé si lo he dicho por LinkedIn. No.\nSPEAKER: S1\nVale. No, no, ahora no caigo.\nSPEAKER: S2\nNo Vale. No. Sin problema. Bueno, primero de todo, Alex, esto es una llamada en frío. Vale. Sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que ahora te pido un poco mejor. No. Si tienes ahora 20, 30 segundos y oye, si no encaja, pues oye, cortamos y sin problema.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, perfecto. Eh, Básicamente, Alex, te llamo porque estoy reuniéndome con. Bueno, yo he visto tu trayectoria, Aníbal. Vale, llevas tiempo. Tiempo ahí llevando pues comerciales. Entonces, justamente yo estoy ahora hablando con directores porque hemos lanzado una solución que básicamente para que los comerciales, sin que tú tengas que estar encima, pues diciendo que es el CRM, que pues de cada visita o llamada pues que lo actualicen para que directamente con con voz el CRM se actualice solo. Y podría verse pues dedicar el tiempo a lo que más importa que son las ventas. Entonces ya te digo que la idea mía no es ni vender ni nada, simplemente porque estamos en la fase inicial, sino que me encantaría Alex cuadrar un hueco cuando a ti te venga mejor, simplemente para tener tu feedback y escuchar tu opinión. Y oye, si al final encaja fenomenal, pero sobre todo pues escucharte. No sé si es bueno, si sería mala idea.\nSPEAKER: S1\nYo ahora yo la sacara en en rival tengo un rol diferente porque he he dejado el rol de dirección comercial que tenía en otras empresas y ahora soy el más de en en más de responsable de área, pero luego un tema de de de nuevas alianzas. Entonces bueno, yo yo yo llevo dos semanas en la empresa, llevo poco eh, si, si, si quieres mi opinión sobre las funcionalidades que pueda tener o y dar una opinión honesta y y sin este. Sin, sin problemas. Oye, eh, eh, Yo te La semana que viene. Bueno, aquí son fallas en Valencia no es la mejor semana, pero bueno, intenta sacar un hueco y lo podemos. Lo podemos ver. Pero pero pero yo ahora no está en esta organización. Yo no estaría en esa posición de de tomar la decisión o lo que sea. Sabes porque tenemos aquí en debate? Tenemos Dynamics de como CRM.\nSPEAKER: S2\nOkay.\nSPEAKER: S1\nLleva como un año, un año, algo así, año y pico, y. Y todavía están. Todavía están implantando cosas, eh? O sea que hay una. No sé, ni no sé ni cuál es la empresa que lo está, que lo está haciendo, pero sé que se están de. O sea, se ha tomado como una base y luego unos desarrollos un poco más a medida en función del del negocio que tenemos. Pero claro, pero yo no piloto, yo yo esa parte no, no, la piloto, no, la piloto. Entonces. Entendido. Pero bueno, Si, si. Ves interesante Que, que, que? No sé. Que me enseñes la herramienta y que la pueda ver o lo que fuera. Pues lo lo intento. Intento agendar. Te parece?\nSPEAKER: S2\nSi. O sea, eso es lo que más me interesa. Es porque claro, nosotros podemos decir aquí es de fuera. Bueno, lo nuestro es la ostia, tenemos un buen producto, pero lo que ahora estamos en la fase de escuchar feedback, de tener experiencia, pues de gente que lleva al fin y al tiempo en esto y cuando hay equipos de comerciales y tal y tener tu opinión, pues nos encantaría. O sea, independientemente si trabajamos o no y me adapto totalmente.\nSPEAKER: S1\nA.\nSPEAKER: S2\nTi. O sea, tú me dices cuando tengas mejor te paso el hueco y tú me dices las fallas la semana que viene de qué día, qué día exactamente? Toda la semana Estamos.\nSPEAKER: S1\nEstamos, ya estamos ya hasta el día 19. Entonces es una cosa, eh? Yo ahora, ahora voy en coche, luego, luego por la tarde en un hueco, te mando un whatsapp y tratamos de ver un hueco. Vale?\nSPEAKER: S2\nVale, perfecto. Si, si quieres te te pongo WhatsApp para que me tengas ahí de referencia, eh? Y hasta ahí confirmamos por ahí. Vale, vale, perfecto.\nSPEAKER: S1\nMuchas gracias. Muchas gracias.\nSPEAKER: S2\nMil gracias y hablamos. Un saludo.\nSPEAKER: S1\nVenga, un saludo. Hasta luego.\nSPEAKER: S2\nChao, buen finde, Hasta luego. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

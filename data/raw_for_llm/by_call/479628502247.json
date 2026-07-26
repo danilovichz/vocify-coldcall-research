@@ -1,0 +1,71 @@
+{
+  "call_id": "479628502247",
+  "hubspot": {
+    "call_title": "Call with Miguel Angel Martin",
+    "contact_id": "735849710807",
+    "firstname": "Miguel Angel",
+    "lastname": "Martin",
+    "email": null,
+    "jobtitle": "Responsable de ventas",
+    "company_name": "Virtual Desk",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto está jubilado y no tiene actividad empresarial, por lo que no hay posibilidad de venta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que ya no está en activo, está jubilado y no tiene interés en la propuesta comercial."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Bueno, no sé cuál es el interés de la llamada, pero vamos.",
+        "note": "Fricción inicial típica de cold call antes de conocer el motivo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Tengo 100.000 contactos, pero no es el momento ahora.",
+        "function": "delay",
+        "note": "Excusa para no referenciar a nadie a pesar de tener contactos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo estoy jubilado, yo ya no tengo empresa.",
+        "type": "fit_break",
+        "note": "El prospecto confirma que no es el perfil objetivo al estar retirado."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2363,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nSoy Toni. Quiero hablar con Miguel Ángel Martín.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nGracias.\nSPEAKER: S3\nSí, dígame.\nSPEAKER: S2\nBuenas. Miguel Ángel.\nSPEAKER: S3\nSí.\nSPEAKER: S2\nBuenas. Soy Toni, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nNo.\nSPEAKER: S2\nNo, no pasa nada. Totalmente normal. Te lo preguntaba porque me habías visto por LinkedIn o algo así. Antes de nada, te quería decir que te llamo en frío. Te lo digo entrada porque sé que no te gusta recibir estas llamadas. A mí tampoco hacerlas, pero no sé si tienes 30 segunditos y si no encaja, cortamos.\nSPEAKER: S4\nBueno, no sé cuál es el interés de la llamada, pero vamos.\nSPEAKER: S2\nTe lo comento muy rápido. Te lo parece? Te lo comento muy rápido. Mira, estoy reuniéndome con responsables de venta direcciones comerciales de tu sector, porque, bueno, nosotros también hemos trabajado en sector y nos hemos encontrado con un problema bastante común, el cual es que cuando hay una visita, una llamada, una demo o cualquier tipo de interacción con algún cliente, a los comerciales se les olvida actualizar el CRM o directamente no lo hacen por pereza. No sé si a ti te suena este problema.\nSPEAKER: S4\nPues que me habéis llamado hace dos días para contarme lo mismo.\nSPEAKER: S3\nPero es que.\nSPEAKER: S2\nEso es que estamos muy interesados en vuestra empresa porque creemos que os puede servir.\nSPEAKER: S4\nPero es que creo que es lo mismo que le dije al otro yo estoy jubilado, yo ya no tengo empresa. O sea.\nSPEAKER: S2\nNo me digas.\nSPEAKER: S4\nPues si te digo.\nSPEAKER: S2\nOstras, pues mira, lamento haberte molestado.\nSPEAKER: S4\nNo, no, no. Que tengáis mucha suerte y que conozcáis a a a los que siguen en activo, los que ya nos hemos retirado. Ya hemos hecho todo el trabajo que teníamos que hacer.\nSPEAKER: S2\nVale, Ya habéis soltado la espada.\nSPEAKER: S4\nMuy bien. Sí, señor. Así que mucha suerte.\nSPEAKER: S2\nNo sé si me podrías ayudar dirigiéndome a alguien o recomendándome a alguien con el que poder hablar.\nSPEAKER: S4\nVale. Tengo 100.000 contactos, pero no es el momento ahora.\nSPEAKER: S2\nBueno, sin problema. Miguel, muchísimas gracias de todos modos por tu tiempo.\nSPEAKER: S4\nVenga. Gracias a ti.\nSPEAKER: S3\nChao, Miguel."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

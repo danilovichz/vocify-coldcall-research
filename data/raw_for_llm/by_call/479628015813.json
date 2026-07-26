@@ -1,0 +1,83 @@
+{
+  "call_id": "479628015813",
+  "hubspot": {
+    "call_title": "Call with Natalia Fernandez Rodriguez",
+    "contact_id": "735876937957",
+    "firstname": "Natalia",
+    "lastname": "Fernandez Rodriguez",
+    "email": null,
+    "jobtitle": "Area Director Spain and LATAM",
+    "company_name": "Construsoft España y Latinoamérica",
+    "industry_raw": "Software Development",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Dynamics",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en fase de onboarding y ha solicitado posponer cualquier interacción hasta después de Semana Santa (semana del 20).",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "Natalia reconoce el problema de la carga manual en el CRM como comercial, pero pospone la reunión debido a su reciente incorporación y carga de trabajo en el onboarding."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no. Disculpa.",
+        "note": "Fricción inicial al no reconocer al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Lo que te pediría es si quieres envíame un correo con un poquito la el resumen de qué es lo que hacéis.",
+        "function": "delay",
+        "note": "Típica petición de información para cerrar la llamada sin compromiso real inmediato."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "como comercial pues me da un poco de pereza el no disponer de algún sistema que fuera fácil y automático para tener la información luego centralizada toda en el CRM.",
+        "type": "pain",
+        "note": "Confirma que el dolor de la carga manual es real y actual en su operativa."
+      },
+      {
+        "quote": "tengo unas semanas un poco complicadas... acabo de aterrizar entonces con toda la parte del onboarding",
+        "type": "process_control",
+        "note": "Contexto operativo: está en fase de adaptación, lo que limita su capacidad de decisión inmediata."
+      },
+      {
+        "quote": "es algo vuestro interno o es un HubSpot Salesforce dinámico? Vale, perfecto. Con dinámica fenomenal.",
+        "type": "stack_crm",
+        "note": "Confirma que utilizan Microsoft Dynamics como CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Falta de un sistema automático para centralizar información en el CRM tras las interacciones comerciales."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4072,
+    "text": "SPEAKER: S1\nDiga.\nSPEAKER: S2\nHola, Natalia.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Natalia. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nUm. No, no. Disculpa.\nSPEAKER: S2\nNo, no es normal. No te preocupes. No hay problema. Bueno, primero de todo, te llamo completamente en frío. Vale. No hemos hablado antes. Lo que no sé si tienes 30 segundos. Si no encajas, cortamos sin problema alguno. Es referente a que has aterrizado en tu soft. Es por eso.\nSPEAKER: S1\nAh, vale, que yo he aterrizado en constru soft. Vale. Sí, Sí.\nSPEAKER: S2\nEso es. Vale, perfecto. Eh, básicamente estoy llamado, eh. Porque me estoy riendo ahora con directores comerciales. Vale. Eh. Del sector? Más que nada porque nosotros hemos trabajado también como comerciales. Y nos encontramos con un problema que es brutalmente común, que es básicamente después de cada reunión e interacción con clientes, los comerciales que tienes, el equipo o no actualiza el CRM o lo dejan para luego. O simplemente gasta mucho tiempo en eso. No sé si a ti te pasaba. No sé si encuentro eso. Este es el caso. Simplemente quería tener tú tu feedback referente a esto.\nSPEAKER: S1\nBueno, pues sí, la verdad es que es algo bastante recurrente. Y como comercial pues me da un poco de pereza el no disponer de algún sistema que fuera fácil y automático para tener la información luego centralizada toda en el CRM.\nSPEAKER: S2\nSí, perfecto. Justamente nosotros también partimos del mismo problema. Entonces lo que pensamos nosotros es oye, y si en vez de estar ahí manualmente, picando, rellenando fills, pensamos oye, y si con una nota de WhatsApp o literalmente apretando un botón, hablando 30 segundos al estilo. He hablado con Natalia, tienen que ir. Presupuesto está en esta zona y PAM directamente se coge y se actualice el HubSpot del Firefox. Cualquier CRM en 30 segundos. Entonces básicamente. Natalia, lo que te quería proponer vale es no sé si tendrías un hueco para cuadrar 20 minutos. Sobre todo tener tu feedback, escuchar tu perspectiva. Si acabamos trabajando juntos, que sé que es complicado, que acabas de aterrizar. Igual hay que ver muchas cosas que gestionar, pero sobre todo tener tú tu perspectiva. No sé si sería mala idea.\nSPEAKER: S1\nER Sí, puede ser. Lo que pasa es que a ver si es eso. Acabo de aterrizar entonces con toda la parte del onboarding y tengo unas semanas un poco complicadas. Vale, entonces yo lo que te pediría es si quieres envíame un correo con un poquito la el resumen de qué es lo que hacéis. Vale, vale. Y entonces ya veo si lo sigo yo o lo comento también con el equipo de técnico y el equipo comercial, Porque bueno, a ver qué vale. Y así también cuando cuando hablemos pues tener más, más información.\nSPEAKER: S2\nPerfecto, Sí, yo creo que sí. Sería lo mejor que finalmente puedes empezar con buen pie. El onboarding, todo genial. Vale, perfecto. Pues te paso este email y te parecería más que nada para no perdernos la pista. Que te pase igual algo tentativo. Igual después de Semana Santa y por mail vamos cuadrando y vemos si tiene sentido hablar o no, si te parece, si tú lo mueves, lo cancelas como sea.\nSPEAKER: S1\nSi, así es la semana, mejor la semana del 13 o la semana del 20. La semana del 20 sería cuando ya estaría más tranquila.\nSPEAKER: S2\nVale, perfecto. Vale, pues si hacemos así te pongo algo tentativo para no perdernos la pista, vale? Y ya pues vamos contestando correos y vemos qué tal te vemos así entonces.\nSPEAKER: S1\nPerfecto. Muy bien.\nSPEAKER: S2\nA qué correo te lo puedo pasar?\nSPEAKER: S1\nNatalia perdona si es Natalia. Punto Fernández.\nSPEAKER: S2\nOk.\nSPEAKER: S1\nArroba constructor punto com.\nSPEAKER: S2\nPunto com punto com perfecto y de casualidad Igual para darle un poco más en control soft. Y qué utilizáis como CRM? Es algo vuestro interno o es un HubSpot Salesforce dinámico? Vale, perfecto. Con dinámica fenomenal. Vale, perfecto, pues me lo me lo apunto. Y eso hacemos así entonces. Mil gracias, Natalia.\nSPEAKER: S1\nMuy bien. Gracias a ti. Genial.\nSPEAKER: S2\nHasta luego. Queda bien. Muchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

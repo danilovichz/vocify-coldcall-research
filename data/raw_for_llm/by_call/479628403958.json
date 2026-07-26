@@ -1,0 +1,69 @@
+{
+  "call_id": "479628403958",
+  "hubspot": {
+    "call_title": "Call with Miguel Angel Ballesteros",
+    "contact_id": "735902929097",
+    "firstname": "Miguel Angel",
+    "lastname": "Ballesteros",
+    "email": null,
+    "jobtitle": "Director EPS (Servicios) y Jefe de Ventas AAPP y Grandes Cuentas",
+    "company_name": "GM Technology Es",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha mostrado disposición a hablar pero ha pospuesto la interacción por una reunión comercial en curso.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que está entrando en una reunión comercial y solicita posponer la llamada para el lunes a las 11:00, facilitando su correo electrónico para coordinar."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ahora mismo no.",
+        "note": "El prospecto no reconoce al vendedor ni la empresa."
+      },
+      {
+        "quote": "Mira, sabes lo que estoy. Estoy justo entrando en una reunión comercial ahora mismo.",
+        "note": "Fricción operativa por falta de tiempo en el momento de la llamada."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "La tengo siempre a las 12:30 y los viernes.",
+        "type": "process_control",
+        "note": "El prospecto revela su rutina operativa de reuniones comerciales, lo cual es un dato de contexto sobre su carga de trabajo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1696,
+    "text": "SPEAKER: S1\nReunión. Buenos días. Hola. Buenos días. Miguel Ángel? Sí, soy yo. Hola, Miguel Ángel. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Eh.\nSPEAKER: S2\nAhora mismo no.\nSPEAKER: S1\nNo, no, no. No hay ningún tipo de problema. Bueno, de entrada te comento que te estoy llamando en frío. Vale. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy, muy fan de hacerlas. Lo que no sé si tienes 30 segundos ahora. Y si no encaja, cortamos el problema.\nSPEAKER: S2\nMira, sabes lo que estoy. Estoy justo entrando en una reunión comercial ahora mismo. O sea que justo ahora. Justo en este momento?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nVale. La tengo siempre a las 12:30 y los viernes. Y entonces me pillas mal. Tendrías. Si me puedes llamar el lunes. Te podría atender mucho más. Mejor y más. Más fácil. Incluso si quedamos una hora mejor.\nSPEAKER: S1\nVale. Ostras.\nSPEAKER: S2\nMejor, eh?\nSPEAKER: S1\nSí, por supuesto que ahora te va mejor que el.\nSPEAKER: S2\nLunes sobre la 11:11. Sí.\nSPEAKER: S1\nPuedo ser mañana. Vale, perfecto. Incluso te iba a decir. O sea, mi propuesta era para hacer una pequeña llamada de 15 minutos, que es para una cosa que estoy hablando contigo. Los comerciales, para tener tu feedback. Te puede pasar un hueco para de 15 minutos para hablar.\nSPEAKER: S2\nVenga, intenta. Intenta pasar. Menos sobre las 11.\nSPEAKER: S1\nSobre las 11. Perfecto. Qué correo! Te lo puedo pasar? Miguel Ángel Perdona.\nSPEAKER: S2\nE m m a Ballesteros.\nSPEAKER: S1\nM a ballesteros.\nSPEAKER: S2\nArroba gm technology punto com.\nSPEAKER: S1\nPerfecto, perfecto. Te lo paso por ahí. Entonces hablamos de lo de mil gracias y que vaya bien la reunión. Un saludo. Ya chao. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

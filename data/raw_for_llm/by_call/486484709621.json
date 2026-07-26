@@ -1,0 +1,110 @@
+{
+  "call_id": "486484709621",
+  "hubspot": {
+    "call_title": "Call with Alex Monterde",
+    "contact_id": "745932247253",
+    "firstname": "Alex",
+    "lastname": "Monterde",
+    "email": "alexia.monterde@bizneo.com",
+    "jobtitle": null,
+    "company_name": "Bizneo",
+    "industry_raw": null,
+    "domain": "bizneo.com",
+    "website": "bizneo.com",
+    "company_object_id": "423832923322"
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha validado que la funcionalidad crítica que bloqueaba su decisión ya está implementada, lo que indica una intención real de evaluar el producto tras su viaje.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto tiene prisa por una reunión inminente y un viaje a California, pero reconoce que ya han evaluado la herramienta y menciona que una funcionalidad específica de grabación y volcado de campos era crítica para ellos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "entra ahora en una reu a a las 12",
+        "note": "Fricción temporal inmediata."
+      },
+      {
+        "quote": "nos vamos a California, entonces vamos a tener horarios complicados",
+        "note": "Fricción logística por viaje."
+      },
+      {
+        "quote": "jueves, viernes, sábado y domingo no se trabaja evidentemente",
+        "note": "Fricción de disponibilidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "de primeras te digo que Carete lo hemos visto",
+        "function": "status_protect",
+        "note": "Usa el precio como barrera defensiva sin profundizar en el valor o presupuesto real."
+      },
+      {
+        "quote": "déjanos que nos volvamos a sentar la semana que viene",
+        "function": "delay",
+        "note": "Postergación estándar para cerrar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "la feature esta que comentaste de que cuando acabe la llamada salgan los campos, eso que era lo más importante para ti, ya está metida",
+        "type": "pain",
+        "note": "El prospecto tenía un problema operativo claro (picar datos tras llamada) que era un bloqueador para la adopción."
+      },
+      {
+        "quote": "yo se lo digo a Pau esto",
+        "type": "team_structure",
+        "note": "Identifica a Pau como parte del proceso de decisión o influencia."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Necesidad de automatizar el volcado de información de llamadas a campos del CRM tras finalizar la comunicación."
+    ]
+  },
+  "web_enrich": {
+    "domain": "bizneo.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://bizneo.com/",
+    "title": "Bizneo HR | Software de Recursos Humanos + recomendado",
+    "meta": "Software de RR. HH. con +16 soluciones de gestión de personal y talento. 72% de los clientes nos eligen por ser la tecnología más completa.",
+    "what_they_sell_llm": "Ofrecen un software de gestión de recursos humanos y talento con más de 16 módulos configurables para empresas.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Software de Recursos Humanos + recomendado",
+      "Software de gestión de talento todo en uno",
+      "Más de 5.000 clientes nos eligen para gestionar su departamento de Recursos Humanos",
+      "Solicitar demo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2374,
+    "text": "SPEAKER: S2\nDiga.\nSPEAKER: S1\nHola, Alex.\nSPEAKER: S2\nSí, hola.\nSPEAKER: S1\nHola, Alex. Eh, soy Dani de de Vocify. Eh, ¿te cojo el día de ahora?\nSPEAKER: S2\nSí, pues mira, entra ahora en una reu a a las 12.\nSPEAKER: S1\nVale. Pues, tres minutillos.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nBueno.\nSPEAKER: S2\nHay hay tres minutillos, entonces dos, dos como mucho.\nSPEAKER: S1\nA ver, yo te digo, hemos visto el peso, ¿vale? Lo hemos visto, estamos mirando, lo que pasa que ahora tenemos mucha cosa, entonces lo tenemos ahí. Eh, si te parece guay, eh, nada, en el momento en el que nos volvamos a sentar, que a ver si es la semana, es que nosotros nos vamos a California, entonces vamos a tener horarios complicados. Pero la semana que viene, que estaremos activos, le volvamos a pegar un visa. De primeras te digo que Carete lo hemos visto, ¿vale? Yo ya te lo digo ya de primeras porque sí que es verdad que dijimos, \"Hostia, espérate\". Entonces, déjanos que nos volvamos a sentar la semana que viene y, ah, no me podrás llamar porque estaré allí. Mándame WhatsApp y a ver cómo organizamos o correo.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nSí, sí, sí, sí, te lo paso, te lo paso por WhatsApp directamente y demás, lo hablamos. Vale, perfecto.\nSPEAKER: S2\nVale. Sí, también tenemos el mail que ya está esa feature que tanto necesitabas de la grabación de llamada, eso ya está, que no te quería avisar antes de eso. Así que eso ya está.\nSPEAKER: S1\nPerdón, perdón, ¿cómo, cómo?\nSPEAKER: S2\nLa la feature esta que comentaste de que cuando acabe la llamada salgan los campos, eso que era lo más importante para ti, ya está metida. Eso ya lo tenemos.\nSPEAKER: S1\nVale, vale, vale, vale, vale. Vale, pues eso eso es un punto que es, vale, perfecto. Vale, vale, pues eh yo se lo digo a Pau esto, ¿vale? Y nada, ya te digo, la semana que viene danos danos un de esto porque salimos mañana de viaje, estaremos reventados, jueves, viernes, sábado y domingo no se trabaja evidentemente, y el lunes arrancaremos desde allí, ¿vale? Entonces, eh déjanos que la semana que viene que nos aterricemos un poco con todo, te mando un correíto, ¿vale?\nSPEAKER: S1\nPerfecto. Perfecto, pues hacemos así. Hacemos así, no, de fenomenal, Alex.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVenga, gracias, Dani. Chao.\nSPEAKER: S2\nA ti, gracias, que vaya bien. Chao, chao, cuídate.\nSPEAKER: S1\nHasta luego.\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

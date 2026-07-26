@@ -1,0 +1,69 @@
+{
+  "call_id": "478266842331",
+  "hubspot": {
+    "call_title": "Call with David Sáiz Chica",
+    "contact_id": "735902735567",
+    "firstname": "David",
+    "lastname": "Sáiz Chica",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "Vip District",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión específica, lo que indica una disposición a escuchar, aunque sin haber revelado aún ninguna necesidad operativa.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto muestra escepticismo inicial ante la llamada en frío, pero accede a agendar una reunión de 15 minutos tras validar la brevedad de la propuesta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no, pero nos conocemos.",
+        "note": "Fricción inicial por no reconocer al interlocutor."
+      },
+      {
+        "quote": "Pues estoy a ver. 30 segundos. Tengo. Dime rápido.",
+        "note": "Barrera de tiempo típica de cold call."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Vale. Um. Vale. Vamos a ver. Mira, la semana que viene.",
+        "function": "delay",
+        "note": "Acepta la reunión sin cuestionar el valor, probablemente por cortesía o curiosidad mínima."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2648,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, David.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nHola, David, soy. Hola. Soy Dani, director de Expansión de De Vocify.\nSPEAKER: S3\nAhora mismo eres el director de Expansión. Perdona.\nSPEAKER: S2\nSí. De Vocify. Bueno, el fundador de Vocify. No sé si. Si me ubicas.\nSPEAKER: S3\nPues no, pero nos conocemos. Oh.\nSPEAKER: S2\nBueno. Y te lo he preguntado por si no nos has visto. O por LinkedIn. O por algún correo o tal. Pero no, si no, no hay problema.\nSPEAKER: S3\nPues no lo sé. Dime qué te va a ayudar.\nSPEAKER: S2\nVale. Bueno, esto primero de todo, David es una llama en frío. Vale. Así que sé que no te gusta recibirlas. A mí tampoco hacerlas. Lo que no sé si tienes 30 segundos. Y si no te encaja, pues cortamos sin problema.\nSPEAKER: S3\nPues estoy a ver. 30 segundos. Tengo. Dime rápido.\nSPEAKER: S2\nPerfecto. Eh. Básicamente te llamo David porque acabamos de llegar. Un producto que mostrarían que con directores comerciales podríamos crear un producto para que los comerciales puedan ahorrar tiempo al final de cada reunión o interacción con clientes a la hora de actualizar el CRM. Entonces, ya te digo. O sea, la idea aquí no es venderte ni nada, sino simplemente tener tu feedback, porque llevas muchos años trabajando en el sector. Vale. Y ver si sería mala idea. Oye, cobrar 20 o 30 minutillos cuando te vaya bien, sobre todo para escucharte tener tu opinión y que nos digas oye, esto va por buen camino, no? Y ver si podría aplicar con con vosotros.\nSPEAKER: S3\nVale. Um. Vale. Vamos a ver. Mira, la semana que viene.\nSPEAKER: S2\nVale.\nSPEAKER: S3\nEl viernes. De. Tengo de 12:30 a una menos 4.º. Si en 15 minutos. Me lo puedes explicar.\nSPEAKER: S2\nMás.\nSPEAKER: S3\nPerfecto.\nSPEAKER: S2\nMás claro.\nSPEAKER: S3\nAhora sí. Pues de 12:30 a una menos 4.º. El viernes que viene. Es lo que te puedo ofrecer.\nSPEAKER: S2\nPerfecto, pues te paso el hueco. Ah, qué bien te lo. Te lo paso David.\nSPEAKER: S3\nA al de distrito A al corporativo.\nSPEAKER: S2\nAl corporativo. Vale, el que tengo por aquí es David. Punto. Sayid arroba District punto punto com. Nos dice el correo.\nSPEAKER: S3\nDe de punto seis.\nSPEAKER: S2\nA de punto seis. Vale. Perfecto. Fenomenal. Pues te lo pases para viernes que viene y hablamos ahí y te lo cuento más al detalle todo. Y oye, tu feedback que va a ser una.\nSPEAKER: S3\nDe de seis eh? Quitar el punto que me has liado con el punto tío. Vale, sin el punto crítico.\nSPEAKER: S2\nVale. Perfecto.\nSPEAKER: S3\nVale.\nSPEAKER: S2\nFenomenal. Perfecto. Bueno, el viernes que viene entonces. Que tengas muy buena semana.\nSPEAKER: S3\nIgualmente. Gracias. Hasta luego.\nSPEAKER: S2\nQue vaya bien. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

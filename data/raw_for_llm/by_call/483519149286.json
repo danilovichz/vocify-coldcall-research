@@ -1,0 +1,70 @@
+{
+  "call_id": "483519149286",
+  "hubspot": {
+    "call_title": "Call with Juan Navarro Garcia",
+    "contact_id": "747115352271",
+    "firstname": "Juan",
+    "lastname": "Navarro Garcia",
+    "email": null,
+    "jobtitle": "Regional Sales Director",
+    "company_name": "PPG Refinish Iberia",
+    "industry_raw": "chemicals",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto está jubilado y no tiene relación operativa con la empresa actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que ya no ocupa el cargo de director comercial debido a su jubilación y redirige la llamada hacia el contacto correcto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Yo es que no sé es que no sé esto en qué me afecta a mí.",
+        "note": "El prospecto no entiende el contexto de la llamada al no estar ya en el rol objetivo."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Sí, pero yo ya he pasado a a la jubilación.",
+        "type": "fit_break",
+        "note": "El prospecto confirma que ya no es el tomador de decisiones ni el usuario objetivo."
+      },
+      {
+        "quote": "puedes hablar con José Manuel Carrascal.",
+        "type": "buying_process",
+        "note": "El prospecto identifica al nuevo responsable del área comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1965,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nHola, soy David, fundador de Vocify.\nSPEAKER: S1\nGracias, David. No cuelgues, por favor.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nHola.\nSPEAKER: S1\nHola, muy buenas. ¿Hablo con Juan?\nSPEAKER: S2\nSí.\nSPEAKER: S1\nBuenas, encantado. Soy David, fundador de Vocify y bueno, antes que nada decirte que te estoy llamando en frío, eh, que solo te te quito 30 segundos si tienes tiempo ahora mismo y te explico un poco, ¿te parece?\nSPEAKER: S2\nSí, dime, dime.\nSPEAKER: S1\nVale, pues mira, ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es muy común, que es cuando hay una visita, una llamada, una demo, pues hay muchos comerciales que se olvidan de de actualizar el CRM o a veces no lo actualizan porque les da pereza y se pierden datos, no sé si si te ha pasado alguna vez.\nSPEAKER: S2\nPero yo, ¿a qué a qué te refieres? Yo es que no sé es que no sé esto en qué me afecta a mí.\nSPEAKER: S1\nClaro, a ver, o sea, tú eres el el director comercial de de PPG Refinish Iberia, ¿no?\nSPEAKER: S2\nSí, pero yo ya he pasado a a la jubilación.\nSPEAKER: S1\nAh, ahora mismo estás jubilado. Ah, vale, vale.\nSPEAKER: S2\nSí, sí, sí.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPor eso digo que no sé esto si me afecta a mí en algo, ¿no?\nSPEAKER: S1\nClaro, no, no, no, o sea, yo sería hablar con el con el director comercial ahora que llevara esos temas de de los comerciales y tal y y y ahora mismo en vuestra empresa, ¿quién es el que lo llevo o la que lo llevo?\nSPEAKER: S2\nEh, puedes hablar con José Manuel Carrascal.\nSPEAKER: S1\nJosé Manuel, perdón, el apellido que no he entendido bien.\nSPEAKER: S2\nCarrascal.\nSPEAKER: S1\nCarrascal, vale.\nSPEAKER: S1\nVale, perfecto.\nSPEAKER: S1\nPues nada.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale, sin problema.\nSPEAKER: S2\nBueno.\nSPEAKER: S1\nQue tenga buen día. Hasta luego.\nSPEAKER: S2\nGracias, hasta luego, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "call_id": "479551563999",
+  "hubspot": {
+    "call_title": "Call with Óscar Barón Martorell",
+    "contact_id": "735883030762",
+    "firstname": "Óscar",
+    "lastname": "Barón Martorell",
+    "email": null,
+    "jobtitle": "Sales Director EMEA",
+    "company_name": "Roibos",
+    "industry_raw": "Technology, Information and Internet",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": null,
+    "crm_shallow_extract": null,
+    "sentiment_shallow_extract": null,
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión específica y ha mostrado interés en validar si la solución aporta valor frente a sus desarrollos internos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite la fricción operativa de actualizar el CRM, menciona que desarrollan herramientas internas similares y acepta una reunión para el miércoles."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdón. No, no te oigo bien.",
+        "note": "Fricción técnica inicial."
+      },
+      {
+        "quote": "Bueno, me pillas a punto de entrar en nada en una reunión",
+        "note": "Fricción de tiempo/disponibilidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "nosotros a nivel te comento, a nivel interno también tenemos nuestras herramientas y estamos siempre desarrollando cosas parecidas a lo que comentas.",
+        "function": "status_protect",
+        "note": "Cliché defensivo para mantener el control y no admitir una debilidad operativa clara."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí, bueno, siempre hay esa pelea, aquella que ya conoces.",
+        "type": "pain",
+        "note": "Confirma que la falta de actualización del CRM es un problema real y recurrente en su equipo."
+      }
+    ],
+    "eval_questions": [
+      "Puedes pasar también un poco más de información en vuestra web?"
+    ],
+    "business_pain_evidence": [
+      "Pelea constante con la actualización del CRM tras reuniones e interacciones."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3416,
+    "text": "SPEAKER: S1\nHola. Oscar. Hola. Hola, Oscar.\nSPEAKER: S2\nQuién es.\nSPEAKER: S1\nOscar? Soy Darin, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S2\nPerdón. No, no te oigo bien.\nSPEAKER: S1\nEspera. Eh. Ahora un poquito mejor.\nSPEAKER: S2\nSi quieres, dime.\nSPEAKER: S1\nSí. Perfecto. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S2\nEh? No, ahora mismo no. Sí me cuentas.\nSPEAKER: S1\nVale, perfecto. Te cuento. Bueno, primero todo. Te llamo en frío. Vale. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes ahora 30 segundos. Te cuento.\nSPEAKER: S2\nBueno, me pillas a punto de entrar en nada en una reunión, pero. Bueno, cuéntame.\nSPEAKER: S1\nVale, perfecto. Básicamente, te llamo porque me estoy reuniendo con directores comerciales ahora mismo del sector. Más que nada por nosotros. También venimos del mundo comercial. Hemos trabajado ahí y básicamente porque empezamos un proyecto por un problema que era muy común, que básicamente después de cada reunión e interacción o demo con cualquier cliente o el CRM no se actualiza o se deja para luego o directamente se pierde mucho tiempo en ello. No sé si es el caso con con tu equipo o tienes que estar detrás de ellos.\nSPEAKER: S2\nSí, bueno, siempre hay esa pelea, aquella que ya conoces. Sí, sí.\nSPEAKER: S1\nVale, perfecto. Entonces, básicamente, nosotros lo que pensamos es. Oye, ahora, con estos tiempos de la IA, en vez de estar ahí manualmente picando, rellenando los campos y creando las tareas de seguimiento, pensamos Oye, y si con una nota de WhatsApp o apretando un botón en Google Chrome directamente del comercial ahora por 30 segundos del estilo He hablado con Óscar, tiene X presupuesto, próximo paso es tal. Y directamente eso pasa al CRM. Entonces, básicamente lo que te quería proponer a Óscar es cuadrar 20 minutos cuando a ti te venga mejor, simplemente para tener tu feedback, escucharte, tener tu opinión, evidentemente. Pues si acabamos trabajando, yo por mí genial, pero sobre todo puedes tener tú tu opinión. No sé si sería mala idea.\nSPEAKER: S2\nSí, bueno, nosotros a nivel te comento, a nivel interno también tenemos nuestras herramientas y estamos siempre desarrollando cosas parecidas a lo que comentas. Pero bueno, siempre está bien conocer nuevas, nuevas cosas. Sí, claro.\nSPEAKER: S1\nVale, fenomenal, perfecto. No sé cuanto tengas ya mejor. No sé si el lunes por la mañana o martes por la tarde. Imagino que ya estarás hasta arriba. Llegabas temprano.\nSPEAKER: S2\nUmmm. Bueno, si te va bien a partir del miércoles lo tengo un poco mejor.\nSPEAKER: S1\nVale, perfecto. Si quieres te lo paso para miércoles por las 12, que justo tenemos un hueco ahí, creo.\nSPEAKER: S2\nSí, Venga. Miércoles 12.\nSPEAKER: S1\nVale, perfecto. A qué mente te lo paso, Oscar? Perdón.\nSPEAKER: S2\nSí, Óscar. Punto, Barón.\nSPEAKER: S1\nBúscala. Punto. Barón. Okey.\nSPEAKER: S2\nArroba arroba rai boss, punto com.\nSPEAKER: S1\nRey Boss punto com. Vale, fenomenal. Perfecto. Oscar. Pues te paso el envite y nada. Pues nos vemos el miércoles. Y nada. Encantado de conocerte. Y ahí. Ahí lo vemos entonces. Muchísimas gracias.\nSPEAKER: S2\nPuedes pasar también un poco más de información en vuestra web?\nSPEAKER: S1\nSí, por supuesto, por supuesto. Le paso más contexto que que sea una llamada más clara. Por supuesto lo paso.\nSPEAKER: S2\nGracias. Chao.\nSPEAKER: S1\nFenomenal. Gracias. Gracias. Bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": false,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

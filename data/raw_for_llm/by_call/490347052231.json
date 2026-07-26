@@ -1,0 +1,87 @@
+{
+  "call_id": "490347052231",
+  "hubspot": {
+    "call_title": "Call with Manuel Muñoz Leal",
+    "contact_id": "735874386146",
+    "firstname": "Manuel",
+    "lastname": "Muñoz Leal",
+    "email": null,
+    "jobtitle": "Director Comercial y Gerencia",
+    "company_name": "GM Technology Es",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto reconoce el dolor pero carece de conocimiento técnico sobre el stack actual y deriva la gestión a otro departamento.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite que el problema de actualización de CRM ocurre, pero delega la gestión técnica a otro departamento y deriva la comunicación a una centralita."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De parte de quién?",
+        "note": "Fricción inicial estándar de filtro de llamada."
+      },
+      {
+        "quote": "Tienes que llamar a a través de centralita a GM, ¿vale? Y preguntar por sistemas.",
+        "note": "Derivación operativa para evitar la venta directa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Digo, algo parecido a lo que ya más o menos tenemos, ¿vale?",
+        "function": "status_protect",
+        "note": "Afirmación vaga para cerrar la conversación sin entrar en detalles técnicos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "ahora mismo estamos con cambios también precisamente en el equipo comercial.",
+        "type": "process_control",
+        "note": "Indica inestabilidad o reestructuración interna que afecta la prioridad de adopción de herramientas."
+      },
+      {
+        "quote": "De forma manual y también con IA.",
+        "type": "stack_crm",
+        "note": "Confirma que ya tienen un stack tecnológico híbrido implementado."
+      },
+      {
+        "quote": "Lo lleva, lo lleva, lo lleva, lo lleva sistemas, no te sabría decir qué qué qué aplicaciones son las que están utilizando",
+        "type": "team_structure",
+        "note": "El prospecto no es el decisor técnico ni el usuario final del stack de ventas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento explícito de que los comerciales no actualizan el CRM correctamente: 'Bueno, ocurre'."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2063,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nBuenas tardes, ¿hablo con Manuel?\n\nSPEAKER: S1\n¿De parte de quién?\n\nSPEAKER: S2\nManuel, soy David, fundador de Vocify y bueno, antes que nada, para serte sincero, te estoy llamando en frío, pero si me dejas 30 segundos te explico y si no te encaja cortamos, ¿te parece?\n\nSPEAKER: S1\nVenga.\n\nSPEAKER: S2\nVale. Pues mira, yo ahora mismo estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que cuando hay una visita o una llamada, hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza y pierden mucho tiempo, no sé si esto te suena.\n\nSPEAKER: S1\nBueno, ocurre, pero la verdad es que ahora mismo estamos con cambios también precisamente en el equipo comercial.\n\nSPEAKER: S2\nVale. ¿Y vosotros utilizáis CRM y lo actualizáis de forma manual, imagino, ¿no?\n\nSPEAKER: S1\nDe forma manual y también con IA.\n\nSPEAKER: S2\nVale, perfecto, perfecto, mejor porque así lo entenderéis mejor, porque nosotros lo que hemos hecho es que para ahorrar tiempo, sobre todo, es que en vez de tener que escribir y rellenarlo manualmente, el comercial a través de notas de voz mandando un audio de WhatsApp o apretando un botón en el ordenador hablando 30 segundos, tú dices, por ejemplo, he hablado con Manuel, tiene de presupuesto 3.000 €, el próximo paso es quedar con él el viernes y el CRM con la nota de voz se actualiza solo y manda tareas también.\n\nSPEAKER: S1\nDigo, algo parecido a lo que ya más o menos tenemos, ¿vale?\n\nSPEAKER: S2\nVale, perfecto. ¿Y la inteligencia artificial que utilizáis cómo funciona?\n\nSPEAKER: S1\nLo lleva, lo lleva, lo lleva, lo lleva sistemas, no te sabría decir qué qué qué aplicaciones son las que están utilizando, ¿vale?\n\nSPEAKER: S2\nVale, ¿y no podría contactar con ellos para ver si les podría interesar?\n\nSPEAKER: S1\nTienes que llamar a a través de centralita a GM, ¿vale? Y preguntar por sistemas.\n\nSPEAKER: S2\nVale, perfecto. Bueno, pues nada, muchas gracias.\n\nSPEAKER: S1\nVenga, un saludo, hasta luego.\n\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

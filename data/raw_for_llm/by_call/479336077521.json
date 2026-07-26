@@ -1,0 +1,65 @@
+{
+  "call_id": "479336077521",
+  "hubspot": {
+    "call_title": "Call with Hugo Burgos Piñuela",
+    "contact_id": "735902679242",
+    "firstname": "Hugo",
+    "lastname": "Burgos Piñuela",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "Grupo Mosancar",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "unclear",
+    "posture_reason": "La llamada no ha llegado al decisor ni se ha establecido contacto con el prospecto objetivo.",
+    "confidence_deep": "low",
+    "prospect_summary_llm": "El prospecto (S2) intenta contactar con Hugo, pero es interceptado por una recepcionista (S1) que actúa como filtro, impidiendo el acceso directo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ahora mismo Hugo no está disponible",
+        "note": "Filtro estándar de recepción para evitar llamadas en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Conocernos más y ver cómo podemos trabajar juntos.",
+        "function": "handoff",
+        "note": "Respuesta genérica y vaga para intentar pasar el filtro de la recepcionista sin revelar el propósito real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 719,
+    "text": "SPEAKER: S1\nGracias por contactar con Mo Shankar. Por motivos de calidad, la llamada puede ser grabada. Si quieres escuchar nuestra política de protección de datos de protección de datos, en caso contrario, por favor indíqueme en qué puedo ayudarle.\nSPEAKER: S2\nQuiero hablar con Hugo.\nSPEAKER: S1\nPermítame un instante. Ahora mismo Hugo no está disponible, pero permítame dos preguntas y paso nota para que le llame a la mayor brevedad posible. Indíqueme su nombre completo, por favor.\nSPEAKER: S2\nDani. Saul.\nSPEAKER: S1\nIndíqueme brevemente el motivo de su llamada o el mensaje que quiere que le pase a Hugo.\nSPEAKER: S2\nConocernos más y ver cómo podemos trabajar juntos.\nSPEAKER: S1\nVeo que nos está llamando desde."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

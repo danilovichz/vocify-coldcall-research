@@ -1,0 +1,78 @@
+{
+  "call_id": "478133113059",
+  "hubspot": {
+    "call_title": "Call with Jesús Ponce Rodríguez",
+    "contact_id": "735875445990",
+    "firstname": "Jesús",
+    "lastname": "Ponce Rodríguez",
+    "email": null,
+    "jobtitle": "Responsable de ventas - Sales Manager",
+    "company_name": "Grupo Cuatrogasa",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Business Central",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "Aunque el prospecto dice que no busca nada, ha verbalizado un problema operativo crítico que Vocify podría resolver.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que utilizan Business Central como CRM y admite que su mayor fricción es la falta de reporte de los comerciales externos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdón, Dani, que te oigo fatal.",
+        "note": "Problema técnico inicial de audio."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Ahora mismo estamos en. Vamos, No estamos buscando nada",
+        "function": "delay",
+        "note": "Respuesta estándar para evitar la venta, aunque contradice el problema operativo que acaba de exponer."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Estamos con Business Central. O sea, el nativo propio del ERP.",
+        "type": "stack_crm",
+        "note": "Identificación clara del stack tecnológico."
+      },
+      {
+        "quote": "El problema es que tenemos tenemos comerciales externos e internos. Vale, entonces los externos, que son la gran la gran parte no, no rellenan nada en el CRM.",
+        "type": "team_structure",
+        "note": "Evidencia clara de un problema de adopción y estructura de equipo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Falta de reporte en CRM por parte de los comerciales externos (que son la mayoría del equipo)."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2070,
+    "text": "SPEAKER: S1\nHola. Buenos días. Hola. Buenos días. Jesús. Sí, soy yo. Hola, Jesús. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Perdón, Dani, que te oigo fatal. Me oyes? Uy, sí. Espera. Ahora un poquito mejor. Puede ser algo mejor. Sí, un poco mejor. Vale, perfecto. Cuéntame. Nada. Jesús. Esto es una llamada en frío. Vale. Te aviso porque sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos para escuchar. Y si no cortamos? Sin problema. Cuéntame rápidamente. Venga. Vale. Perfecto. Nada. Jesús. Básicamente me estoy viniendo ahora con directores comerciales. Vale. Sobre todo por sector profesional y retail que estén llevando equipo y tengan sus comerciales, que tenga que estar actualizando el CRM todos los días. Y básicamente lo que estamos haciendo es intentar reducir toda la burocracia de rellenar los campos, crear tarea de seguimiento en un 90%. Entonces imagino que tienes tanto equipo comercial como CRM, verdad? Sí. Vale. Y qué CRM utilizáis de de casualidad?\nSPEAKER: S2\nPues mira, me está con Facebook. Estamos con Business Central. O sea, el nativo propio del ERP.\nSPEAKER: S1\nVale. Fenomenal. Perfecto. Justamente con Salesforce es donde más estamos trabajando ahora mismo. Y conoces más o menos de media. Sé que es difícil, pero después de cada interacción con clientes, cuánto tiempo cada comercial tarda en rellenar los valores, hacer los correos de seguimiento?\nSPEAKER: S2\nEl problema es que tenemos tenemos comerciales externos e internos. Vale, entonces los externos, que son la gran la gran parte no, no rellenan nada en el CRM.\nSPEAKER: S1\nAjá.\nSPEAKER: S2\nVale, sí, tengo una casuística complicada, pero te decía.\nSPEAKER: S1\nOstras, claro, Imagina.\nSPEAKER: S2\nQue ahora mismo estamos. Ahora mismo estamos en. Vamos, No estamos buscando nada, por eso mismo, porque al final esto funciona de manera interna, no externa. Es difícil, es difícil. Un externo con diferentes casas, las cuales trabaja. Pues que reporte, reporte. Me entiendes?\nSPEAKER: S1\nMmm, claro, imagino. Y a ti?"
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

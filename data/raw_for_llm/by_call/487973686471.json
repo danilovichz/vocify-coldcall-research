@@ -1,0 +1,92 @@
+{
+  "call_id": "487973686471",
+  "hubspot": {
+    "call_title": "Call with Francisco Perez Garrigo",
+    "contact_id": "747113013452",
+    "firstname": "Francisco",
+    "lastname": "Perez Garrigo",
+    "email": null,
+    "jobtitle": "Sales Director Specialties",
+    "company_name": "Synthesia Technology Group",
+    "industry_raw": "chemicals",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto confirma que el stack tecnológico está cerrado y el proceso de decisión finalizado, dejando nula capacidad de influencia.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite el problema de actualización de CRM, pero se desvincula del proceso de decisión alegando que el proyecto de Salesforce/SAP ya está en marcha y gestionado por otros departamentos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Con quién hablo?",
+        "note": "Fricción inicial de identificación."
+      },
+      {
+        "quote": "A ver, cuenta rápido porque voy a entrar en un parking, venga.",
+        "note": "Fricción de tiempo/contexto de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no soy la persona adecuada",
+        "function": "handoff",
+        "note": "Cliché de rechazo estándar para evitar la venta."
+      },
+      {
+        "quote": "no te puedo ayudar en este caso",
+        "function": "polite_exit",
+        "note": "Cierre educado para finalizar la interacción."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos Salesforce como CRM, lo están actualizando una versión nueva",
+        "type": "stack_crm",
+        "note": "Evidencia de stack tecnológico y proceso de migración/actualización en curso."
+      },
+      {
+        "quote": "han conectado Salesforce con SAP",
+        "type": "process_control",
+        "note": "Evidencia de integración compleja entre sistemas core."
+      },
+      {
+        "quote": "la decisión está hecha, lo llevan haciendo hace tiempo",
+        "type": "buying_process",
+        "note": "Evidencia de que el ciclo de compra está cerrado y el proyecto en fase de ejecución."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento explícito de que los comerciales no actualizan el CRM por pereza o falta de tiempo."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1866,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nHola, buenas tardes. ¿Hablo con Francisco?\n\nSPEAKER: S1\n¿Con quién hablo?\n\nSPEAKER: S2\nBuenas, Francisco, soy David, fundador de Vocify. Eh, bueno, antes que nada te digo que te estoy llamando en frío, te lo digo de entrada, que supongo que no te gustará recibir estas llamadas.\n\nSPEAKER: S1\n¿Me estás llamando de qué?\n\nSPEAKER: S2\nTe llamo en frío, si si me dejas 30 segundos, te explico rápido y si no te encaja cortamos, que soy el fundador de de Vocify, igual te suena de LinkedIn o de mail.\n\nSPEAKER: S1\nA ver, cuenta rápido porque voy a entrar en un parking, venga.\n\nSPEAKER: S2\nMira, eh yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es muy común, que cuando hay una visita, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza, no sé si te suena esto.\n\nSPEAKER: S1\nSí, sí, sí.\n\nSPEAKER: S2\nPerfecto, pues mira, lo que estamos haciendo nosotros es que en vez de escribir, el comercial manda un audio o aprieta un botón al ordenador hablando 30 segundos, por ejemplo,\n\nSPEAKER: S1\nLo que pasa es que no soy la persona adecuada, o sea, en estos momentos los dos tenemos como Salesforce, tenemos Salesforce como CRM, lo están actualizando una versión nueva y el tema lo llevan lo llevan otros, o sea, no te puedo ayudar en este caso.\n\nSPEAKER: S2\nVale, lo llevan otros. Bueno, y nosotros trabajamos con todos los CRM, con Salesforce, con HubSpot.\n\nSPEAKER: S1\nSí, sí. Ya te digo, el tema lo llevan otros, han conectado Salesforce con SAP y yo no participo, o sea, no participo, participo un poco al final, pero nada más, o sea, la decisión está hecha, lo llevan haciendo hace tiempo y y ahí está apoyando, o sea, que no no te puedo ayudar de su parte. ¿Vale? Gracias.\n\nSPEAKER: S2\nVale, sin problema, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

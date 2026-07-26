@@ -1,0 +1,87 @@
+{
+  "call_id": "482239845596",
+  "hubspot": {
+    "call_title": "Call with Carla Solidoro",
+    "contact_id": "747159100620",
+    "firstname": "Carla",
+    "lastname": "Solidoro",
+    "email": "csolidoro@themindhubcompany.com",
+    "jobtitle": "Sales Director",
+    "company_name": "The Mind Hub Company",
+    "industry_raw": "online media",
+    "domain": "themindhubcompany.com",
+    "website": "themindhubcompany.com",
+    "company_object_id": "423750218981"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "unknown",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la puerta de forma inmediata sin mostrar interés en explorar ineficiencias en su proceso actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta de forma genérica alegando satisfacción con su CRM actual sin entrar en detalles operativos."
+  },
+  "layered_quotes": {
+    "channel_noise": [],
+    "smoke": [
+      {
+        "quote": "Pues la verdad es que ahora mismo no estamos interesados, muchas gracias.",
+        "function": "kill",
+        "note": "Rechazo estándar sin justificación operativa."
+      },
+      {
+        "quote": "No, de momento estamos muy contentos con HubSpot.",
+        "function": "status_protect",
+        "note": "Afirmación de satisfacción general para evitar profundizar en la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "estamos muy contentos con HubSpot",
+        "type": "stack_crm",
+        "note": "Confirma el uso de HubSpot, aunque no aporta detalles sobre el proceso de carga de datos."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "themindhubcompany.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://themindhubcompany.com/",
+    "title": "The Mind Hub Company",
+    "meta": "The Mind Hub Company website",
+    "what_they_sell_llm": "The provided text does not contain information about the company's products or services.",
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": "unknown",
+    "b2b_or_b2c_llm": "unknown",
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": [
+      "The Mind Hub Company website"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 669,
+    "text": "SPEAKER: S1\nHola, buenos días.\n\nSPEAKER: S2\nHola, buenos días.\n\nSPEAKER: S1\n¿Qué tal? Soy Dani, el fundador de Vocify. Te llamo porque he visto que estáis utilizando HubSpot y quería ver si os interesaría automatizar la entrada de leads en vuestro CRM.\n\nSPEAKER: S2\nPues la verdad es que ahora mismo no estamos interesados, muchas gracias.\n\nSPEAKER: S1\nEntiendo perfectamente. ¿Tenéis pensado hacer algún cambio en vuestro stack tecnológico o en vuestro CRM en los próximos meses?\n\nSPEAKER: S2\nNo, de momento estamos muy contentos con HubSpot.\n\nSPEAKER: S1\nPerfecto, pues nada, muchas gracias por tu tiempo. Que tengas un buen día.\n\nSPEAKER: S2\nIgualmente, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

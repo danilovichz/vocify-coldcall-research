@@ -1,0 +1,74 @@
+{
+  "call_id": "478590943453",
+  "hubspot": {
+    "call_title": "Call with Raúl Lodos",
+    "contact_id": "735849710808",
+    "firstname": "Raúl",
+    "lastname": "Lodos",
+    "email": null,
+    "jobtitle": "After Sales Director",
+    "company_name": "UROVESA",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la puerta de forma educada alegando tener una solución propia, sin mostrar interés en profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM pero afirma tenerlo resuelto mediante un sistema propio ya integrado."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdona que no te he escuchado bien.",
+        "note": "Fricción técnica inicial."
+      },
+      {
+        "quote": "Pues no me doy cuenta, la verdad.",
+        "note": "No reconoce la marca ni el contacto previo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no es un problema que no tenemos, que lo tenemos resuelto con otras cosas.",
+        "function": "kill",
+        "note": "Afirmación genérica sin especificar qué herramienta o proceso utilizan."
+      },
+      {
+        "quote": "Es algo parecido que lo tenemos nosotros engranado con nuestro con nuestro sistema.",
+        "function": "kill",
+        "note": "Cierre de conversación usando una supuesta solución interna sin aportar detalles técnicos."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1979,
+    "text": "SPEAKER: S1\nDiga?\nSPEAKER: S2\nHola, Raúl.\nSPEAKER: S1\nSoy yo. Dígame.\nSPEAKER: S2\nHola, Raúl. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nPerdona que no te he escuchado bien.\nSPEAKER: S2\nFundador de fundador de Vocify. No sé si nos ubicas de LinkedIn o de email.\nSPEAKER: S1\nPues no me doy cuenta, la verdad.\nSPEAKER: S2\nVale, tranquilo, no hay problema alguno. Básicamente. Bueno, Raúl, te aviso. Vale. Esto se llama En frío. Vale. Sé que no te gusta recibirlas, igual que a mí tampoco hacerlas, lo que no sé si tienes 30 segundos. Y si no encaja, pues cortamos sin compromiso.\nSPEAKER: S1\nVenga.\nSPEAKER: S2\nVale, vale, perfecto. Pues nada, básicamente te llamo Raúl, porque ahora estoy reuniéndome con directores comerciales del sector automovilístico. Vale. Y básicamente por un problema que nos dimos cuenta, nosotros hemos también trabajado como comerciales de que muchas casas, después de una reunión con un cliente, cualquier interacción, una llamada, lo que sea, los comerciales o se olvidan de actualizar el CRM o no lo actualizan porque da pereza. Entonces no sé si eso te suena al llevar equipo.\nSPEAKER: S1\nSí que me suena, pero vamos, no es un problema que no tenemos, que lo tenemos resuelto con otras cosas.\nSPEAKER: S2\nY resuelto con otras cosas. Vale.\nSPEAKER: S1\nSí, sí. Ok, vale.\nSPEAKER: S2\nSí, te lo. Te lo comentaba porque nosotros pensamos Oye, y si en vez de estar escribiendo manualmente, apretando botones y tal, Qué tal si grabamos una nota de voz, ya sea por WhatsApp o apretando un botón y el cliente habla? Oye, acabo de hablar con Raúl, tiene X presupuesto, etc, etc etc y pam, directamente se actualiza el CRM. No sé si esto es parecido. Lo que tenéis.\nSPEAKER: S1\nEs algo parecido, si es algo parecido que lo tenemos nosotros engranado con nuestro con nuestro sistema. Vale. Vale.\nSPEAKER: S2\nFenomenal. Perfecto.\nSPEAKER: S1\nVale. Muy bien. Pues muchas gracias. Venga. Gracias.\nSPEAKER: S2\nHasta luego. Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

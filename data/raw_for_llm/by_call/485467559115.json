@@ -1,0 +1,86 @@
+{
+  "call_id": "485467559115",
+  "hubspot": {
+    "call_title": "Call with Adrián P.",
+    "contact_id": "735874386149",
+    "firstname": "Adrián",
+    "lastname": "P.",
+    "email": null,
+    "jobtitle": "Sales Manager- Mercados internacionales",
+    "company_name": "Ecoforest",
+    "industry_raw": "Renewable Energy Semiconductor Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite explícitamente no tener autoridad y redirige la responsabilidad a otros departamentos y a Fernando.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que están en fase de adopción inicial de HubSpot, admite no tener poder de decisión y señala que la implementación involucra a otros departamentos como marketing."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, la verdad.",
+        "note": "Respuesta inicial al no reconocer al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no tengo tampoco poder de decisión en en en implantar o no esta herramienta",
+        "function": "handoff",
+        "note": "El prospecto se desvincula de la decisión para terminar la llamada."
+      },
+      {
+        "quote": "tampoco mucho problema en rellenar HubSpot en realidad",
+        "function": "status_protect",
+        "note": "Minimiza el problema operativo para evitar profundizar en la venta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "acabamos de implantamos el CRM hace poco y estamos en ese proceso de aprendizaje",
+        "type": "process_control",
+        "note": "Etapa actual de madurez tecnológica."
+      },
+      {
+        "quote": "Es, es HubSpot",
+        "type": "stack_crm",
+        "note": "Confirmación del stack tecnológico."
+      },
+      {
+        "quote": "ya no solo depende un poco del departamento comercial, sino ya entra también pues marketing y demás",
+        "type": "buying_process",
+        "note": "Estructura de decisión compleja y multifuncional."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3888,
+    "text": "SPEAKER: S1\nEcoforest?\nSPEAKER: S2\nEh, hola Adrián.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola Adrián, soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, la verdad.\nSPEAKER: S2\nVale, no hay problema. Bueno Adrián, primero de todo te llamo en frío, vale, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundos y si no, pues las cortamos.\nSPEAKER: S1\nEh, sí, dime, dime.\nSPEAKER: S2\nSí, vale. Eh, pues nada, mira Adrián, te llamo porque me estoy riendo con contratos comerciales del sector, pues sobre todo renovables y demás, vale. Más que nada, bueno, porque nosotros también hemos sido comerciales y claro, nos dimos cuenta de un problema muy común, eh, que es básicamente que después de cada llamada, cada visita, cada interacción con un cliente, básicamente, eh, el equipo o no rellena el CRM o se lo deja para luego. No sé si si eso te pasa con tu equipo.\nSPEAKER: S1\nEh, la verdad es que con el tema del CRM estamos un poco nuevos, o sea, que tampoco la experiencia te puedo decir que sea, o sea, no te podría decir que esté pasando recurrentemente porque realmente acabamos de implantamos el CRM hace poco y estamos en ese proceso de aprendizaje y demás.\nSPEAKER: S2\nAprendizaje, claro y demás. Imagino que este es un HubSpot, un Salesforce, un Pipedrive o algo así.\nSPEAKER: S1\nEs, es HubSpot, es HubSpot, es HubSpot.\nSPEAKER: S2\nHubSpot, vale, perfecto, perfecto. Pues mira, justamente nosotros, eh, o sea, lo que hacemos es trabajamos con HubSpot, vale. Eh, bueno, y básicamente para que tú Adrián después de pues cada interacción, vale, en vez de que entres manualmente a HubSpot, pongas todo lo que ha pasado, eh, nosotros lo que hemos pensado es, oye, y si en vez de hacerlo por texto, eh, tú como comercial Adrián coges, eh, pasas un audio de WhatsApp, eh, o directamente aprietas un botón en el Google Chrome y hablas al estilo, he hablado con Adrián, tiene este presupuesto, está en esta zona y eso directamente se coge y se pasa al HubSpot, rellenando tus campos, creando las tareas y demás.\nSPEAKER: S1\nEntonces, bueno, sé que estás en esta fase inicial, yo creo que es el, o incluso es más interesante, eh, no sé si sería buena idea, podría Adrián cuadrar un hueco de 15 minutos cuando te venga bien para sobre todo pues tener tu feedback y nada, ver tu tu opinión, a ver si algo se encajaría.\nSPEAKER: S1\nEh, sinceramente no, es que no no tengo tampoco poder de decisión en en en implantar o no esta herramienta, o sea, que no no no creo que sea la persona adecuada con la que tengas que hablar de este tema.\nSPEAKER: S2\nClaro, imagino que se llama Fernando, ¿no? Que lo lleva más.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nVale. Vale, vale, vale. Pues hablaré más con Fernando y que incluso aunque a ti te encaje, deberías escalarlo, imagino, ¿verdad?\nSPEAKER: S1\nSí, sí, esto eso sí, de hecho, bueno, hay otras personas más encargadas en el proyecto HubSpot, porque ya te digo, estamos en la integración, entonces, ya te digo, no ya no solo depende un poco del departamento comercial, sino ya entra también pues marketing y demás y entonces, bueno.\nSPEAKER: S2\nClaro, además lío ahí. Vale, y y simplemente por tener tu feedback, como como comercial, eso cómo qué tan útil lo lo verías? Porque nada, es una startup que hemos empezado, yo con mis socios hace poco, como tu feedback así a a primera vista, por lo que te he comentado, eh, ¿qué sería algo positivo, no? Algo constructivo igual?\nSPEAKER: S1\nLo veo, o sea, todas las herramientas tienen cierta aplicación, tampoco mucho problema en rellenar HubSpot en realidad, tampoco, pero o sea, sí, puede tener un una aplicación.\nSPEAKER: S2\nClaro. Okay, okay, entendido. Vale Adrián, pues nada, te agradezco muchísimo y eso, estamos en contacto cualquier cosa, eh, muchas gracias.\nSPEAKER: S1\nVale, muchísimas gracias, hasta luego.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

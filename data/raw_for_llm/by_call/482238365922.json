@@ -1,0 +1,94 @@
+{
+  "call_id": "482238365922",
+  "hubspot": {
+    "call_title": "Call with Jose Loro",
+    "contact_id": "747142964452",
+    "firstname": "Jose",
+    "lastname": "Loro",
+    "email": "jloro@cires21.com",
+    "jobtitle": "Director Sales",
+    "company_name": "Cires21",
+    "industry_raw": "media production",
+    "domain": "cires21.com",
+    "website": "cires21.com",
+    "company_object_id": "423669759184"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto es un comercial individual, por lo que no existe el problema de gestión de equipos o pérdida de datos que Vocify resuelve.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que trabaja solo como comercial, gestiona su propio CRM sin fricción operativa y rechaza la propuesta al no tener equipo a cargo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues, pues no, no, no te ubico, pero bueno, adelante.",
+        "note": "Fricción inicial típica de cold call al no reconocer la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no, yo me apaño bien, no no soy un esclavo del CRM.",
+        "function": "kill",
+        "note": "Cierre social para finalizar la llamada tras haber justificado la falta de necesidad."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo como estoy solo de comercial, pues no tengo problema",
+        "type": "team_structure",
+        "note": "El prospecto es un perfil individual (solopreneur/freelance), lo cual invalida el caso de uso de Vocify (gestión de equipos)."
+      },
+      {
+        "quote": "Yo relleno en el CRM lo que a mí me va apareciendo.",
+        "type": "process_control",
+        "note": "Confirma que el proceso de entrada de datos es manual y personal, sin supervisión externa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "cires21.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://cires21.com/",
+    "title": "Cires21 - AI-Driven Video Streaming Solutions",
+    "meta": "Empowering Mission-Critical Video Environments and Video Workflows",
+    "what_they_sell_llm": "AI-driven video streaming software solutions for encoding, transcoding, captioning, and content management.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "AI-Driven Video Streaming Solutions",
+      "advanced AI-powered platform designed to optimize and enrich video content for broadcasters, OTT providers, and publishers",
+      "Book a demo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1717,
+    "text": "SPEAKER: S1\nSí, hola.\n\nSPEAKER: S2\nBuenas, José.\n\nSPEAKER: S1\nSí, hola.\n\nSPEAKER: S2\nHola, hola José, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S1\nPues, fundador de, ¿has dicho de? ¿De?\n\nSPEAKER: S2\nDe Vocify.\n\nSPEAKER: S1\nPues, pues no, no, no te ubico, pero bueno, adelante.\n\nSPEAKER: S2\nAh, no, no te preocupes. Mira, antes de nada te quería decir que que te llamo en frío, es decir, la primera vez que hablamos. Te lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si me das 30 segunditos y si no encaja cortamos.\n\nSPEAKER: S1\nVale, cuéntame.\n\nSPEAKER: S2\nMira, perfecto. Mira, te llamaba porque últimamente me estoy reuniendo con diferentes directores comerciales de tu sector, porque es que nos estamos encontrando con un problema que parece bastante común, y es que cuando hay una visita, una llamada, una demo, cualquier tipo de interacción con un cliente, los comerciales o se olvidan de actualizar el CRM, o directamente no lo hacen por pereza, o si lo hacen, pierden muchísimo tiempo en ello. No sé si este problema te suena.\n\nSPEAKER: S1\nNo, porque yo como estoy solo de comercial, pues no tengo problema, sí, sí, sí, entonces no tengo ese problema. Yo relleno en el CRM lo que a mí me va apareciendo.\n\nSPEAKER: S2\nVale, perfecto.\n\nSPEAKER: S1\nY lo lo lo lo juzgo yo solo. No, yo no estoy dirigiendo un equipo de comerciales, entiéndeme.\n\nSPEAKER: S2\nVale. Vale. Y no sé si este problema pues aunque sea en ti lo ves.\n\nSPEAKER: S1\nNo, no, yo me apaño bien, no no soy un esclavo del CRM.\n\nSPEAKER: S2\nVale, vale, perfecto, José. Pues nada, muchas gracias por tu tiempo.\n\nSPEAKER: S1\nGracias, hasta luego. Adiós.\n\nSPEAKER: S2\nAdiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

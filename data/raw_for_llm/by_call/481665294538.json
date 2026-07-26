@@ -1,0 +1,73 @@
+{
+  "call_id": "481665294538",
+  "hubspot": {
+    "call_title": "Call with Jose Díez Ayestarán",
+    "contact_id": "735902364860",
+    "firstname": "Jose",
+    "lastname": "Díez Ayestarán",
+    "email": null,
+    "jobtitle": "Sales manager",
+    "company_name": "ARBENTIA",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha utilizado la excusa de las vacaciones para finalizar la llamada sin mostrar interés ni aportar información operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor y corta la conversación inmediatamente alegando que está de vacaciones."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Perdona? ¿De dónde me llamas?",
+        "note": "Fricción inicial por llamada en frío no solicitada."
+      },
+      {
+        "quote": "No, no, lo siento.",
+        "note": "Falta de reconocimiento de la marca o del vendedor."
+      },
+      {
+        "quote": "Es que me pillas de vacaciones.",
+        "note": "Excusas de disponibilidad temporal para evitar la conversación."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Es que me pillas de vacaciones.",
+        "function": "delay",
+        "note": "Uso de la temporalidad para posponer sin entrar en materia."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 987,
+    "text": "SPEAKER: S1\nHola, muy buenas.\nSPEAKER: S2\nHola, buenas.\nSPEAKER: S1\nHola, ¿José?\nSPEAKER: S2\nSí, soy yo.\nSPEAKER: S1\nHola, José, muy buenas. Eh, soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S2\n¿Perdona? ¿De dónde me llamas?\nSPEAKER: S1\nEh, Dani, fundador de Vocify. No sé si me ubicas, o de LinkedIn o de mail.\nSPEAKER: S2\nNo, no, lo siento.\nSPEAKER: S1\nNo, vale, nada, no hay problema. Bueno, primero de todo, te llamo en frío, ¿vale? Sé que no te gusta mucho recibir estas llamadas, igual que yo tampoco soy muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundos y si no, pues acordamos.\nSPEAKER: S2\nEs que me pillas de vacaciones.\nSPEAKER: S1\nOstras. Claro, Semana Santa, ¿no?\nSPEAKER: S2\nSí, sí, sí, sí.\nSPEAKER: S1\nVale, vale, vale. Vale, pues eh te llamo un toque a la vuelta, igual para la semana que viene.\nSPEAKER: S2\nVale, vale.\nSPEAKER: S1\n¿Sí? Vale, perfecto. Que vaya genial, disfruta mucho. Chao, chao.\nSPEAKER: S2\nChao, chao, gracias. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

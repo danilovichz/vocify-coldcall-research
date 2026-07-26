@@ -1,0 +1,74 @@
+{
+  "call_id": "482238559465",
+  "hubspot": {
+    "call_title": "Call with Pablo Ordozgoiti Hernandez",
+    "contact_id": "747113270459",
+    "firstname": "Pablo",
+    "lastname": "Ordozgoiti Hernandez",
+    "email": null,
+    "jobtitle": "VP of External Sales",
+    "company_name": "Otovo",
+    "industry_raw": "renewables & environment",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ha confirmado que su rol como VP of Global Sales va a desaparecer debido a una reestructuración corporativa, eliminando su capacidad de decisión o implementación.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto explica que la empresa está en plena reestructuración tras una fusión, cambiando su modelo de negocio de venta de paneles a servicios, y que él mismo dejará su cargo de VP of Global Sales."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues ahora mismo no, pero dime.",
+        "note": "El prospecto no reconoce al vendedor pero permite continuar la llamada."
+      },
+      {
+        "quote": "A ver, yo yo tengo una reunión en 3 minutos, entonces te diría que si me puedes llamar mañana",
+        "note": "Fricción operativa por falta de tiempo, solicita reprogramar."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "nosotros nos eh nos fusionamos con con una empresa norteamericana en en noviembre y eh estamos cambiando el modelo de negocio. Eh vamos a dejar de eh vender paneles solares como tal para empezar a vender servicios.",
+        "type": "process_control",
+        "note": "Cambio estratégico profundo en el modelo de negocio y estructura operativa."
+      },
+      {
+        "quote": "estamos cambiando todos los equipos comerciales, estamos reestructurando los equipos. Yo mismo eh voy a dejar de ser VP of Global Sales.",
+        "type": "team_structure",
+        "note": "El prospecto confirma que su rol actual va a desaparecer, lo cual es un fit_break crítico para la venta."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3501,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nHola, ¿Pablo?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nHola, Pablo. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nPues ahora mismo no, pero dime.\n\nSPEAKER: S2\nVale, vale, no hay problema. Bueno, primero de todo, Pablo, te iba a entrar que te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero bueno, es lo es lo que toca cuando empiezas algo tuyo.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nVale, perfecto. Eh, básicamente, Pablo, te te llamo eh más que nada porque me estoy reuniendo con directores comerciales, eh sobre todo del sector solar, bueno, directores comerciales, VPs y demás. Eh, más que nada porque nosotros también hemos sido comerciales y nos dimos cuenta de un problema brutalmente común, que es básicamente, después de cada interacción con cliente, reunión, llamada, los comerciales o no actualizan el CRM o se lo dejan para luego. No sé si es un problema que tienes que estar detrás de tu equipo para eso.\n\nSPEAKER: S1\nA ver, eh pues mira, yo yo te te cuento un poco porque eh claro, o sea, no no es que hayas llamado en un mal momento, pero ahora mismo la empresa está en en una reestructuración, ¿vale? Eh eh nosotros nos eh nos fusionamos con con una empresa norteamericana en en noviembre y eh estamos cambiando el modelo de negocio. Eh vamos a dejar de eh vender paneles solares como tal para empezar a vender servicios.\n\nSPEAKER: S2\nAh.\n\nSPEAKER: S1\nAh, es decir, vamos a dar servicio a todos esos paneles solares que han sido instalados tanto en Europa como como en Estados Unidos.\n\nSPEAKER: S2\nAh, ostras, he entendido.\n\nSPEAKER: S1\nServicio de, pues eso, limpieza, eh los eh se me rompe el inversor y voy a arreglártelo, ese ese tipo de cosas, ¿vale?\n\nSPEAKER: S2\nPero, ¿es algo que estoy escuchando mucho en el sector solar? Que mucha gente está pivotando.\n\nSPEAKER: S1\nSí, es que claro. Claro, porque es que no eso no existía eh hasta ahora. De hecho, si de hecho, Octopus está ha lanzado su su propio programa, que se llama Octopus Care. Ah. Eh, nosotros también. Entonces, eh Claro. estamos cambiando y, de hecho, estamos cambiando todos los equipos comerciales, estamos reestructurando los equipos. Yo mismo eh voy a dejar de ser VP of Global Sales. Sí. Eh, entonces eh yo te agradezco tu llamada, no no no te estoy dando largas, pero es que de verdad que ahora mismo estamos estamos en un proceso completo de cambio, eso es. Sí. No, te entiendo. Bueno, o sea, mi idea, ya te digo, o sea, más que venderte nada, como estamos en una fase brutalmente inicial, nosotros lo que nos interesa mucho es tener feedback eh de directores comerciales como tú. O sea, ya te digo, aunque no sea la idea de vender nada, nuestra idea es saber si, oye, Pablo tiene 20 minutillos para escuchar su feedback, porque tienes un recorrido brutal. Si ya en un futuro llegara a encajar por lo que sea, oye, pues nosotros perfecto, pero sobre todo, pues oye, tener tu tu opinión, más que nada por, bueno, si tienes 10 segundos te lo comento lo que hacemos y, bueno, me puedes decir por llamada si es buena idea o no, directamente.\n\nSPEAKER: S1\nA ver, yo yo tengo una reunión en 3 minutos, entonces te diría que si me puedes llamar mañana eh Vale. y me y me cuentas eh Vale, sí, mejor. Vale, sobre esta hora, eh Vale. ¿Vale? Sí, vale, perfecto. Mañana hablamos. Perfecto, vale. Pablo, pues muchísimas gracias, ¿vale? Nada, gracias a ti por la llamada. Hasta luego, chao. A ti, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

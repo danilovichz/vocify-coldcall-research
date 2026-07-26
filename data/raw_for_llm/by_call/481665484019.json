@@ -1,0 +1,86 @@
+{
+  "call_id": "481665484019",
+  "hubspot": {
+    "call_title": "Call with Ruth Iglesias",
+    "contact_id": "747157996742",
+    "firstname": "Ruth",
+    "lastname": "Iglesias",
+    "email": "riglesias@staronerocket.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Star1Rocket Group",
+    "industry_raw": "investment management",
+    "domain": "staronerocket.com",
+    "website": "staronerocket.com",
+    "company_object_id": "423723579588"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "real_estate",
+    "sector_final": "financial_insurance",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "La llamada fue terminada abruptamente por el prospecto debido a falta de contexto y falta de tiempo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra confusión sobre el origen de la llamada y corta la conversación debido a que está a punto de ir a comer."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿por qué me llamas? ¿De qué de qué inmobiliaria me has dicho?",
+        "note": "Confusión inicial sobre la identidad del emisor y el propósito de la llamada."
+      },
+      {
+        "quote": "Es que voy a hacer una comida",
+        "note": "Fricción operativa por falta de tiempo/momento inoportuno."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No sé muy bien.",
+        "function": "polite_exit",
+        "note": "Cierre de la conversación ante la falta de claridad del vendedor."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "staronerocket.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://www.staronerocket.com/",
+    "title": "Star1Rocket",
+    "meta": "Diseñamos y gestionamos inversiones inmobiliarias con un método propio enfocado en rentabilidad, control del riesgo y visión a largo plazo.",
+    "what_they_sell_llm": "Diseño y gestión de inversiones inmobiliarias con un método propio enfocado en rentabilidad y control de riesgo.",
+    "sector_web_llm": "real_estate",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Diseñamos y gestionamos inversiones inmobiliarias",
+      "método propio enfocado en rentabilidad, control del riesgo y visión a largo plazo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 902,
+    "text": "SPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nBuenas, Ruth.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Ruth. Mira, soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\nTony, dime, Tony.\nSPEAKER: S2\nSí. Eh, bueno, te decía si me ubicabas por LinkedIn o por algún mail que te haya mandado, fundador de Vocify.\nSPEAKER: S1\nPerdóname, pero de ¿por qué me llamas? ¿De qué de qué inmobiliaria me has dicho?\nSPEAKER: S2\nNo, no, no, eh ninguna inmobiliaria. Eh eh no no no te estoy llamando de ninguna inmobiliaria. Eh soy fundador de Vocify, eh una una nueva startup.\nSPEAKER: S1\n¿Y qué es Vocify?\nSPEAKER: S2\nAh, mira, bueno, ah ah ah justamente te iba a explicar eso. Eh antes de nada te digo que es la primera vez que hablamos.\nSPEAKER: S1\nEs que voy a hacer una comida, entonces no Vaya. Oye, pues, Ruth, te llamo en otro momento. No te preocupes. No sé muy bien. Venga, gracias. Hasta luego.\nSPEAKER: S2\nAproveche."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

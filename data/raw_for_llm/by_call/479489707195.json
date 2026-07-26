@@ -1,0 +1,81 @@
+{
+  "call_id": "479489707195",
+  "hubspot": {
+    "call_title": "Call with Sergio Soriano Bustamante",
+    "contact_id": "735898084560",
+    "firstname": "Sergio",
+    "lastname": "Soriano Bustamante",
+    "email": null,
+    "jobtitle": "Director Comercial España & Portugal",
+    "company_name": "Fractalia Cybersecurity",
+    "industry_raw": "Technology, Information and Internet",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto tiene un modelo de venta consultiva de bajo volumen donde la carga administrativa no es un problema, invalidando la propuesta de valor de Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su modelo de venta es consultivo y corporate, por lo que no maneja un volumen masivo de registros que justifique la automatización de CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Cómo has conseguido mi teléfono?",
+        "note": "Fricción estándar sobre la fuente de datos."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, a mí no me pasa eso.",
+        "function": "status_protect",
+        "note": "Negación inicial defensiva antes de explicar su modelo de negocio."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros hacemos una venta consultiva, un segmento corporate.",
+        "type": "process_control",
+        "note": "Define su modelo de venta como de bajo volumen y alta cualificación."
+      },
+      {
+        "quote": "No es un pool de mucha gente haciendo muchos contactos y rellenando CRM.",
+        "type": "team_structure",
+        "note": "Confirma que su equipo no tiene una carga operativa de entrada de datos masiva."
+      },
+      {
+        "quote": "El CRM lo tiene en el móvil, por lo cual está bastante automatizado.",
+        "type": "stack_crm",
+        "note": "Indica que ya tienen una solución de movilidad que satisface sus necesidades actuales."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3551,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Sergio.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Sergio. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nEh. Pues no. Discúlpame, pero. No.\nSPEAKER: S2\nNo, no veo ningún problema. Ah, es.\nSPEAKER: S3\nAh, sí? Sí, sí. Joder. Te he visto esta mañana. Sí, sí, sí. No hemos. Esta mañana he.\nSPEAKER: S2\nConfundido. No, no. Seguramente por.\nSPEAKER: S3\nNo me he confundido de Dani. Disculpa. Vale, vale.\nSPEAKER: S2\nNo me acuerdo. Aún no hemos hablado. Bueno, sí, Quería decir Sergio que, eh. Te llamo enfriado. Vale. Es la primera vez que hablamos. Sé que no eres muy fan de recibir estas llamadas. Igual que yo. De hacerlas tampoco. Lo que no sé es si ahora tienes 30 o 30 segundos.\nSPEAKER: S3\nEh? Sí. Cuéntame.\nSPEAKER: S2\nVale, perfecto. Eh, Básicamente. Sergio, te llamo porque me estoy reuniendo ahora con directores comerciales. Vale. Sobre todo del sector ciberseguridad.\nSPEAKER: S3\nEh, una, una, una pregunta. Cómo has conseguido mi teléfono?\nSPEAKER: S2\nEh, Me lo he pasado mi equipo de marketing y que suele venir o de LinkedIn o de Apollo.\nSPEAKER: S3\nAjá. Vale, vale. Okay. Cuéntame.\nSPEAKER: S2\nEh, Básicamente eso te llamaba porque estoy hablando con directores comerciales, como te comentaba del sector ciberseguridad, más que nada porque bueno, yo también he sido comercial del sector y porque nos dimos cuenta de un problema bastante común que es básicamente cuando acaba una reunión, una llamada, lo que sea, los comerciales o no rellenan el CRM o lo dejan para luego. O pierden mucho tiempo en eso. No sé si es algo que te ha pasado con tu equipo.\nSPEAKER: S3\nNo, a mí no me pasa eso.\nSPEAKER: S2\nNo, el equipo siempre tiene como el CRM al día. No, no pierden tiempo en gestionar este pata.\nSPEAKER: S3\nEh? Si no, eso es que. O sea, yo. Nosotros hacemos una venta consultiva, un segmento corporate. Entonces a mí eso no me no me no me pasa, no es, no es un no, eso no es un pool de mucha gente haciendo muchos contactos y rellenando CRM. No, yo Mis reuniones son muy cualificadas, muy tal y y están reportadas 100 100% vale. Claro, es que. Es que yo. Aunque aunque nos dedicamos a un segmento muy masivo, pero yo. Mi modelo es un modelo B2B o B2B y tú sí. Entonces, al final, yo. Mi cliente es una corporativa. Entonces esa. Esa segmentación. Esa información está mucho más cualificada. Vale.\nSPEAKER: S2\nClaro, claro, imagino. Y todo va más. Más al grano. Vale, vale, Vale. Más que nada, te lo. Te lo comentaba y bueno, yo creo que con vuestro caso igual no se aplica y que básicamente nosotros pensamos como la gente tiene tiempo. Pues oye, qué tal si lo hacemos más rápido y pensamos que con una nota de WhatsApp o apretando un botón en el ordenador directamente que hablo el estilo he hablado con Sergio, tiene que ir por supuesto, etc, etc etc directamente el Salesforce o el HubSpot se actualiza. Básicamente que sea un proceso de 30 segundos en vez de cinco o diez minutos.\nSPEAKER: S3\nEh? Ya, pero es que yo no tengo tantos contactos, entonces no me importa que mis comerciales dediquen tres o cuatro minutos, que no es ese el caso. Y el CRM lo tiene en el móvil, por lo cual está bastante automatizado, pero porque no hay. O sea, no es tan masivo. Yo no tengo que meter 200 registros diarios por persona. Vale.\nSPEAKER: S2\nClaro. Ok, Ok. De acuerdo. Perfecto. Vale. Pues nada, Sergio. Mil, mil gracias por. Por tu ficha.\nSPEAKER: S3\nMuchísimo.\nSPEAKER: S2\nY que tengas muy buena tarde.\nSPEAKER: S3\nGracias a ti. Hasta luego.\nSPEAKER: S2\nMuchas gracias, Sergio. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

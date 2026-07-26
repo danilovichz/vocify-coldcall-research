@@ -1,0 +1,88 @@
+{
+  "call_id": "484666723528",
+  "hubspot": {
+    "call_title": "Call with Brita Kunze",
+    "contact_id": "747156234469",
+    "firstname": "Brita",
+    "lastname": "Kunze",
+    "email": "bkunze@deltatecnic.com",
+    "jobtitle": "Sales Director - Deltacolor Masterbatch",
+    "company_name": "Delta Tecnic",
+    "industry_raw": "chemicals",
+    "domain": "deltatecnic.com",
+    "website": "deltatecnic.com",
+    "company_object_id": "423669759179"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "unknown",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha pospuesto la llamada por motivos de agenda sin mostrar interés ni rechazo operativo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce la marca, indica que está en una feria y solicita posponer la llamada para dentro de dos semanas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De de qué empresa?",
+        "note": "Falta de reconocimiento de la marca/prospección."
+      },
+      {
+        "quote": "Mmm, no, no me suena, no te preocupes.",
+        "note": "Fricción inicial por desconocimiento."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "La verdad es que hoy me pillas muy mal.",
+        "function": "delay",
+        "note": "Excusas genéricas de disponibilidad sin entrar en materia."
+      },
+      {
+        "quote": "estoy toda la semana en una feria y tengo que cerrar miles de cosas.",
+        "function": "delay",
+        "note": "Justificación de tiempo para evitar la conversación actual."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "deltatecnic.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://deltatecnic.com/",
+    "title": "Masterbatch - Color concentrate for plastics | Delta Tecnic",
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1041,
+    "text": "SPEAKER: S1\nSí, hola.\nSPEAKER: S2\nBuenas, ¿hablo con Brita?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nBrita, soy David, fundador de Vocify. No sé si ahora me ubicas de LinkedIn o de mail.\nSPEAKER: S1\n¿De de qué empresa?\nSPEAKER: S2\nVocify.\nSPEAKER: S1\nMmm, no, no me suena, no te preocupes.\nSPEAKER: S2\nMira, bueno, antes que nada, Brita, te digo que te estoy llamando en frío, que no me gusta hacer estas llamadas, igual que seguramente a ti no te guste recibirlas, pero si me dejas 30 segundos, te explico muy rápido y si no encaja, cortamos, ¿te parece?\nSPEAKER: S1\nLa verdad es que hoy me pillas muy mal.\nSPEAKER: S2\nMuy mal.\nSPEAKER: S1\nPodemos hablar la semana que viene, estoy toda la semana en una feria y tengo que cerrar miles de cosas. Ah, ¿me puedes llamar en la semana 17?\nSPEAKER: S2\nEh, o sea, vale, pero la semana que viene De aquí a dos semanas.\nSPEAKER: S2\nDe aquí a dos semanas, vale, perfecto, perfecto.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, sin problema. Que tengas, vaya todo bien, chao.\nSPEAKER: S1\nVale, muchas gracias. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

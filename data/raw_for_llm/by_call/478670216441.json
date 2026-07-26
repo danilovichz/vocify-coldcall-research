@@ -1,0 +1,71 @@
+{
+  "call_id": "478670216441",
+  "hubspot": {
+    "call_title": "Call with Javier Novoa",
+    "contact_id": "735814127850",
+    "firstname": "Javier",
+    "lastname": "Novoa",
+    "email": null,
+    "jobtitle": "Head of Sales",
+    "company_name": "Tecalis",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Piper",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya utiliza una solución que cubre exactamente el mismo caso de uso que Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza el interés inicial afirmando que ya tiene cubierto el problema de actualización de CRM mediante una herramienta llamada Piper."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Sí. Cuando, Eh.",
+        "note": "Fricción inicial al recibir la llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No.",
+        "function": "kill",
+        "note": "Negación directa del problema sin profundizar inicialmente."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "No, porque no, ya tenemos una herramienta que lo hace. Si me me pone puntos fuertes me pone esta todo, incluso la puedo autorizar desde el whatsapp.",
+        "type": "stack_crm",
+        "note": "El prospecto identifica una solución actual (Piper) y describe funcionalidades específicas (resumen, puntos fuertes, integración con WhatsApp)."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2134,
+    "text": "SPEAKER: S1\nHola, Javier.\nSPEAKER: S2\nSí, dígame.\nSPEAKER: S1\nHola, Javier. Soy Dani, fundador de Vocify que te entregaban la semana pasada, pero había mala conexión. No sé si te veo mejor momento ahora.\nSPEAKER: S2\nSí. Cuando, Eh.\nSPEAKER: S1\nSí. Vale, perfecto. Eh. Bueno, básicamente, digamos completamente en frío. Vale, que quiero que lo sepas. Que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé es si ahora tienes 30 segundos.\nSPEAKER: S2\nExactamente. Sí, pero cuéntame. Cuéntame rápido de de qué va.\nSPEAKER: S1\nVoy al grano. Eh? Básicamente, digamos, porque estoy ahora riéndome con directores comerciales del sector, porque también ha sido comercial. Y nosotros encontramos un problema que es brutalmente común, que es que después de cada reunión con clientes, pues los comerciales tardan mucho tiempo en conocer el CRM o directamente no lo actualizan por por pereza. No sé si esto te ha pasado o al llevar el equipo tienes este caso.\nSPEAKER: S2\nNo.\nSPEAKER: S1\nNo vale.\nSPEAKER: S2\nNo, porque no, ya tenemos una herramienta que lo hace.\nSPEAKER: S1\nUna herramienta que lo hace, que después de cada reunión metí el transcript y y la actualidad o.\nSPEAKER: S2\nSi me me pone puntos fuertes me pone esta todo, incluso la puedo autorizar desde el whatsapp. Ah, justo eso. Eso es un punto de dolor que ya tengo cubierto.\nSPEAKER: S1\nPorque justamente hemos lanzado como algo muy similar de voz y me da mucha curiosidad porque hemos visto que no hay competidores en esto. Y cómo se llama esta herramienta? Simplemente para echarle un vistazo.\nSPEAKER: S2\nEh? Pues puedes mirar cómo se llama Piper. O sea, las funcionalidades de Piper.\nSPEAKER: S1\nDe Piper, Vale, me imagino que P y p, rr, verdad?\nSPEAKER: S2\nSí, justo. P y P.\nSPEAKER: S1\nR Vale, vale, Perfecto. Me imagino que son españoles. No? Vale.\nSPEAKER: S2\nSí. Ah, okay. Justo es de. Es de Marc, un chico de Barcelona.\nSPEAKER: S1\nA ver si lo acabo de encontrar. Piper Piper AI. Es verdad. Vuestros primeros competidores. Muchas gracias, Javier. Oye.\nSPEAKER: S2\nVenga.\nSPEAKER: S1\nVenga. Que vaya bien. Hasta luego. Chao. Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

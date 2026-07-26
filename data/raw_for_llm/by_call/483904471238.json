@@ -1,0 +1,65 @@
+{
+  "call_id": "483904471238",
+  "hubspot": {
+    "call_title": "Call with Amanda Egemark",
+    "contact_id": "747152330970",
+    "firstname": "Amanda",
+    "lastname": "Egemark",
+    "email": null,
+    "jobtitle": "Sales Director Sweden",
+    "company_name": "Aurora Live",
+    "industry_raw": "management consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "La prospecto está desempleada, por lo que no existe posibilidad de venta ni necesidad operativa actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que no utiliza un CRM porque acaba de renunciar a su empleo y actualmente no está trabajando."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "What is it about?",
+        "note": "Pregunta estándar de filtro ante una llamada en frío."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "I just resigned from my work. I didn't like the job there, so I actually have nowhere to work at the moment.",
+        "type": "fit_break",
+        "note": "Evidencia operativa clara: la prospecto no tiene rol activo ni empresa donde aplicar la solución."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1250,
+    "text": "SPEAKER: S1\nHola, Amanda.\nSPEAKER: S2\nYeah, that's me.\nSPEAKER: S1\nHola, bueno, hablas español si quieres, o sea,\nSPEAKER: S2\nNo.\nSPEAKER: S1\nAh, okay, we can talk in English.\nSPEAKER: S2\nOkay.\nSPEAKER: S1\nMy name is David, I'm the founder of Vocify. I don't know if you you know about\nSPEAKER: S2\nSorry, you're the founder of\nSPEAKER: S1\nVocify.\nSPEAKER: S2\nOkay.\nSPEAKER: S1\nYeah. Um, I am calling you, it's a cold call, but if you give me 30 seconds, I can explain to you fast, okay?\nSPEAKER: S2\nWhat is it about?\nSPEAKER: S1\nYeah, I'm now, um, sorry, my English is not perfect, eh, but\nSPEAKER: S2\nIt's okay, don't worry.\nSPEAKER: S1\nWhen, for example, the commercial people, when is a call or a demo or or a visit, eh, some commercials forgot to to, ay, actualizar, is to refresh the CRM.\nSPEAKER: S1\nAnd\nSPEAKER: S2\nAh, I'm not working at the moment, though.\nSPEAKER: S2\nSo you know.\nSPEAKER: S1\nYou you don't have you don't use a CRM?\nSPEAKER: S2\nNo, I I just resigned from my work. I didn't like the job there, so I actually have nowhere to work at the moment.\nSPEAKER: S1\nOkay, okay, sorry. Okay.\nSPEAKER: S2\nYeah, no worries.\nSPEAKER: S1\nOkay, so\nSPEAKER: S2\nBut, uh, good luck.\nSPEAKER: S1\nThank you, thank you.\nSPEAKER: S2\nThank you. Bye."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

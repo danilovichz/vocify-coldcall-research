@@ -1,0 +1,76 @@
+{
+  "call_id": "478277504198",
+  "hubspot": {
+    "call_title": "Call with Alejandro Peréz Arroyo / Ventas Vans",
+    "contact_id": "735902735568",
+    "firstname": "Alejandro Peréz",
+    "lastname": "Arroyo / Ventas Vans",
+    "email": null,
+    "jobtitle": "Director comercial, Vehículos comerciales  Ventas  Furgonetas  eVans   Direccion de equipos",
+    "company_name": "Stern Motor, Mercedes-Benz.",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto ha confirmado que no tiene capacidad de decisión sobre la implementación de software debido a la estructura corporativa del grupo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando falta de autoridad decisoria debido a que pertenecen a un grupo empresarial grande (Moventia) que centraliza las decisiones de IT y software."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Depende. Qué tema es?",
+        "note": "Fricción inicial típica de una llamada en frío para filtrar el motivo del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Nosotros es que yo. Ya, ya está, ya hemos nacido. O sea, perdón, necesitamos que parar",
+        "function": "kill",
+        "note": "Intento de cerrar la conversación rápidamente al sentirse abordado por una venta en frío."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros somos una empresa muy grande dentro de un grupo muy grande. Entonces todas las soluciones de IT y todas las integraciones y todo el software no depende de nosotros.",
+        "type": "buying_process",
+        "note": "El prospecto explica claramente que la decisión de compra está centralizada en la empresa matriz (Moventia)."
+      },
+      {
+        "quote": "Como CRM tenemos IMAP y como DMS tenemos Quitter.",
+        "type": "stack_crm",
+        "note": "Identificación clara del stack tecnológico actual."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2320,
+    "text": "SPEAKER: S1\nDígame. Hola. Hola, Alejandro. Sí. Hola, Alejandro. Sí. Danny. Fundador de Vocify. No sé si me ubicas ahora mismo. Ah, no, no. Vale, tranquilo. Es. Es normal. Bueno, Alejandro, primero, esto es un llamada en frío. Vale. Sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos y, oye, si no encaja, cortamos sin compromiso alguno.\nSPEAKER: S2\nDepende. Qué tema es? Que. Que, que, que. Que tema es esto?\nSPEAKER: S1\nVale, perfecto. Te llamo porque me estoy reuniendo ahora con directores comerciales. Vale. Del sector de automoción. Vale, que he visto que llevas tiempo en Stern. Eh, Pues llevando el equipo comercial. Y básicamente hemos creado una solución para que todos los comerciales que hemos visto que es un peine bastante común que en vez de que tengan que estar arruinando el CRM manualmente después de cada interacción con con clientes que hablaban con voz, pues ahorrando burocracia y también pues minimizando ese ese margen de error.\nSPEAKER: S2\nVale. Nosotros es que yo. Ya, ya está, ya hemos nacido. O sea, perdón, necesitamos que parar, porque yo como director comercial tengo. Yo trabajo en este motor, como tú dices, lo has visto por ahí, por donde sea y donde sea, pero nosotros somos una empresa muy grande dentro de un grupo muy grande. Entonces todas las soluciones de IT y todas las integraciones y todo el software no depende de nosotros. Tienes que contactar con la empresa madre, que es momento o moventia. Momento si y entonces depende qué solución tienes que pasar por ahí? Porque yo no tengo atribuciones ni puedo decidir sobre implantar un software o implantar. Sí, sí, pasa, pasa. Implantar un software, implantar un sistema sobre los CRMs y sobre todo con la integración de De IT. Vale. Así que vale, hasta ahí. Hasta aquí hemos llegado hasta aquí.\nSPEAKER: S1\nVale, entendido. Y curiosidad. Una última pregunta. Curiosidad porque estoy con bastante sector CRM. Utilizáis Next o HubSpot Salesforce? Algo así por el estilo.\nSPEAKER: S2\nSí, sí, sí, sí. Como CRM tenemos IMAP y como DMS tenemos Quitter.\nSPEAKER: S1\nAh, vale, Ok, entendido. Vale, vale, vale, Ok, perfecto. Vale. Pues nada, intentaré pues hablar con los de arriba, entonces. Muchísimas gracias.\nSPEAKER: S2\nMuy bien, Gracias. Hasta luego.\nSPEAKER: S1\nBuenas tardes. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

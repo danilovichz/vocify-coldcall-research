@@ -1,0 +1,65 @@
+{
+  "call_id": "490485507259",
+  "hubspot": {
+    "call_title": "Call with Alberto Arroyo",
+    "contact_id": "735902991564",
+    "firstname": "Alberto",
+    "lastname": "Arroyo",
+    "email": null,
+    "jobtitle": "Head of Sales at SferaOne (Grupo Diggia)",
+    "company_name": "SferaOne",
+    "industry_raw": "Renewable Energy Semiconductor Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto opera bajo un modelo de negocio que no requiere la gestión de datos que Vocify automatiza.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no utiliza CRM debido a la naturaleza de su negocio, enfocado en grandes infraestructuras con pocos proyectos de alto valor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no, no te ubico mucho, sí. ¿Por qué qué?",
+        "note": "Fricción inicial típica de cold call al no reconocer al emisor."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "nosotros... no trabajamos con un CRM, ¿vale? Y son muy pocos proyectos de importe muy grande",
+        "type": "fit_break",
+        "note": "El prospecto explica su modelo operativo (proyectos grandes, baja frecuencia) que justifica la ausencia de CRM, invalidando el caso de uso de Vocify."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1094,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, muy buenas.\nSPEAKER: S1\nEh, buenas Alberto. Mira, te llamaba porque soy el David, fundador de Vocify, que no sé si ahora me me ubicas de LinkedIn o de mail, puede ser.\nSPEAKER: S2\nEh, no, no te ubico mucho, sí. ¿Por qué qué?\nSPEAKER: S1\nMira, eh te comento, yo ahora me estoy reuniendo con directores comerciales, Sí. que bueno, nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada o una demo, hay comerciales que se olvidan de actualizar el CRM o pierden mucho tiempo actualizándolo. No sé si esto te suena y te suele pasar.\nSPEAKER: S2\nEh, no, David, porque nosotros, a ver, yo estoy, yo en LinkedIn no lo tengo actualizado, estoy en un grupo grande de eh lo que vendemos son grandes infraestructuras y y realmente no trabajamos con un CRM, ¿vale? Vale. Y son muy pocos proyectos de importe muy grande y esa casuística no se da, ¿vale?\nSPEAKER: S1\nVale, vale, vale, vale, pues entonces nada, sin problema.\nSPEAKER: S2\nNada, muchísimas gracias. Venga, hasta luego, adiós.\nSPEAKER: S1\nNada a ti, que tengas buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "call_id": "484666607864",
+  "hubspot": {
+    "call_title": "Call with Alejandro Martin Mazzola",
+    "contact_id": "747158182126",
+    "firstname": "Alejandro",
+    "lastname": "Martin Mazzola",
+    "email": "amazzola@japonal.com",
+    "jobtitle": "Head of Sales & Growth",
+    "company_name": "Japonal",
+    "industry_raw": "leisure, travel & tourism",
+    "domain": "japonal.com",
+    "website": "japonal.com",
+    "company_object_id": "423748355292"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "travel_leisure",
+    "sector_final": "travel_leisure",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está de vacaciones y ha cerrado la conversación solicitando una llamada posterior sin mostrar interés ni rechazo al producto.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que la llamada interrumpe su tiempo personal de vacaciones y solicita ser contactado la semana siguiente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Lo único, estás llamando a mi teléfono personal, ¿eh?",
+        "note": "Fricción por canal de contacto inadecuado."
+      },
+      {
+        "quote": "Y yo estoy trabajando. Sí, sí, por eso estoy de vacaciones esta semana.",
+        "note": "Fricción por momento inoportuno (vacaciones)."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Entonces, si me puedes llamar la que viene, ¿vale?",
+        "function": "delay",
+        "note": "Postergación estándar para finalizar la llamada sin entrar en materia."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "japonal.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://japonal.com/",
+    "title": "Viajes a Japón a medida - Agencia especializada Japonal",
+    "meta": "Con nuestros viajes a Japón a medida, podrás descubrir la magia de Kioto, la modernidad de Tokio y el encanto de Takayama. Viajar a Japón nunca fue tan fácil.",
+    "what_they_sell_llm": "La empresa ofrece servicios de agencia de viajes especializada en la organización de viajes a medida y personalizados a Japón.",
+    "sector_web_llm": "travel_leisure",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Agencia especializada Japonal",
+      "Viajes a Japón a medida",
+      "Viajes personalizados y auténticos a Japón"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1109,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, buenas. ¿Hablo con Alejandro?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nBuenas, Alejandro, encantado. Soy David, fundador de Vocify. No sé si si te suena.\nSPEAKER: S1\nNo, no me suena. ¿Para qué sería?\nSPEAKER: S2\nPues bueno, mira, antes que nada decirte que te estoy llamando en frío, que seguramente no te gusta recibir estas llamadas, pero bueno, si me dejas 30 segundos te explico, ¿te parece?\nSPEAKER: S1\nSí, dime.\nSPEAKER: S2\nPues mira, ahora me estoy reuniendo con directores comerciales porque cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza o\nSPEAKER: S1\nLo único, estás llamando a mi teléfono personal, ¿eh?\nSPEAKER: S2\nAh, vale, pues oye, disculpa, igual\nSPEAKER: S1\nY yo estoy trabajando.\nSPEAKER: S2\nAy, te he pillado ahora fuera de horario de trabajo.\nSPEAKER: S1\nSí, sí, por eso estoy de vacaciones esta semana. Entonces, si me puedes llamar la que viene, ¿vale?\nSPEAKER: S2\nSin problema, sin problema y disculpa, ¿eh?\nSPEAKER: S1\nNada, hasta luego, buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

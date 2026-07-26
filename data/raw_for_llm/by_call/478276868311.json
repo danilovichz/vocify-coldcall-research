@@ -1,0 +1,65 @@
+{
+  "call_id": "478276868311",
+  "hubspot": {
+    "call_title": "Call with Adrián Marzoa Tarrío",
+    "contact_id": "735897839843",
+    "firstname": "Adrián",
+    "lastname": "Marzoa Tarrío",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "Inforhouse",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación negando el uso de la herramienta base (CRM) necesaria para el producto.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no utiliza ningún CRM y rechaza el interés en la herramienta de forma tajante."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ni utilizamos CRM ni nos interesan esos productos.",
+        "function": "kill",
+        "note": "Afirmación categórica para cerrar la conversación sin profundizar en su operativa real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1021,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Adrian.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Adrian. Soy Danny, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo. Vale, tranquilo. No pasa nada. Es completamente normal. Nada, Adrian. Pero todos estos años. Llamada en frío. Vale. Sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si tendrías 30 segundos. Y si no encaja? Pues cortamos sin probar.\nSPEAKER: S1\nDime. De qué.\nSPEAKER: S2\nSí. Vale, perfecto. Básicamente, Adrian. Porque ahora me estoy reuniendo con directores comerciales, sobre todo de vuestro sector, porque acabamos de lanzar un producto que es básicamente para que los comerciales actualicen el CRM con voz. Pues reduciendo toda la burocracia.\nSPEAKER: S1\nY sí, mucha, muchas gracias. Pero ni utilizamos CRM ni nos interesan esos productos. Vale.\nSPEAKER: S2\nNo, no utilizáis CRM, me comentas.\nSPEAKER: S1\nNo, no, no, no, no, no. Ah.\nSPEAKER: S2\nVale, vale, vale. Pues nada, que vaya. Muchísimas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

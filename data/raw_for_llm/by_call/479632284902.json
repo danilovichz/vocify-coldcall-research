@@ -1,0 +1,81 @@
+{
+  "call_id": "479632284902",
+  "hubspot": {
+    "call_title": "Call with Carlos Pascual Tadeo",
+    "contact_id": "735842103501",
+    "firstname": "Carlos",
+    "lastname": "Pascual Tadeo",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "Infoport",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El modelo de venta del prospecto (licitaciones públicas de 20 meses) hace que la automatización de entrada de datos por voz sea irrelevante para su operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su ciclo de venta es extremadamente largo (14-20 meses) y consultivo, enfocado en licitaciones públicas, y que ya resolvieron sus problemas de CRM migrando a HubSpot."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "es que me has pillado que estaba entrando en una reunión y no te no te podía atender",
+        "note": "Fricción inicial por falta de tiempo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ese tema lo resolvimos el verano pasado porque teníamos un CRM de Business Central y lo migramos a HubSpot",
+        "function": "status_protect",
+        "note": "Aunque menciona el CRM, lo usa para cerrar la puerta a la necesidad de automatización."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "somos una empresa muy de nicho dedicada al sector portuario... las operaciones son muy pocas y con periodos de maduración muy largos",
+        "type": "process_control",
+        "note": "Describe su modelo de negocio: venta consultiva a administración pública."
+      },
+      {
+        "quote": "el periodo promedio de maduración se mueve entre 14 y 19, 20 meses",
+        "type": "process_control",
+        "note": "Evidencia clara de la naturaleza del ciclo de venta."
+      },
+      {
+        "quote": "las tres personas que que componen el equipo comercial más más yo, están utilizándolo",
+        "type": "team_structure",
+        "note": "Tamaño del equipo comercial: 4 personas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3422,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, Carlos. Eh, soy Dani, que me complazca pegarte un toque por la otra vez. Sí, sí, sí, sí, sí, sí. Dime, Dani. Es que me has pillado que estaba entrando en una reunión y no te no te podía atender. Dime.\n\nSPEAKER: S1\nVale, perfecto. Eh, básicamente, mira, Carlos, te llamaba porque me estoy reuniendo con directores comerciales, ¿vale? Sobre todo, pues sector, pues logística, también eh portuarios y demás. Más que nada, bueno, porque también he trabajado como como comercial y porque nos encontramos con un problema brutalmente común, que básicamente los comerciales o no actualizan el CRM, o lo dejan para luego, o pierden mucho tiempo en ello. No sé si si es el caso con con tu equipo.\n\nSPEAKER: S2\nPues ahora mismo no, porque eh a ver, eh nosotros somos una empresa muy de nicho dedicada al sector portuario, ¿vale? Entonces, aquí las operaciones son muy pocas y con con con periodos de maduración muy largos. Entonces, no no no no es una venta, digamos, de impulso que haces muchas visitas. Aquí aquí eh eh es totalmente lo contrario, porque tu número de clientes es limitado, son las autoridades portuarias, con lo cual, ese tema lo resolvimos el verano pasado porque teníamos un CRM de Business Central y lo migramos a HubSpot, que es bastante más intuitivo y sencillo y para para lo que necesitamos nosotros actualmente, la verdad es que las tres personas que que componen el equipo comercial más más yo, están utilizándolo y la verdad es que la calidad del dato que tenemos ahora mismo me es me es suficiente.\n\nSPEAKER: S1\nEs suficiente. Ah, vale, perfecto. Justamente nosotros estamos trabajando con HubSpot, literalmente, con empresas que tengan HubSpot, porque pensamos en una solución, eh que bueno, no sé si en tu en tu caso, claro, como son interacciones así más más pequeñas, no sé.\n\nSPEAKER: S2\nAh, el tema de esto es que incluso yo, por ejemplo, no automatizamos cosas de HubSpot y tal, por lo que te digo, por el perfil de cliente. Son es una venta muy muy muy muy consultiva, eh porque no es una venta de producto como tal. Aquí tienes un producto base y y cada puerto personalizas, eh es una venta muy muy de de de, como te digo, consultiva y de y de periodos de maduración muy largos, porque además el cliente es es administración pública, con lo cual esto luego hay hay pliegos y todo este tipo de cosas y sí, o sea, son son periodos, ya te digo, el periodo promedio de maduración se mueve entre 14 y 19, 20 meses.\n\nSPEAKER: S1\nOstras, claro. O sea, sí, el ciclo de venta es larguísimo y por ende, claro.\n\nSPEAKER: S2\nClaro, claro, claro. Ten ten en cuenta que aquí aquí es además eh con un riesgo enorme, porque tú generas la necesidad, eh luego eso tiene que tener una dotación presupuestaria, que hay veces que no están ni en el mismo año, que tiene que ir al año siguiente, eh que se redacten pliegos, que saquen pliegos, que los apruebe jurídico, que se liciten y una vez has licitado, luego corres el riesgo de que es licitación pública, que se puede presentar otro y llevárselo.\n\nSPEAKER: S1\nClaro, ostras, vale, vale, vale, okay, vale, he entendido. Vale, pues eh nada, Carlos, te lo agradezco muchísimo, ¿vale? Muchas gracias por por el feedback y nada, que vaya muy muy bien y a seguir dando dándole caña. Muchas gracias.\n\nSPEAKER: S2\nPerfecto, gracias. Un saludo, hasta luego.\n\nSPEAKER: S1\nHasta luego, que vaya bien. Chao, chao, que tengas buena tarde."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

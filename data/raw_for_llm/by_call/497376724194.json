@@ -1,0 +1,69 @@
+{
+  "call_id": "497376724194",
+  "hubspot": {
+    "call_title": "Call with Bernardo GARCIA C.",
+    "contact_id": "735902679243",
+    "firstname": "Bernardo",
+    "lastname": "GARCIA C.",
+    "email": null,
+    "jobtitle": "Head of Sales South Europe",
+    "company_name": "Axial Structural Solutions",
+    "industry_raw": "Solar Electric Power Generation",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto finaliza la llamada de forma abrupta por encontrarse en una situación de conducción que le impide atender cualquier propuesta comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada inmediatamente debido a que se encuentra conduciendo en medio de un atasco en París."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, te escucho un poco mal, porque voy conduciendo.",
+        "note": "Fricción operativa por contexto físico del prospecto."
+      },
+      {
+        "quote": "Tony, ahora me pillas en un tráfico entrando a París con con un atasco",
+        "note": "Justificación de imposibilidad de atender la llamada por situación externa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No te preocupes, no te No, te cuelgo, te cuelgo ya, lo último que quieres es molestarte.",
+        "function": "polite_exit",
+        "note": "Cierre cortés para finalizar la interacción sin entrar en materia."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 914,
+    "text": "SPEAKER: S1\nAló.\nSPEAKER: S2\nHola, Bernardo.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nBuenas, Bernardo. Soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nHola, Tony.\nSPEAKER: S2\nSí, ¿me oyes?\nSPEAKER: S1\nEh, te escucho un poco mal, porque voy conduciendo.\nSPEAKER: S2\nAh, vale. Bueno, no sé si te pillo en un buen momento. Esto es una llamada en frío, pero digo de entrada, si no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero no sé si unos 30 segunditos y en caso cortamos.\nSPEAKER: S1\nTony, ahora me pillas en un tráfico entrando a París con con un atasco que no estoy Pues pues no te no te No, no me voy a quedar, no te preocupes.\nSPEAKER: S2\nNo, no te aconsejo ahora.\nSPEAKER: S1\nNo te preocupes, no te No, te cuelgo, te cuelgo ya, lo último que quieres es molestarte.\nSPEAKER: S2\nDime, dime.\nSPEAKER: S1\nQue que vaya que vaya muy bien, chao.\nSPEAKER: S2\nVenga, gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "call_id": "483535039718",
+  "hubspot": {
+    "call_title": "Call with Marta Gomez Fernandez",
+    "contact_id": "747064835296",
+    "firstname": "Marta",
+    "lastname": "Gomez Fernandez",
+    "email": "martagomez@topcret.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Topcret",
+    "industry_raw": "building materials",
+    "domain": "topcret.com",
+    "website": "topcret.com",
+    "company_object_id": "423659050172"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto tiene un proyecto de implementación de IA en curso con una agencia externa que bloquea cualquier cambio durante el próximo año.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto rechaza la llamada alegando una reestructuración interna de equipo y la implementación actual de herramientas de IA a través de una agencia externa con la que tienen un compromiso de un año."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta inicial de no reconocimiento del vendedor."
+      },
+      {
+        "quote": "Eh, pero es que sigo sin entender, no no no entiendo. Que que no entiendo el el motivo de tu llamada.",
+        "note": "Fricción inicial por no entender el propósito de la llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "la verdad que ahora mismo no, porque estamos en una reestructuración interna y también tenemos un montón de de procesos nuevos",
+        "function": "delay",
+        "note": "Argumento genérico para posponer sin detallar el impacto real en la operativa de ventas."
+      },
+      {
+        "quote": "tampoco tengo ni ni el momento ni ni los recursos",
+        "function": "status_protect",
+        "note": "Escudo para evitar la conversación sin entrar en detalles de capacidad operativa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "estamos implementando herramientas de IA nosotros mismos",
+        "type": "stack_crm",
+        "note": "Indica que ya están en un proceso activo de adopción tecnológica."
+      },
+      {
+        "quote": "tenemos nuestro propio eh bueno, como la la agencia que nos está llevando esto y bueno, acabamos de empezar con ellos, sé que no vamos a a comenzar a a implantar ningún tipo de cambio hasta que no hayamos visto esto y mínimo le daremos un año",
+        "type": "buying_process",
+        "note": "Evidencia clara de un ciclo de decisión bloqueado por un contrato/proyecto externo de 12 meses."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "topcret.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://topcret.com/",
+    "title": "Topcret Fabricantes y Distribuidores de Microcemento en España",
+    "meta": "Topcret empresa líder en Microcemento con Más de 20 años en el mercado. Revestimientos Premium para suelos, pisos y exteriores ¡Contactanos!",
+    "what_they_sell_llm": "La empresa fabrica y distribuye revestimientos de microcemento para suelos, pisos y exteriores.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Fabricantes y Distribuidores de Microcemento",
+      "Revestimientos Premium para suelos, pisos y exteriores",
+      "Contactanos"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4293,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nBuenas, ¿Mario?\n\nSPEAKER: S1\nMarta.\n\nSPEAKER: S2\nAh, sí, perdona, no la había leído bien, discúlpame, Marta.\n\nSPEAKER: S1\nAh, vale. Eh, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\n¿No? Ah, no pasa nada, era por si me habías visto por LinkedIn o por algún mail que te había mandado. Pero bueno, antes de nada, eh, Marta, te quería decir que esto es una llamada en frío. Lo digo porque sé que no te gusta mucho recibir estas llamadas, a mí tampoco mucho hacerlas, pero no sé si tienes 30 segunditos, Marta, y si no encaja, cortamos.\n\nSPEAKER: S2\nEh, pero es que sigo sin entender, no no no entiendo.\n\nSPEAKER: S1\n¿Cómo, perdona?\n\nSPEAKER: S2\nQue que no entiendo el el motivo de tu llamada.\n\nSPEAKER: S1\nTe lo explico muy rápido, Marta. Mira, eh te llamaba porque últimamente me estoy eh reuniendo con diferentes directores comerciales eh de tu sector, porque es que nos estamos encontrando con un problema que nos parece pues muy común entre todas las empresas y es que eh los comerciales, a la hora de hacer una visita, una demo, una llamada, eh cualquier tipo de interacción con el cliente, o bien eh se olvidan de actualizar el CRM o no lo hacen por pereza o lo dejan para luego. No sé si, Marta, este problema lo has visto tú.\n\nSPEAKER: S2\nEh, la verdad que ahora mismo no, porque estamos en una reestructuración interna y también tenemos un montón de de procesos nuevos, o sea que es verdad que ahora mismo si vamos a hablar de de cambios en nuestros procesos, no no es el momento. Ostras. Estás haciendo una reestructuración ahora mismo.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nAh, qué bien, o sea que os estáis eh migrando el eh CRM o haciendo alguna cosa parecida.\n\nSPEAKER: S2\nNo, no, no, interna, es una reestructuración de equipo, entonces, por eso te digo que ahora mismo tampoco tengo ni ni el momento ni ni ni los recursos, ¿sabes? De de ponerme a explorar nada. Vale.\n\nSPEAKER: S1\nVale, vale. Bueno, eh yo más que nada eh Marta, no te llamaba para venderte nada, sino más que nada porque estamos empezando este proyecto, eh creemos que bueno, que al final uséis el CRM que uséis o los procesos que uséis, eh eh la solución que nosotros hemos visto es que en los tiempos que estamos ahora, eh pues lo vemos bastante como anticuado el hecho de tener que estar los comerciales actualizando el CRM manualmente y dijimos, ostras, ¿por qué no podemos hacerlo tipo con enviando un mensaje de audio de WhatsApp a un número de teléfono o apretando una tecla en el ordenador, grabando un audio al estilo de, acabo de hablar con Marta, eh tiene este presupuesto, está en tal zona. Sí, sí, pero es que, o sea, y lo lo lo entiendo y ya te digo, que que te agradezco que me hayas contactado, pero justamente estamos en ese tipo de procesos porque estamos implementando herramientas de IA nosotros mismos, o sea que nada, tampoco que no que nos queramos plantear la verdad en el momento. Anda, qué bien. Muy bien. Así que bueno, te agradezco igualmente la llamada. Oye, vale, pues bueno, sí, sí, sí. Yo yo entiendo que ahora mismo estés en este momento de cambio, no sé si igual te iría bien que te llamara en un tiempo cuando ya estéis un poquito más asentados para ver si en el caso de que llegara a encajar, pues mirarlo.\n\nSPEAKER: S2\nDe momento no, porque es verdad que tenemos nuestro propio eh bueno, como la la agencia que nos está llevando esto y bueno, acabamos de empezar con ellos, sé que no vamos a a comenzar a a implantar ningún tipo de cambio hasta que no hayamos visto esto y mínimo le daremos un año, así que no no no no. Sí. Bueno, no hay prisa. ¿El qué? ¿Qué te estoy perdiendo? No no no hay prisa, Marta, no hay prisa, si quieres te contacto en un año.\n\nSPEAKER: S2\nBueno, pues venga.\n\nSPEAKER: S1\n¿Vale?\n\nSPEAKER: S2\nPerfecto.\n\nSPEAKER: S1\nPerfecto, Marta, pues pues nada, estamos en contacto, cualquier cosita que tengas también me puedes eh comentar tú a mí, ¿vale? Ya sabes más o menos lo que estamos haciendo, no sé si cuando veas un poquito los cambios igual dices, ostras, pues igual me encaja esto de que puedan eh los comerciales actualizarlo con voz, el CRM. Pues también puedes decir lo que sea, ¿de acuerdo?\n\nSPEAKER: S2\nPerfecto, pues muchas gracias. Muchas gracias, Marta. Hasta luego.\n\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

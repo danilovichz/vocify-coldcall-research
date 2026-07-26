@@ -1,0 +1,87 @@
+{
+  "call_id": "482235050171",
+  "hubspot": {
+    "call_title": "Call with Miguel Garcia-Vaquero",
+    "contact_id": "747153907941",
+    "firstname": "Miguel",
+    "lastname": "Garcia-Vaquero",
+    "email": "miguel.vaquero@motive.com",
+    "jobtitle": "Sales Director South Europe & South African Countries",
+    "company_name": "Motive",
+    "industry_raw": "telecommunications",
+    "domain": "motive.com",
+    "website": "motive.com",
+    "company_object_id": "423801691330"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha utilizado la falta de tiempo como excusa para cerrar la comunicación de forma inmediata.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva y de rechazo inmediato ante la llamada en frío, declinando la conversación sin ofrecer detalles operativos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, fundador de?",
+        "note": "Fricción inicial por no reconocer la marca o el emisor."
+      },
+      {
+        "quote": "Pues, pues no, no me pillas bien.",
+        "note": "Fricción típica de interrupción en momento inoportuno."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Eh, pues quizá mañana, hoy, hoy complicado.",
+        "function": "delay",
+        "note": "Respuesta evasiva para finalizar la llamada sin compromiso real de seguimiento."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "motive.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://motive.com/",
+    "title": "Motive: Device Management Solutions That Move the World Forward",
+    "meta": "Motive is a leading provider of telecom entitlement, device management, and service automation solutions. With more than 150 deployments and over 1 billion devices under management, Motive empowers global operators to streamline operations, accelerate digital innovation, and unlock new revenue streams.",
+    "what_they_sell_llm": "Motive provides software solutions for telecom entitlement, device management, and service automation for global operators.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "leading provider of telecom entitlement, device management, and service automation solutions",
+      "empowers global operators to streamline operations",
+      "150 deployments and over 1 billion devices under management"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 997,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Miguel.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, Miguel, soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\nNo, fundador de?\nSPEAKER: S2\nDe Vocify. Era por si me habías visto por LinkedIn o por algún mail que te haya mandado.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nAh, no, no pasa nada, es totalmente normal. Mira, antes de nada te lo quería decir de entrada, que esto es una llamada en frío. Te lo digo porque no sé, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero no sé si tienes 30 segunditos, Miguel, y si no, pues nada, cortamos.\nSPEAKER: S1\nPues, pues no, no me pillas bien.\nSPEAKER: S2\nVale.\nSPEAKER: S1\n¿Cómo, disculpa?\nSPEAKER: S2\nQue no, que no me pillas bien en estos momentos.\nSPEAKER: S1\nVale, perfecto. ¿Cuándo podría ser un mejor momento?\nSPEAKER: S2\nEh, pues quizá mañana, hoy, hoy complicado.\nSPEAKER: S1\nGenial, Miguel, pues te dejo tranquilo, ¿de acuerdo? Muchas gracias.\nSPEAKER: S2\nVenga, hasta luego. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

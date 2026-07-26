@@ -1,0 +1,85 @@
+{
+  "call_id": "478131739888",
+  "hubspot": {
+    "call_title": "Call with Bas Eikelboom",
+    "contact_id": "735902280942",
+    "firstname": "Bas",
+    "lastname": "Eikelboom",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "Jema Energy SA",
+    "industry_raw": "Renewable Energy Semiconductor Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto no tiene el rol ni la estructura necesaria para el producto (CRM/ventas) y ha derivado la responsabilidad a un tercero.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no tiene equipo comercial estructurado ni director comercial actual, delegando la responsabilidad de ventas al director general."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "De qué?",
+        "note": "Fricción inicial por no reconocer la marca."
+      },
+      {
+        "quote": "No puedes llamar al número general de Gema y preguntar por él.",
+        "note": "Resistencia a facilitar contacto directo, redirigiendo al canal estándar."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No sé qué quieres.",
+        "function": "status_protect",
+        "note": "El prospecto se desentiende de la propuesta de valor al no ver utilidad inmediata."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "No, no tengo equipo.",
+        "type": "team_structure",
+        "note": "Confirmación de falta de estructura comercial dedicada."
+      },
+      {
+        "quote": "teníamos un director que se ha ido, así que ya no tenemos.",
+        "type": "team_structure",
+        "note": "Evidencia de rotación de personal clave y vacante en la dirección comercial."
+      },
+      {
+        "quote": "es el director general que tenéis que hablar con José María de Río.",
+        "type": "buying_process",
+        "note": "Identificación del tomador de decisiones (Director General) para cualquier iniciativa comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2061,
+    "text": "SPEAKER: S1\nHola. Disculpa que se me ha colgado. Sí, dime. Buenas. Qué tal? Soy Tony de Vocify. No sé si me ubicas.\nSPEAKER: S2\nDe qué?\nSPEAKER: S1\nDe Vocify.\nSPEAKER: S2\nVocify. Qué es eso?\nSPEAKER: S1\nBueno, no te preocupes. Es totalmente normal. Eh. Ahora mismo estoy. Estoy hablando con diferentes directores comerciales como tú que tienen experiencia en el en el campo. Porque estamos construyendo un producto para equipos de ventas que están utilizando ahora mismo CRM y pasan demasiado tiempo rellenando y demás. O sea, entiendo que tú tienes un equipo comercial y que utilizáis Terrain.\nSPEAKER: S2\nEh, No, no tengo equipo.\nSPEAKER: S1\nNo tenéis? No tienes equipo comercial?\nSPEAKER: S2\nNo.\nSPEAKER: S1\nVale. O sea. Pero. Sí. Simplemente para aclararme. Yo. O sea, estoy hablando con base de. De Gema.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nOkay, Okay, Vale. Como he visto en LinkedIn. Er. Vale, perfecto. Cuál sería la mejor persona para que pudiera hablar yo sobre este asunto?\nSPEAKER: S2\nPero no sé qué quieres.\nSPEAKER: S1\nEr. Pues, mira, básicamente. estamos iniciando un proyecto. Lo que queremos es tener un poquito de feedback sobre personas que que están en la industria. Y básicamente reunirme con directores comerciales que que me puedan dar un poquito de feedback sobre si mi producto al final sirve o no.\nSPEAKER: S2\nMiren, sé que teníamos un director que se ha ido, así que ya no tenemos.\nSPEAKER: S1\nEse entonces apartado de de ventas en comercial y demás en vuestra empresa no tenéis ahora mismo.\nSPEAKER: S2\nSí, tenemos gente que tenemos gente en ventas, pero no, no tenemos un director comercial tal cual ahora mismo, si es que es el director general que tenéis que hablar con José María de Río. Es el director.\nSPEAKER: S1\nVale, Vale. Er. Vale, vale. No sé si me podrías comunicar con él o si me podrías dejar algún número de contacto para que pudiera contactarle.\nSPEAKER: S2\nNo puedes llamar al número general de Gema y preguntar por él. Vale.\nSPEAKER: S1\nEr. De acuerdo. Vas. Muchísimas gracias.\nSPEAKER: S2\nQue vaya.\nSPEAKER: S1\nBien. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

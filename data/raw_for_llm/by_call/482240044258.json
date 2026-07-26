@@ -1,0 +1,63 @@
+{
+  "call_id": "482240044258",
+  "hubspot": {
+    "call_title": "Call with Oscar Llamazares Alonso",
+    "contact_id": "747159100628",
+    "firstname": "Oscar",
+    "lastname": "Llamazares Alonso",
+    "email": null,
+    "jobtitle": "Director de Ventas Canal Retail",
+    "company_name": "FONESTAR Sistemas S.A.",
+    "industry_raw": "electrical/electronic manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha pospuesto la conversación debido a una interrupción operativa y ha redirigido el canal de comunicación a su línea corporativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que está ocupado trabajando y solicita que se le contacte a través de su número corporativo en lugar de su número personal."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "no, y me pillas currando. Me pillas en un mal momento.",
+        "note": "Fricción estándar de interrupción en horario laboral."
+      },
+      {
+        "quote": "lo único que me estás llamando al personal, si es de tema de no tienes el mío de empresa.",
+        "note": "Queja sobre el canal de contacto (número personal vs corporativo)."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1082,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, Óscar.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Óscar. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nEh, no, y me pillas currando. Me pillas en un mal momento.\n\nSPEAKER: S2\nEn un mal momento. Vale, te llamo referente a a Phonestar, pero bueno, imagino que estás con alguna visita y algún cliente. No sé si te pego un toque en otro momento.\n\nSPEAKER: S1\nSí, correcto.\n\nSPEAKER: S2\nVale, lo único que me estás llamando al personal, si es de tema de no tienes el mío de empresa. Este es el personal mío.\n\nSPEAKER: S1\nNo, no lo tengo. Discúlpame, es que es el que me ha pasado el equipo de marketing, que suelen cogerlo de LinkedIn o de Apollo. Eh, no sé si tienes un número corporativo al cual te pueda pagar un toque luego.\n\nSPEAKER: S2\nSí, apúntalo. 608 608 299 299 441 441. Vale, perfecto. Vale, te pego un toque en otro momento. Gracias.\n\nSPEAKER: S1\nEse es el de empresa. Vale, perfecto. Vale, pues te pego un toque en otro momento. Gracias.\n\nSPEAKER: S2\nVenga, muy bien. Venga, vale. Hasta luego.\n\nSPEAKER: S1\nAdiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "call_id": "478670175418",
+  "hubspot": {
+    "call_title": "Call with Mikel Lezaun García",
+    "contact_id": "735902735566",
+    "firstname": "Mikel",
+    "lastname": "Lezaun García",
+    "email": null,
+    "jobtitle": "Senior Channel Sales Manager",
+    "company_name": "Logalty",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión formal y ha validado que el problema de la gestión del CRM es un tema activo en su empresa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que es responsable de canal y no director comercial, menciona que tienen un nuevo director que está poniendo énfasis en la gestión del CRM y acepta una reunión para la próxima semana."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdona, que tengo dos. Le voy a dar el segundo.",
+        "note": "Interrupción operativa durante la llamada para buscar el correo correcto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Mándame, por favor, mándame, mándame info.",
+        "function": "delay",
+        "note": "Petición estándar de información tras haber aceptado la reunión, sin interés profundo demostrado aún."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Yo soy el responsable de Canal, no soy director comercial. Tenemos un nuevo director comercial.",
+        "type": "team_structure",
+        "note": "El prospecto define su rol y la existencia de un nuevo decisor en el área comercial."
+      },
+      {
+        "quote": "Donde se puso mucho énfasis en este tema. Se consiguió resolver. Y ahora? Pues estamos. Estamos en ello. Estamos empezando a tratarlo.",
+        "type": "process_control",
+        "note": "Indica que el problema de la actualización del CRM es un foco actual de la dirección comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "El equipo comercial está bajo presión por parte de la nueva dirección para mejorar la actualización del CRM."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4052,
+    "text": "SPEAKER: S1\nSí. Sí. Hola, Miguel. Sí, soy yo. Bueno, soy Tony, el fundador de Vocify. No sé si me ubicas. Perdón. Fundador de Vocify. Sí. No tiene ningún problema. Totalmente normal. Antes de nada, quería decir que te llamo en frío porque sé que no te gusta recibir estas llamadas ni tampoco hacerlas por primera vez en tres segunditos. Te comento. Y si no encaja, abortamos. Venga. Sí. Sí, porque tengo el pique malo. Cuéntame rápido. Perfecto. Muchas gracias. Antes de nada, quiero decir que estoy reuniéndome con directores comerciales de tu sector, como tú, porque nos encontramos con un problema parecido que tenéis básicamente todos en común. Yo anteriormente también he trabajado como comercial, entonces lo he visto de cerca. Y básicamente es que cuando hay una visita, una llamada, una demo o cualquier reunión con cualquier cliente, después de ello, los comerciales normalmente o se olvidan de actualizar el CRM o no lo actualizan por pereza. No sé si este problema te resuena. Sí, A ver, yo soy el responsable de Canal, no soy director comercial. Tenemos un nuevo director comercial. Que bueno que digo. Es nuevo y. Si. Que si, que si. Que viene con esta idea? Vale, yo también. Yo tengo otra cosa. Dónde? Pues eso. Donde? Donde se puso mucho énfasis en este tema. Se consiguió resolver. Y ahora? Pues estamos. Estamos en ello. Estamos empezando. Estamos empezando a tratarlo. Claro, Al final es un problema que siempre se repite y yo siempre me he encontrado con estos dos tipos de empresas, los que o bien tienen este problema de que no está bien actualizado CRM siempre, o los que le dan demasiado énfasis. Y al final los comerciales se tiran casi más tiempo actualizando el CRM y estando pendiente de eso, que no de realmente vender, que es lo que tienen que hacer. Entonces, al ver este problema tan evidente, lo que lo que estamos haciendo es dado el momento en el que estamos en el mundo, por qué no podríamos, en vez de estar tecleando, rellenando campos, actualizando el CRM manualmente? Porque no podríamos hacerlo simplemente con un mensaje de voz, ya sea enviando un audio a un contacto de WhatsApp o desde el mismo ordenador apretando un botón. Hablas 30 segundos. Estilo He hablado con X persona tiene X presupuesto. Los próximos pasos son estos. Le quiero llamar el día tal y automáticamente toda esta información se actualiza el CRM, lo que al final le quita muchísima fricción al comercial para rellenar el CRM. Es decir, que hay muchas más posibilidades de que lo rellene y después le quita muchísimo tiempo también para poder estar invirtiéndolo en vender. Pero al final es su trabajo.\nSPEAKER: S2\nEstá claro.\nSPEAKER: S1\nPor cierto, no sé si te interesaría que te pudiera explicar mejor en una reunión de diez minutillos 15 en la que te ayudo un poquito. Sí, venga.\nSPEAKER: S2\nMe parece bien. Perfecto.\nSPEAKER: S1\nQué día le iría bien?\nSPEAKER: S2\nPues a ver, esta semana. Esta semana la tiene complicado, pero la semana que viene la tengo mejor. Vale, perfecto. Por ejemplo, el lunes que viene.\nSPEAKER: S1\nEl lunes que viene.\nSPEAKER: S2\n10:30, 11, 11:30. Por ahí. 12 quizás.\nSPEAKER: S1\nTe lo. Te lo dejo para las 11 30. Te va bien? Tengo que ir. Lunes 11. A qué? A qué mail? Te va bien Que te lo envía?\nSPEAKER: S2\nSí, Mikel.\nSPEAKER: S1\nPunto, Mikel. Punto. Lo local? Sí.\nSPEAKER: S2\nOk. Un segundo. En un segundo. Perdona, que tengo dos. Le voy a dar el segundo.\nSPEAKER: S1\nPerfecto. No siempre.\nSPEAKER: S2\nUn segundito. Te tienes que te quiero dar. Venga, voy a darte este. Vale.\nSPEAKER: S1\nPerfecto.\nSPEAKER: S2\nMikel. Mikel. Punto le Saúl LZ a u n le Saúl.\nSPEAKER: S1\nPerfecto.\nSPEAKER: S2\nArroba Gatti punto com. Prefiero a S. Vale.\nSPEAKER: S1\nGenial. Pues te mando ahí el link. De acuerdo. Si quieres te mando también algún alguna información sobre nuestro proyecto.\nSPEAKER: S2\nMándame, por favor, mándame, mándame info.\nSPEAKER: S1\nGenial, Pues nos vemos el lunes que viene. De acuerdo.\nSPEAKER: S2\nListo. Gracias. Gracias.\nSPEAKER: S1\nMuchas gracias, Mikel.\nSPEAKER: S2\nVamos. Chao. Chao. Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

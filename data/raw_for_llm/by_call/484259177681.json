@@ -1,0 +1,109 @@
+{
+  "call_id": "484259177681",
+  "hubspot": {
+    "call_title": "Call with Xavier Gonzalez Robles",
+    "contact_id": "747192718545",
+    "firstname": "Xavier",
+    "lastname": "Gonzalez Robles",
+    "email": "xavier@gasso.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Gassó",
+    "industry_raw": "machinery",
+    "domain": "gasso.com",
+    "website": "gasso.com",
+    "company_object_id": "423765491903"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto reconoce una ineficiencia operativa pero bloquea cualquier avance debido a una crisis presupuestaria declarada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite que no utiliza CRM y gestiona su actividad comercial mediante Excel y memoria, pero rechaza la propuesta alegando falta de presupuesto y objetivos incumplidos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Fundador de qué?",
+        "note": "Fricción inicial por no reconocer la marca o el motivo de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ahora en la situación que estamos, que está todo muy parado, incumpliendo objetivos, presupuestos, es es inviable una inversión de este tipo.",
+        "function": "delay",
+        "note": "Uso de la situación macro/interna como excusa para cerrar la conversación sin evaluar la herramienta."
+      },
+      {
+        "quote": "no te quiero marear ahora porque sé que va a ser un no rotundo",
+        "function": "polite_exit",
+        "note": "Cierre social para finalizar la llamada de forma educada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros no tenemos ni ni CRM, así que no estamos ni en eso, estamos en la prehistoria.",
+        "type": "stack_crm",
+        "note": "Confirmación de ausencia total de software de gestión comercial."
+      },
+      {
+        "quote": "tira, pues de como antes, eh, de memoria o de report, básicamente en un Excel, cuatro cosas y listo.",
+        "type": "process_control",
+        "note": "Descripción clara del proceso actual de gestión de datos comerciales."
+      },
+      {
+        "quote": "ahora el presupuesto es cero",
+        "type": "budget",
+        "note": "Declaración explícita de falta de capacidad financiera actual."
+      }
+    ],
+    "eval_questions": [
+      "¿qué CRM trabajáis?"
+    ],
+    "business_pain_evidence": [
+      "Gestión de datos comercial ineficiente basada en memoria y Excel (prehistoria)."
+    ]
+  },
+  "web_enrich": {
+    "domain": "gasso.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://gasso.com/",
+    "title": "Inicio - Gassó",
+    "meta": "Desde 1862, en Gassó hemos apostado por las soluciones de valor para la industria. Nuestra amplia experiencia a nivel nacional e internacional nos han",
+    "what_they_sell_llm": "Gassó fabrica y distribuye mangueras industriales, brazos de carga, acoples y soluciones de seguridad para diversos sectores industriales.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Fabricante mundial de mangueras compuestas",
+      "Fabricación propia",
+      "Proyectos llave en mano",
+      "soluciones de valor para la industria"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3910,
+    "text": "SPEAKER: S1\nHola, buenas. ¿Hablo con Xavier?\n\nSPEAKER: S2\nSí, soy yo, dígame.\n\nSPEAKER: S1\nMira, Xavier, soy David, fundador de Vocify. No sé si te suena de LinkedIn o de mail ahora mismo.\n\nSPEAKER: S2\n¿Fundador de qué?\n\nSPEAKER: S1\nDe Vocify. A ver, que seguramente pues igual no has leído el mensaje o no, no pasa nada. Mira, antes que nada decirte que te llamo en frío. Si me das 30 segundos, te explico muy rápido, ¿te parece?\n\nSPEAKER: S2\nVenga, vale.\n\nSPEAKER: S1\nVale, pues mira, ahora estoy reuniéndome con directores comerciales y nos hemos encontrado con un problema que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o tardan mucho tiempo o a veces pues como que les da pereza o se olvidan de poner algún dato. No sé si te suena esto.\n\nSPEAKER: S2\nSí, pero el problema es que nosotros no tenemos ni ni CRM, así que no estamos ni en eso, estamos en la prehistoria.\n\nSPEAKER: S1\nAh, ¿no utilizáis CRM? ¿Y eso?\n\nSPEAKER: S2\nNo, no, no, no utilizamos.\n\nSPEAKER: S1\nPero, o sea, y después de una visita, una llamada o cualquier actividad, ¿cómo lo hacéis?\n\nSPEAKER: S2\nPues tira, pues de como antes, eh, de memoria o de report, básicamente en un Excel, cuatro cosas y listo.\n\nSPEAKER: S1\nBueno, pues mira, nosotros lo que estamos haciendo es que, o sea, en vez de tener que escribir en un CRM, que es como, o sea, lo que suele hacer la gente, claro, vosotros, oye, si os funciona perfectamente, pero mira, nosotros lo que estamos haciendo es que a través de un audio, una nota de voz, en vez de tener que estar ahí mano, o sea, escribiendo a mano los datos en el CRM, pues tú dices en en la nota de voz, he hablado con con José, me lo invento, tiene presupuesto 3.000 €, el próximo paso es quedar con él el viernes y el CRM se actualiza solo a través de una nota de voz que, o sea, como no tenéis, pues oye, puede ser un paso más cómodo entre lo que tienes y un CRM de tener que estar perdiendo escribiendo la mano, no sé.\n\nSPEAKER: S2\nVale, y y, por ejemplo, ¿qué CRM trabajáis?\n\nSPEAKER: S1\nMira, nosotros trabajamos con todo.\n\nSPEAKER: S2\nCon todo, o sea, con Salesforce, con HubSpot, con CRM internos de empresas privadas. Nosotros, o sea, lo nuestro es una herramienta que se integra con cualquier CRM, pero en caso de que no tengáis, os podemos también asesorar cuál es la mejor forma de hacerlo y es que es eso, es mucho más cómodo y mucho, sobre todo, también por la pérdida de tiempo que es rellenar los datos en un CRM. Y es mucho más cómodo así a través de notas de voz con inteligencia artificial, que tú solo diciéndole eso, pues ya se se actualiza solo y también manda tareas, o sea, hace tareas porque manda emails y y más cosas.\n\nSPEAKER: S2\nMhm. Okay. No, a ver, interesante, lo que sí que te digo que ahora en la situación que estamos, que está todo muy parado, incumpliendo objetivos, presupuestos, es es inviable una inversión de este tipo. Pero bueno, si quieres, anótate de llamarme el año que viene, a ver cómo estamos o a principios de o finales del año, si quieres.\n\nSPEAKER: S1\nVale, de todas formas.\n\nSPEAKER: S2\nHay posibilidad de de meterlo en el presupuesto.\n\nSPEAKER: S1\nVale, de todas formas también decirte que, o sea, con el tema de presupuesto, o sea, nos adaptamos a a cualquier presupuesto, sobre todo.\n\nSPEAKER: S2\nSí, sí, pero ahora el presupuesto es cero, entonces no no te podrás adaptar a eso.\n\nSPEAKER: S1\nYa, ya. Hombre, en caso de, o sea, lo que sí que hacemos muchas veces es que, o sea, hacemos como una prueba y luego en caso de que os parezca bien, pues Obviamente, sí, sí, sí. Lo que pasa que no te quiero marear ahora porque sé que va a ser un no rotundo, entonces.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nEh, llegado el momento, si tú seguramente sí que uses CRM, anótate llamarme a finales de año.\n\nSPEAKER: S1\nVale, vale, perfecto.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale, pues nada. Venga, gracias. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

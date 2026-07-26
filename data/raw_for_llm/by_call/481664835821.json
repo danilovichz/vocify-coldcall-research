@@ -1,0 +1,94 @@
+{
+  "call_id": "481664835821",
+  "hubspot": {
+    "call_title": "Call with David Gonzalez Delgado",
+    "contact_id": "747152235743",
+    "firstname": "David",
+    "lastname": "Gonzalez Delgado",
+    "email": "dgonzalez@bequant.com",
+    "jobtitle": "Director comercial/Sales Director",
+    "company_name": "Bequant",
+    "industry_raw": "telecommunications",
+    "domain": "bequant.com",
+    "website": "bequant.com",
+    "company_object_id": "423812531415"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El modelo de negocio del prospecto no requiere la automatización de entrada de datos al ser un volumen de gestión muy bajo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su modelo de negocio es de nicho, con pocos clientes y registros, por lo que no sufre el problema de carga administrativa en el CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no.",
+        "note": "Respuesta inicial al ser preguntado si conoce la marca."
+      },
+      {
+        "quote": "Sí, que no soy muy fan de hacer estas llamadas, sinceramente",
+        "note": "Fricción inicial ante la llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No.",
+        "function": "status_protect",
+        "note": "Respuesta corta negando el problema sin mayor explicación inicial."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "trabajo en un nicho muy de nicho. [...] mi número de clientes es contadito, el número de de registros que yo tengo que hacer es limitadísimo",
+        "type": "process_control",
+        "note": "El prospecto explica su operativa: bajo volumen de clientes y registros, lo que invalida la propuesta de valor de ahorro de tiempo en CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "bequant.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://bequant.com/",
+    "title": "Bequant – Maximize your network",
+    "meta": "The most advanced technology to maximize your network performance and visibility – for faster performance, smoother traffic, and total visibility.",
+    "what_they_sell_llm": "Bequant provides network optimization and analytics software platforms to improve subscriber quality of experience and network capacity.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "The most advanced technology to maximize your network performance and visibility",
+      "BQN Platform",
+      "Trusted by 600+ Networks",
+      "Bequant Partners with Winncom Technologies to Accelerate Expansion"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2795,
+    "text": "SPEAKER: S1\n¿Sí, dígame?\n\nSPEAKER: S2\nBuenas, ¿hablo con David?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nVale, mira, eh, bueno, encantado, yo también me llamo David, soy fundador de Vocify, no sé si te suena, de LinkedIn o de email.\n\nSPEAKER: S1\nPues no.\n\nSPEAKER: S2\nVale, mira, eh, sinceramente te llamo en frío, eh, te lo digo de entrada, porque Ya, ya lo veo.\n\nSPEAKER: S1\nSí, que no soy muy fan de hacer estas llamadas, sinceramente, pero si me das 30 segundos te lo explico muy rápido, ¿vale?\n\nSPEAKER: S2\nPues es que no sé qué quieres, dime.\n\nSPEAKER: S1\nClaro, mira, eh, te lo explico, estoy reuniéndome con directores comerciales del sector porque nos estamos encontrando un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues muchos comerciales se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza, no sé si si tienes este problema.\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\n¿No tienes este problema?\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\nPero, a ver, o sea, ¿cómo que los comerciales utilizarán un CRM, no?\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nClaro, pues mira, nosotros lo que hacemos es que con una nota de voz, directamente los datos se actualizan solos y ahorramos mucho tiempo y y eso, y hacemos que no se pierdan datos. Entonces, tú ahora mismo sabes cuánto tiempo pueden llegar a tardar tus comerciales en en en rellenar el CRM a mano?\n\nSPEAKER: S2\nMmm, sí, no llevo gran cosa.\n\nSPEAKER: S1\nPues mira, nosotros estamos, o sea, hemos hecho un estudio porque este software que hemos hecho es en base a un estudio y es que cada comercial tarda unas 5 horas de media a la semana en rellenar los datos del CRM. Entonces, en vez de estar rellenando datos, puede aprovechar ese tiempo para estar vendiendo, ¿sabes?\n\nSPEAKER: S2\nVale, ¿tú has visto a qué nos dedicamos nosotros?\n\nSPEAKER: S1\nEh, sí, claro, a ver, o sea, mira, yo tengo aquí mi base de datos, pero sí, o sea, yo he visto que vosotros tenéis comerciales y y que y que eso, que o sea, necesitáis rellenar una base de datos.\n\nSPEAKER: S2\nMmm, no, he visto a qué nos dedicamos.\n\nSPEAKER: S1\nMe salía que tú, o sea, es como que ayudas a tus clientes a ahorrar ancho de banda. Ya, ¿y quiénes son mis clientes?\n\nSPEAKER: S2\nPues hombre, hasta ahí no llego, la verdad.\n\nSPEAKER: S1\nEs que no sabes a qué nos dedicamos, trabajamos con un nicho muy pequeño, mi número de clientes es contadito, el número de de registros que yo tengo que hacer es limitadísimo, porque trabajo en un nicho muy de nicho.\n\nSPEAKER: S2\nVale. Entonces, no pierdes mucho tiempo actualizando el CRM, ¿no?\n\nSPEAKER: S1\nNo, por lo general sé con quién hablo.\n\nSPEAKER: S2\nVale. Pues nada, oye, si no te puedo ayudar, no no hay problema, ¿vale? Que tengas buena tarde.\n\nSPEAKER: S1\nVenga, hasta luego.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

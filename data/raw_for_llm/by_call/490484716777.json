@@ -1,0 +1,73 @@
+{
+  "call_id": "490484716777",
+  "hubspot": {
+    "call_title": "Call with Paz Luque Torres",
+    "contact_id": "735862150330",
+    "firstname": "Paz",
+    "lastname": "Luque Torres",
+    "email": null,
+    "jobtitle": "Vice Sales Director",
+    "company_name": "Cerdá Group Spain",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto está de baja por maternidad y ha solicitado explícitamente retomar el contacto en uno o dos meses.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que está de baja por maternidad y solicita que se le contacte en un par de meses."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "No reconoce al vendedor ni la marca."
+      },
+      {
+        "quote": "Eh, bueno, pero me pillas de baja, eh, no no voy a poder hacer, sin interesa nada.",
+        "note": "Fricción operativa por situación personal temporal."
+      },
+      {
+        "quote": "Y acabo de ser mamá, así que me pillas con un bebé en brazos.",
+        "note": "Contexto personal que impide la atención a la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no interesa nada.",
+        "function": "kill",
+        "note": "Respuesta automática de rechazo ante llamada en frío, condicionada por su situación personal."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1199,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con Paz?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nPaz, encantado. Soy David, fundador de Vocify. No sé igual te suena de LinkedIn o de mail, no sé si me ubicas.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nVale, a ver, es normal, eh. De todas formas, prácticamente te estoy llamando en frío, que supongo que no serás muy fan de recibir estas llamadas, pero si me dejas 30 segundos te explico rápido y si no te encaja cortamos, ¿te parece?\nSPEAKER: S1\nEh, bueno, pero me pillas de baja, eh, no no voy a poder hacer, sin interesa nada.\nSPEAKER: S2\nAh, bueno, vale, a ver, de todas formas, bueno, si si quieres te comento igual, aunque disculpa si estás de baja que\nSPEAKER: S1\nY acabo de ser mamá, así que me pillas con un bebé en brazos.\nSPEAKER: S2\nUn poco mal, la verdad.\nSPEAKER: S1\nAh, vale, vale. Ah, no te preocupes, no te preocupes.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale, no, si me llamas en otro momento más adelante.\nSPEAKER: S2\nVale, pues sí, si quieres en un mes, dos meses o cuando cuando quieres que te llame.\nSPEAKER: S1\nVale. Sí, así más o menos.\nSPEAKER: S2\nVale, perfecto, pues nada, disculpa. Hasta luego.\nSPEAKER: S1\nVenga, nada, de nada. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

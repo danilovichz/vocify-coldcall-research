@@ -1,0 +1,434 @@
+[
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "¿Puedes enviarme la demo por email para que la vea en un hueco?"
+  },
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "¿Qué aplicaciones utilizáis para la automatización?"
+  },
+  {
+    "call_id": "478276626650",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿Funciona vuestro sistema con nuestras herramientas?"
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Cómo se integra la solución con el CRM actual?"
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Es realmente menos intrusivo que el proceso de control manual actual?"
+  },
+  {
+    "call_id": "478577730774",
+    "company": "NCS Software",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿Es una especie de agente de IA o un bot?"
+  },
+  {
+    "call_id": "478577730774",
+    "company": "NCS Software",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿En qué me beneficia a mí?"
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Cómo se integra la solución con Salesforce?"
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Cómo maneja la herramienta la alta rotación de datos y cambios de responsables en concesionarios?"
+  },
+  {
+    "call_id": "478595021007",
+    "company": "Axial Structural Solutions",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Cómo se realiza la integración técnica con HubSpot?"
+  },
+  {
+    "call_id": "478595021007",
+    "company": "Axial Structural Solutions",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Cómo se gestiona la seguridad y el acceso a los datos del CRM?"
+  },
+  {
+    "call_id": "479551563999",
+    "company": "Roibos",
+    "sector": "it_saas_consulting",
+    "outcome": null,
+    "posture": "evaluate",
+    "quote": "Puedes pasar también un poco más de información en vuestra web?"
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "quote": "¿Hay manera de hacer para que esto realmente funciona sin errores?"
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "quote": "¿Cómo se gestiona la revisión del trabajo realizado por la IA antes de volcar al CRM?"
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Esa API o ese aplicativo qué es para cualquier CRM?"
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Tiene que ser para algunos específicos?"
+  },
+  {
+    "call_id": "479631742189",
+    "company": "Segurma",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "¿Cómo se integra una solución externa con un Odoo altamente personalizado por desarrolladores internos y externos?"
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "¿Cómo se extraen los datos de las llamadas para el seguimiento semanal?"
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "¿Qué nivel de fricción genera el registro manual en el ERP propio para el equipo comercial?"
+  },
+  {
+    "call_id": "481723114731",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "kill",
+    "quote": "¿Cómo garantiza la herramienta la segregación de datos entre diferentes marcas dentro de un mismo grupo empresarial?"
+  },
+  {
+    "call_id": "482236434638",
+    "company": "Inibsa Grupo",
+    "sector": "healthcare_pharma",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "no sé si vosaltres teniu possibilitats d'integració amb MicroStrategy"
+  },
+  {
+    "call_id": "482240631018",
+    "company": "Telergon",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "¿Cumplimenta los datos a través de un diálogo? ¿El bot te va preguntando los datos o cómo es?"
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "¿Cómo funciona la integración con HubSpot?"
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "¿Cuál es el modelo de precios (suscripción por usuario)?"
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "¿La herramienta soporta el idioma inglés para los compañeros de la sede?"
+  },
+  {
+    "call_id": "483521631470",
+    "company": "EarthDaily",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "quote": "¿Cómo se integra Vocify con Gong?"
+  },
+  {
+    "call_id": "483521631470",
+    "company": "EarthDaily",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "quote": "¿Qué valor diferencial aporta Vocify frente a las capacidades de transcripción y análisis de Gong?"
+  },
+  {
+    "call_id": "483537884370",
+    "company": "Vitrolife",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "handoff",
+    "quote": "¿Cómo se integra Vocify con Salesforce comparado con la funcionalidad nativa que ya usamos?"
+  },
+  {
+    "call_id": "483537884370",
+    "company": "Vitrolife",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "handoff",
+    "quote": "¿Qué valor añadido aporta Vocify si ya tenemos registro de voz dentro de la app de Salesforce?"
+  },
+  {
+    "call_id": "483943910618",
+    "company": "Fiction Express",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "¿Cómo funciona?"
+  },
+  {
+    "call_id": "483943910618",
+    "company": "Fiction Express",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "quote": "¿Esto tiene un coste?"
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "¿qué CRM trabajáis?"
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿Cómo se integraría la solución con HubSpot?"
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿Cómo encaja la herramienta en un equipo pequeño de 4 personas?"
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Con qué finalidad?"
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Tenéis una, me puedes decir la página web o algo para poder verlo un poco más en en detalle?"
+  },
+  {
+    "call_id": "485269554398",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Se transcribe?"
+  },
+  {
+    "call_id": "485269554398",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "quote": "¿Es vuestro producto?"
+  },
+  {
+    "call_id": "485286027476",
+    "company": "Top Cable",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿Cuán se adaptará lo tuyo a cargar la información en nuestro sistema?"
+  },
+  {
+    "call_id": "485460220131",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "quote": "¿Qué cuesta?"
+  },
+  {
+    "call_id": "485460220131",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "quote": "¿Cómo funciona la propuesta?"
+  },
+  {
+    "call_id": "485468002517",
+    "company": "JSC Ingenium",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "quote": "¿Existe un proceso de licitación o pliego de condiciones para la adopción de nuevas herramientas de software?"
+  },
+  {
+    "call_id": "487975557339",
+    "company": "Paymentology",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "¿Es un CRM propio o un plugin para cualquier CRM?"
+  },
+  {
+    "call_id": "487975557339",
+    "company": "Paymentology",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "quote": "¿Puede ser cualquier idioma?"
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "¿Es esta funcionalidad nativa de Salesforce o un plugin externo?"
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "¿Cómo se integra con los procesos de automatización de tareas ya existentes en nuestro stack?"
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿Cómo funciona la integración con HubSpot?"
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿La herramienta permite volcar la información directamente en nuestra plantilla de debrief?"
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "quote": "¿La IA es capaz de clasificar la información de forma inteligente o es solo una transcripción?"
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "quote": "¿La herramienta permite adjuntar imágenes a través de voz para los partes de trabajo?"
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "quote": "¿Es posible integrar la actualización por voz con Vtiger para el área de servicio?"
+  },
+  {
+    "call_id": "490013022444",
+    "company": "Numarine",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "delay",
+    "quote": "Are you selling this service?"
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "¿Esta solución ya se está planteando dentro de la implementación de Salesforce?"
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "quote": "¿La herramienta es compatible con la nueva infraestructura de Salesforce?"
+  }
+]

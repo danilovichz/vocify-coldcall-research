@@ -1,0 +1,81 @@
+{
+  "call_id": "484668640497",
+  "hubspot": {
+    "call_title": "Call with Ricardo Gonzalez Menendez",
+    "contact_id": "747156295921",
+    "firstname": "Ricardo",
+    "lastname": "Gonzalez Menendez",
+    "email": "rgonzalez@kps-intl.com",
+    "jobtitle": "EMEA Sales Director at KPS Euman",
+    "company_name": "KPS Measuring Instruments",
+    "industry_raw": "electrical/electronic manufacturing",
+    "domain": "kps-intl.com",
+    "website": "kps-intl.com",
+    "company_object_id": "423741130968"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto es una máquina (IVR) que bloquea el acceso directo al decisor, impidiendo cualquier avance comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es un sistema automatizado (IVR) que actúa como filtro de entrada y no permite la comunicación con el decisor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Hola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.",
+        "note": "Filtro de entrada estándar de una centralita."
+      },
+      {
+        "quote": "Lo siento, pero esta persona no está disponible.",
+        "note": "Barrera operativa de acceso al decisor."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "kps-intl.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://kps-intl.com/",
+    "title": "KPSKPS Measuring Instruments",
+    "meta": "Under KPS brand we design, manufacture and sell products and solutions for the electrical market, always with the highest levels of quality and performance. We conceive and engineer electrical measuring instruments to comply the most demanding European standards. Our high-performance digital clamp meters, multimeters and testers are developed to cover the requirements of any electrical installation.",
+    "what_they_sell_llm": "KPS designs, manufactures, and sells electrical measuring instruments and energy control products for the electrical market.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "channel_partner",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "we design, manufacture and sell products and solutions for the electrical market",
+      "Our high-performance digital clamp meters, multimeters and testers are developed to cover the requirements of any electrical installation",
+      "Worldwide Offices"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 331,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nMi nombre es Dani y quiero hablar con Ricardo.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S1\nLo siento, pero esta persona no está disponible. Si quieres, puedes dejarle otro mensaje después de la señal."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

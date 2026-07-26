@@ -1,0 +1,71 @@
+{
+  "call_id": "478574791887",
+  "hubspot": {
+    "call_title": "Call with Alberto Alvarado Piñero",
+    "contact_id": "735902280940",
+    "firstname": "Alberto",
+    "lastname": "Alvarado Piñero",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "RD Sistemas, S.A.",
+    "industry_raw": "Software Development",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya no ocupa el cargo de director comercial y no tiene capacidad de decisión ni necesidad operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto informa que ya no es director comercial, habiendo dejado su puesto para ser funcionario público, y redirige al vendedor hacia su sucesor, Ignacio Loureiro."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te ubico. Perdóname.",
+        "note": "Fricción inicial típica de una llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Lamentablemente no voy a ser tu oportunidad. Yo dejé de ser director comercial hace ya dos años.",
+        "function": "kill",
+        "note": "El prospecto utiliza su cambio de rol profesional para cerrar la posibilidad de venta de forma definitiva."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "El actual director comercial es Ignacio Loureiro... es la persona que preparé y que quedó en sustitución mía.",
+        "type": "team_structure",
+        "note": "Identifica claramente al tomador de decisiones actual y su relación profesional con él."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 5943,
+    "text": "SPEAKER: S1\nSí. Buenos días. Hola. Buenos días, Alberto. Sí, Buenos días. Hola, Alberto. Buenos días. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. No, no te ubico. Perdóname. Lo siento mucho. No, no te preocupes, hombre. Para nada. No hay que preocuparse. Bueno, primero Alberto, te llamo en frío. Vale. Te lo digo de entrada, porque sé que no te gusta recibir estas llamadas. Igual que a mí tampoco hacerlas. Pero bueno, si me das 30 segundos. Y si no encaja, pues cortamos. Tienes 30 segundos. Pero vamos. Encantado de escucharte. Además, estoy aquí esperando a las niñas que salgan del cole y salen dentro de exactamente diez minutos. Así que fíjate si tenemos tiempo. Hay tiempo. Hay tiempo. Vale, perfecto. Pues mira, Alberto, te lo digo. Vale. Básicamente lo que estoy diciendo ahora me estoy riendo de directores comerciales. Vale, de del sector. Y básicamente porque, bueno, nosotros habíamos sido comerciales y porque nos hemos encontrado con un problema que parece bastante común. Vale. Básicamente, después de una llamada, una visita, una demo, los comerciales o se olvidan de actualizar el CRM o directamente no lo actualiza porque da pereza. Entonces, Alberto, no sé si eso es bueno. Sí, hombre, por supuesto. La falta, la falta de trazabilidad, son eso, son pérdidas de oportunidades, desde luego. Ostras, qué bien! Me alegra que me lo confirmes. Y bueno, básicamente. Alberto, lo que hemos pensado nosotros es oye, en vez de que tengan que escribir o apretar notas manualmente, decimos Oye, y si el comercial coge y manda un audio de WhatsApp o aprieta un botón en el ordenador, habla 30 segundos en plan oye, he hablado con Alberto, tiene que ir presupuesto próximo paso es tal y el CRM se actualiza solo. Ajá. Entonces, básicamente yo te quería comentar, Alberto. La idea aquí no es venderte nada, sino simplemente es saber. Pues oye, cuadrar 20 minutos cuando te venga bien, Sobre todo recolectar tu feedback, escucharte a ti. Si acabamos trabajando juntos, oye, yo por mí encantado. Pero sobre todo, lo que más me interesa es oye, al final escucharte porque tienes bagaje al final como director comercial y saber oye si tiene sentido esto o no? Básicamente es tu opinión. Nada te lo te voy a responder 30 segundos De verdad? Porque lamentablemente no voy a ser tú. Tu oportunidad. Y te voy a explicar por qué. Yo dejé de ser director comercial hace ya dos años. Ahora ya soy. Soy. Soy funcionario. Funcionario del Estado. Me saqué, me saqué una oposición. Lo que pasa. Sabes que todavía no he. No lo he publicado en LinkedIn. Bueno, por temas puramente míos. No, no, no es por nada más. No. Entonces saqué una oposición. Un, una, dos y. Y ahora mismo este formo parte del Ministerio, así que no te voy a poder ayudar ahora mismo mucho en eso. Ostras, no, pero oye. Brutal. Brutal. Oye, felicidades por. Por el. Muchas gracias. Muchas gracias. Muchas gracias. Sí, La verdad es que después de tantos años, hubo una oportunidad. Un acuerdo con la empresa y. Y mira, sabes que son oposiciones muy duras, que a veces es difícil compaginar trabajo con con estudio. Entonces. Bueno, pues tuve que. Tuve que rechazar o tuve que dejar, ya te digo, llegando a un acuerdo con RR. Sistemas, que es la la empresa legal a la que pertenecía. Bueno, y también soy soy parte propietario, soy socio de la misma, no? y al final le saqué la posición y ahora mismo estoy en el Ministerio de Función Pública, Así que ya te digo, ojalá tuviésemos CRM. Ojalá. Claro.\nSPEAKER: S2\nAhí sería brutal. Ya ahí sería brutal. Oye, nunca.\nSPEAKER: S1\nPero nunca se sabe. Me guardo tu contacto si alguna vez tenemos la oportunidad. Es bueno tener siempre también y esto es importante, no muchos contactos en el en la empresa privada, porque al fin y al cabo sabes que se hacen muchas concesiones y licitaciones. Entonces siempre hay que tenemos, tenemos que tener en la vista a todas las empresas.\nSPEAKER: S2\nEso es, eso es brutal. No, Y eso es justo en un proyecto que hemos empezado hace nada menos de un mes y ahora estamos intentando recolectar feedback, hablar con directores comerciales, hablar un poco.\nSPEAKER: S1\nClaro. De todas maneras, yo te. Yo con mucho gusto. Si ves LinkedIn, el actual director comercial es Ignacio Loureiro, lo vas a ver porque vale, entonces cuando veas el perfil y las personas que hay, es el que básicamente publica, publica las noticias y entonces le vas a tener localizado.\nSPEAKER: S2\nEntonces si lo veo por aquí. Sí, sí, por.\nSPEAKER: S1\nEso, por, por respeto, no te voy a dar el. Por temas de confidencialidad no confidencialidad. No te puedo dar su número, pero. Pero por LinkedIn, seguramente si le escribes, él es un. Es un tío maravilloso. Así que fue la persona. Ya te digo que que preparé y que quedó en sustitución mía. Entonces. Bueno, oye, pues inténtalo con él.\nSPEAKER: S2\nVale, Fenomenal. Perfecto. Pues sí, probaré con Ignacio entonces. Y nada. Oye, Muchísimas, muchísimas gracias. Que nada.\nSPEAKER: S1\nHombre, Nunca se sabe. El mundo es un pañuelo, eh? Quizás nos volveremos a encontrar.\nSPEAKER: S2\nSeguramente. Seguramente. Eso es. Y oye, Nada. Espero que estés bien ahora en tu labor.\nSPEAKER: S1\nSí. No, hombre, es otro mundo. Es otro mundo. No tiene nada que ver, eso es seguro.\nSPEAKER: S2\nPero bueno, lo bueno es que ahora puedes recoger a mitad del día a las niñas tranquilas.\nSPEAKER: S1\nHay cosas positivas. Efectivamente. Efectivamente hay. Hay cambios, hay cambios buenos, hay cambios, buenos cambios buenos.\nSPEAKER: S2\nEso es, eso es perfecto. Vale, Alberto. Pues nada, no te. No te robo más tiempo. Que vaya todo genial. Muchísimas gracias por. Por todo. Eh? No, por.\nSPEAKER: S1\nFavor. Siempre. Gracias a ti. Estamos en contacto. Y por favor, siempre ten este número para cualquier cosa que puedas necesitar.\nSPEAKER: S2\nVale, Alberto Perfecto. Pues muchísimas gracias.\nSPEAKER: S1\nUn abrazo. Chao.\nSPEAKER: S2\nUn abrazo igualmente. Chao, Chao.\nSPEAKER: S3\nChao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

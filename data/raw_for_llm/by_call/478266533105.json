@@ -1,0 +1,81 @@
+{
+  "call_id": "478266533105",
+  "hubspot": {
+    "call_title": "Call with Alberto Sabaté Antón",
+    "contact_id": "735836832966",
+    "firstname": "Alberto",
+    "lastname": "Sabaté Antón",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "Seidor Tech",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto se cierra en banda alegando falta de autoridad y uso de herramientas corporativas sin dar pie a profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada argumentando que es una multinacional con herramientas propias y que él no tiene capacidad de decisión sobre el stack tecnológico."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Dígame. Hola, Alberto. Sí. Quién es?",
+        "note": "Fricción inicial de identificación en llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Nosotros tenemos productos para esto.",
+        "function": "kill",
+        "note": "Afirmación genérica sin especificar qué usan ni qué problemas tienen."
+      },
+      {
+        "quote": "No soy yo la persona. Ni tampoco aplica.",
+        "function": "status_protect",
+        "note": "Escudo para evitar la conversación alegando falta de autoridad."
+      },
+      {
+        "quote": "No, no te lo puedo decir.",
+        "function": "kill",
+        "note": "Cierre total de la comunicación ante la pregunta de validación técnica."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "es una multinacional muy grande.",
+        "type": "team_structure",
+        "note": "Contexto de empresa que implica procesos de compra complejos y centralizados."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2194,
+    "text": "SPEAKER: S1\nDígame. Hola, Alberto. Sí. Quién es? Hola, Alberto. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Un segundito, por favor. Sí, claro. Hola. Me oyes? Sí. Me oyes? A mí también. Sí. Ahora dime. Fundador de, eh, Fundador de. De Vocify. No sé si me ubicas de LinkedIn o de. De Gmail. Sí, no sé. No, no. Vale, tranquilo. Seguramente. Aparentemente normal. Primero de todo, Alberto, esto es una llamada en frío. Vale. Sé que no te gusta recibirlas. Igual que a mí Hacerlas tampoco. Lo que no sé si tienes 30 segundos. Y si no encaja? Pues cortamos.\nSPEAKER: S2\nVale. Pero qué me quieres ofrecer?\nSPEAKER: S1\nDe momento, ofrecer nada. Simplemente escucharte. Ya que vamos trabajando juntos, pues más que mejor. Pero es simplemente porque he visto que llevas tiempo. Pues llevando equipos comerciales, eh, trabajando pues este segmento y básicamente hemos creado un producto, eh? Estamos en fase inicial que básicamente ayuda a los comerciales después de cada reunión, pues reducir toda la burocracia de actualizar el CRM, hacer los seguimientos. Pues de una forma más eficiente.\nSPEAKER: S2\nEntonces me parece que te equivocas. Pero perdona, eh? Me parece que te equivocas de personas. Sí. A quién está? A quién estás llamando?\nSPEAKER: S1\nEstoy llamando a Alberto Sabaté y director comercial de. De Seidor. No sé si es tu caso.\nSPEAKER: S2\nVale, Vale. Si es así. Si. Si es así. Sí. Lo que pasa es que nosotros tenemos productos para esto. Entonces. No, no, ni ni tampoco. Yo soy decisor de los productos que usamos porque es una. Es una multinacional muy grande. Vale, entonces. No, no soy yo la persona. Ni tampoco aplica. Vale, entonces tampoco te diría que sí. Te diría que lo dejáramos porque. No, no, al final no, no, no, no voy a poder ayudarte en nada. Ni tampoco se puede materializar en nada porque ya tenemos aplicaciones para esto. Vale?\nSPEAKER: S1\nSí, 100% vale. Ok. Y así como feedback por saber qué estáis utilizando ahora para actualizar el Salesforce o HubSpot. Simplemente curiosidad por porque no sirve para en esta fase inicial. O sea.\nSPEAKER: S2\nNo, no, no te. No te lo puedo decir. Venga. Gracias. De acuerdo. Gracias.\nSPEAKER: S1\nHasta luego. Bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

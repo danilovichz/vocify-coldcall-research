@@ -1,0 +1,94 @@
+{
+  "call_id": "481665655020",
+  "hubspot": {
+    "call_title": "Call with Philippe Mean",
+    "contact_id": "747076371659",
+    "firstname": "Philippe",
+    "lastname": "Mean",
+    "email": "philippe.m@h2site.eu",
+    "jobtitle": "Deputy Director Business Development and Sales",
+    "company_name": "H2SITE",
+    "industry_raw": "machinery",
+    "domain": "h2site.eu",
+    "website": "h2site.eu",
+    "company_object_id": "423651814641"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "energy_renewables",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": null,
+    "crm_shallow_extract": null,
+    "sentiment_shallow_extract": null,
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión para la próxima semana tras la insistencia del vendedor, mostrando apertura a evaluar la solución.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto confirma el uso de HubSpot y, aunque inicialmente intenta delegar la información a un responsable, termina aceptando una reunión para la próxima semana tras la insistencia del vendedor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "esta semana seguro que no, que estamos ahí con con mucha gente de vacaciones",
+        "note": "Fricción operativa temporal por vacaciones."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "se lo haré llegar a la persona responsable del del CRM en la empresa",
+        "function": "handoff",
+        "note": "Intento clásico de desviar la venta hacia un tercero inexistente o no especificado."
+      },
+      {
+        "quote": "Yo tengo una visión sobre ello, pero me puedes pasar la la información y ya ya lo lo lo gestiono internamente",
+        "function": "delay",
+        "note": "Intento de cerrar la llamada sin comprometerse a una reunión."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Yo yo estoy usando HubSpot.",
+        "type": "stack_crm",
+        "note": "Confirmación del stack tecnológico actual."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "h2site.eu",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://h2site.eu/",
+    "title": "Enabling Hydrogen Transportation for a Sustainable Future | H2SITE Industrial Company",
+    "meta": "At H2SITE, we enable the sustainable transport of hydrogen by converting it to high purity prior to use.",
+    "what_they_sell_llm": "H2SITE provides membrane reactor technology to extract and purify hydrogen from carriers like ammonia, methanol, or existing gas pipelines.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "H2SITE Industrial Company",
+      "membrane reactor technology allows hydrogen to be separated from molecules",
+      "decarbonize hard to abate industrial sectors, heavy duty mobility"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3100,
+    "text": "SPEAKER: S1\nHola, muy buenas.\n\nSPEAKER: S2\nHola, ¿qué tal?\n\nSPEAKER: S1\nSí, soy yo. Sí, hola. Mira, encantado, soy David, fundador de Vocify. No sé si te suena de LinkedIn o de mail.\n\nSPEAKER: S2\nSí. Sí, te suena.\n\nSPEAKER: S1\nVale, bueno, antes que nada, aunque te suene, eh decirte que te estoy llamando en frío, eh, que si tienes 30 segundos, te lo explico muy rápido.\n\nSPEAKER: S2\nVale, sí, sí, sí.\n\nSPEAKER: S1\nMira, ahora estoy reuniéndome con directores comerciales de tu sector y es que nos estamos encontrando con un un problema que parece bastante común y es que cuando hay una visita, una llamada, una demo, los comerciales a veces se olvidan de actualizar el CRM o directamente no lo no lo actualizan porque da pereza, no sé si te suena eso.\n\nSPEAKER: S2\nEh, bueno, depende, depende del CRM que que se use, ¿no?\n\nSPEAKER: S1\nMhm. Pero a ver. ¿Qué qué CRM utilizáis vosotros?\n\nSPEAKER: S2\nYo yo estoy usando HubSpot.\n\nSPEAKER: S1\nHubSpot. Vale, perfecto, genial. Nosotros con con HubSpot eh es con el que mejor trabajamos y mira, lo que estamos haciendo es que nosotros en vez de escribir, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador, habla 30 segundos, tipo, he hablado eh con Javier, tiene presupuesto X, el próximo paso es tal y el CRM de HubSpot eh se actualiza solo.\n\nSPEAKER: S2\n¿Sabes? En vez de en vez de tener que ponerlo manualmente.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale. Pues si si tienes ahí alguna presentación o o del producto o cualquier cosa, me me se lo haré llegar a la persona responsable del del CRM en la empresa.\n\nSPEAKER: S1\nVale, ¿y quién es la persona responsable? O sea, ¿tú no te encargas de estos temas?\n\nSPEAKER: S2\nYo tengo una visión sobre ello, pero me puedes pasar la la información y ya ya lo lo lo gestiono internamente, si te parece.\n\nSPEAKER: S1\nVale, mira, nosotros lo que solemos hacer es tener una pequeña videollamada de unos 15 minutos, incluso menos, y te lo explicamos todo bien.\n\nSPEAKER: S2\n¿Sabes? Todo para que tú lo entiendas bien, porque te podemos hacerte ahorrar mucho tiempo y más si trabajas con HubSpot, ¿sabes? Que que, o sea, podemos hacer ahorrar mucho tiempo a los comerciales, es un método que está funcionando bien y y es por eso, o sea, a través de audio, pero bueno, en una videollamada estaría estaría mejor.\n\nSPEAKER: S1\nVale, pues si si si te parece, te te te puedo contestar a este número que que voy a ver un poco internamente cómo están eh las las disponibilidades, que esta semana seguro que no, que estamos ahí con con mucha gente de vacaciones, pero si si si si si te parece, lo miro las disponibilidad y te hago una propuesta.\n\nSPEAKER: S2\nVale, ¿te parece para la semana que viene?\n\nSPEAKER: S1\nEh.\n\nSPEAKER: S2\n¿Te parece para la semana que viene, tipo el lunes o el martes? Eh, podemos hacer una llamada, como tú dices, y si quieres déjame tu correo y y te lo digo por ahí, ¿te parece?\n\nSPEAKER: S1\nVale, pues te te te mando mi correo ahora por por mensaje, si te parece, ¿vale?\n\nSPEAKER: S2\nVale, okay.\n\nSPEAKER: S1\nEstupendo, muchas gracias. Hasta luego.\n\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": false,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "n_calls_in_catalog": 276,
+  "outcomes": {
+    "callback_scheduled": 61,
+    "gatekeeper_redirect": 23,
+    "not_interested": 130,
+    "send_email": 38,
+    "meeting_booked": 12,
+    "wrong_person": 6,
+    "null": 6
+  },
+  "postures": {
+    "delay": 73,
+    "evaluate": 29,
+    "fit_break": 64,
+    "kill": 64,
+    "champion_no_authority": 35,
+    "unclear": 9,
+    "null": 1,
+    "handoff": 1
+  },
+  "sectors": {
+    "energy_renewables": 28,
+    "manufacturing_industrial": 57,
+    "it_saas_consulting": 107,
+    "auto_mobility": 21,
+    "unknown": 3,
+    "real_estate": 18,
+    "education_training": 16,
+    "healthcare_pharma": 5,
+    "financial_insurance": 11,
+    "travel_leisure": 9,
+    "other": 1
+  },
+  "calls_with_smoke": 226,
+  "calls_with_real": 185,
+  "calls_only_smoke": 64,
+  "calls_only_real": 23,
+  "calls_both_smoke_real": 162,
+  "calls_neither_smoke_real": 27,
+  "calls_with_transcript": 275,
+  "calls_with_domain": 118,
+  "calls_with_web_enrich": 105,
+  "smoke_quote_items": 331,
+  "real_quote_items": 344,
+  "channel_noise_items": 457,
+  "eval_question_items": 54,
+  "pain_evidence_items": 62,
+  "real_type_item_counts": {
+    "team_structure": 70,
+    "stack_crm": 88,
+    "process_control": 94,
+    "buying_process": 33,
+    "fit_break": 24,
+    "other": 9,
+    "pain": 22,
+    "budget": 3,
+    "eval_question": 1
+  },
+  "smoke_function_item_counts": {
+    "delay": 80,
+    "handoff": 50,
+    "status_protect": 89,
+    "kill": 88,
+    "polite_exit": 24
+  },
+  "contingent_on_llm_labels": {
+    "has_real_and_evaluate": 27,
+    "has_real_total": 185,
+    "no_real_and_evaluate": 2,
+    "no_real_total": 91,
+    "has_real_and_kill": 27,
+    "no_real_and_kill": 37
+  }
+}

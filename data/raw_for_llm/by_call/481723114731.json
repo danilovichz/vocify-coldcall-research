@@ -1,0 +1,88 @@
+{
+  "call_id": "481723114731",
+  "hubspot": {
+    "call_title": "Call with BARTOLOME COLL",
+    "contact_id": "735876671737",
+    "firstname": "BARTOLOME",
+    "lastname": "COLL",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "Autovidal",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto tiene un sistema de control de CRM que ya resuelve el problema de la pereza administrativa y tiene políticas de seguridad que bloquean la adopción de herramientas externas.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la herramienta argumentando que su CRM actual (MB Plus) ya obliga a los comerciales a actualizar datos bajo bloqueo de sistema. Deriva la decisión al departamento de marketing por políticas de cumplimiento y seguridad de datos entre marcas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Vale, Dani, dime exactamente de de dónde me has llamado tú?",
+        "note": "Verificación de identidad al final de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "esto lo llevan directamente al departamento de marketing",
+        "function": "handoff",
+        "note": "El prospecto utiliza la jerarquía corporativa para evitar la evaluación directa."
+      },
+      {
+        "quote": "yo salirme un poco del ramo de según qué tipo de información, es que no la puedo dar.",
+        "function": "status_protect",
+        "note": "Escudo de seguridad para evitar profundizar en el proceso de decisión."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos un programa que es MB Plus y claro, esto aquí tiene una ventaja, que si no lo actualizas te bloquea al día siguiente el el el programa",
+        "type": "process_control",
+        "note": "El prospecto tiene un sistema de control de cumplimiento estricto (hard-stop) que elimina el dolor de la falta de actualización."
+      },
+      {
+        "quote": "yo controlo, por ejemplo, si entran leads, soy yo el que los distribuyo",
+        "type": "team_structure",
+        "note": "El prospecto tiene un rol activo en la gestión y distribución de leads."
+      },
+      {
+        "quote": "Wolku está trabajando con con algunas marcas y justamente dentro del mismo grupo utilizan... esto es un problema.",
+        "type": "fit_break",
+        "note": "Preocupación real por la fuga de datos o mezcla de información entre marcas del mismo grupo automotriz."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo garantiza la herramienta la segregación de datos entre diferentes marcas dentro de un mismo grupo empresarial?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 9262,
+    "text": "SPEAKER: S1\nAhora sí, Bartolomé.\nSPEAKER: S2\nSí, ahora.\nSPEAKER: S1\nMuy bien.\nSPEAKER: S2\nSí, bastante.\nSPEAKER: S1\nVale, vale, vale, perfecto. Eh, pues nada, Bartolomé, lo que te comentaba, ¿vale? Soy, soy Dani, fundador de Vocify y bueno, te llamo totalmente en frío, no hemos hablado nunca antes. Eh, bueno, te cojo mejor momento ahora. Eh, y nada, principalmente te llamo porque estoy hablando con directores comerciales del del sector, ¿vale? Bueno, más que nada, bueno, está bien, hemos sido comerciales dentro de del mundo. Y eh, nos dimos cuenta de un problema muy común, ¿vale? Que después de pues cada visita con un cliente, cada interacción, o los comerciales o no actualizan el CRM, por pereza o porque no hay tiempo, o lo dejan para luego. No sé si es el caso con tu equipo, tienes que estar corriendo detrás de ellos.\nSPEAKER: S2\nNo, no. No, porque además es que, a ver, me hablas de alguna marca concreta?\nSPEAKER: S1\nEh, yo te hablo desde Vocify, bueno, básicamente la startup que que he empezado.\nSPEAKER: S2\nYa, es que nosotros tenemos un programa, es Mercedes Benz, tenemos un programa que es MB Plus y claro, esto aquí tiene una ventaja, que si no lo actualizas te bloquea al día siguiente el el el programa, por lo tanto no puedes continuar. O sea, yo no no necesito vigilancia para esto, ¿eh? Ellos mismos se autovigilan porque saben que si no actualizan tanto leads como como visitas, como fichas que salgan, al día siguiente se le bloquea y no no pueden hacer ni ofertas ni nada.\nSPEAKER: S1\nEs la mejor idea que he escuchado en mucho tiempo, ¿eh?\nSPEAKER: S2\nNo, pues esto lo tiene Mercedes Benz hace un montón de tiempo, ¿eh? Yo te hablo desde furgonetas, eh, porque yo turismo no no toco, pero lo mío son furgonetas. Sí. Y soy director comercial hace muchos años y desde que se implantó MB Plus, primero entró con turismos. Sí. Y hace unos años entró con furgonetas y tiene esta gran ventaja, o sea, ya lo saben ellos perfectamente. No soy yo el que les tengo que ir vigilando. Es verdad que yo controlo, por ejemplo, si entran leads, soy yo el que los distribuyo, entonces, claro, a mí soy yo el que me tengo que dar rapidez en traspasárselos a ellos. Pero lo que es continuación, eh, ¿cómo se dice? Mmm, seguimiento, todo esto, ellos saben que si han programado para una fecha y no han hecho seguimiento, pues al día siguiente cuando van a utilizarlo, no pueden utilizarlo hasta que no hayan hecho el el seguimiento, ¿eh?\nSPEAKER: S1\nTotal, ahí ya no puedes trabajar. Exacto, no, muy buen método.\nSPEAKER: S2\nEs que no pueden hacer nada cerca. No pueden entrar ni ni ni en el programa, no pueden mirar si, yo que sé, que a primera hora le llama un cliente y le diga, me puedes mirar cómo está mi furgoneta a ver si llega, no te lo puedo mirar. No te lo puedo mirar.\nSPEAKER: S1\nSí, por eso van al día. O sea, este problema la verdad es que no lo tengo.\nSPEAKER: S2\nPues muy bien, me gusta mucho la solución y aquí nos dimos cuenta de eh del segundo problema, ¿vale? Que básicamente que los comerciales suelen perder pues cierto tiempo administrativo, que bien, es evidente, ¿no? Eh, a la semana en eso. Y aquí lo que pensamos es, oye, y si ahora con todo el mundo, con toda la tecnología que hay, con la IA, en vez de que estén manualmente eh rellenando los campos, apretando botones, rellenando eh pues con el teclado, nosotros lo que pensamos es, oye, y si con una nota de voz, enviando un contacto de WhatsApp o una nota de voz eh pues grabando desde el ordenador, hablan 30 segundos al estilo, he hablado con Bartolomé, quiere este modelo, tiene este presupuesto y esto pam, directamente se coge y se actualizan pues los campos del CRM, se crean las tareas, se envían los correos, básicamente se convierte en eso.\nSPEAKER: S2\nSí, lo que pasa es que esto es un poquito delicado.\nSPEAKER: S1\nClaro.\nSPEAKER: S2\nPorque si se trabaja solamente este esta aplicación con una marca, vale, pero si esta marca da opciones a que puede quedarse reflejado esta marca, no, esta aplicación que queda reflejado en otras marcas, eso es un problema.\nSPEAKER: S1\nA a qué te referías con con otras marcas?\nSPEAKER: S2\nExactamente. Existe, sí, sí, claro. Lo sé, lo no no trabajo yo, pero trabajan compañeros míos y lo sé que, por ejemplo, Wolku está trabajando con con algunas marcas y justamente dentro del mismo grupo utilizan, claro, esto es un problema.\nSPEAKER: S1\nClaro.\nSPEAKER: S2\nPorque no tiene por qué el comercial de Santana eh dar información y esto se mezcla con la información del que también tiene, en el caso, por ejemplo, de creo que es eh fotón camiones.\nSPEAKER: S1\nClaro.\nSPEAKER: S2\nSi en el mismo grupo lo mismo, pues claro, toda esta información va con uno y con otro. Para el grupo formidable, pero para independencia independencia de las marcas, esto no es bueno.\nSPEAKER: S1\nClaro. Sí, no, exacto, aquí no no hay problema, porque al final es eh o sea, cada comercial pues que lleve sus leads y sus marcas y todo lo que sostiene, eso no no es el problema. O sea, el principal concepto eh es lo que te comento, que en vez de estar pues manualmente coordinando los campos, directamente con una nota de voz, el comercial pues puede actualizar sus propios registros, eh actualizarlos eh y hacer tareas y básicamente pues cualquier acción que haría a mano, que la haga con voz, básicamente. Esa es la la idea.\nSPEAKER: S2\nYa.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nYa. Bueno, pues rapidez rapidez y agilidad no no no es malo, al contrario. Porque todo lo que dices queda ya reflejado. Eh, exactamente. Sí, de hecho, Wolki está Wolku está empezando a trabajar así. Ah, ostras, qué bien, pues qué bien. Eh, y nada, lo que yo te quería proponer, Bartolomé, más que nada, era que bueno, que independientemente de que, oye, si acabamos trabajando juntos, yo por mí genial, pero sobre todo pues tener tu tu opinión, tu feedback, escucharte y no sé si sería mala idea que programáramos un huequito de 20 minutos cuando tú me digas, eh para sobre todo tener tu tu opinión, enseñártelo y oye, pues eh llevarnos tu tu feedback, básicamente.\nSPEAKER: S2\nSí, lo que pasa es que esto, mira, yo te voy a decir una cosa, esto lo llevan directamente al departamento eh de marketing. O sea, todo el tema de de seguimiento, CRM, que sean marcas que utilizan aplicaciones externas a la marca, esto se está llevando directamente eh con el departamento de marketing. Yo lo que te puedo decir es mmm un un correo electrónico de la directora de marketing y que te puedas poner en contacto con él, le puedes decir que has estado hablando conmigo, yo se lo comentaré mañana por la mañana.\nSPEAKER: S1\nAh, vale, sí.\nSPEAKER: S2\nPorque le quieres plantear tú esto, porque de hecho, a nivel general se había trabajado con Wolku y ahora pues se ha paralizado, pero hay otras marcas que están trabajando con Wolku.\nSPEAKER: S1\nMhm.\nSPEAKER: S2\nClaro, no, tiene sentido.\nSPEAKER: S1\nNo, aquí lo que normalmente solemos hacer, más que nada porque evidentemente, nosotros cuando ya empezamos a trabajar, sí que hablamos con el equipo de marketing o el equipo de tecnología. Lo que ahora principalmente, como es algo que beneficia te beneficia a ti y al final tus comerciales, lo que nos gusta es escucharte como a ti y en el caso de que pueda llegar a encajar de que te funcione a ti, ahí ya se normalmente hablamos con el equipo de marketing, es como lo solemos.\nSPEAKER: S2\nYa, pero bueno, eh, este tipo de situaciones yo no no no me sale mal hablarte así, no te puedo ayudar en este caso. No, no hay problema, no hay problema alguno, claro, no, no, no te preocupes. Vale, Ah, porque además yo estoy muy muy muy cerrado con todas las las particularidades que tiene una marca que es Mercedes Benz, por lo tanto, yo salirme un poco del ramo de según qué tipo de información, es que no la puedo dar.\nSPEAKER: S1\nNo, no hay problema alguno, no, no, no te preocupes, es hombre, lo lo lo entiendo completamente.\nSPEAKER: S2\nA a qué a qué correo lo lo podría pasar eh lo que hemos comentado?\nSPEAKER: S1\nMira, te voy a dar un correo que es A ver, dónde está. Aquí. Aquí, mira. Eh. ¿Tienes para apuntar tú?\nSPEAKER: S2\nEh, sí, sí, sí, tengo.\nSPEAKER: S1\nVenga. Patricia. Patricia, okay. .puerto .puerto @ Sí. grupovidal.com. grupovidal.com. Vale, de acuerdo, perfecto. Vale, Dani, dime exactamente de de dónde me has llamado tú?\nSPEAKER: S2\nSí. Eh, de Vocify, de de la startup, de bueno, de la startup que que hemos empezado. Soy soy el fundador, básicamente, sí, sí, sí. Vale. Eso es.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nOkay. Vale, porque yo le informaré un poco mañana por la mañana cuando la vea, porque ya no está ahora. Viene viene por la mañana hasta las 4:00 por ahí.\nSPEAKER: S1\nSí, no hay problema.\nSPEAKER: S2\nYo le informaré que tú le vas a mandar este correo, si quieres se lo mandas mañana a media mañana y ya está.\nSPEAKER: S1\nVale, fenomenal, perfecto. Genial, perfecto, pues hacemos así, entonces, Bartolomé. Mil gracias, eh? Te agradezco muchísimo.\nSPEAKER: S2\nNo, nada, por favor, y perdona las veces que me has llamado, que justamente me has pillado en mal momento, pero bueno, tiene que estar hasta arriba, es normal, no te preocupes.\nSPEAKER: S1\nVale, pues muchas gracias, Bartolomé, que tengas un buen día.\nSPEAKER: S2\nMuy bien, encantado. Cuídate. Chao. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

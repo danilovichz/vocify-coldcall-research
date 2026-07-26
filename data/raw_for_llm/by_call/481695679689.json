@@ -1,0 +1,103 @@
+{
+  "call_id": "481695679689",
+  "hubspot": {
+    "call_title": "Call with Angel Mas",
+    "contact_id": "735868778724",
+    "firstname": "Angel",
+    "lastname": "Mas",
+    "email": "angel.mas@bianna.com",
+    "jobtitle": "Director comercial división termodinámica",
+    "company_name": "Bienna",
+    "industry_raw": "Renewable Energy Equipment Manufacturing",
+    "domain": "bienna.com",
+    "website": "bienna.com",
+    "company_object_id": "423831866575"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "energy_renewables",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite no tener autoridad sobre la decisión y redirige al vendedor hacia el director comercial corporativo, aunque se muestra abierto a revisar la información.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no es el decisor sobre la gestión del CRM, delega la responsabilidad en un director comercial corporativo y solicita información por email para evaluar si el producto encaja con su operativa en Salesforce."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No sé si te cojo un poco mejor ahora.",
+        "note": "Fricción inicial de disponibilidad."
+      },
+      {
+        "quote": "Pues si me dices el nombre de la empresa.",
+        "note": "Fricción de reconocimiento de marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Trabajamos con Salesforce y la verdad es que rellenamos normalmente todo.",
+        "function": "status_protect",
+        "note": "Afirmación genérica para cerrar la conversación sobre el dolor de la carga manual."
+      },
+      {
+        "quote": "Pásame, pásame un un correo con eso que me estás diciendo",
+        "function": "delay",
+        "note": "Táctica de 'mándame info' para finalizar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos un director comercial corporativo, entonces no depende ni el el de seguido, no, sobre estos asuntos.",
+        "type": "team_structure",
+        "note": "Identifica claramente que él no es el decisor y quién ostenta el cargo."
+      },
+      {
+        "quote": "Trabajamos, trabajamos con Salesforce",
+        "type": "stack_crm",
+        "note": "Confirma el CRM utilizado por la empresa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "bienna.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://bienna.com/",
+    "title": "BIENNA Flooring | Schweizer Bodenbeläge für Wohn- und Objektbereiche",
+    "meta": "BIENNA Flooring ist Ihr Schweizer Spezialist für Bodenbeläge. Parkett, LVT, Teppiche und textile Lösungen für private und professionelle Projekte.",
+    "what_they_sell_llm": "Bienna vende y suministra suelos, incluyendo parquet, LVT y soluciones textiles para proyectos residenciales y comerciales.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Schweizer Spezialist für Bodenbeläge",
+      "Parkett, LVT, Teppiche und textile Lösungen",
+      "für private und professionelle Projekte"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3420,
+    "text": "SPEAKER: S1\n¿Hola?\nSPEAKER: S2\nHola, Ángel.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Ángel. Eh, ¿qué dijo usted? Yo me veo un toque antes y estaba ocupado. No sé si te cojo un poco mejor ahora.\nSPEAKER: S1\nSí, sí, dime.\nSPEAKER: S2\nSí, vale, perfecto. Eh, nada, soy Dani, fundador de de Vocify. Eh, bueno, no sé si me ubicas o de LinkedIn o de mail, de algún lado.\nSPEAKER: S1\nPues si me dices el nombre de la empresa.\nSPEAKER: S2\nSí, de de de Vocify. Vale. Puede ser que no nos ubiques, no no hay problema. Eh, bueno, básicamente te llamo, Ángel, porque me estoy reuniendo con con directores comerciales, vale, del sector. Eh, más que nada porque, bueno, nosotros también hemos trabajado eh como comerciales y porque nos dimos cuenta de un problema brutalmente común, eh que es básicamente que al acabar cada cualquier reunión, eh visita con cliente, demo, lo que sea, eh los comerciales o no rellenan el CRM, eh o lo dejan para luego. No sé si si es el caso con con tu equipo en Viana.\nSPEAKER: S1\nBueno, es que yo la dirección comercial, pero tenemos un director comercial corporativo, entonces no depende ni el el de seguido, no, sobre estos asuntos. Tendrías que hablarlo con él.\nSPEAKER: S2\nMhm. Vale, okay. Eh, vale. Y bueno, saber si incluso tiene sentido para molestarlo o no. Eh, es algo que que suele pasar o tú como comercial realmente, bueno, también rellenas directamente lo que hay y y ya está, no es que sea un un problema.\nSPEAKER: S1\nTrabajamos, trabajamos con Salesforce y la verdad es que rellenamos normalmente todo.\nSPEAKER: S2\nVale. Ah, mira, justamente nosotros trabajamos con Salesforce eh directamente, o sea, con HubSpot y Salesforce y, bueno, básicamente eh coméntame si tiene sentido hablarlo con él o no. Eh, más que nada porque pensamos es, oye, Sí, que me mandes. Sí, y tienes alguna información que enviar por correo, eh yo es la por rebotar.\nSPEAKER: S1\nVale, ostras, vale, perfecto.\nSPEAKER: S2\nVale, para proporcionarte datos para una llamada, ¿no?\nSPEAKER: S1\nSí, no, no, no, por supuesto, no no no te pido eso, simplemente quería saber si tiene sentido molestarlo o no, porque por eso, porque nosotros lo que pensamos es, oye, si en vez de estar ahí manualmente eh rellenando campos, creando tareas y demás, si con una nota de voz de WhatsApp o literalmente apretando un botón, hablo 30 segundos al estilo, he hablado con Ángel, tiene este presupuesto, próximo paso es tal y directamente se coge y se actualiza en en Salesforce. Básicamente eso.\nSPEAKER: S1\nPásame, pásame un un correo con eso que me estás diciendo y oye, es un tío joven, con ganas, yo. Te digo que puede entrar, por eso te estoy diciendo que me mandes un correo, si no te diría de plano que no y ya está.\nSPEAKER: S2\nVale, por eso, no, no, si\nSPEAKER: S1\nUn correo porque porque puede ser.\nSPEAKER: S2\nPuede ser, pues perfecto. No, si justamente era eso, que quería escuchar y saber si tenía si tendría sentido o no. Básicamente eso.\nSPEAKER: S1\nSí, pasa.\nSPEAKER: S2\nVale, ¿a qué email te lo puedo pasar, porfa?\nSPEAKER: S1\nangel.mas@viana.com\nSPEAKER: S2\nangel.mas@viana.com, con dos enes, ¿eh?\nSPEAKER: S1\nEso es.\nSPEAKER: S2\nVale, perfecto. Vale, pues te lo paso te lo paso por ahí y ya me comentas, oye, si hay feedback positivo o no, ¿vale? ¿Qué tal?\nSPEAKER: S1\nVenga, muchas gracias.\nSPEAKER: S2\nMuchas gracias a ti, que tengas buen día. Hasta luego. Chao, chao.\nSPEAKER: S1\nVale, hasta luego. Un abrazo."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "call_id": "481228517565",
+  "hubspot": {
+    "call_title": "Call with Gino C.",
+    "contact_id": "735897839841",
+    "firstname": "Gino",
+    "lastname": "C.",
+    "email": null,
+    "jobtitle": "SALES MANAGER",
+    "company_name": "INDUSTRIAS DOLZ S.A.",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": null,
+    "crm_shallow_extract": null,
+    "sentiment_shallow_extract": null,
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto confirma que su modelo de negocio no requiere prospección intensiva y el equipo es demasiado pequeño para justificar la herramienta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no es el tomador de decisiones, que el equipo comercial es muy pequeño (2 personas + externos) y que su operativa se basa en mantenimiento de relaciones más que en prospección activa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no me suena.",
+        "note": "Respuesta estándar a la pregunta de reconocimiento de marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres mandarme un un mensaje y te dirijo a la persona que que puede tomar este tipo de decisiones",
+        "function": "handoff",
+        "note": "Intento de terminar la llamada delegando la responsabilidad a un tercero."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "el equipo comercial de la empresa es muy pequeño, sobre todo nos valemos de gente externos y somos dos personas en el equipo comercial",
+        "type": "team_structure",
+        "note": "Define claramente el tamaño y composición del equipo (2 internos + externos)."
+      },
+      {
+        "quote": "la función comercial en nuestro sector no es tanto de de prospección, sino es más de mantener relaciones",
+        "type": "process_control",
+        "note": "Explica la naturaleza de su ciclo de ventas, lo cual justifica por qué no ven valor en una herramienta de actualización rápida de CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2278,
+    "text": "SPEAKER: S1\nHola, buenas, ¿hablo con Gino?\nSPEAKER: S2\nSí.\nSPEAKER: S1\nSí, buenas. Mira, soy David, fundador de Vocify, no sé si te suena de LinkedIn o de mail.\nSPEAKER: S2\nNo, no me suena.\nSPEAKER: S1\nNo te suena, bueno, a ver, normal. Mira, eh, bueno, antes de nada decirte que te estoy llamando en frío, no sé si tienes 30 segundos, porque, oye, a mí también, no es que me guste, no es que me encante, ¿sabes?, hacer estas llamadas, pero bueno, si tienes 30 segundos te lo comento muy rápido.\nSPEAKER: S2\nVale, vale.\nSPEAKER: S1\nVale. Mira, eh, yo la razón por la que te llamo es porque estoy reuniéndome con directores comerciales ahora mismo de tu sector y es que nos estamos encontrando un problema bastante común, porque, tipo, cuando hay una visita, una llamada, una demo, pues muchas veces los comerciales, no sé si te ha pasado que se se olvidan de actualizar el CRM o pierden mucho tiempo. Entonces, no sé si esto te suena o si alguna vez has tenido este problema.\nSPEAKER: S2\nEh, pues mira, eh, a ver, eh, yo no dirijo el departamento comercial de mi empresa, soy soy un un un trabajador más. Eh, nosotros tenemos un CRM, eh, no, que que la verdad que lo utilizamos.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nLo utilizamos. Si quieres mandarme un un mensaje y te dirijo a la persona que que puede tomar este tipo de decisiones, ¿te parece?\nSPEAKER: S1\nVale, claro, genial.\nSPEAKER: S2\nEh, eso, si me puedes enviar un email o por LinkedIn y te dirijo y te dirijo a la persona al al responsable.\nSPEAKER: S1\nEh, vale, si quieres, eh, dame dame, o sea, que bueno, antes que nada, preguntarte para no hacerle perder tiempo, ¿qué CRM tenéis?\nSPEAKER: S2\nEh, sí, sabe, a ver, no no me recuerdo el nombre, pero lo implementamos como hace dos años, pero no no no, el equipo comercial de la empresa es muy pequeño, sobre todo nos valemos de gente externos y somos dos personas en el equipo comercial, entonces no es una herramienta que para la que le demos mucha utilidad. También, eh, no no, la función comercial en nuestro sector no es tanto de de prospección, sino es más de mantener relaciones, entonces no no es es es es un poco diferente, pero bueno. Eh, eh, sí.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPues nada, te entiendo, o sea, no hay problema, te lo agradezco, ¿vale?\nSPEAKER: S1\nBueno."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": false,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

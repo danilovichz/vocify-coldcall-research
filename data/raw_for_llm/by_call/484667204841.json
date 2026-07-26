@@ -1,0 +1,99 @@
+{
+  "call_id": "484667204841",
+  "hubspot": {
+    "call_title": "Call with Victor Barrera Chacon",
+    "contact_id": "747157813483",
+    "firstname": "Victor",
+    "lastname": "Barrera Chacon",
+    "email": "vbarrera@spg-pack.com",
+    "jobtitle": "Iberia Sales Director",
+    "company_name": "SPG",
+    "industry_raw": "plastics",
+    "domain": "spg-pack.com",
+    "website": "spg-pack.com",
+    "company_object_id": "423812531421"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto tiene capacidad técnica interna (14 informáticos) y ya está desarrollando la solución, lo que hace que la propuesta de valor de Vocify sea redundante para ellos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que ya están desarrollando internamente soluciones de IA para su CRM (HubSpot) con un equipo técnico propio de 14 personas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, dime, cuéntame.",
+        "note": "Aceptación inicial de la llamada sin reconocer al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Mándame un mail si quieres, yo la próxima semana estaré por fábrica, lo comentaré con el responsable de IA y si me dice que sí, pues con un contacto",
+        "function": "delay",
+        "note": "Típica técnica de 'mandar a la papelera' delegando la decisión a un tercero para finalizar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Tenemos HubSpot",
+        "type": "stack_crm",
+        "note": "Confirma el CRM que utilizan."
+      },
+      {
+        "quote": "tenemos un equipo de 14 informáticos y un y una persona que que es responsable de IA",
+        "type": "team_structure",
+        "note": "Detalla la capacidad técnica interna para desarrollar soluciones propias."
+      },
+      {
+        "quote": "se está trabajando en eso, en que directamente a través de un chat o a través de mensajes de voz, se pueda estar actualizando toda la parte de HubSpot",
+        "type": "process_control",
+        "note": "Evidencia de que el prospecto ya tiene un roadmap de desarrollo interno para la funcionalidad que ofrece Vocify."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "spg-pack.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://spg-pack.com/",
+    "title": "Fábrica de Envases Plásticos | SPGclose [#FFFFFF]",
+    "meta": "SPG, empresa lider en el sector del packaging flexible e impresión digital, flexografía y huecograbado para envases.",
+    "what_they_sell_llm": "SPG fabrica y comercializa soluciones de packaging flexible, incluyendo bobinas y bolsas mediante impresión digital, flexografía y huecograbado.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Fábrica de Envases Plásticos",
+      "empresa lider en el sector del packaging flexible",
+      "ofrecemos a nuestros clientes la más amplia variedad de soluciones de packaging flexible"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3577,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, buenas, ¿hablo con Víctor?\n\nSPEAKER: S1\nSí, soy yo, dígame.\n\nSPEAKER: S2\nBuenas, Víctor, encantado, soy David, fundador de Vocify. No sé si me ubicaste en LinkedIn o de mail.\n\nSPEAKER: S1\nNo, dime, cuéntame.\n\nSPEAKER: S2\nMira, eh, bueno, yo ahora me estoy reuniendo con directores comerciales, porque cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o a veces no lo actualizan porque les da pereza, pierden mucho tiempo, no sé si os suele pasar esto.\n\nSPEAKER: S1\nBueno, sí, dependiendo de, de también de la época del año y de la carrera, pero sí, cuéntame, ¿en qué te puedo ayudar?\n\nSPEAKER: S2\nPues mira, nosotros, o sea, lo que estamos haciendo es que para ahorrar tiempo y también que sea más automático, que es que en vez de escribir, el comercial mandando una nota de voz, que puede ser a través de WhatsApp, a través de la web o implementándolo directamente desde el CRM, eh, el CRM se actualiza solo. Te pongo un ejemplo, sería, he hablado con Víctor, el presupuesto son 3.000 €, el próximo paso es quedar con él el viernes y el CRM se actualiza solo.\n\nSPEAKER: S1\nEstamos, estamos haciendo integraciones ya de inteligencia artificial con, con CRM tipo HubSpot, ya estamos trabajando en ella, ¿sabes? O sea, si vas por ahí, ¿vale? Entonces, si es esa parte, ya te digo que que ya se está, ya se está trabajando en eso.\n\nSPEAKER: S2\nY, pero ya tenéis implementado actualizar el CRM con notas de voz o o lo habéis visto para poder implementarlo?\n\nSPEAKER: S1\nTenemos HubSpot, con lo cual sabes que hay mucha parte de integración que que ya se puede hacer y el equipo nuestro de IA está trabajando en ello, o sea, que es algo que nosotros ya internamente lo estamos haciendo.\n\nSPEAKER: S2\nBueno, perfecto, de todas formas, aunque solo sea para que tengáis feedback, podríamos, o sea, os podríamos enseñar cómo funciona nuestra herramienta, porque aparte de eso, aparte de actualizar con notas de voz, también manda tareas a email y y demás, y trabajamos con HubSpot, Salesforce y cualquier CRM.\n\nSPEAKER: S1\nSí, bueno, de hecho, de hecho se está trabajando en eso, en que directamente a través de un chat o a través de mensajes de voz, se pueda estar eh actualizando toda la parte de HubSpot, ya sean negocios en el pipeline, eh reuniones con clientes, cualquier tipo de cosa, o sea, que más o menos lo que me estás contando es lo que se está haciendo, ¿sabes? Eh, tenemos un equipo de 14 informáticos y un y una persona que que es responsable de IA, o sea, que te digo que por aquí va a ser bastante complicado, ¿vale?\n\nSPEAKER: S2\nBueno, a ver, oye, mira, yo sinceramente, con las empresas que hemos trabajado que ya estaban implementándolo, yo lo prefiero porque nos entendéis mil veces mejor que que una empresa que no lo tenga. Y luego cuando, o sea, cuando tenemos una reunión con empresas como la tuya, nos entendemos mucho mejor y nos podemos ayudar mutuamente. Entonces, o sea, yo te entiendo lo que me estás diciendo de que ya estáis trabajando en ello, pero bueno, podríamos unirnos, por así decirlo y y oye, y tener feedback unos de otros y y seguramente nos podamos salir beneficiados ambos.\n\nSPEAKER: S1\nMándame un mail si quieres, yo la próxima semana estaré por fábrica, lo comentaré con el responsable de IA y si me dice que sí, pues con un contacto, ¿vale?\n\nSPEAKER: S2\nVale, perfecto, si me puedes decir un email o es vbarrera@ Ese es. Ese es, vale, perfecto, pues te lo mando por ahí, ¿vale?\n\nSPEAKER: S1\nVenga, gracias, hasta luego.\n\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "call_id": "485267607755",
+  "hubspot": {
+    "call_title": "Call with Antonio Lledo Lopez",
+    "contact_id": "747157746897",
+    "firstname": "Antonio",
+    "lastname": "Lledo Lopez",
+    "email": "antonio.lledo@bodytone.eu",
+    "jobtitle": "Sales and Marketing Director",
+    "company_name": "Bodytone",
+    "industry_raw": "health, wellness & fitness",
+    "domain": "bodytone.eu",
+    "website": "bodytone.eu",
+    "company_object_id": "423723579583"
+  },
+  "sector": {
+    "sector_hs": "healthcare_pharma",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "healthcare_pharma",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en una situación logística (viaje) que impide cualquier conversación comercial en este momento.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no conoce al vendedor y que se encuentra en el aeropuerto embarcando hacia Alemania, por lo que no puede atender la llamada."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Qué qué, perdón?",
+        "note": "Falta de reconocimiento inicial."
+      },
+      {
+        "quote": "No, ahora mismo no. Perdóname.",
+        "note": "No reconoce al vendedor ni la marca."
+      },
+      {
+        "quote": "estoy justo ahora mismo en la cola de embarque para coger un vuelo a Alemania y no te voy a poder, no te voy a poder atender",
+        "note": "Fricción operativa por contexto de viaje."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "bodytone.eu",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://bodytone.eu/",
+    "title": "Bodytone: Equipamiento Fitness Profesional y doméstico",
+    "meta": "Equipa tu espacio con Bodytone. Encuentra maquinaria de gimnasio profesional de alta gama y equipamiento fitness de calidad optimizado para entrenar en casa.",
+    "what_they_sell_llm": "Equipamiento y maquinaria de fitness profesional y doméstico, incluyendo cardio, musculación y accesorios.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Equipamiento Fitness Profesional y doméstico",
+      "maquinaria de gimnasio profesional de alta gama y equipamiento fitness de calidad optimizado para entrenar en casa",
+      "Profesionales PRO"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1208,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, ¿Antonio?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, Antonio, soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\n¿Qué qué, perdón?\nSPEAKER: S2\nSoy soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, ahora mismo no. Perdóname.\nSPEAKER: S2\nNo pasa nada, era por si me habías visto por LinkedIn o por algún mail que te haya enviado, Antonio. Bueno, antes de nada, Antonio, te lo digo de entrada, esto es una llamada en frío. Te lo digo porque sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero no sé si tienes 30 segunditos, Antonio, y si no encaja cortamos.\nSPEAKER: S1\nTe te voy a ser totalmente sincero, estoy justo ahora mismo en la cola de embarque para coger un vuelo a Alemania y no te voy a poder, no te voy a poder atender, entonces no sé si tienes mi mi correo o\nSPEAKER: S2\nNo te preocupes, Antonio, no te preocupes. Te llamo te llamo en otro momento.\nSPEAKER: S1\nme pillas en el aeropuerto para coger un vuelo ahora mismo.\nSPEAKER: S2\nPues pues genial, Antonio, que vaya muy bien el viaje. Venga. Eh, mucha suerte en el vuelo. Chao, Antonio.\nSPEAKER: S1\nVenga, gracias, gracias, chao.\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "call_id": "478133229813",
+  "hubspot": {
+    "call_title": "Call with Fernando Sole Bou",
+    "contact_id": "735902991569",
+    "firstname": "Fernando",
+    "lastname": "Sole Bou",
+    "email": null,
+    "jobtitle": "Jefe de ventas",
+    "company_name": "AuraCar Automóviles, S.L.",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cambiado de rol y manifiesta una actitud negativa hacia la categoría de producto basada en experiencias previas.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada de forma tajante indicando que ya no ocupa el cargo de director comercial y que ha tenido malas experiencias previas con herramientas de este tipo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no.",
+        "note": "Respuesta directa a la pregunta de si conoce a Vocify."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No pierdas el tiempo que no estoy ya en el automóvil.",
+        "function": "kill",
+        "note": "El prospecto indica que ya no está en el rol de director comercial."
+      },
+      {
+        "quote": "Yo me. Ya, ya me quemé Ya. Con esto suficiente.",
+        "function": "kill",
+        "note": "Uso de una experiencia negativa pasada para cerrar la conversación sin entrar en detalles técnicos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "no estoy ya en el automóvil.",
+        "type": "fit_break",
+        "note": "El prospecto confirma que ha cambiado de rol o empresa, invalidando el perfil de cliente objetivo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1138,
+    "text": "SPEAKER: S1\nCatalán. Pero dígame.\nSPEAKER: S2\nHola, Fernando. Dígame. Sí. Buenas. Soy Toni. Te llamo de Vocify. No sé si me ubicas.\nSPEAKER: S3\nPues no.\nSPEAKER: S2\nBueno. No, no, no pasa nada. Ehm. Lo primero de todo esto es una llamada en frío. Vale. Te lo digo porque sé que no. No te suele gustar recibirlas, igual que a mí tampoco hacerlas, pero simplemente necesitaría unos 20 segunditos. Y si no te encaja? Cortamos.\nSPEAKER: S3\nDime.\nSPEAKER: S2\nMira. Perfecto. Me estoy reuniendo últimamente con direcciones directores comerciales como tú. Ya que estás construyendo un producto para los equipos de ventas que pierden demasiado tiempo actualizando el CRM después de cada llamada, cada reunión, cada interacción con algún cliente. Ehm.\nSPEAKER: S3\nPerdóname. No pierdas el tiempo que no estoy ya en el automóvil.\nSPEAKER: S2\nAh, no.\nSPEAKER: S3\nNo, no, no.\nSPEAKER: S2\nVale, vale, perfecto.\nSPEAKER: S3\nYo me. Ya, ya me quemé Ya. Con esto suficiente.\nSPEAKER: S2\nPues pues. Pues no te. No te sigo recordando más eso. Muchas gracias, Fernando. Que vaya muy bien.\nSPEAKER: S3\nLo siento. Chao.\nSPEAKER: S2\nNo, lo siento. Yo. Disculpa."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

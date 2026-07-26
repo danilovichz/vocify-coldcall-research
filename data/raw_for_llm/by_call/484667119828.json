@@ -1,0 +1,101 @@
+{
+  "call_id": "484667119828",
+  "hubspot": {
+    "call_title": "Call with Jorge Bou",
+    "contact_id": "747152330973",
+    "firstname": "Jorge",
+    "lastname": "Bou",
+    "email": "jorge.bou@nordy.es",
+    "jobtitle": "Head of Sales B2C at Nordy, a Member of the Fortum Group",
+    "company_name": "Nordy",
+    "industry_raw": "electrical/electronic manufacturing",
+    "domain": "nordy.es",
+    "website": "nordy.es",
+    "company_object_id": "423709555927"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "energy_renewables",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El modelo de negocio del prospecto es altamente automatizado y carece de reuniones comerciales, eliminando el caso de uso principal de Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto inicialmente muestra fricción por la llamada en frío y el origen de su contacto, para luego aclarar que su modelo de negocio es automatizado y no requiere reuniones comerciales, aunque admite que podría haber fricción en la gestión de cuentas (account management)."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, ahora mismo no.",
+        "note": "Fricción inicial al no reconocer al interlocutor."
+      },
+      {
+        "quote": "Pero es tema laboral, es que no este no es teléfono, no sé de dónde sacaste tu teléfono.",
+        "note": "Queja sobre la procedencia del contacto y el canal de comunicación."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "En algún porcentual se puede dar. No suele ser así, pero pero bueno, cuéntame.",
+        "function": "status_protect",
+        "note": "Minimiza el problema operativo para evitar parecer desorganizado."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros es que no no nos reunimos con clientes. Yo tengo automatizaciones que ya directamente ellos rellenan los datos y vuelcan.",
+        "type": "process_control",
+        "note": "El prospecto opera mediante un modelo de autoservicio/automatizado sin interacción humana en la captación."
+      },
+      {
+        "quote": "una vez que ya es partner nuestro, puede ser que cuando tenga que gestionar algún tipo de cosa de de venta o lo que sea en el CRM, Sí, de la account management, sí.",
+        "type": "process_control",
+        "note": "Identifica que el uso del CRM ocurre en la fase de post-venta/account management, no en la prospección."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Fricción potencial en la actualización de datos durante la fase de account management con partners."
+    ]
+  },
+  "web_enrich": {
+    "domain": "nordy.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://nordy.es/",
+    "title": "Nordy, la energía que impulsa tu vida",
+    "meta": "Con Nordy, ahorraras en tu factura de la luz a la vez que eres responsable con el medio ambiente. Infórmate sin compromiso de nuestras tarifas de la luz.",
+    "what_they_sell_llm": "Comercialización de energía eléctrica con tarifas variables y fijas para hogares y empresas.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "ahorraras en tu factura de la luz",
+      "tarifas de la luz",
+      "Hogares Empresas Autoconsumo",
+      "Energía Renovable (servicio opcional)"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3766,
+    "text": "SPEAKER: S1\nDiga.\nSPEAKER: S2\nHola, ¿Jorge?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Jorge. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, ahora mismo no.\nSPEAKER: S2\nNo, vale. Nada, no, no hay problema. Bueno, primero de todo, te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Lo que no sé si te dice 30 segundillos y si no encaja acordamos.\nSPEAKER: S1\nPero es tema laboral, es que no este no es teléfono, no sé de dónde sacaste tu teléfono.\nSPEAKER: S2\nEh, me lo ha pasado mi equipo de marketing, que venía de Apollo o de LinkedIn. Y es, sí, es referente a a Nordi. Sí, sí.\nSPEAKER: S1\nVale, eh, ¿qué necesitas? ¿Es algo de venderme algo de leads o es que cuéntame un poco porque, a ver.\nSPEAKER: S2\nSí, te te cuento. Por eso te preguntaba si tenías 30 segundillos, Jorge. Eh, básicamente te, digamos, Jorge, porque porque me estoy riendo con directores comerciales, ¿vale? De del sector. Y nada, porque nos nos, bueno, nosotros también hemos trabajado eh como comerciales y nos dimos cuenta de un problema brutalmente común, que es básicamente que eh después de una reunión, una demo, una interacción con cliente, el equipo o no actualiza el CRM o se lo deja para luego o pierde mucho tiempo en ello. No sé si ese es el caso con con tu equipo, Jorge.\nSPEAKER: S1\nEn algún porcentual se puede dar. No suele ser así, pero pero bueno, cuéntame.\nSPEAKER: S2\nHay algo de caso, perfecto. Eh, vale, más que nada porque nosotros pensamos, oye, ahora que estamos con el tiempo de de la IA, eh pensamos, oye, en vez de estar manualmente rellenando los campos del HubSpot, Salesforce, lo lo que sea, eh ¿qué tal si el comercial eh después de cada reunión lo que haga es eh aprieta un botón en el Web Chrome o envía una nota de WhatsApp, ¿vale? Un contacto, habla por 30 segundos al estilo, he hablado con Jorge, tiene este presupuesto, está en esta zona y directamente eso se convierta en campos rellenados dentro de HubSpot, se crean las tareas, eh se envía el correo, básicamente como encontrar el CRM por voz, en vez de estar manualmente, para reducir un poco esa esa fricción.\nSPEAKER: S1\nAhora lo he entendido. Te explico, nosotros es que no no nos reunimos con clientes. Yo tengo automatizaciones que ya directamente ellos rellenan los datos y vuelcan. No no trabajamos de esa manera, no no hay reuniones con ellos.\nSPEAKER: S2\nMhm. No reuniones con con clientes. O sea, la la interacción es muy directamente con automatización, básicamente.\nSPEAKER: S1\nEso es, eso es, eso es.\nSPEAKER: S2\nVale, vale, vale. Y y lo que me comentabas que los comerciales a veces no rellenan es eh ¿en qué caso suele pasar?\nSPEAKER: S1\nPensaba que pensaba que era en otra etapa del flujo de, o sea, pensaba que era en otra etapa del funnel. No no no no no no pensaba que era en la en la reunión de de inicio. Puede darse el caso de que haya algún eh una vez que ya es eh partner nuestro, puede ser que cuando tenga que gestionar algún tipo de cosa de de venta o lo que sea en el CRM, eh Sí, de la account management, sí.\nSPEAKER: S2\nEso es.\nSPEAKER: S1\nEso es.\nSPEAKER: S2\nAh, vale. Sí, bueno, porque nosotros también es como lo enfocamos como a la parte inicial, pero también al como al ciclo completo, también al account management, cuando la gente no está ahí pues muy muy activa, ¿no? Con eso, pues también lo lo lo lo implementamos ahí. Pero bueno, si si no hay un pain ahí, tampoco hay mucha cosa que vayamos a hacer, pero igualmente tu feedback te lo agradezco muchísimo, Jorge. Te lo agradezco mucho.\nSPEAKER: S1\nPerfecto. Nada, pues nada.\nSPEAKER: S2\nPues nada, Jorge, que vaya todo genial, que vaya todo muy bien. Muchas gracias. Buen finde. Hasta luego.\nSPEAKER: S1\nUn saludo, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

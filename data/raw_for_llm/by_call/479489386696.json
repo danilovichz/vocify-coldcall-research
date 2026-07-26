@@ -1,0 +1,59 @@
+{
+  "call_id": "479489386696",
+  "hubspot": {
+    "call_title": "Call with FRANCISCO R. DE LOS RÍOS ONIEVA",
+    "contact_id": "735897839840",
+    "firstname": "FRANCISCO R.",
+    "lastname": "DE LOS RÍOS ONIEVA",
+    "email": null,
+    "jobtitle": "Director de Ventas en aProperties - Grupo aFinance-",
+    "company_name": "aProperties",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "La llamada ha sido bloqueada por un sistema de recepción, impidiendo cualquier contacto con el decisor.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no ha intervenido en la llamada; la interacción ha sido gestionada exclusivamente por un sistema de recepción o asistente que ha bloqueado el acceso a Francisco."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Lo siento, pero esta persona no está disponible.",
+        "note": "El sistema de recepción bloquea la comunicación directa."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 300,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nDani, hablar con Francisco.\nSPEAKER: S1\nGracias. No cuelgues, por favor. Lo siento, pero esta persona no está disponible. Si quieres, puedes dejarle otro mensaje después de la señal."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

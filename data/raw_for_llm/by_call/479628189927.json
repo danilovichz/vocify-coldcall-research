@@ -1,0 +1,86 @@
+{
+  "call_id": "479628189927",
+  "hubspot": {
+    "call_title": "Call with Jaime Roig Rodríguez",
+    "contact_id": "735840243926",
+    "firstname": "Jaime",
+    "lastname": "Roig Rodríguez",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "CON&SEL15, Consultoría y Selección",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha validado el problema, ha confirmado el stack tecnológico y ha agendado una reunión específica para evaluar la solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el dolor de la carga administrativa en el CRM, confirma el uso de Monday y acepta una reunión tras gestionar su disponibilidad, manteniendo el control del proceso de decisión."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues discúlpame. Ahora mismo no te ubico.",
+        "note": "Fricción inicial típica de cold call al no reconocer al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Casi prefiero hacerla yo porque tengo al equipo. Pues eso, ya sabes, moviéndose y tal.",
+        "function": "status_protect",
+        "note": "Intenta mantener el control de la reunión evitando involucrar a otros miembros del equipo prematuramente."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Si, bueno, a ver si puede ser el pan nuestro de cada día. Si no, lo que menos nos gusta es en la parte administrativa.",
+        "type": "pain",
+        "note": "Confirma que la carga administrativa es un problema real y recurrente en su operación."
+      },
+      {
+        "quote": "Nosotros estamos trabajando con Monday",
+        "type": "stack_crm",
+        "note": "Identificación clara del CRM actual."
+      },
+      {
+        "quote": "Yo al final. Luego si lo veo interesante, veo interesante el producto y lo que son los los las, los precios vuestros. Lo lo tendría que hablar con dirección general.",
+        "type": "buying_process",
+        "note": "Define claramente su rol como evaluador inicial y la necesidad de escalar a Dirección General para la aprobación final."
+      }
+    ],
+    "eval_questions": [
+      "¿Esa API o ese aplicativo qué es para cualquier CRM?",
+      "¿Tiene que ser para algunos específicos?"
+    ],
+    "business_pain_evidence": [
+      "La carga administrativa en el CRM es el 'pan nuestro de cada día' y es la tarea que menos gusta a los comerciales."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 5170,
+    "text": "SPEAKER: S1\nDígame. Buenas, Jaime. Sí, soy yo. Dígame.\nSPEAKER: S2\nBueno, Jaime. Soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nEr. Pues discúlpame. Ahora mismo no te ubico.\nSPEAKER: S2\nNo te preocupes. Era porque me habías visto por LinkedIn o por algún mail. Antes de nada, de que te quería decir que te llamo en frío, es decir, la primera vez que hablamos. Te lo digo porque de entrada normalmente no te gusta recibir estas llamadas. A mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos.\nSPEAKER: S1\nJaime Eh? Sí, sí, tengo 30. Sí. Claro que sí.\nSPEAKER: S2\nPerfecto. Mira, Porque últimamente me estoy reuniendo con diferentes directores comerciales en tu sector, porque nos estamos encontrando con un problema bastante común en todas las empresas, ya que nosotros también hemos sido comerciales, directores, eh, Hemos pasado muchos estos procesos y más que nada es que cuando hay una visita, una llamada o cualquier interacción con algún cliente, los comerciales siempre se olvidan de actualizar el CRM o lo dejan para luego, o no lo hacen porque les da pereza y cuando lo hacen pues pierden muchísimo tiempo en ello. No sé si este problema a ti también te suena.\nSPEAKER: S1\nEh? Sí, bueno, a ver si puede ser el pan nuestro de cada día. Si no, lo que menos nos gusta es en la parte administrativa.\nSPEAKER: S2\nSi, efectivamente, porque al final vosotros sois vendedores. Tus comerciales son vendedores y no son administrativos. Entonces, en la era en la que estamos ahora mismo, pues nosotros hemos pensado por qué seguir actualizándolo a mano el CRM? Pudiendo pues enviar un mensaje de WhatsApp, un un audio de WhatsApp o aplicando una tecla en el ordenador grabando un audio de 30 segundos del estilo. Acabo de hablar con Jaime, tiene X presupuesto. El próximo paso es tal asignarme una tarea para el martes para que le haga una reunión de seguimiento. Y todo esto se actualiza solo en el CRM que tengáis, ya sea HubSpot, Salesforce, el que sea y así el comercial no tiene ni que entrar a CRM.\nSPEAKER: S1\nEntonces si no, pero dices que eso lo hacéis. Esa grabación de bueno, de audio de que qué es que lo hace el propio comercial. No entiendo que es un mensaje de voz, que luego lo se transcribe al CRM.\nSPEAKER: S2\nEfectivamente. Bueno, no solamente se transcribe, sino que se actualizan todos los campos dentro del CRM. Y si directamente el mismo comercial, cuando acaba una reunión, una llamada o cualquier interacción con algún cliente, coge el móvil o el ordenador si es que está en la oficina, envía un mensaje de un audio por WhatsApp a un chat explicando pues lo que te he comentado antes. Y todo esto se rellena automáticamente en el CRM, bajándole la fricción al comercial a la hora de rellenarlo y ahorrando muchísimo tiempo.\nSPEAKER: S1\nVale, y es. Y una pregunta ese esa API o ese aplicativo qué es para cualquier CRM? O tiene que ser para algunos específicos?\nSPEAKER: S2\nCon cuál estáis vosotros ahora mismo?\nSPEAKER: S1\nNosotros estamos trabajando con Monday Monday.\nSPEAKER: S2\nPerfecto. Nosotros, la mayoría de nuestros clientes están ahí. Lo tenemos bastante bien optimizado para Monday. Entonces. No sé si te interesaría. Pues que hiciéramos una reunión de diez minutitos de la semana que viene. Te lo enseño. Mejor me das tu feedback y si podemos trabajar, perfecto.\nSPEAKER: S1\nPues vale, pero la semana que viene es que la tengo muy muy ocupada. Sería para la próxima, Para la siguiente.\nSPEAKER: S2\nVale, perfecto. Si te va bien, lo pongo para el. Déjame mirar un momento el calendario. El día 30.\nSPEAKER: S1\n30, que es lunes, verdad?\nSPEAKER: S2\nSi el día 30 lunes te va bien. Sobre sobre las diez.\nSPEAKER: S1\nMejor sería. Me vendría mejor sobre las 11 o así.\nSPEAKER: S2\nPerfecto. Perfecto. Jaime. Me puedes decir un correo para que te mande la invitación?\nSPEAKER: S1\nSí. Mira. Jaime. Jaime. Punto. Rey. R o y G.\nSPEAKER: S2\nPunto rojo. Ok.\nSPEAKER: S1\nEr arroba con el c o en sí c o n i latina s r Ok. Punto com.\nSPEAKER: S2\nPunto com. Perfecto. Jaime, te envío la invitación. De acuerdo. Y estamos en contacto. Muchas gracias por.\nSPEAKER: S1\nTi. Muy bien. Venga. Gracias a ti por llamarme.\nSPEAKER: S2\nVale. Er. Er. Jaime. Una preguntita.\nSPEAKER: S1\nDime. Sí, sí, Dime. Dime.\nSPEAKER: S2\nNo sé si habría alguien más de tu equipo al que crees que le podría interesar estar en la reunión, ver el producto, ya sea de algún otro comercial o alguna persona que tú crees que le podría interesar. Básicamente para. Para que? Para que sea más funcional la reunión.\nSPEAKER: S1\nEr. Casi prefiero hacerla yo porque tengo al equipo. Pues eso, ya sabes, moviéndose y tal. Entonces prefiero mirarlo yo. Ver y luego. Porque yo al final. Luego si lo veo interesante, veo interesante el producto y lo que son los los las, los precios vuestros. Lo lo tendría que hablar con dirección general.\nSPEAKER: S2\nGenial, Jaime. Pues lo dejamos así. Nos vemos el día 30 a las 11. Ahora te manda la invitación. Vale. Y nada. Estamos en contacto por cualquier cosita.\nSPEAKER: S1\nVenga. Estupendo. Que tengas un buen viernes.\nSPEAKER: S2\nUn buen fin de semana.\nSPEAKER: S1\nIgualmente. Hasta luego, Pablo. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

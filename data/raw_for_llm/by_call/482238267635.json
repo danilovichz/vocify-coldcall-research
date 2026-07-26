@@ -1,0 +1,99 @@
+{
+  "call_id": "482238267635",
+  "hubspot": {
+    "call_title": "Call with Carmen Romero Fernandez",
+    "contact_id": "747144710371",
+    "firstname": "Carmen",
+    "lastname": "Romero Fernandez",
+    "email": "c.romero@city-sightseeing.es",
+    "jobtitle": "Director of Sales & Product",
+    "company_name": "City Sightseeing Spain",
+    "industry_raw": "leisure, travel & tourism",
+    "domain": "city-sightseeing.es",
+    "website": "city-sightseeing.es",
+    "company_object_id": "423730802908"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "unknown",
+    "sector_final": "travel_leisure",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha cerrado la comunicación de forma definitiva y no muestra interés en explorar la solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra reticencia inicial por ser su teléfono personal, admite tener CRM pero rechaza la propuesta de forma tajante sin entrar en detalles operativos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De qué?",
+        "note": "No reconoce la marca ni el motivo de la llamada."
+      },
+      {
+        "quote": "es que este es mi teléfono personal.",
+        "note": "Fricción por canal de contacto inadecuado."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No me interesa, gracias.",
+        "function": "kill",
+        "note": "Rechazo directo sin justificación operativa."
+      },
+      {
+        "quote": "Es que eso ya, le agradezco que me haya llamado, pero no me interesa.",
+        "function": "polite_exit",
+        "note": "Cierre de conversación para evitar profundizar."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "en el CRM sí que tenemos tenemos CRM.",
+        "type": "stack_crm",
+        "note": "Confirma uso de CRM pero no especifica cuál."
+      },
+      {
+        "quote": "todavía no lo hemos implementado, pero pero lo vamos a implementar.",
+        "type": "process_control",
+        "note": "Indica que tienen intención de mejorar la gestión de datos/CRM en el futuro cercano."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "city-sightseeing.es",
+    "fetch_ok": false,
+    "fetch_error": "thin_content",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2859,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nHola, ¿Carmen?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nAhora sí, vale, perfecto. Eh, Carmen, soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\n\nSPEAKER: S1\n¿De qué?\n\nSPEAKER: S2\nFundador de Vocify. No sé si me ubicas de LinkedIn o de mail.\n\nSPEAKER: S1\nEh, no no caigo ahora mismo, pero es que este es mi teléfono personal.\n\nSPEAKER: S2\nEh, ostras, vale. Bueno, no sé si tienes 30 segundos en este teléfono o tienes uno corporativo al cual te pueda dar un toque.\n\nSPEAKER: S1\nEh, cuéntame, 2 minutos, que antes de que entre a una reunión.\n\nSPEAKER: S2\nMe sobra, me sobra uno, así que vamos perfectos. Vale, pues mira, Carmen, disculpa, básicamente te llamo porque me estoy riendo con directores comerciales, ¿vale? Sobre todo pues sector turístico. Más que nada porque nosotros también hemos sido comerciales y porque nos dimos cuenta de un problema brutalmente común, que es básicamente que después de cada reunión con algún cliente, cada llamada, cada interacción, los comerciales o no actualiza el CRM o se lo dejan para luego. No sé si es el caso con tu equipo y tienes que estar detrás de ellos.\n\nSPEAKER: S1\nEh, un momentito, perdona.\n\nSPEAKER: S2\nSí, claro.\n\nSPEAKER: S1\nPerdona, eh, disculpa, que es que me han interrumpido. Eh, en el CRM sí que tenemos tenemos CRM.\n\nSPEAKER: S2\nTenéis, vale, perfecto. Es justamente porque nosotros trabajamos con gente que tiene CRM. Eh, básicamente era esa pregunta que bueno, nosotros nos dimos cuenta que los comerciales suelen perder mucho tiempo, básicamente estar ahí manualmente, apretando botones, cambiando campos y pensamos, y oye, si después de cada interacción con los clientes, coge el comercial, envía un audio de WhatsApp o aprieta un botón en el ordenador, habla por 30 segundos al estilo, he hablado con Carmen, tiene este presupuesto, si le interesa. Esto es para un agente de IA.\n\nSPEAKER: S2\nEh, bueno, es como un agente de IA, pero es es con IA, pero nosotros no lo, como vendemos así, básicamente. Es una idea de hacer acciones en tu CRM con voz, básicamente, en vez de que estés manualmente, pues que se haga con voz.\n\nSPEAKER: S1\nEs como un agente. No me interesa, gracias.\n\nSPEAKER: S2\nSí, vale.\n\nSPEAKER: S1\nEs que eso ya, le agradezco que me haya llamado, pero no me interesa.\n\nSPEAKER: S2\nVale, ¿por qué teníais ya algo implementado parecido, porque actualiza el CRM por voz o porque razón? Más que nada por, porque yo estoy implementando algo, más que nada por eso, ¿eh? Ya digo, no es venderte.\n\nSPEAKER: S1\nNo, no, todavía no lo hemos implementado, pero pero lo vamos a implementar.\n\nSPEAKER: S2\nVale, implementado, vale. Eh, por eso. Vale, okay, de acuerdo. Vale, Carmen, perfecto. Vale, pues nada, muchísimas gracias, ¿vale? Estamos en contacto. Que vaya bien.\n\nSPEAKER: S1\nNada, a ti. Un saludo, adiós.\n\nSPEAKER: S2\nHasta luego, chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

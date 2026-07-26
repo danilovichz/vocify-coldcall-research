@@ -1,0 +1,93 @@
+{
+  "call_id": "490013022444",
+  "hubspot": {
+    "call_title": "Call with Bengu Ozdogan",
+    "contact_id": "747153548491",
+    "firstname": "Bengu",
+    "lastname": "Ozdogan",
+    "email": "benguozdogan@numarine.com",
+    "jobtitle": "Sales & Marketing Director",
+    "company_name": "Numarine",
+    "industry_raw": "shipbuilding",
+    "domain": "numarine.com",
+    "website": "numarine.com",
+    "company_object_id": "423748399330"
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "real_estate",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no ha mostrado interés operativo ni ha validado el problema, solo busca información pasiva para cerrar la interacción.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra confusión sobre la propuesta de valor y el modelo de negocio, solicitando finalmente material informativo por email para entender mejor la oferta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De dónde, perdón?",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "Do you have my email?",
+        "note": "Verificación de datos de contacto."
+      },
+      {
+        "quote": "I don't know where you got my phone.",
+        "note": "Cuestionamiento sobre la fuente del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Do you mind send do you have a like a product brochure or some communication material which you can send email to me?",
+        "function": "delay",
+        "note": "Petición de información para terminar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [
+      "Are you selling this service?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "numarine.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://numarine.com/",
+    "title": "Numarine Explorer Yachts",
+    "meta": "Discover Numarine's collection of explorer yachts. With innovative design, superior craftsmanship, and exceptional performance, Numarine sets the standard for exceptional experience onboard.",
+    "what_they_sell_llm": "Numarine designs and manufactures high-end explorer yachts.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Discover Numarine's collection of explorer yachts",
+      "With innovative design, superior craftsmanship, and exceptional performance",
+      "Numarine sets the standard for exceptional experience onboard"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2528,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola.\nSPEAKER: S1\n¿Hablo con Mengu?\nSPEAKER: S2\nSí.\nSPEAKER: S1\nTengo encantado, soy David, fundador de Vocify y bueno, te estoy llamando en frío, te lo digo de entrada que no creo que te haga mucha gracia que te hagan estas llamadas y tampoco ¿De dónde, perdón?\nSPEAKER: S2\nDe Vocify.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nMira, si si me dejas 30 segundos te explico rápido el motivo de la llamada.\nSPEAKER: S1\nVale, okay.\nSPEAKER: S2\nMira, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada o una demo, hay muchos comerciales que se olvidan de actualizar el CRM o directamente pues no lo actualizan porque les da pereza, no sé si esto te suena.\nSPEAKER: S1\nVale, no entiendo qué necesitáis.\nSPEAKER: S2\nEh, ¿tú prefieres hablar en inglés?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nOkay.\nSPEAKER: S1\nWell, my English is not perfect, but I was telling you that when there is a call, a demo or a visit, the commercial people sometimes they don't refresh the CRM or they lose a lot of time.\nSPEAKER: S2\nI don't know if it's a problem.\nSPEAKER: S1\nOkay.\nSPEAKER: S2\nYeah, and what are we what we are doing for to fix this problem is that the commercial with a en español es con una nota de voz, with an con un audio, instead of doing manual, the CRM refresh automatically just with the with the audio.\nSPEAKER: S1\nOkay.\nSPEAKER: S2\nAnd you're selling this service?\nSPEAKER: S1\nI don't understand.\nSPEAKER: S2\nWhat?\nSPEAKER: S1\nAre you selling this service?\nSPEAKER: S2\nYeah, no, o sea, I what I do is to know if we can help you and if you have commercials and you work with a CRM, we can show you how this really works because we are working with international, national enterprises.\nSPEAKER: S1\nSo I think that we can help you and if we can help you, pues yes, we can sell it to you this.\nSPEAKER: S2\nOkay.\nSPEAKER: S1\nDo you mind send do you have a like a product brochure or some communication material which you can send email to me?\nSPEAKER: S2\nOkay, yeah, yeah.\nSPEAKER: S1\nOkay, do you have my email?\nSPEAKER: S2\nI don't know where you got my phone.\nSPEAKER: S1\nYeah, your email is bengu o z t o g a n Yes.\nSPEAKER: S2\n@numarine.com\nSPEAKER: S1\nYes, correct.\nSPEAKER: S2\nIf you can send me some material, then I can understand better reading.\nSPEAKER: S1\nOkay, perfect.\nSPEAKER: S2\nYeah.\nSPEAKER: S1\nOkay.\nSPEAKER: S2\nOkay.\nSPEAKER: S1\nThank you.\nSPEAKER: S2\nHave a good day, ciao.\nSPEAKER: S1\nYou too, bye-bye."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

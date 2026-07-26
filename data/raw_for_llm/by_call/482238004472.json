@@ -1,0 +1,83 @@
+{
+  "call_id": "482238004472",
+  "hubspot": {
+    "call_title": "Call with Carmen Romero Fernandez",
+    "contact_id": "747144710371",
+    "firstname": "Carmen",
+    "lastname": "Romero Fernandez",
+    "email": "c.romero@city-sightseeing.es",
+    "jobtitle": "Director of Sales & Product",
+    "company_name": "City Sightseeing Spain",
+    "industry_raw": "leisure, travel & tourism",
+    "domain": "city-sightseeing.es",
+    "website": "city-sightseeing.es",
+    "company_object_id": "423730802908"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "unknown",
+    "sector_final": "travel_leisure",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto es un filtro de recepción sin capacidad de decisión ni interés en la propuesta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto (S1) actúa como filtro de recepción, indicando que la persona buscada no está disponible y solicitando dejar un mensaje."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Hola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.",
+        "note": "Filtro estándar de centralita o asistente."
+      },
+      {
+        "quote": "Lo siento, pero esta persona no está disponible.",
+        "note": "Barrera de entrada típica de cold call."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres, puedes dejarle otro",
+        "function": "delay",
+        "note": "Intento de finalizar la llamada redirigiendo a un canal asíncrono."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "city-sightseeing.es",
+    "fetch_ok": false,
+    "fetch_error": "thin_content",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 387,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nEsto es de de de hacer la encuesta.\nSPEAKER: S1\nSoy Dani, quiero hablar con Carmen, ¿qué?\nSPEAKER: S2\nMe dicen de entrada, gracias.\nSPEAKER: S1\nGracias, no cuelgues, por favor.\nSPEAKER: S1\nLo siento, pero esta persona no está disponible. Si quieres, puedes dejarle otro"
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

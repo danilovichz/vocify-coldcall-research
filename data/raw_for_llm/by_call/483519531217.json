@@ -1,0 +1,86 @@
+{
+  "call_id": "483519531217",
+  "hubspot": {
+    "call_title": "Call with Roger Grubius",
+    "contact_id": "747157692631",
+    "firstname": "Roger",
+    "lastname": "Grubius",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "VOGELSANG S.L.U.",
+    "industry_raw": "machinery",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite explícitamente que no tiene autonomía para decidir sobre herramientas de CRM al estar centralizado en Alemania.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que su operativa de CRM está centralizada en la matriz en Alemania, limitando su autonomía para implementar herramientas externas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No. No, no.",
+        "note": "No reconoce al vendedor ni la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "de momento está todo bien, la verdad.",
+        "function": "status_protect",
+        "note": "Respuesta genérica para evitar profundizar en el dolor de la gestión del CRM."
+      },
+      {
+        "quote": "mándame la información y yo lo escalo",
+        "function": "delay",
+        "note": "Típica respuesta de cortesía para finalizar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "estamos trabajando con Salesforce",
+        "type": "stack_crm",
+        "note": "Confirma el uso de Salesforce como CRM principal."
+      },
+      {
+        "quote": "al ser una filial de de Alemania, lo llevan todo desde Alemania, en principio.",
+        "type": "process_control",
+        "note": "Evidencia clara de falta de autonomía en la toma de decisiones de software."
+      },
+      {
+        "quote": "programas que hemos puesto de ficheros y vacaciones y historias de estas de recursos humanos, está todo pasa por Alemania",
+        "type": "buying_process",
+        "note": "Confirma que el proceso de decisión y compra está centralizado en la sede alemana."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3710,
+    "text": "SPEAKER: S1\nHola, buen día.\n\nSPEAKER: S2\nHola, buenas. ¿Hablo con Roger?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nEncantado. Mira, soy David, fundador de Vocify. No sé si me ubicas ahora de LinkedIn o de mail.\n\nSPEAKER: S1\nNo. No, no.\n\nSPEAKER: S2\nBueno, no te preocupes, es normal, eh. O sea, también decirte que te estoy llamando en frío, que si tienes 30 segundos, te explico muy rápido. Vale, es que tampoco me gusta hacer estas llamadas, pero bueno, por eso te lo pregunto.\n\nSPEAKER: S1\nSí, sí.\n\nSPEAKER: S2\nVale, pues mira, ahora mismo estoy reuniéndome con directores comerciales, porque nos hemos encontrado un problema que es cuando hay una visita, una llamada, una demo, pues hay muchos comerciales que supongo que te habrá pasado, que se olvidan de actualizar el CRM o directamente no lo actualizan o pierden mucho tiempo. No sé si te suena esto.\n\nSPEAKER: S1\nNo, o sea, nosotros estamos justo en el, estamos trabajando con Salesforce.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nY y bueno, estamos empezando a usarlo y bueno, de momento está todo bien, la verdad.\n\nSPEAKER: S2\nTodo bien. Mira, nosotros, o sea, lo que hacemos, también trabajamos con todos los CRMs que hay, pero lo que hacemos es es implementar eh una IA que en vez de escribir, el comercial mandando un audio de WhatsApp o apretando un botón en el ordenador hablando 30 segundos, por ejemplo, te digo, he hablado con Roger, el presupuesto es 3.000 €, eh quedar con él el viernes. Pues solo mandando una nota de voz así, se implementa con Salesforce o con el CRM que tengáis y se actualiza solo y también manda tareas, tipo si tiene que mandar un email el CRM, porque hay algunos que hacen, o sea, tienen tareas, pues también se implementa con inteligencia artificial y solo por audio.\n\nSPEAKER: S1\nOstras, lo que pasa que nosotros aquí, te soy sincero y al ser una filial de de Alemania, lo llevan todo desde Alemania, en principio.\n\nSPEAKER: S2\nTodo es de Alemania.\n\nSPEAKER: S1\nTodo centralizado en Alemania y justo ahora estamos usando Salesforce, pero todas estas herramientas, incluso ahora programas que hemos puesto de ficheros y vacaciones y historias de estas de recursos humanos, está todo pasa por Alemania, en principio y viene desde su parte, yo creo que tenemos poca autonomía aquí en ese sentido.\n\nSPEAKER: S2\nO sea, que no podéis implementar una herramienta.\n\nSPEAKER: S1\nYo creo que no. Herramientas así de encadas a a CRMs, ERPs y todo esto tiene que estar es de Alemania. Si si quieres te mandan mándanos un correo y yo lo pregunto, a ver si, porque podría ser interesante, eh, no es no es te mando el mail de información ni nada, pero lo miraremos y yo lo pregunto, la verdad, lo que pasa que tampoco quiero extenderlo mucho y que me digan, eh, que no, que que esto tiene que ser desde aquí, unos proveedores que tenemos nosotros y y está todo cerrado.\n\nSPEAKER: S2\nVale, sin problema.\n\nSPEAKER: S1\nDime tu mail.\n\nSPEAKER: S2\nVale, entonces te digo el el mío es Roger, no sé si desde LinkedIn ves mi nombre y apellido, ¿no? Roger Grubius.\n\nSPEAKER: S1\n¿Cómo? Disculpa.\n\nSPEAKER: S2\nDigo, ¿tienes eh en LinkedIn ves mi perfil?\n\nSPEAKER: S1\nEh, sí, sí, sí, sí.\n\nSPEAKER: S2\nDigo, sí que es roger.grubius, nombre punto apellido.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\n@vogelsang, nombre de la empresa.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\n.info.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, perfecto.\n\nSPEAKER: S1\nVale, mándame la información y yo lo escalo y en el caso de que no sé, no que y tal, yo te contacto.\n\nSPEAKER: S2\nVale, perfecto.\n\nSPEAKER: S1\n¿De acuerdo?\n\nSPEAKER: S2\nPues perfecto, Roger, un un placer y y hoy mismo te lo mando, ¿vale?\n\nSPEAKER: S1\nIgualmente, gracias.\n\nSPEAKER: S2\nHasta luego, buen día.\n\nSPEAKER: S1\nHasta luego, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

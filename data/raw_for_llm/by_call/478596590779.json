@@ -1,0 +1,70 @@
+{
+  "call_id": "478596590779",
+  "hubspot": {
+    "call_title": "Call with Pablo Bruguier Polo",
+    "contact_id": "735814127849",
+    "firstname": "Pablo",
+    "lastname": "Bruguier Polo",
+    "email": null,
+    "jobtitle": "Director Comercial Testa Homes",
+    "company_name": "Testa Homes",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la llamada de forma tajante tras afirmar que su proceso ya está resuelto, sin dar pie a profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta alegando que su proceso de actualización de CRM ya está totalmente automatizado y no requiere intervención manual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No. Dime en qué te puedo ayudar.",
+        "note": "Fricción inicial típica de no reconocer al interlocutor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bueno, aquí lo tengo automatizado, no necesitaría nada.",
+        "function": "kill",
+        "note": "Afirmación genérica sin detalle técnico sobre cómo logran la automatización, usada para cerrar la conversación."
+      },
+      {
+        "quote": "Solo no hay que hacer nada.",
+        "function": "kill",
+        "note": "Refuerzo de la cortina de humo sin aportar evidencia operativa real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1281,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Pablo.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas. Soy Tony. Te llamo de Vocify. No sé si me ubicas donde. Fundador de Vocify.\nSPEAKER: S3\nNo. Dime en qué te puedo ayudar.\nSPEAKER: S2\nMira, antes de nada, te decía que te llamo en frío. Lo digo porque sé que no te gusta recibir estas llamadas ni tampoco hacerlas 30 segundos. Te explico. Y si no encaja? Cortamos.\nSPEAKER: S3\nVenga, dime.\nSPEAKER: S2\nMira. Perfecto. Estoy reuniendo con directores comerciales de tu sector porque. Bueno, yo antes también he trabajado en el sector. He sido comercial y siempre habíamos encontrado un problema que es bastante común en todas las empresas, que es que cuando hay una visita, una llamada, una demo, cualquier interacción con algún cliente, a los comerciales siempre se les olvida actualizar el CRM o simplemente no lo actualizan por pereza. No sé si a ti también te pasa eso.\nSPEAKER: S3\nBueno, aquí lo tengo automatizado, no necesitaría nada.\nSPEAKER: S2\nLo tenéis automatizado el el tema de. Sí, sí. Vale. Sí. Vale, perfecto.\nSPEAKER: S3\nSolo no hay que hacer nada.\nSPEAKER: S2\nAh, ostras. Vale. Porque. Sí, sí, sí. Me das un segundito más? Porque lo que mejor.\nSPEAKER: S3\nTe lo agradezco. Vale. Paramos aquí. Vale. Vale. Pablo. Muchas gracias. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

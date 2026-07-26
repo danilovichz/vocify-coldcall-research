@@ -1,0 +1,110 @@
+{
+  "call_id": "482240631018",
+  "hubspot": {
+    "call_title": "Call with Esteban Urgel",
+    "contact_id": "747115352272",
+    "firstname": "Esteban",
+    "lastname": "Urgel",
+    "email": "eurgel@telergon.com",
+    "jobtitle": "National Sales Director",
+    "company_name": "Telergon",
+    "industry_raw": "electrical/electronic manufacturing",
+    "domain": "telergon.com",
+    "website": "telergon.com",
+    "company_object_id": "423691558127"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "unknown",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto reconoce el valor de la herramienta pero admite explícitamente que no tiene poder de decisión y que la estrategia tecnológica se dicta desde la central en el País Vasco.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es Director Comercial Nacional de una filial, pero carece de autoridad para decidir sobre el CRM (HubSpot) y el ERP (LN), los cuales son gestionados a nivel corporativo por el Grupo Gorland. Muestra interés exploratorio en la IA, pero delega la decisión a la central y está bloqueado por vacaciones y viajes."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No sé si me suena.",
+        "note": "Fricción inicial de cold call."
+      },
+      {
+        "quote": "Creo que me has llamado a mi teléfono personal.",
+        "note": "Fricción sobre el origen del contacto."
+      },
+      {
+        "quote": "Ahora no, ahora no, mira, ahora me voy de vacaciones toda la semana y la semana que viene me voy de viaje.",
+        "note": "Fricción temporal por agenda."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si me interesa te voy a llamar.",
+        "function": "delay",
+        "note": "Cliché de cierre para terminar la llamada sin compromiso."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nuestro CRM es grupal, del grupo Gorland... usamos HubSpot y es el que cumplimentamos y lo complementamos luego con nuestro LN, que es el ERP.",
+        "type": "stack_crm",
+        "note": "Identifica el stack tecnológico actual."
+      },
+      {
+        "quote": "Yo no tengo ninguna capacidad de elegir o no elegir un CRM.",
+        "type": "buying_process",
+        "note": "Confirma falta de autoridad decisoria."
+      },
+      {
+        "quote": "El grupo somos ocho empresas... el tema corporativo se lleva desde el País Vasco y el tema de desarrollo de TIC lo llevan en el País Vasco.",
+        "type": "team_structure",
+        "note": "Estructura de decisión centralizada."
+      },
+      {
+        "quote": "Ahora estamos con el tema de la IA, que se está, una de las aplicaciones que se está desarrollando es esta.",
+        "type": "other",
+        "note": "El grupo ya tiene iniciativas internas de desarrollo de IA."
+      }
+    ],
+    "eval_questions": [
+      "¿Cumplimenta los datos a través de un diálogo? ¿El bot te va preguntando los datos o cómo es?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "telergon.com",
+    "fetch_ok": false,
+    "fetch_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 6010,
+    "text": "SPEAKER: S1\nHola, buenos días.\n\nSPEAKER: S2\nHola.\n\nSPEAKER: S1\nBuenas, ¿hablo con Esteban?\n\nSPEAKER: S2\nSí, soy yo. ¿Quién eres?\n\nSPEAKER: S1\nHola, mira, soy Dani, fundador de Vocify. No sé si te suena de email o de LinkedIn.\n\nSPEAKER: S2\nEh, no. Perdona, discúlpame. Igual me has, me has invitado a alguna cosa, pero no sé si, no, no me suena.\n\nSPEAKER: S1\nSí, bueno, no te preocupes, no te preocupes, no pasa nada. Bueno, y antes que nada, eh decirte que te estoy llamando en frío, eh, que no soy muy fan de hacer estas llamadas, pero bueno, para serte sincero, si me, si tienes 30 segundos ahora, te, te explico rápido para lo que te llamo, ¿te parece?\n\nSPEAKER: S2\nSí, dime, dime.\n\nSPEAKER: S1\nVale. Pues mira, yo ahora estoy reuniéndome con directores comerciales porque nos estamos encontrando con un problema que es muy común, que tipo, cuando hay una visita, una llamada, una demo, pues los comerciales a veces se olvidan de actualizar el CRM, o a veces no lo actualizan y hay datos erróneos porque se pospone el tiempo. No sé si te ha pasado.\n\nSPEAKER: S2\nAh, mira, es que el tema de los CRM, sí, nosotros, yo soy el director comercial nacional, pero nuestro CRM es grupal, del grupo Gorland. El grupo Gorland tiene sede en el País Vasco.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nNosotros no tomamos decisiones sobre el CRM, usamos HubSpot y es el que cumplimentamos y lo complementamos luego con nuestro LN, que es el, el ERP que usamos es un LN.\n\nSPEAKER: S1\nMhm, okay.\n\nSPEAKER: S2\nVale. Entonces, no, no, y en todo caso, por un lado va el report del CRM de clientes contacto, es una cosa, y otra cosa son los report de visitas, ¿vale?\n\nSPEAKER: S1\nOkay, perfecto, vale.\n\nSPEAKER: S2\nA ver, lo digo porque yo no tengo, no tengo ninguna capacidad de elegir o no elegir un CRM, espero que te lo digo ya por delante.\n\nSPEAKER: S1\nClaro.\n\nSPEAKER: S2\nVale, a ver, mira, yo de todas formas te explico, nosotros no es que sea que tengamos un CRM, sino que, o sea, en vez de escribir a través de, a través de audios, a través de notas de voz, eh nosotros nos implementamos con el CRM que tengáis y diciendo una nota de voz, o sea, como que se completa automáticamente y es súper rápido, ahorra mucho tiempo y es mucho mejor, mucho más efectivo, porque es terminar, yo que sé, con un cliente, mandas el audio y y se rellena todo, ¿sabes? Si manda tareas, si hay que mandar un email, lo que sea.\n\nSPEAKER: S2\nA través de la nota de, a través de la nota de voz, se se conecta o se implementa con el CRM que sea, cual sea el modelo, ¿verdad?\n\nSPEAKER: S1\nEso es, exacto.\n\nSPEAKER: S2\n¿Y cumplimenta los datos a través de un diálogo? ¿El bot te va preguntando los datos o cómo es?\n\nSPEAKER: S1\nNo, o sea, tú mandas, mandas la nota de voz con los datos que quieras rellenar, ¿sabes? Yo que sé, eh, por ejemplo, tú, o sea, es con inteligencia artificial, tú dices, he hablado con Daniel, tiene presupuesto 3.000 €, el próximo paso es el viernes, ¿sabes? Que me lo estoy inventando. Y el CRM pues se actualiza solo, ¿sabes? Y luego si tiene que mandar un email porque es un CRM que también hace tareas automáticas, pues también lo hace. Es con inteligencia artificial.\n\nSPEAKER: S2\nAh. Bueno, yo diría que eh, capacidad, pero me interesaría investigar un poco más. Vale. Si me puedes mandar información por email a mi email corporativo, porque creo que me has llamado a mi teléfono personal.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nEh, mi mi correo es muy fácil, es es EUE, España, Uruguay, España.\n\nSPEAKER: S1\n¿Cómo? Perdona, que se te ha cortado. ¿EU?\n\nSPEAKER: S2\nNo. España, Uruguay, España. EUE.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\n@telergon.es.\n\nSPEAKER: S1\nPáselo al director comercial corporativo, pero no no no tengo ni idea si están, si estarán interesados o no, pero a mí me interesa ver cómo, la información que me mandes la miraré.\n\nSPEAKER: S2\nPero el grupo somos ocho empresas y cada una con una eh problemática diferente. Ahora estamos con el tema de la IA, que se está, una de las aplicaciones que se está desarrollando es esta.\n\nSPEAKER: S1\nOkay.\n\nSPEAKER: S2\nPero bueno, eh no te puedo ofrecer nada más que ya que me has llamado, transmitir la información y ver si después es interesante contactarán contigo. Ponme en el email todos los datos que de contacto y ya está.\n\nSPEAKER: S1\nVale, de todas formas, si te parece podemos cuadrar una videollamada que sea de 10 minutos, si así lo ves bien o No, ahora no, ahora no, mira, ahora me voy de vacaciones toda la semana y la semana que viene me voy me voy de viaje toda la semana a Murcia.\n\nSPEAKER: S2\nDéjame, si me interesa te voy a llamar.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nSi si capto un interés de mi jefe o el director comercial corporativo a nivel mundial, te van a llamar, ¿vale? Eh y si tengo alguna duda o tal, no te digo, no te digo que no, eh, o sea, te puede ser, pero ahora ni esta semana ni la que viene no no lo tengo disponible ahora.\n\nSPEAKER: S1\nVale, no te preocupes. Y y perdona, eh tu tu email otra vez, es que también como creo que vas en el coche se te volvió a cortar. Mira, eh, las iniciales, las iniciales.\n\nSPEAKER: S2\nSí, @telergon.es.\n\nSPEAKER: S1\nEscúchame.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nE de Esteban, E de Esteban, U de Urgel y E de Esteban, E U E.\n\nSPEAKER: S2\nSí, eso sí.\n\nSPEAKER: S1\n@telergon de mi empresa .com.\n\nSPEAKER: S2\nAh, vale, .com. Es que no sabía si era .es o .com, lo demás sí que te lo había entendido.\n\nSPEAKER: S1\nVale, perfecto.\n\nSPEAKER: S2\nVale, pues quedamos en eso entonces.\n\nSPEAKER: S1\nSí, me das acceso a la información de cómo funciona tal y tal, si hay alguna cuestión. Eh, yo tengo que es una aplicación que estamos desarrollando a través de un programa de IA, pero no sé en qué estado están porque no lo llevo yo, el el el tema corporativo se lleva desde el País Vasco y el tema de desarrollo de de TIC lo llevan en el País Vasco, ¿vale?\n\nSPEAKER: S2\nVale, vale.\n\nSPEAKER: S1\nPerfecto. Pues bueno, vale, Esteban, un placer.\n\nSPEAKER: S2\nIgualmente. Venga, vaya bien. Hasta luego, chao. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

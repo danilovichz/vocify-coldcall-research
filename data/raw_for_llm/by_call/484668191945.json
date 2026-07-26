@@ -1,0 +1,75 @@
+{
+  "call_id": "484668191945",
+  "hubspot": {
+    "call_title": "Call with Jorge Diaz Perez",
+    "contact_id": "747120945344",
+    "firstname": "Jorge",
+    "lastname": "Diaz Perez",
+    "email": null,
+    "jobtitle": "Sales Director Spain",
+    "company_name": "Saint-Gobain Weber España",
+    "industry_raw": "building materials",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "wrong_person",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto no es el decisor (el CRM lo gestiona oficina) y además el vendedor ha contactado a la empresa incorrecta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que no es la persona buscada, que no tiene autonomía sobre el CRM al ser gestionado por oficina y que la llamada es a una empresa distinta a la que el vendedor creía contactar."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no.",
+        "note": "El prospecto indica que no es la persona buscada (Jorge)."
+      },
+      {
+        "quote": "No, no, yo trabajo en otra empresa, Discaruma.",
+        "note": "El prospecto confirma que el vendedor ha contactado a la empresa equivocada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no trabajo con ese tipo de No, no llevo No, no utilizáis CRM.",
+        "function": "status_protect",
+        "note": "Intento inicial de desviar la conversación antes de admitir que sí usan CRM pero no lo gestiona él."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí, sí, lo utilizamos, no lo utilizo yo, lo llevan desde desde oficina.",
+        "type": "process_control",
+        "note": "El prospecto revela que el CRM es gestionado centralizadamente por la oficina, no por los comerciales de campo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2288,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, buenas. ¿Hablo con Jorge?\n\nSPEAKER: S1\nEh, no.\n\nSPEAKER: S2\nAh, vaya, pues tenía tenía guardado como Jorge Díaz.\n\nSPEAKER: S1\nEh, soy Pedro, pero dime. ¿De qué para qué llamas?\n\nSPEAKER: S2\nPues te llamaba porque ahora me estoy reuniendo con directores comerciales, que soy el fundador de Vocify, pero no sé si, o sea, o sea, es que no sé si estoy llamando al número correcto.\n\nSPEAKER: S1\nEs que soy comercial yo también, entonces.\n\nSPEAKER: S2\nAh, vale, vale, vale, pues igual lo que tengo mal es el nombre, pero sí que es el número correcto. Vale. Pues mira, o sea, yo antes que nada decirte que le estaba llamando en frío, ¿eh? Porque, pero bueno, si me das 30 segundos te lo explico así un poco rápido.\n\nSPEAKER: S1\nDime, dime, cosa.\n\nSPEAKER: S2\nPues mira, eso, me estoy reuniendo con directores comerciales porque nos hemos encontrado un problema que cuando hay una visita, una llamada, una demo, o sea, hay comerciales, pues que se olvidan de actualizar el CRM o a veces la pereza, que yo también he sido comercial, y o a veces, pues oye, lo dejas pasar y y ni lo actualizas. No sé si esto te suena.\n\nSPEAKER: S1\nNo, no trabajo con ese tipo de No, no llevo No, no utilizáis CRM.\n\nSPEAKER: S1\nSí, sí, lo utilizamos, no lo utilizo yo, lo llevan desde desde oficina. Entonces, es que no sé, pero ¿qué tipo de comerciales llamáis? ¿Todo tipo o no sé, no sé, no sé si esta llamada es para mí, si no, la verdad.\n\nSPEAKER: S2\nClaro, o sea, yo yo llamo a directores comerciales, a gente que tiene pues el poder de decisión, por así decirlo, de de contratar una herramienta para o sea, ¿sabes? Poder de Entonces, creo que se ha equivocado de número.\n\nSPEAKER: S1\nVale, sí, sí, puede ser, puede ser. Pues nada.\n\nSPEAKER: S2\nEs que trabajo y no no no sé de qué me está hablando, la verdad.\n\nSPEAKER: S1\nVale, pues nada, disculpa. Y tampoco es que tenga ningún Jorge en mi empresa, si no a lo mejor si mi jefe se llamase Jorge, pues a lo mejor digo tal, pero es que no no no me suena.\n\nSPEAKER: S2\nPero estaba llamando a la empresa Sangobain Weber España.\n\nSPEAKER: S1\nNo, no, yo trabajo en otra empresa, Discaruma.\n\nSPEAKER: S2\nAh, vale, vale, vale. Pues nada, que tenga suerte al encontrar.\n\nSPEAKER: S1\nGracias, hasta luego.\n\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "call_id": "479333933285",
+  "hubspot": {
+    "call_title": "Call with Manuel Muñoz Leal",
+    "contact_id": "735874386146",
+    "firstname": "Manuel",
+    "lastname": "Muñoz Leal",
+    "email": null,
+    "jobtitle": "Director Comercial y Gerencia",
+    "company_name": "GM Technology Es",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto considera que su stack actual (HubSpot + chatbot + grabación) ya cubre la necesidad de automatización que propone Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto delega la dirección comercial y afirma que ya tienen procesos de automatización y grabación de llamadas integrados con HubSpot."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ahora mismo no te ubico.",
+        "note": "Fricción inicial típica de una llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ya tengo la dirección comercial delegada, vale? A otra, a otra persona.",
+        "function": "handoff",
+        "note": "Intento de desviar la responsabilidad hacia un tercero para evitar la conversación."
+      },
+      {
+        "quote": "creo que lo tenemos medianamente ya algo más encauzado.",
+        "function": "status_protect",
+        "note": "Afirmación vaga sin evidencia operativa que busca cerrar la puerta a la propuesta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos un chatbot instalado en el CRM, vale? Y sé que están también grabando, que están grabando el tema de la con HubSpot.",
+        "type": "stack_crm",
+        "note": "El prospecto identifica el uso de HubSpot y herramientas de grabación/automatización como parte de su stack actual."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2457,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Manuel.\nSPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nHola, Manuel. Soy Dani, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S1\nAhora mismo no te ubico.\nSPEAKER: S2\nNo. Vale, tranquilo. No hay problema. Es normal. Bueno, primero te llamo en frío. Vale. Te lo digo de entrada porque sé que no te gusta recibir estas llamadas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja, pues cortamos. Sin problema alguno.\nSPEAKER: S1\nVenga, dispara.\nSPEAKER: S2\nDisparo perfecto. Eh. Básicamente te llamo Manuel porque me estoy riendo ahora con directores comerciales del sector. Porque nos encontramos con un problema que es brutalmente común. Vale que básicamente porque nosotros hemos sido comerciales también. Y después de cada visita, cada llamada, cada demo. Como nosotros, como comerciales o se olvida de conectar el CRM o directamente no actualizan porque da pereza. No sé si te pasa esto con tu equipo.\nSPEAKER: S1\nPues sabes, lo que pasa es que ya tengo la dirección comercial delegada, vale? A otra, a otra persona. Y sé que medianamente esos problemas que dices que son comunes y son comunes y es cierto, pues creo que lo tenemos medianamente ya algo más encauzado.\nSPEAKER: S2\nAjá, Okay. Entendido. Eh. Más que nada, te lo. Te lo preguntaba porque. O sea, está muy bien gestionado. Porque nosotros lo que pensamos. Y tú me dices aquí si es buena idea o no, es que simplemente en vez de que el comercial esté manualmente escribiendo o picando notas ahí en el ordenador o en el móvil que el comercial coge, manda un audio de WhatsApp o aprieta un botón en el ordenador, hable por 30 segundos al estilo he hablado con Manuel, tiene que ir presupuesto próximo, pases tal y pam! El CRM se actualice solo, básicamente con voz. Mhm. Entonces no sé si eso sería tendría sentido. Por ejemplo, aquí le has llegado al equipo comercial? Pues que le eche un vistazo.\nSPEAKER: S1\nSé que sé que tenemos un chatbot instalado en el CRM, vale? Y sé que están también grabando, que están grabando el tema de la con HubSpot. Están grabando toda la parte de las comunicaciones con los clientes y lo tienen medianamente automatizados.\nSPEAKER: S2\nMhm. Y aparte que además se graba y se actualizan los campos del CRM, no? Sí. Ajá. Vale. Ok. Ok, entendido. Vale. Okay, Manuel. Entonces. Nada. Gracias. Y que vaya muy bien. Muchísimas gracias.\nSPEAKER: S1\nMuy bien, Gracias.\nSPEAKER: S2\nHasta luego. Chao. Buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

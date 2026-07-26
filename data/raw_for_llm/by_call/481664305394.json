@@ -1,0 +1,74 @@
+{
+  "call_id": "481664305394",
+  "hubspot": {
+    "call_title": "Call with Francisco Perez Garrigo",
+    "contact_id": "747113013452",
+    "firstname": "Francisco",
+    "lastname": "Perez Garrigo",
+    "email": null,
+    "jobtitle": "Sales Director Specialties",
+    "company_name": "Synthesia Technology Group",
+    "industry_raw": "chemicals",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está intentando cerrar la llamada por falta de tiempo y falta de interés inicial en el pitch.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva y cortante, cuestionando la identidad del vendedor y tratando de finalizar la llamada rápidamente debido a una reunión inminente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿con quién hablo?",
+        "note": "Fricción inicial por desconocimiento del interlocutor."
+      },
+      {
+        "quote": "Es que tengo una reunión ahora.",
+        "note": "Excusa de tiempo para terminar la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Y dime, ¿qué quieres?",
+        "function": "status_protect",
+        "note": "Postura defensiva para marcar distancia y evaluar la amenaza de la llamada."
+      },
+      {
+        "quote": "sí, pero ahora no, espera.",
+        "function": "delay",
+        "note": "Intento de posponer la conversación sin dar una razón operativa clara."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1176,
+    "text": "SPEAKER: S1\nSí, a ver, dígame.\nSPEAKER: S2\n¿Buenas, Francisco?\nSPEAKER: S1\nSí, ¿con quién hablo?\nSPEAKER: S2\nSoy Tony, eh fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\n¿Fundación de?\nSPEAKER: S2\nFundador de Vocify.\nSPEAKER: S1\nY dime, ¿qué quieres?\nSPEAKER: S2\nAh, eh, bueno, no te preocupes, era por si me habías visto por LinkedIn o por algún mail que te haya mandado. Eh, nada, mira, antes de nada te quería decir que esto es una llamada en frío, ¿vale? Eh, te lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco hacerlas, pero no sé si tienes 30 segunditos.\nSPEAKER: S1\nEh, ¿cuál es el tema? Es que tengo una reunión ahora.\nSPEAKER: S2\nTe lo explico súper rápido, ¿de acuerdo? Eh, antes de nada te llamaba porque es que me estoy reuniendo con muchos directores comerciales de tu sector, porque nos estamos encontrando con un problema bastante común. Eh, que es que cuando hay alguna visita, una llamada o cualquier demo o interacción con cliente, eh los comerciales o se olvidan de actualizar el CRM o directamente no lo actualizan por pereza. No sé si esto te suena, Francisco.\nSPEAKER: S1\nEh, sí, pero ahora no, espera.\nSPEAKER: S2\nSí, disculpa."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

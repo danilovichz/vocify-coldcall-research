@@ -1,0 +1,76 @@
+{
+  "call_id": "479491793096",
+  "hubspot": {
+    "call_title": "Call with Christian Gobert",
+    "contact_id": "735875445989",
+    "firstname": "Christian",
+    "lastname": "Gobert",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "KPS Iberia",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto confirma que su operativa actual no requiere la solución (baja carga de datos) y la toma de decisiones está supeditada a una matriz en Alemania.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce que la carga administrativa en el CRM es un problema menor, pero descarta el interés argumentando que su operativa es pequeña, descentralizada y que las decisiones de herramientas dependen de la matriz en Múnich."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Bueno, vale, vale. Tengo. Bueno, hora y media. Estoy enviando la cosa, pero.",
+        "note": "Fricción inicial por estar ocupado en otra tarea."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo no lo veo, verdad? Yo no creo que seamos un target, porque somos pequeños en el fondo y entonces nos lo manejamos un poco a nuestra manera.",
+        "function": "kill",
+        "note": "El prospecto utiliza su tamaño como excusa para cerrar la conversación sin profundizar en el proceso real de reporte."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "somos una filial española, somos ocho, somos ocho ubicaciones. Esto se lleva desde Headquarters en en Múnich.",
+        "type": "team_structure",
+        "note": "Estructura de filial con dependencia de toma de decisiones en la matriz alemana."
+      },
+      {
+        "quote": "Tenemos un CRM muy pequeño. No es. No tenemos el carácter multinacional de rellenar todos los campos. Tal vez nada -4 cosas.",
+        "type": "stack_crm",
+        "note": "Evidencia operativa: CRM con uso mínimo y baja carga de datos manuales."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3565,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Cristian. Sí. Hola, Cristian. Soy Dani, fundador de Vocify, que te había pegado un toque antes, que estabas un poco liado. No sé si te cojo un poco mejor ahora.\nSPEAKER: S3\nBueno, vale, vale. Tengo. Bueno, hora y media. Estoy enviando la cosa, pero. Sí.\nSPEAKER: S2\nVale, perfecto. Son. Son solo 30 segundos. Perfecto. Vale. Eh. Nada. Mira, Cristian, básicamente te llamo porque me estoy riendo ahora con directores comerciales. Vale. Eh, De sector más que nada. Bueno, porque yo también he sido comercial también trabajando en el sector IT. Y claro, nos dimos cuenta de un problema que suele ser bastante común. No sé si es el caso contigo, que es básicamente que después de cada reunión, cada llamada, cada demo en los comerciales o no real CRM, o lo dejan para luego o pierde mucho tiempo. No sé si si es el caso con tu equipo.\nSPEAKER: S3\nBueno, sí, un poco. Lo que pasa es que todo esto, claro, las herramientas y tal del grupo son y aquí somos una filial española, somos ocho, somos ocho ubicaciones. Esto se lleva desde Headquarters en en Múnich.\nSPEAKER: S2\nMhm, Mhm. Claro. Es. Es lo que te iba. Te iba a consultar porque, claro, es la CAPS de Iberia, porque claro, está en UK están los nórdicos, verdad? Y es de Munich. Se dice toda.\nSPEAKER: S3\nLa matriz es alemana.\nSPEAKER: S2\nAjá. Okay. Y cada tul, cada cosa que queráis experimentar todos se pasa por Munich primero. Depende.\nSPEAKER: S3\nDepende. A veces sí, a veces no. Pero hay las cosas que arrastramos. Entiendo de cuando nos compraron.\nSPEAKER: S2\nMhm.\nSPEAKER: S3\nHay cosas que sí. Hay cosas que no. Verdad? Hay cosas de los Servicios Generales. Por decir algo. Sí que están agrupados. No. Claro. Eh.\nSPEAKER: S2\nMhm. Sí, entendido. Más que nada te lo comentaba porque a ver, como estamos en una fase totalmente inicial y es un proyecto que es muy prematuro aún. O sea, la idea no es ni siquiera vender nada caps ni nada, sino simplemente tener tu feedback, escucharte. Igual la idea sería. O sea, te explico un poco la idea de lo que hemos montado, que es básicamente en vez de que el comercial rellene manualmente todos los campos. Básicamente lo que hemos hecho y pensado es oye, es más fácil ahora con el mundo de la IA que el comercial mande una nota de WhatsApp o directamente con una apretando un botón. Un Google Chrome está en su día ahí de HubSpot. De Salesforce. Hable por 30 segundos del estilo. He hablado con Christian, tiene X presupuesto. Vamos a reunirnos día tal y Pam! Esto se convierte en acciones dentro del CRM. Básicamente, esto es lo que hemos hecho.\nSPEAKER: S3\nY aquí lo tenemos. Tenemos un CRM muy pequeño. No es. No tenemos el carácter multinacional de rellenar todos los campos. Tal vez nada -4 cosas. Descripción y. Y yo. Yo no lo veo, verdad? Yo no creo que seamos un target, porque somos pequeños en el fondo y entonces nos lo manejamos un poco a nuestra manera. Claro.\nSPEAKER: S2\nNo es un peine tan, tan grande en vuestro sentido de imagino, verdad?\nSPEAKER: S3\nNo, no, no. Entonces yo te diría que no. No somos un target. Claro. Esto.\nSPEAKER: S2\nImagino. Vale, pues bueno, igualmente Christian, agradezco muchísimo escucharte tener tu feedback como director comercial, que es lo que más nos valoramos ahora en estas fases iniciales y y hay muchísimos éxitos y nada, Muchas gracias por por tu tiempo.\nSPEAKER: S3\nIgualmente gracias.\nSPEAKER: S2\nGracias a ti muchísimo Cristian, que vaya genial y que tengas muy buena tarde nuevamente.\nSPEAKER: S3\nAdiós. Adiós.\nSPEAKER: S2\nHasta luego. Chao, Chao.\nSPEAKER: S4\nChao, Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

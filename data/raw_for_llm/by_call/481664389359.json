@@ -1,0 +1,76 @@
+{
+  "call_id": "481664389359",
+  "hubspot": {
+    "call_title": "Call with Jose Maria G-Gavito Y Morillas",
+    "contact_id": "747063034051",
+    "firstname": "Jose Maria",
+    "lastname": "G-Gavito Y Morillas",
+    "email": "jmorillas@armandoalvarez.com",
+    "jobtitle": "Export Sales Director",
+    "company_name": "Grupo Armando Alvarez",
+    "industry_raw": "plastics",
+    "domain": "armandoalvarez.com",
+    "website": "armandoalvarez.com",
+    "company_object_id": "423650215106"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": null,
+    "crm_shallow_extract": null,
+    "sentiment_shallow_extract": null,
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no ha rechazado la propuesta, simplemente ha pospuesto la conversación por falta de disponibilidad inmediata.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto interrumpe la llamada alegando estar ocupado con otra persona y solicita una llamada posterior."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Mira, es que estoy con un señor ahora mismo. Llámame si quieres esta tarde y hablamos un poco más tranquilos.",
+        "note": "Fricción operativa inmediata: el prospecto está en una reunión o atendiendo a alguien."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "armandoalvarez.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://armandoalvarez.com/",
+    "title": "Grupo Armando Alvarez | Packaging Sostenible",
+    "meta": "Conoce más sobre Grupo Armando Alvarez, líder en envases y embalaje sostenibles. También operamos en otros sectores: agricultura, geosintéticos, forestal, madera, logística y energía renovable.",
+    "what_they_sell_llm": "La empresa fabrica y comercializa soluciones de envases, embalajes sostenibles y productos para agricultura, geosintéticos, madera y logística.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "líder en envases y embalaje sostenibles",
+      "operamos en otros sectores: agricultura, geosintéticos, forestal, madera, logística y energía renovable"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 797,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, buenos días. ¿Hablo con Armando?\nSPEAKER: S1\nHablas con Armando, sí, sí, sí.\nSPEAKER: S2\nBuenas. Mira, eh soy David, eh soy fundador de Vocify. No sé si me ubicas ahora mismo de LinkedIn o de mail.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nSí, ¿me ubicas? Vale. Bueno, antes que nada, eh te digo que que te llamo en frío, eh, que pero bueno, en 30 segundos te lo explico, eh, que es que en verdad no no me gusta mucho hacer estas llamadas, pero bueno, te lo digo de primeras para ser sincero contigo y si no te encaja en 30 segundos, cortamos, ¿te parece?\nSPEAKER: S1\nMira, es que estoy con un señor ahora mismo. Llámame si quieres esta tarde y hablamos un poco más tranquilos.\nSPEAKER: S2\nEh, venga, vale. Pues esta tarde te llamo, ¿vale? Hasta luego.\nSPEAKER: S1\nGracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": false,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

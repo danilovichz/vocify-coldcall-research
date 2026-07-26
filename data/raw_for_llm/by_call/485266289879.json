@@ -1,0 +1,69 @@
+{
+  "call_id": "485266289879",
+  "hubspot": {
+    "call_title": "Call with Carlos Mellado Rodríguez",
+    "contact_id": "735902991568",
+    "firstname": "Carlos",
+    "lastname": "Mellado Rodríguez",
+    "email": null,
+    "jobtitle": "Jefe de ventas",
+    "company_name": "Mazda Automóviles España",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no ha mostrado interés ni ha revelado información operativa, simplemente ha pospuesto la conversación para terminar la llamada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor, muestra confusión inicial y corta la llamada alegando falta de tiempo sin entrar en detalles operativos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no tengo ni la menor idea.",
+        "note": "El prospecto no reconoce la marca ni al vendedor."
+      },
+      {
+        "quote": "Lo que pasa es que me pillas ahora en muy mal momento, ¿eh?",
+        "note": "Fricción estándar de disponibilidad durante una llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres llámame en otro momento.",
+        "function": "delay",
+        "note": "Respuesta evasiva estándar para finalizar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 908,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nSoy Tony y quiero hablar con Carlos Mellado.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nDígame.\nSPEAKER: S2\nBuenas, Carlos.\nSPEAKER: S2\nSí, dígame.\nSPEAKER: S2\nBuenas, Carlos, soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S2\nPerdón, ¿cómo?\nSPEAKER: S2\nSoy Tony, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S2\nNo, no tengo ni la menor idea.\nSPEAKER: S2\nBueno, era por si me habías visto por LinkedIn o por algún mail que te había enviado, Carlos.\nSPEAKER: S2\nPuede ser, puede ser, puede ser, puede ser. Lo que pasa es que me pillas ahora en muy mal momento, ¿eh?\nSPEAKER: S2\nSi quieres llámame en otro momento.\nSPEAKER: S2\nSí, sí, Carlos, no te preocupes, no te quiero molestar.\nSPEAKER: S2\nLlamo en otro momento, chao.\nSPEAKER: S2\nVenga, gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "call_id": "492126257343",
+  "hubspot": {
+    "call_title": "Call with Jose Díez Ayestarán",
+    "contact_id": "735902364860",
+    "firstname": "Jose",
+    "lastname": "Díez Ayestarán",
+    "email": null,
+    "jobtitle": "Sales manager",
+    "company_name": "ARBENTIA",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "unclear",
+    "posture_reason": "La llamada fue cortada antes de poder establecer contacto con el tomador de decisiones o evaluar interés.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que la persona buscada no está disponible y sugiere dejar un mensaje."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Lo siento, pero esta persona no está disponible. Si quieres, puedes dejar",
+        "note": "Fricción estándar de gatekeeper o rechazo inicial por indisponibilidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Lo siento, pero esta persona no está disponible. Si quieres, puedes dejar",
+        "function": "handoff",
+        "note": "Intento de desviar la llamada hacia un mensaje o buzón para finalizar la interacción."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 146,
+    "text": "SPEAKER: S1\nMuy buenas, José. Soy Dani, fundador de Vocify.\n\nSPEAKER: S2\nLo siento, pero esta persona no está disponible. Si quieres, puedes dejar"
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "call_id": "487973665990",
+  "hubspot": {
+    "call_title": "Call with Javier Saenz Segarra",
+    "contact_id": "747026709730",
+    "firstname": "Javier",
+    "lastname": "Saenz Segarra",
+    "email": "javier.saenz@holaluz.com",
+    "jobtitle": "Head Solar Sales B2C @Holaluz",
+    "company_name": "Holaluz",
+    "industry_raw": "renewables & environment",
+    "domain": "holaluz.com",
+    "website": "holaluz.com",
+    "company_object_id": "423739360467"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto reconoce el dolor pero utiliza la falta de presupuesto y tiempo como escudo para no evaluar la solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM, pero utiliza la falta de presupuesto actual y la falta de tiempo como barreras para evitar avanzar."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Pero de qué? ¿Fundador de?",
+        "note": "Fricción inicial por llamada en frío y desconocimiento de la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "es que ahora no vamos a hacer ninguna inversión en en en nada de software, ¿eh?",
+        "function": "delay",
+        "note": "Cliché de cierre sin evidencia de que hayan evaluado el ROI o el coste de oportunidad."
+      },
+      {
+        "quote": "Entonces, te te me lo piensas y te llamo, ¿de acuerdo?",
+        "function": "polite_exit",
+        "note": "Intento de finalizar la conversación sin compromiso real."
+      },
+      {
+        "quote": "pero no no ahora no, que estoy muy liado ahora, la verdad. Eh ya te llamaré yo, ¿vale?",
+        "function": "kill",
+        "note": "Excusa estándar de falta de tiempo para cerrar la puerta a la reunión."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "El prospecto admite que el problema de la falta de actualización del CRM le suena y es real en su entorno."
+    ]
+  },
+  "web_enrich": {
+    "domain": "holaluz.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://holaluz.com/",
+    "title": "Somos tu compañía de luz, gas y placas solares - Holaluz",
+    "meta": "Instálate placas solares y ahorra en tu factura de la luz. Saca partido a la energía solar, tarifas fijas, subvenciones, servicio de mantenimiento...",
+    "what_they_sell_llm": "Comercializan electricidad, gas y servicios de instalación de placas solares para hogares y empresas.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Somos tu compañía de luz, gas y placas solares",
+      "Instálate placas solares y ahorra en tu factura de la luz",
+      "Tarifas de Luz para empresas",
+      "Conectando personas a la energía verde"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2618,
+    "text": "SPEAKER: S1\nBuenas tardes, ¿hablo con Javier?\n\nSPEAKER: S2\nSí, soy yo, ¿de parte?\n\nSPEAKER: S1\nBuenas, Javier, soy David, fundador de Vocify. Y bueno, antes de nada te digo que te estoy llamando en frío, que te lo digo de entrada.\n\nSPEAKER: S2\n¿Pero de qué? ¿Fundador de?\n\nSPEAKER: S1\nDe Vocify. Que, bueno, si si me dejas 30 segundos te explico rápido el motivo de la llamada, ¿te parece?\n\nSPEAKER: S2\nSí, sí, dime.\n\nSPEAKER: S1\nPues mira, yo ahora me estoy reuniendo con directores comerciales del sector porque, o sea, nos hemos encontrado con un problema que es bastante común, que cuando hay una visita, una demo, pues hay comerciales que se olvidan de actualizar el CRM o pues muchas veces no lo actualizan porque les da pereza. No sé si esto te suena.\n\nSPEAKER: S2\nAh, sí, suena, claro. Dime, dime.\n\nSPEAKER: S1\nPues mira, nosotros lo que estamos haciendo es que en vez de escribir, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador, habla 30 segundos, que mira, te voy a poner un ejemplo, tú dices, he hablado con Daniel, eh tiene 3000 € de presupuesto. El próximo paso es quedar con él el viernes y el CRM se actualiza solo, además que también manda tareas.\n\nSPEAKER: S2\nAh, está bien, pero pero es que ahora no vamos a hacer ninguna inversión en en en nada de software, ¿eh?\n\nSPEAKER: S1\nBueno, en desarrollo.\n\nSPEAKER: S2\nMira, nosotros, o sea, con el tema del presupuesto, eh nos solemos adaptar a a todo tipo de presupuesto. Lo que sí que nos gusta es que puedas ver bien el dinero que te puede hacer ganar esto, porque hay, o sea, bueno, hemos hecho un estudio porque esto ya llevamos trabajando tiempo en esto y cada comercial pierden unas 5 horas semanales solamente rellenando el CRM. Y y a veces se equivoca, entonces, eh con este método, aparte del tiempo que va a ahorrar haciéndolo a través de audio, de manera automática, pues ya cada vez que termine una demo, una visita, pues pues lo va a hacer siempre, ¿sabes? Y no no va a tener ese problema de tener que perder tiempo, que a veces no lo actualiza bien.\n\nSPEAKER: S2\nEntonces, te te me lo piensas y te llamo, ¿de acuerdo? Te agradezco la llamada. Muy bien.\n\nSPEAKER: S1\nDe todas formas, Javier, mira, yo creo que que en o sea, en vez de otra llamada, lo que podríamos tener sería una videollamada de unos 5 o 10 minutos, si quieres para la semana que viene, si te viene mejor, y así lo puedes ver bien, porque yo creo que te podríamos ayudar.\n\nSPEAKER: S2\nPero no no ahora no, que estoy muy liado ahora, la verdad. Eh ya te llamaré yo, ¿vale?\n\nSPEAKER: S1\nVale, pues nada, buen día.\n\nSPEAKER: S2\nGracias, buenos días."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

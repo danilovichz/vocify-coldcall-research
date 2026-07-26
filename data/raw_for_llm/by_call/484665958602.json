@@ -1,0 +1,115 @@
+{
+  "call_id": "484665958602",
+  "hubspot": {
+    "call_title": "Call with Jesus Canero Dorado",
+    "contact_id": "747113013446",
+    "firstname": "Jesus",
+    "lastname": "Canero Dorado",
+    "email": "jesus.dorado@go-axion.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Axion Logistics",
+    "industry_raw": "management consulting",
+    "domain": "go-axion.com",
+    "website": "go-axion.com",
+    "company_object_id": "423744766146"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión formal y ha derivado el contacto técnico a su compañero para evaluar la herramienta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto (Jesús) inicialmente muestra resistencia y confusión, pero tras entender la propuesta de valor, involucra a su compañero (Josémi) y delega la evaluación técnica del software."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién?",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "Es que no, pero es que eres.",
+        "note": "Confusión sobre la identidad del emisor."
+      },
+      {
+        "quote": "Es que no le veo mucho mucho sentido, ¿no?",
+        "note": "Escepticismo inicial ante la propuesta de valor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No.",
+        "function": "kill",
+        "note": "Respuesta corta inicial para cerrar la llamada."
+      },
+      {
+        "quote": "Es que no le veo mucho mucho sentido",
+        "function": "status_protect",
+        "note": "Defensa ante una solución que no comprenden inicialmente."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "hemos implementado un nuevo CRM, HubSpot",
+        "type": "stack_crm",
+        "note": "Confirmación de stack tecnológico actual."
+      },
+      {
+        "quote": "trabajamos con leads caliente y tenemos la contactabilidad plena con Meninchat también integrado",
+        "type": "process_control",
+        "note": "Detalle sobre su flujo de captación y automatización actual."
+      },
+      {
+        "quote": "te ya da el el contacto de Josémi, para que te pongan contacto con él directamente",
+        "type": "buying_process",
+        "note": "El prospecto delega la evaluación técnica a un compañero (Josémi) que gestiona el área."
+      }
+    ],
+    "eval_questions": [
+      "¿Con qué finalidad?",
+      "¿Tenéis una, me puedes decir la página web o algo para poder verlo un poco más en en detalle?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "go-axion.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://go-axion.com/",
+    "title": "Home",
+    "meta": "Axion Logistics - Information on company and services.",
+    "what_they_sell_llm": "Axion Logistics provides 3rd party logistics (3PL) and supply chain management services specifically for the petrochemical and industrial sectors.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Axion Logistics is a 3rd Party Logistics (3PL) provider with a focus on the petrochemical industry",
+      "manage routine Maintenance, Repair, and Operating (MRO) materials",
+      "leading provider of high quality supply chain solutions and optimization services"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 6356,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, Jesús.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Jesús. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\n¿Quién?\nSPEAKER: S2\nSoy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nVale, nada, pero bueno, creo que estás un poco liado, que escucho ruido de fondo. ¿Te va bien que te pegue un toque luego?\nSPEAKER: S1\nEs que no, pero es que eres.\nSPEAKER: S2\nEh, por eso te lo iba a comentar. Quería te estoy diciendo que te llamo completamente en frío.\nSPEAKER: S1\nQue nunca hemos hablado, eh, pero eso, que ahora estás liado y no es el mejor momento. Te pego un toque en un rato, entonces, ¿de acuerdo?\nSPEAKER: S1\nPero pero qué es lo que necesitas?\nSPEAKER: S2\nAhí eso te lo iba a comentar. Básicamente te llamo en frío, Jesús, vale, sé que no te gusta recibir estas llamadas y yo tampoco soy muy fan de hacerlas, pero básicamente te llamo porque me estoy riendo con directores comerciales del sector. Vale. Y simplemente era para tener un feed eh para hablar contigo y tener feedback tuyo. Básicamente es por eso, como director comercial.\nSPEAKER: S1\nPero para qué finalidad?\nSPEAKER: S2\nVale, pues te lo cuento entonces en 30 segundos. Básicamente, porque nosotros también hemos trabajado en el sector, vale, y nos dimos cuenta de un problema brutalmente común, que es básicamente después de cada llamada, cada interacción con cliente, cada demo, eh los eh comerciales o no actualizan el CRM o se lo dejan para luego o pierden mucho tiempo en ello. No sé si es el caso con tu equipo, Jesús.\nSPEAKER: S1\nVamos, hemos implementado un nuevo CRM, HubSpot, no sé si lo conoces.\nSPEAKER: S2\nSí, claro, por supuesto, porque nosotros trabajamos con con HubSpot, básicamente.\nSPEAKER: S1\nPues eso.\nSPEAKER: S2\nVale, perfecto. Entonces,\nSPEAKER: S1\nY trabajamos con leads caliente y tenemos la contactabilidad plena con Meninchat también integrado, está perfecto.\nSPEAKER: S2\nExactamente. Entonces nosotros trabajamos en estos casos. O sea, básicamente trabajamos con empresas que tengan HubSpot, que tengan leads calientes y nosotros básicamente lo que estamos haciendo es que después de cada llamada o interacción, vale, tú en vez de Jesús de estar pues apuntándolo manualmente y poniendo las notas, enviando los campos, lo que hacemos es que con una nota de voz a través de WhatsApp o apretando un botón en el ordenador, hablas por 30 segundos al estilo, he hablado con Jesús, tiene este presupuesto, próximo paso es tal y esto se coja y pam, directamente va a HubSpot eh de forma automática, básicamente.\nSPEAKER: S1\n¿Con qué finalidad?\nSPEAKER: S2\n¿Con qué finalidad? Pues la de ahorrar tiempo al equipo comercial, que en vez de que esté manualmente apretando teclas, eh pues que lo digan por voz. Básicamente con con esa finalidad.\nSPEAKER: S1\nEh, es que no le veo mucho mucho sentido, ¿no? A ver, es que no Sí, sí, un momento, un momentito.\nSPEAKER: S2\nSí, claro.\nSPEAKER: S1\nMira, es que estoy aquí con mi compañero justamente de marketing. Sí. Te voy a poner un poco en situación.\nSPEAKER: S2\nNo, no, no te preocupes, no te preocupes.\nSPEAKER: S1\nVale, vale.\nSPEAKER: S2\nVale, puedes repetir cuál es vuestro a la implementación de HubSpot, que estoy aquí con mi compañero.\nSPEAKER: S1\nHola, buenas.\nSPEAKER: S2\nHola, buenas, encantado. Eh, ¿con quién hablo, perdona? Soy Dani, yo, encantado.\nSPEAKER: S1\nSí, Josémi.\nSPEAKER: S2\nJosémi, encantado. Eh, básicamente, Josémi, lo que le estaba comentando a Jesús, vale, eh nosotros lo que lo que hemos creado es básicamente que los comerciales, en vez de estar manualmente en HubSpot, pues eh rellenando los campos, poniendo las notas, creando las tareas, enviando los correos a mano, vale, que es lo que suele hacer, nosotros lo que hemos hecho es eh una extensión de Google Chrome y además un contacto de WhatsApp, que básicamente el comercial coja, vale, envíe un audio literalmente al contacto de WhatsApp al estilo, he hablado con Jesús, este es su presupuesto, está en esta zona y esto directamente se convierte en acciones dentro de de HubSpot, básicamente, campos rellenados, tareas creadas, Vale, es como actualizar, controlar la propia plataforma por voz, ¿no? Más o menos, por simplificarlo.\nSPEAKER: S2\nEso, somos como un conector a HubSpot para que se haga con voz en vez de texto. Eso es, correcto, lo has definido bien.\nSPEAKER: S1\nVale, vale. Eh, eh, una cosilla, ¿tenéis una, me puedes decir la página web o algo para poder verlo un poco más en en detalle?\nSPEAKER: S2\nSí, por supuesto. Eh, te iba a pasar la página web y os iba a proponer, vale, cuando tengáis eh, o sea, nada, o sea, mi idea era, porque ahora por llamada es un poco confuso, pero yo lo que quería hacer era proponeros una llamada de 15, 20 minutos cuando os vaya bien, simplemente para tener vuestro feedback, que lo veas tú también, Josémi y Jesús, que lo veáis, le echéis un vistazo eh y nos deis vuestra opinión. No sé cuándo os encajaría mejor, ¿el lunes por la mañana o el martes por la tarde?\nSPEAKER: S1\nUn momento.\nSPEAKER: S2\nSí, por supuesto.\nSPEAKER: S1\nVale, te ya da el el contacto de Josémi, ¿vale? Para que te pongan contacto con él directamente, ¿eh, Dani?\nSPEAKER: S2\nAh, ¿sí?\nSPEAKER: S1\nVale, por supuesto.\nSPEAKER: S2\nSí. Eh, vale, lo único es que la semana que viene, principios de la semana lo tenemos bastante complicado, que tendríamos que irnos más hacia el jueves.\nSPEAKER: S2\nHacia el jueves. Sí, sin problema alguno. Jueves día 16, ¿algo sobre las 10 de la mañana, por ejemplo? ¿O 11?\nSPEAKER: S1\nSí, a las a las 10 de la mañana está perfecto.\nSPEAKER: S2\nA las 10 de la mañana está perfecto. Vale, ¿a qué correo te lo te lo puedo pasar? ¿Sí?\nSPEAKER: S1\nSí. Eh, un momento, j.canada\nSPEAKER: S2\n¿J.Granadas?\nSPEAKER: S1\nNo, como Canadá, pero terminado en S.\nSPEAKER: S2\nAh, vale, como Cañadas. Vale.\nSPEAKER: S1\nExacto, como Cañadas, pero la la N. Sí.\nSPEAKER: S2\nExacto. Vale. Vale, j.canada, ¿sí?\nSPEAKER: S1\n@fuciona.es\nSPEAKER: S2\n@fuciona.es. Perfecto. Vale, y Jesús, ¿te envío a ti también? ¿Sería j.canada?\nSPEAKER: S1\nNo, no, no, es que lo lleva mi compañero, por eso, directamente, ya te pones en contacto con él directamente, ¿vale?\nSPEAKER: S2\nPerfecto, perfecto, fenomenal. Vale.\nSPEAKER: S1\nMuchas gracias.\nSPEAKER: S2\nVale, perfecto, muchísimas gracias. Ahora envío el email, ¿vale? De verdad."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

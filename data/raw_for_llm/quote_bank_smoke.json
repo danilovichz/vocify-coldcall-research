@@ -1,0 +1,3312 @@
+[
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "No sé si tendría cabida en estos momentos.",
+    "llm_note": "Resistencia genérica sin justificación operativa clara."
+  },
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "No sé si es el mejor momento ahora mismo para que podamos introducirlo.",
+    "llm_note": "Cliché de posposición."
+  },
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "Bueno, complicado. Complicado por agenda, pero en la demo no me la puedes pasar vía mail.",
+    "llm_note": "Intento de desviar la llamada a un canal asíncrono para evitar el compromiso de tiempo."
+  },
+  {
+    "call_id": "478131469548",
+    "company": "Vitrinor",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Si quieres. No tengo ningún problema en que charlemos un rato, pero debería de ser esta tarde a partir de las cinco que ya no me pides en la oficina.",
+    "llm_note": "El prospecto pospone la llamada para evitar la interrupción actual, aunque accede a hablar."
+  },
+  {
+    "call_id": "478131739888",
+    "company": "Jema Energy SA",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No sé qué quieres.",
+    "llm_note": "El prospecto se desentiende de la propuesta de valor al no ver utilidad inmediata."
+  },
+  {
+    "call_id": "478132712650",
+    "company": "Alhambra IT",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "nosotros tenemos una plataforma de CRM implantada la compañía y esto, esto está todo, todo perfectamente funcionando",
+    "llm_note": "Afirmación genérica para cerrar la conversación sin entrar en detalles técnicos."
+  },
+  {
+    "call_id": "478132712650",
+    "company": "Alhambra IT",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "Es que tal y como lo tengo yo preparado, la verdad que es muy ligero. O sea, no, no tienen que meter casi información.",
+    "llm_note": "Defensa del status quo sin explicar el proceso real de captura de datos."
+  },
+  {
+    "call_id": "478132712650",
+    "company": "Alhambra IT",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, es que no, no trabajamos así, sabes? En En mi compañía no funcionamos así.",
+    "llm_note": "Cierre de conversación basado en una supuesta metodología interna no especificada."
+  },
+  {
+    "call_id": "478132911301",
+    "company": "GIGAS",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Te lo devuelvo. David. Dani, perdona, te devuelvo la llamada más tarde.",
+    "llm_note": "Táctica de evasión para terminar la llamada sin comprometerse a nada, usando la excusa de la agenda."
+  },
+  {
+    "call_id": "478133113059",
+    "company": "Grupo Cuatrogasa",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Ahora mismo estamos en. Vamos, No estamos buscando nada",
+    "llm_note": "Respuesta estándar para evitar la venta, aunque contradice el problema operativo que acaba de exponer."
+  },
+  {
+    "call_id": "478133229813",
+    "company": "AuraCar Automóviles, S.L.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No pierdas el tiempo que no estoy ya en el automóvil.",
+    "llm_note": "El prospecto indica que ya no está en el rol de director comercial."
+  },
+  {
+    "call_id": "478133229813",
+    "company": "AuraCar Automóviles, S.L.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Yo me. Ya, ya me quemé Ya. Con esto suficiente.",
+    "llm_note": "Uso de una experiencia negativa pasada para cerrar la conversación sin entrar en detalles técnicos."
+  },
+  {
+    "call_id": "478266227936",
+    "company": "Mazda Automóviles España",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "Bueno, pues si quieres envíame tus datos y demás y yo una pequeña presentación. Yo lo escalo internamente",
+    "llm_note": "Típica táctica de 'gatekeeper' para terminar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "478266533105",
+    "company": "Seidor Tech",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Nosotros tenemos productos para esto.",
+    "llm_note": "Afirmación genérica sin especificar qué usan ni qué problemas tienen."
+  },
+  {
+    "call_id": "478266533105",
+    "company": "Seidor Tech",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "No soy yo la persona. Ni tampoco aplica.",
+    "llm_note": "Escudo para evitar la conversación alegando falta de autoridad."
+  },
+  {
+    "call_id": "478266533105",
+    "company": "Seidor Tech",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no te lo puedo decir.",
+    "llm_note": "Cierre total de la comunicación ante la pregunta de validación técnica."
+  },
+  {
+    "call_id": "478266842331",
+    "company": "Vip District",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Vale. Um. Vale. Vamos a ver. Mira, la semana que viene.",
+    "llm_note": "Acepta la reunión sin cuestionar el valor, probablemente por cortesía o curiosidad mínima."
+  },
+  {
+    "call_id": "478276126921",
+    "company": "GALEO",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Preferiría primero hablar contigo por teléfono un ratillo, porque también tengo el lunes entero de cosas",
+    "llm_note": "El prospecto pospone la reunión formal a una llamada telefónica rápida para filtrar sin comprometer tiempo de agenda."
+  },
+  {
+    "call_id": "478276482258",
+    "company": "Evolk",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "kill",
+    "quote": "nosotros tenemos varias integraciones con el hotspot y estamos ahora con el tema de la inteligencia artificial ya para lo que tú me estás comentando",
+    "llm_note": "Usa la existencia de IA interna como barrera para evitar la conversación sin profundizar en el problema real."
+  },
+  {
+    "call_id": "478276482258",
+    "company": "Evolk",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Si quieres, si quieres contactarme en julio o agosto",
+    "llm_note": "Típica técnica de postergación para finalizar la llamada amablemente."
+  },
+  {
+    "call_id": "478276626650",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "no tengo yo muy claro que vuestro sistema funcione con nuestras herramientas",
+    "llm_note": "Duda técnica genérica usada para justificar el retraso de la reunión."
+  },
+  {
+    "call_id": "478276705499",
+    "company": "SferaOne",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "Me parece interesante lo que cuentas, pero bueno.",
+    "llm_note": "Cierre social para finalizar la llamada sin intención de avanzar."
+  },
+  {
+    "call_id": "478276868311",
+    "company": "Inforhouse",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "ni utilizamos CRM ni nos interesan esos productos.",
+    "llm_note": "Afirmación categórica para cerrar la conversación sin profundizar en su operativa real."
+  },
+  {
+    "call_id": "478277080250",
+    "company": "Indus Ingeniería y Arquitectura, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, no, Mira, no, no me interesa. No me interesa.",
+    "llm_note": "Rechazo genérico sin dar oportunidad a explicar el problema o la solución."
+  },
+  {
+    "call_id": "478277504198",
+    "company": "Stern Motor, Mercedes-Benz.",
+    "sector": "auto_mobility",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "kill",
+    "quote": "Nosotros es que yo. Ya, ya está, ya hemos nacido. O sea, perdón, necesitamos que parar",
+    "llm_note": "Intento de cerrar la conversación rápidamente al sentirse abordado por una venta en frío."
+  },
+  {
+    "call_id": "478278262993",
+    "company": "DIBAL",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "Yo ahora no estaría en esa posición de de tomar la decisión o lo que sea.",
+    "llm_note": "El prospecto se desvincula de la responsabilidad de compra tras el cambio de rol."
+  },
+  {
+    "call_id": "478278650057",
+    "company": "iAhorro.com",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Sí. Mira, mándame un correo y y te. Te responderé. No hay problema.",
+    "llm_note": "Típica táctica de 'send me info' para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "478279194854",
+    "company": "GJ Automotive",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Bien podría, pero te voy a pedir que para poder hacerlo bien... si te parecería si lo hiciésemos a partir del día 18?",
+    "llm_note": "Pospone la reunión debido a exámenes y carga personal, no por falta de interés operativa."
+  },
+  {
+    "call_id": "478279585017",
+    "company": "Aresol Renovables",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "delay",
+    "quote": "Mándame por favor la información.",
+    "llm_note": "Típica petición de información para cerrar la llamada sin compromiso real inmediato."
+  },
+  {
+    "call_id": "478279585017",
+    "company": "Aresol Renovables",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Contáctame por LinkedIn. Y yo ya hago la gestión en interno.",
+    "llm_note": "El prospecto delega la responsabilidad de la venta a un tercero (su director comercial) para finalizar la interacción."
+  },
+  {
+    "call_id": "478300443846",
+    "company": "CTI Soluciones",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Yo no soy la persona. Seguramente que vas a tener que hablar con él.",
+    "llm_note": "Uso de la figura del tercero para evitar la conversación."
+  },
+  {
+    "call_id": "478300443846",
+    "company": "CTI Soluciones",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "Yo, claro, yo no tomo ya decisiones que tengan que ver con pues yo que sé, adquisiciones de cosas, plataformas y tal",
+    "llm_note": "Argumento genérico para desvincularse de la compra sin aportar detalles operativos."
+  },
+  {
+    "call_id": "478300996832",
+    "company": "Logalty",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Yo acabo de dejarlo. He dejado Logalty hace 15 días. Vale. Porque me. Me he jubilado.",
+    "llm_note": "Aunque parece una excusa, es una declaración de hecho que invalida el fit actual."
+  },
+  {
+    "call_id": "478574791887",
+    "company": "RD Sistemas, S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Lamentablemente no voy a ser tu oportunidad. Yo dejé de ser director comercial hace ya dos años.",
+    "llm_note": "El prospecto utiliza su cambio de rol profesional para cerrar la posibilidad de venta de forma definitiva."
+  },
+  {
+    "call_id": "478575675593",
+    "company": "Hega Hogar",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "tenemos un CRM que luego bueno, prácticamente lo llevamos al día, o sea que hay algunos despistes, pero bueno, lo mantenemos. Normalmente hay un control de eso.",
+    "llm_note": "Minimiza el problema de la carga de datos para evitar la necesidad de la solución."
+  },
+  {
+    "call_id": "478575675593",
+    "company": "Hega Hogar",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "si quieres pasarme un correo electrónico con lo en qué consiste y le pego un vistazo en cuanto pueda.",
+    "llm_note": "Táctica clásica de 'send me info' para terminar la llamada sin compromiso."
+  },
+  {
+    "call_id": "478575934692",
+    "company": "GRUPO SOLUTIO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "La verdad es que no, que somos bastante, bastante disciplinados.",
+    "llm_note": "Afirmación genérica para cerrar la puerta al problema planteado sin evidencia operativa."
+  },
+  {
+    "call_id": "478575934692",
+    "company": "GRUPO SOLUTIO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "En principio ya te digo que lo tenemos muy muy muy de la mano y muy muy actualizado",
+    "llm_note": "Resistencia estándar para evitar profundizar en la ineficiencia."
+  },
+  {
+    "call_id": "478576205034",
+    "company": "Cuatroochenta",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "No. A ver, es que tenemos. Nosotros tenemos muy pocos en nuestro público objetivo. Es muy pequeño y lo tenemos bastante controlado.",
+    "llm_note": "Argumento de 'no tenemos el problema' basado en el tamaño del mercado, no en la ineficiencia del proceso."
+  },
+  {
+    "call_id": "478576205034",
+    "company": "Cuatroochenta",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "No es que somos 3633 y si no, no, no aplica. Lo siento.",
+    "llm_note": "Cierre definitivo usando el tamaño del equipo como excusa para desestimar la propuesta."
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "kill",
+    "quote": "Es un problema que ya estamos en vías de solución y ya se ha invertido en ello, así que ahora mismo no me interesaría.",
+    "llm_note": "Intento de cierre inicial sin evaluar la propuesta."
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "No, no me permiten más inversión en en este tipo de cosas. Te lo digo porque no no tengo autorización ahora para invertir",
+    "llm_note": "Escudo de presupuesto para evitar la venta, aunque luego acepta la reunión."
+  },
+  {
+    "call_id": "478576485622",
+    "company": "NUADI Brakes",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "En nuestro caso no, en menos de 24 horas está rellenado y disponible para toda la compañía.",
+    "llm_note": "Afirmación de eficiencia sin detallar el método o la carga administrativa real."
+  },
+  {
+    "call_id": "478576485622",
+    "company": "NUADI Brakes",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, no, no hay ningún tipo de problema. Ya te digo que se suele realizar de manera bastante rápida sin tener que hacer absolutamente nada.",
+    "llm_note": "Cierre social para terminar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "478576965849",
+    "company": "SCATI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "no, la verdad que no, porque lo llevamos bastante al día el CRM, la verdad.",
+    "llm_note": "Respuesta defensiva estándar para evitar profundizar en la ineficiencia operativa."
+  },
+  {
+    "call_id": "478576965849",
+    "company": "SCATI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "handoff",
+    "quote": "No, lo siento, pero realmente no. No, no estoy interesado. Porque además, no soy yo quien decide estas cosas.",
+    "llm_note": "Uso de la falta de autoridad como excusa final para cerrar la llamada."
+  },
+  {
+    "call_id": "478577730774",
+    "company": "NCS Software",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "Y eso en qué me beneficia a mí?",
+    "llm_note": "El prospecto desafía el valor antes de comprometerse, buscando justificar si vale la pena su tiempo."
+  },
+  {
+    "call_id": "478590943453",
+    "company": "UROVESA",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "no es un problema que no tenemos, que lo tenemos resuelto con otras cosas.",
+    "llm_note": "Afirmación genérica sin especificar qué herramienta o proceso utilizan."
+  },
+  {
+    "call_id": "478590943453",
+    "company": "UROVESA",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Es algo parecido que lo tenemos nosotros engranado con nuestro con nuestro sistema.",
+    "llm_note": "Cierre de conversación usando una supuesta solución interna sin aportar detalles técnicos."
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "Bueno, eso es un problema común en todas las empresas.",
+    "llm_note": "Reconocimiento genérico del problema sin comprometerse a que sea su dolor actual."
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Además, no quiero decir que llegas justo demasiado tarde, pero creo que han dicho a una empresa especializada en Salesforce que es con el que trabajamos.",
+    "llm_note": "Intento de desviar la venta mencionando que ya tienen un proveedor externo para Salesforce."
+  },
+  {
+    "call_id": "478592711874",
+    "company": "Oreka IT",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "Eh? No, es que no.",
+    "llm_note": "Negación automática del problema planteado por el vendedor sin justificación."
+  },
+  {
+    "call_id": "478592711874",
+    "company": "Oreka IT",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Vale, vale, pero no, no me interesa. Eh?",
+    "llm_note": "Cierre directo de la conversación sin dar espacio a profundizar."
+  },
+  {
+    "call_id": "478593574121",
+    "company": "Evolf, a Merkle solution",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "no somos tu público objetivo. O sea que no, no vamos a colaborar",
+    "llm_note": "Rechazo preventivo sin haber escuchado la propuesta de valor completa."
+  },
+  {
+    "call_id": "478593574121",
+    "company": "Evolf, a Merkle solution",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "En la metodología la tenemos perfectamente implementada. O sea que por ahí no necesitamos ayuda adicional.",
+    "llm_note": "Afirmación genérica para cerrar la puerta sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "478593574121",
+    "company": "Evolf, a Merkle solution",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "en la empresa tenemos todos los procesos perfectamente diseñados.",
+    "llm_note": "Escudo defensivo para evitar la conversación sobre ineficiencias."
+  },
+  {
+    "call_id": "478594158838",
+    "company": "GRUPO VELASCO",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "No, no es un problema.",
+    "llm_note": "Negación directa sin explicar el proceso, probablemente para evitar la venta."
+  },
+  {
+    "call_id": "478594158838",
+    "company": "GRUPO VELASCO",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "tenemos un cuello de botella y no tenemos claro. No, no necesitamos nada al respecto.",
+    "llm_note": "Contradicción interna (menciona un cuello de botella pero niega necesitar ayuda) usada como cierre definitivo."
+  },
+  {
+    "call_id": "478594651346",
+    "company": "INDUSTRIAS DOLZ S.A.",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "yo no soy la persona adecuada para para este tipo de este tipo de llamadas",
+    "llm_note": "El prospecto intenta desviar la conversación alegando falta de autoridad o competencia."
+  },
+  {
+    "call_id": "478594651346",
+    "company": "INDUSTRIAS DOLZ S.A.",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "vuelve a ponerme a llamar en dos horas",
+    "llm_note": "Táctica de postergación para finalizar la llamada actual."
+  },
+  {
+    "call_id": "478595021007",
+    "company": "Axial Structural Solutions",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "El CRM. Bueno, depende. Hay cosas que sí y otras que no.",
+    "llm_note": "Respuesta vaga para evitar admitir problemas de adopción de CRM."
+  },
+  {
+    "call_id": "478596590779",
+    "company": "Testa Homes",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Bueno, aquí lo tengo automatizado, no necesitaría nada.",
+    "llm_note": "Afirmación genérica sin detalle técnico sobre cómo logran la automatización, usada para cerrar la conversación."
+  },
+  {
+    "call_id": "478596590779",
+    "company": "Testa Homes",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Solo no hay que hacer nada.",
+    "llm_note": "Refuerzo de la cortina de humo sin aportar evidencia operativa real."
+  },
+  {
+    "call_id": "478614447331",
+    "company": "TRES Grifería",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no la verdad que no, no, no es nuestro caso.",
+    "llm_note": "Negación genérica sin aportar contexto sobre cómo gestionan su CRM o si realmente tienen un proceso de actualización eficiente."
+  },
+  {
+    "call_id": "478670175418",
+    "company": "Logalty",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Mándame, por favor, mándame, mándame info.",
+    "llm_note": "Petición estándar de información tras haber aceptado la reunión, sin interés profundo demostrado aún."
+  },
+  {
+    "call_id": "478670216441",
+    "company": "Tecalis",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "No.",
+    "llm_note": "Negación directa del problema sin profundizar inicialmente."
+  },
+  {
+    "call_id": "478670730486",
+    "company": "KPS Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "unclear",
+    "function": "delay",
+    "quote": "Pero es que no me va muy bien.",
+    "llm_note": "Uso de la agenda como excusa para evitar la conversación en ese momento."
+  },
+  {
+    "call_id": "479333933285",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "ya tengo la dirección comercial delegada, vale? A otra, a otra persona.",
+    "llm_note": "Intento de desviar la responsabilidad hacia un tercero para evitar la conversación."
+  },
+  {
+    "call_id": "479333933285",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "creo que lo tenemos medianamente ya algo más encauzado.",
+    "llm_note": "Afirmación vaga sin evidencia operativa que busca cerrar la puerta a la propuesta."
+  },
+  {
+    "call_id": "479336077521",
+    "company": "Grupo Mosancar",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "unclear",
+    "function": "handoff",
+    "quote": "Conocernos más y ver cómo podemos trabajar juntos.",
+    "llm_note": "Respuesta genérica y vaga para intentar pasar el filtro de la recepcionista sin revelar el propósito real."
+  },
+  {
+    "call_id": "479339960526",
+    "company": "ICONO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "yo no tengo ningún poder de decisión ahora mismo. Entonces a mí me lo puedes contar. Pero esto va a caer en saco roto.",
+    "llm_note": "El prospecto se autodescarta como decisor para evitar avanzar."
+  },
+  {
+    "call_id": "479339960526",
+    "company": "ICONO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "Yo llevo dos meses en la empresa, con lo cual no te puedo dar ni contacto ni nada.",
+    "llm_note": "Uso de su reciente incorporación para evitar dar referencias internas."
+  },
+  {
+    "call_id": "479481442540",
+    "company": "SILENCE l Urban Ecomobility",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Yo no puedo hacer esta prueba si no es con permiso de la empresa.",
+    "llm_note": "Escudo jerárquico para evitar el compromiso de la reunión."
+  },
+  {
+    "call_id": "479481442540",
+    "company": "SILENCE l Urban Ecomobility",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "Si le interesa pues se lo comentó y te llamo.",
+    "llm_note": "Delegación de la decisión a terceros para cerrar la conversación."
+  },
+  {
+    "call_id": "479489707195",
+    "company": "Fractalia Cybersecurity",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No, a mí no me pasa eso.",
+    "llm_note": "Negación inicial defensiva antes de explicar su modelo de negocio."
+  },
+  {
+    "call_id": "479491793096",
+    "company": "KPS Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Yo no lo veo, verdad? Yo no creo que seamos un target, porque somos pequeños en el fondo y entonces nos lo manejamos un poco a nuestra manera.",
+    "llm_note": "El prospecto utiliza su tamaño como excusa para cerrar la conversación sin profundizar en el proceso real de reporte."
+  },
+  {
+    "call_id": "479503071426",
+    "company": "ESRI España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Nosotros eso todo eso lo tenemos solucionado. Tenemos un CRM que tenemos al día y que funciona de forma bastante sencilla",
+    "llm_note": "Afirmación genérica de satisfacción sin detalle técnico inicial."
+  },
+  {
+    "call_id": "479505467637",
+    "company": "ICCA",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Mejor el lunes.",
+    "llm_note": "Es una técnica de postergación estándar ante una llamada en frío inoportuna."
+  },
+  {
+    "call_id": "479505516736",
+    "company": "Infinitum Resort",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Es que. No sé. No sé qué hizo.",
+    "llm_note": "Respuesta evasiva para desviar la atención del pitch."
+  },
+  {
+    "call_id": "479505539309",
+    "company": "Syspro Automation",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No. Generalmente son bastante disciplinados con eso.",
+    "llm_note": "Respuesta defensiva para evitar profundizar en el problema de gestión de CRM."
+  },
+  {
+    "call_id": "479551227128",
+    "company": "Icnea",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No es un problema.",
+    "llm_note": "Negación genérica del problema sin aportar contexto sobre cómo gestionan actualmente la entrada de datos en el CRM."
+  },
+  {
+    "call_id": "479551227128",
+    "company": "Icnea",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "No, no tenemos este problema, pero muchas gracias. Tengo que dejarte.",
+    "llm_note": "Cierre social para finalizar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "479551563999",
+    "company": "Roibos",
+    "sector": "it_saas_consulting",
+    "outcome": null,
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "nosotros a nivel te comento, a nivel interno también tenemos nuestras herramientas y estamos siempre desarrollando cosas parecidas a lo que comentas.",
+    "llm_note": "Cliché defensivo para mantener el control y no admitir una debilidad operativa clara."
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Yo no, no soy el maker. Vale. O sea que yo no. No tomo decisiones de ninguna parte",
+    "llm_note": "El prospecto se desvincula de la responsabilidad de compra para evitar el compromiso."
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Porque hables con recursos humanos sobre ese tema.",
+    "llm_note": "Intento de desviar la venta hacia un departamento que probablemente no sea el decisor técnico/comercial."
+  },
+  {
+    "call_id": "479551817951",
+    "company": "ShBarcelona | Inmobiliaria",
+    "sector": "real_estate",
+    "outcome": null,
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Lo siento. Lo siento. Lo siento. Gracias.",
+    "llm_note": "Rechazo cortés pero definitivo para finalizar la interacción sin entrar en detalles."
+  },
+  {
+    "call_id": "479555558645",
+    "company": "ACTIVE BUSINESS AND TECHNOLOGY",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "pásame un correo, porfa.",
+    "llm_note": "Típica táctica de evasión para terminar la llamada sin comprometerse a una reunión."
+  },
+  {
+    "call_id": "479625199813",
+    "company": "Altostratus Cloud Consulting",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Yo no soy director comercial, ni siquiera soy comercial entonces.",
+    "llm_note": "El prospecto se desvincula del problema para terminar la conversación."
+  },
+  {
+    "call_id": "479625199813",
+    "company": "Altostratus Cloud Consulting",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "No me afecta en primera persona.",
+    "llm_note": "Cierre social para evitar profundizar en el dolor."
+  },
+  {
+    "call_id": "479628015813",
+    "company": "Construsoft España y Latinoamérica",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Lo que te pediría es si quieres envíame un correo con un poquito la el resumen de qué es lo que hacéis.",
+    "llm_note": "Típica petición de información para cerrar la llamada sin compromiso real inmediato."
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "Casi prefiero hacerla yo porque tengo al equipo. Pues eso, ya sabes, moviéndose y tal.",
+    "llm_note": "Intenta mantener el control de la reunión evitando involucrar a otros miembros del equipo prematuramente."
+  },
+  {
+    "call_id": "479628266745",
+    "company": "Toyota Medimotors Premium",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Bueno, nosotros no tenemos ese problema.",
+    "llm_note": "Afirmación genérica para cerrar la conversación sin profundizar en la eficiencia real."
+  },
+  {
+    "call_id": "479628266745",
+    "company": "Toyota Medimotors Premium",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No necesito tampoco ninguna solución.",
+    "llm_note": "Cierre definitivo de la puerta de venta."
+  },
+  {
+    "call_id": "479628502247",
+    "company": "Virtual Desk",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "delay",
+    "quote": "Tengo 100.000 contactos, pero no es el momento ahora.",
+    "llm_note": "Excusa para no referenciar a nadie a pesar de tener contactos."
+  },
+  {
+    "call_id": "479631297745",
+    "company": "Atlantis Technology",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "delay",
+    "quote": "no está en mi escenario mental ahora.",
+    "llm_note": "Vaguedad para evitar profundizar."
+  },
+  {
+    "call_id": "479631297745",
+    "company": "Atlantis Technology",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "No estoy, no estoy. Ahora tengo nada. Tengo demasiado curro para ver si no estoy en ese momento.",
+    "llm_note": "Excusa de falta de tiempo para cerrar la conversación."
+  },
+  {
+    "call_id": "479631373561",
+    "company": "Domus RS",
+    "sector": "real_estate",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "No, no, generalmente estamos al día, la verdad.",
+    "llm_note": "Respuesta defensiva estándar para evitar profundizar en el dolor operativo."
+  },
+  {
+    "call_id": "479631373561",
+    "company": "Domus RS",
+    "sector": "real_estate",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Eh, no, tendrías que hablarlo con central, con la central de Metroba. Conmigo no.",
+    "llm_note": "Desvío de autoridad para finalizar la interacción."
+  },
+  {
+    "call_id": "479631701205",
+    "company": "Pasiona",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "unclear",
+    "function": "status_protect",
+    "quote": "Lo siento, pero esta persona no está disponible.",
+    "llm_note": "Respuesta genérica para filtrar llamadas no solicitadas."
+  },
+  {
+    "call_id": "479631720680",
+    "company": "Dingus",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Si me puedes mandar un email, te lo agradecería y lo miramos en otro momento.",
+    "llm_note": "Táctica estándar para terminar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "479631742189",
+    "company": "Segurma",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "No, no, no, no nos pasa, no.",
+    "llm_note": "Negación automática de dolor operativo sin profundizar."
+  },
+  {
+    "call_id": "479631742189",
+    "company": "Segurma",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Si quieres me mandas, si tenéis alguna solución, me mandas un dossier o información un poco de lo que ofrecéis, me lo envías por correo electrónico",
+    "llm_note": "Típica táctica de 'send me info' para terminar la llamada."
+  },
+  {
+    "call_id": "479632101586",
+    "company": null,
+    "sector": "unknown",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "nosotros es que ahora mismo estamos en venta",
+    "llm_note": "Aunque parece una excusa, el contexto de integración operativa es una barrera real para la adopción de software."
+  },
+  {
+    "call_id": "479632183496",
+    "company": "BITON CONSULTORES",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "A partir de la semana que viene, pero sobre la marcha",
+    "llm_note": "Respuesta evasiva estándar para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "479632284902",
+    "company": "Infoport",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "ese tema lo resolvimos el verano pasado porque teníamos un CRM de Business Central y lo migramos a HubSpot",
+    "llm_note": "Aunque menciona el CRM, lo usa para cerrar la puerta a la necesidad de automatización."
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "esa parte que haría Dylan la tendríamos cubierta",
+    "llm_note": "El prospecto intenta cerrar la conversación afirmando que su sistema actual ya cubre la necesidad, aunque luego admite que no tiene inteligencia de extracción de datos."
+  },
+  {
+    "call_id": "481228354808",
+    "company": "IMC Toys",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "yo no tengo el poder de decisión de, oye, pues vamos a implementar un CRM",
+    "llm_note": "El prospecto se desvincula de la decisión técnica/operativa delegándola en RRHH o dirección."
+  },
+  {
+    "call_id": "481228517565",
+    "company": "INDUSTRIAS DOLZ S.A.",
+    "sector": "auto_mobility",
+    "outcome": null,
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "Si quieres mandarme un un mensaje y te dirijo a la persona que que puede tomar este tipo de decisiones",
+    "llm_note": "Intento de terminar la llamada delegando la responsabilidad a un tercero."
+  },
+  {
+    "call_id": "481650849980",
+    "company": "MondragonLingua Group",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Eh, perdona, yo no estoy trabajando, ¿eh? Estoy, estoy jubilada, así que.",
+    "llm_note": "Cierre definitivo basado en su situación laboral actual."
+  },
+  {
+    "call_id": "481651032305",
+    "company": "Infinitum Resort",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "no et podré ajudar massa, perquè al final jo formo part d'una estructura d'una empresa, eh, on les decisions diguéssim tècniques, operatives de CRM, etcètera, tecnologia ho porten des d'un altre apartat",
+    "llm_note": "Aunque es una excusa, aporta contexto sobre la estructura corporativa que impide la venta."
+  },
+  {
+    "call_id": "481651084499",
+    "company": "What's Up! Living English",
+    "sector": "education_training",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Yo no soy la persona que toma esta decisión. Yo soy director de una academia de franquicia, pero claro, al final ten en cuenta que esto es esto va todo centralizado.",
+    "llm_note": "El prospecto utiliza la estructura jerárquica como motivo para declinar la reunión, redirigiendo a la central."
+  },
+  {
+    "call_id": "481653890289",
+    "company": "Prime Invest",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "No, no es el caso. En este caso no, porque porque el CRM mismamente les recuerda que tienen que hacer seguimiento.",
+    "llm_note": "El prospecto confunde la automatización de recordatorios de seguimiento con la carga manual de datos, usando el sistema actual como escudo para evitar el cambio."
+  },
+  {
+    "call_id": "481653890289",
+    "company": "Prime Invest",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "te voy a pedir un favor, si me puedes mandar un un pequeño email con vuestra propuesta, y yo lo hablo con la persona que se encarga de estas cosas",
+    "llm_note": "Típica táctica de evasión para terminar la llamada delegando la responsabilidad a un tercero (marketing)."
+  },
+  {
+    "call_id": "481663975667",
+    "company": "Graphtec America",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no lo tengo, vale, no lo tengo, lo siento.",
+    "llm_note": "Negación genérica del problema sin aportar contexto sobre su flujo de trabajo real."
+  },
+  {
+    "call_id": "481663975667",
+    "company": "Graphtec America",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, no, tengo CRM, tengo, vamos, no tengo ningún problema en ese sentido, ¿vale?",
+    "llm_note": "Respuesta evasiva para finalizar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "481663998177",
+    "company": "Allergopharma J. Ganzer KG Pharmazeutische Erzeugnisse",
+    "sector": "healthcare_pharma",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "nosotros no tenemos ese problema nosotros, eh, porque nosotros no lo hacemos a diario eso, nosotros lo hacemos semanal.",
+    "llm_note": "Intenta desviar el problema alegando una frecuencia distinta sin explicar el volumen de datos."
+  },
+  {
+    "call_id": "481663998177",
+    "company": "Allergopharma J. Ganzer KG Pharmazeutische Erzeugnisse",
+    "sector": "healthcare_pharma",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "nosotros no tenemos esa esa demanda, digamos, o sea, no nos hace falta",
+    "llm_note": "Cierre social sin justificación operativa profunda."
+  },
+  {
+    "call_id": "481663998177",
+    "company": "Allergopharma J. Ganzer KG Pharmazeutische Erzeugnisse",
+    "sector": "healthcare_pharma",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "yo soy de los antiguos, entonces, yo soy todavía de los de agenda",
+    "llm_note": "Justificación personal para evitar la adopción tecnológica."
+  },
+  {
+    "call_id": "481664050370",
+    "company": "AirDNA",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "no soy la persona como que te he mencionado, yo creo que la persona correcta será, si buscas por LinkedIn, será, será Marta Wilson",
+    "llm_note": "Uso de la técnica de derivación para finalizar la llamada sin entrar en la propuesta de valor."
+  },
+  {
+    "call_id": "481664193781",
+    "company": "Scientific Products",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "ahora estamos en una serie de de actividades en en la en la empresa, eh, que lo que me comentas no es no entra dentro de nuestras de nuestras prioridades.",
+    "llm_note": "Excusa estándar de falta de prioridad sin especificar qué proyectos bloquean la adopción."
+  },
+  {
+    "call_id": "481664193781",
+    "company": "Scientific Products",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "tengo muchísimas cosas en en con el equipo ahora y no ni me lo planteo",
+    "llm_note": "Cierre social para finalizar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "481664224478",
+    "company": "Alpega",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, no quiero y quiero que borres mis datos de vuestra base de datos, ¿vale?",
+    "llm_note": "Cierre total de la comunicación basado en la molestia por la prospección, no en una evaluación del producto."
+  },
+  {
+    "call_id": "481664305394",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "Y dime, ¿qué quieres?",
+    "llm_note": "Postura defensiva para marcar distancia y evaluar la amenaza de la llamada."
+  },
+  {
+    "call_id": "481664305394",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "sí, pero ahora no, espera.",
+    "llm_note": "Intento de posponer la conversación sin dar una razón operativa clara."
+  },
+  {
+    "call_id": "481664835821",
+    "company": "Bequant",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No.",
+    "llm_note": "Respuesta corta negando el problema sin mayor explicación inicial."
+  },
+  {
+    "call_id": "481665007841",
+    "company": "Ukio",
+    "sector": "real_estate",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "tampoco es tan tan habitual, ¿eh?",
+    "llm_note": "Minimiza el problema operativo para evitar profundizar en la ineficiencia de su equipo."
+  },
+  {
+    "call_id": "481665007841",
+    "company": "Ukio",
+    "sector": "real_estate",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Si te importa, hablamos dentro de de un rato",
+    "llm_note": "Cierre de la llamada para evitar el pitch, usando la reunión como excusa."
+  },
+  {
+    "call_id": "481665117385",
+    "company": "Nalanda Global",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Pero no no tengo ese problema de momento.",
+    "llm_note": "Negación inicial de un problema común sin justificación operativa."
+  },
+  {
+    "call_id": "481665117385",
+    "company": "Nalanda Global",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Es que ya me han llamado de de la misma empresa o de alguna muy parecida y y para nosotros no tiene sentido eso.",
+    "llm_note": "Descarte basado en experiencias previas con competidores sin profundizar."
+  },
+  {
+    "call_id": "481665294538",
+    "company": "ARBENTIA",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Es que me pillas de vacaciones.",
+    "llm_note": "Uso de la temporalidad para posponer sin entrar en materia."
+  },
+  {
+    "call_id": "481665392828",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Pues la verdad es que no tengo ese problema.",
+    "llm_note": "Respuesta defensiva estándar ante un problema de ventas genérico."
+  },
+  {
+    "call_id": "481665484019",
+    "company": "Star1Rocket Group",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "No sé muy bien.",
+    "llm_note": "Cierre de la conversación ante la falta de claridad del vendedor."
+  },
+  {
+    "call_id": "481665655020",
+    "company": "H2SITE",
+    "sector": "manufacturing_industrial",
+    "outcome": null,
+    "posture": "evaluate",
+    "function": "handoff",
+    "quote": "se lo haré llegar a la persona responsable del del CRM en la empresa",
+    "llm_note": "Intento clásico de desviar la venta hacia un tercero inexistente o no especificado."
+  },
+  {
+    "call_id": "481665655020",
+    "company": "H2SITE",
+    "sector": "manufacturing_industrial",
+    "outcome": null,
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Yo tengo una visión sobre ello, pero me puedes pasar la la información y ya ya lo lo lo gestiono internamente",
+    "llm_note": "Intento de cerrar la llamada sin comprometerse a una reunión."
+  },
+  {
+    "call_id": "481665804535",
+    "company": "Morgan Philips Executive Search",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "kill",
+    "quote": "en principio con tal y como lo tenemos nosotros ya ya nos va bien, ya estamos servidos en ese sentido.",
+    "llm_note": "Cierre social para terminar la llamada sin evaluar la diferencia técnica propuesta."
+  },
+  {
+    "call_id": "481666138350",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "mi cometido no es aprobar ese tipo de tecnología",
+    "llm_note": "Intento de desviar la responsabilidad hacia IT para cerrar la llamada."
+  },
+  {
+    "call_id": "481666184382",
+    "company": "Oreka IT",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "polite_exit",
+    "quote": "Te agradezco la llamada.",
+    "llm_note": "Cierre social estándar para finalizar la llamada sin entrar en detalles."
+  },
+  {
+    "call_id": "481666193632",
+    "company": "Ucademy",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "tengo un equipazo increíble y trabajan bastante bien",
+    "llm_note": "Afirmación genérica sin evidencia de cómo miden esa eficiencia."
+  },
+  {
+    "call_id": "481666193632",
+    "company": "Ucademy",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "tenemos súper automatizada esta parte y la verdad que poco rellenan el comercial en el CRM hoy en día",
+    "llm_note": "Afirmación vaga sobre automatización sin especificar herramientas o flujo real."
+  },
+  {
+    "call_id": "481666193632",
+    "company": "Ucademy",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "polite_exit",
+    "quote": "no es mi principal foco",
+    "llm_note": "Cierre social para terminar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "481695679689",
+    "company": "Bienna",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "Trabajamos con Salesforce y la verdad es que rellenamos normalmente todo.",
+    "llm_note": "Afirmación genérica para cerrar la conversación sobre el dolor de la carga manual."
+  },
+  {
+    "call_id": "481695679689",
+    "company": "Bienna",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "delay",
+    "quote": "Pásame, pásame un un correo con eso que me estás diciendo",
+    "llm_note": "Táctica de 'mándame info' para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "481722379465",
+    "company": "Sotogrande SA",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no mira, mándame algo por escrito si quieres, pero no no no no no primero que no es el caso, no no tenemos ese problema",
+    "llm_note": "Negación genérica del problema sin explicar cómo gestionan la información comercial actualmente."
+  },
+  {
+    "call_id": "481722379465",
+    "company": "Sotogrande SA",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "si me interesa te llamo de vuelta",
+    "llm_note": "Cliché de cierre para terminar la interacción sin compromiso."
+  },
+  {
+    "call_id": "481722379465",
+    "company": "Sotogrande SA",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "Vale, mándame un WhatsApp con esto, ¿vale?",
+    "llm_note": "Intento de desplazar la conversación a un canal asíncrono para cerrar la llamada."
+  },
+  {
+    "call_id": "481723114731",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "kill",
+    "function": "handoff",
+    "quote": "esto lo llevan directamente al departamento de marketing",
+    "llm_note": "El prospecto utiliza la jerarquía corporativa para evitar la evaluación directa."
+  },
+  {
+    "call_id": "481723114731",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "yo salirme un poco del ramo de según qué tipo de información, es que no la puedo dar.",
+    "llm_note": "Escudo de seguridad para evitar profundizar en el proceso de decisión."
+  },
+  {
+    "call_id": "482235050171",
+    "company": "Motive",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Eh, pues quizá mañana, hoy, hoy complicado.",
+    "llm_note": "Respuesta evasiva para finalizar la llamada sin compromiso real de seguimiento."
+  },
+  {
+    "call_id": "482235059439",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Mira, ya ya me la semana que viene, ¿vale? Porque es que ahora me pilla es un momento que no puedo hablar, ¿vale?",
+    "llm_note": "Excusa estándar para terminar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "482235059439",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Eh, no lo sé, tú tú dime y te digo algo, ¿de acuerdo?",
+    "llm_note": "Evasiva para no agendar una cita concreta."
+  },
+  {
+    "call_id": "482235226317",
+    "company": "F. Tomé S.A.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "Sí, pero bueno, no no quiero hablar de esto ahora, ¿vale?",
+    "llm_note": "Evita entrar en materia sin justificación operativa."
+  },
+  {
+    "call_id": "482235226317",
+    "company": "F. Tomé S.A.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, es que no me interesa.",
+    "llm_note": "Cierre social sin argumentación."
+  },
+  {
+    "call_id": "482235226317",
+    "company": "F. Tomé S.A.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "No, no me interesa, de veras.",
+    "llm_note": "Cierre definitivo de la interacción."
+  },
+  {
+    "call_id": "482236547265",
+    "company": "Grupo Lew Brand",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no me suena.",
+    "llm_note": "Respuesta corta para invalidar el problema sin dar detalles sobre su gestión actual de CRM."
+  },
+  {
+    "call_id": "482237641949",
+    "company": "Now Health",
+    "sector": "financial_insurance",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Si quieres, me llamas la semana que viene y me cuentas lo que hacéis, ¿vale?",
+    "llm_note": "Pospone la conversación sin compromiso real, usando la excusa de las vacaciones."
+  },
+  {
+    "call_id": "482237873381",
+    "company": "Rankia",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Que no nos interesa. Que no nos interesan estos servicios, ¿vale?",
+    "llm_note": "Rechazo genérico sin conocer el producto ni haber escuchado la propuesta de valor."
+  },
+  {
+    "call_id": "482237896896",
+    "company": "BTSA",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Te agradecería, por favor, no me llames por mi móvil personal. No estoy trabajando, estoy de baja.",
+    "llm_note": "Cierre de la llamada basado en la indisponibilidad actual y privacidad."
+  },
+  {
+    "call_id": "482237907187",
+    "company": "Lucas Fox",
+    "sector": "real_estate",
+    "outcome": "gatekeeper_redirect",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "És que no estic disponible per per aquest tipus de trucada.",
+    "llm_note": "Cierre social para finalizar la interacción sin entrar en detalles."
+  },
+  {
+    "call_id": "482237907187",
+    "company": "Lucas Fox",
+    "sector": "real_estate",
+    "outcome": "gatekeeper_redirect",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "Per ser efectiu, eh, perquè a mi no serà efectiu, per això prefereixo dir-t'ho clar.",
+    "llm_note": "Justificación para terminar la llamada sin dar feedback sobre el producto."
+  },
+  {
+    "call_id": "482237912251",
+    "company": "NIHI Sumba",
+    "sector": "healthcare_pharma",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "no creo que me interese lo que me estás ofreciendo, en nuestro caso funcionamos muy bien, tenemos todo al día y tenemos un sistema.",
+    "llm_note": "Respuesta estándar de rechazo sin aportar detalles sobre qué sistema usan o cómo miden la eficiencia."
+  },
+  {
+    "call_id": "482238004472",
+    "company": "City Sightseeing Spain",
+    "sector": "travel_leisure",
+    "outcome": "gatekeeper_redirect",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "Si quieres, puedes dejarle otro",
+    "llm_note": "Intento de finalizar la llamada redirigiendo a un canal asíncrono."
+  },
+  {
+    "call_id": "482238182597",
+    "company": "LetMeShip",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Vale, sí.",
+    "llm_note": "Aceptación pasiva sin compromiso real ni interés demostrado."
+  },
+  {
+    "call_id": "482238186728",
+    "company": "The Mind Hub Company",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "me pillas mal",
+    "llm_note": "Frase estándar para evitar la conversación sin entrar en detalles."
+  },
+  {
+    "call_id": "482238267635",
+    "company": "City Sightseeing Spain",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No me interesa, gracias.",
+    "llm_note": "Rechazo directo sin justificación operativa."
+  },
+  {
+    "call_id": "482238267635",
+    "company": "City Sightseeing Spain",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "Es que eso ya, le agradezco que me haya llamado, pero no me interesa.",
+    "llm_note": "Cierre de conversación para evitar profundizar."
+  },
+  {
+    "call_id": "482238365922",
+    "company": "Cires21",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "No, no, yo me apaño bien, no no soy un esclavo del CRM.",
+    "llm_note": "Cierre social para finalizar la llamada tras haber justificado la falta de necesidad."
+  },
+  {
+    "call_id": "482238690535",
+    "company": "IRTA Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "No, mira, yo yo yo no puedo, si quieres te me dejas un teléfono y le paso a la persona que lleva toda la parte de de CRM y y que mire su agenda, yo no no me puedo reunir por esto ahora.",
+    "llm_note": "Uso de la delegación como táctica para finalizar la llamada sin evaluar la propuesta."
+  },
+  {
+    "call_id": "482238728426",
+    "company": "Founderz",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, la verdad es que el equipo que que tengo trabaja bastante bien el CRM, entonces a día de hoy no tengo ese problema.",
+    "llm_note": "Rechazo estándar sin profundizar en el proceso, usado para cerrar la conversación."
+  },
+  {
+    "call_id": "482238728426",
+    "company": "Founderz",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "tengo la suerte que tengo como un equipo muy maduro a nivel digital.",
+    "llm_note": "Justificación genérica para evitar la venta sin aportar métricas o detalles operativos."
+  },
+  {
+    "call_id": "482239845596",
+    "company": "The Mind Hub Company",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Pues la verdad es que ahora mismo no estamos interesados, muchas gracias.",
+    "llm_note": "Rechazo estándar sin justificación operativa."
+  },
+  {
+    "call_id": "482239845596",
+    "company": "The Mind Hub Company",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "No, de momento estamos muy contentos con HubSpot.",
+    "llm_note": "Afirmación de satisfacción general para evitar profundizar en la conversación."
+  },
+  {
+    "call_id": "482240559324",
+    "company": "Huakai",
+    "sector": "travel_leisure",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Si me quieres enviar un correo y así en cuanto vuelva te aviso.",
+    "llm_note": "Es una táctica de postergación clásica para finalizar la llamada sin comprometerse."
+  },
+  {
+    "call_id": "482240631018",
+    "company": "Telergon",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "delay",
+    "quote": "Si me interesa te voy a llamar.",
+    "llm_note": "Cliché de cierre para terminar la llamada sin compromiso."
+  },
+  {
+    "call_id": "482240719043",
+    "company": "Ampt",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "kill",
+    "quote": "En realidad no, no, ningún problema.",
+    "llm_note": "Respuesta automática para cerrar la puerta a la prospección sin profundizar en su operativa real."
+  },
+  {
+    "call_id": "482240719043",
+    "company": "Ampt",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "No estamos buscando, you know, más recursos ahora mismo porque que lo tenemos, funciona muy bien.",
+    "llm_note": "Afirmación genérica para evitar el cambio, sin evidencia de cómo miden esa eficiencia."
+  },
+  {
+    "call_id": "482241028292",
+    "company": "Cloudworks",
+    "sector": "real_estate",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "tampoco te puedo ayudar mucho yo con esto ahora porque no, bueno, no no estoy operativa ni con el ordenador ni nada.",
+    "llm_note": "Usa la falta de acceso a herramientas como excusa para no profundizar, aunque es una limitación real por vacaciones."
+  },
+  {
+    "call_id": "482256357613",
+    "company": "Advantage",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "mis compañeros se cachondean de mí porque dicen que soy el único comercial al que le gustan las tareas administrativas",
+    "llm_note": "Justificación personal para evitar el cambio de proceso."
+  },
+  {
+    "call_id": "482256357613",
+    "company": "Advantage",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "function": "kill",
+    "quote": "no es un producto para mí",
+    "llm_note": "Cierre social sin profundizar en el flujo de trabajo real."
+  },
+  {
+    "call_id": "482256357613",
+    "company": "Advantage",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "no es un producto que yo pueda tampoco escoger porque la empresa no es la mía",
+    "llm_note": "Escudo de autoridad para finalizar la conversación."
+  },
+  {
+    "call_id": "482264645859",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "function": "delay",
+    "quote": "Si quieres mandarme también un mail con con información de lo que tenéis y así también lo tengo ya todo en el correo, pues perfecto.",
+    "llm_note": "Típica petición de información para cerrar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "ese problema lo tuvimos en el pasado, pero bueno, también yo como director comercial, yo yo he puesto una una disciplina para estas cosas",
+    "llm_note": "Defensa de su gestión actual para minimizar la necesidad de la herramienta."
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "si me puedes enviar alguna información, realmente cómo funciona, cuáles son los costes, porque si no tenemos presupuesto para este año, no no tiene necesidad de hablar.",
+    "llm_note": "Típica táctica de 'mándame info' para evitar la reunión inmediata y filtrar por precio."
+  },
+  {
+    "call_id": "483518154951",
+    "company": "Girbau",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "tenemos ya una operativa instalada por parte de corporativo y y en ese sentido utilizamos la herramienta que nos que nos aportan",
+    "llm_note": "Argumento estándar para evitar la venta, aunque luego revela detalles operativos."
+  },
+  {
+    "call_id": "483518231785",
+    "company": "Roser Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "todo eso nosotros ya lo tenemos solucionado.",
+    "llm_note": "Afirmación genérica para cerrar la conversación sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "483518231785",
+    "company": "Roser Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "No tenemos intención de hacer ningún cambio porque lo hemos implementado hace relativamente poco tiempo.",
+    "llm_note": "Barrera estándar para evitar evaluar nuevas soluciones."
+  },
+  {
+    "call_id": "483519509692",
+    "company": "Power to Hydrogen",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "no me parece interesante, no, de verdad, pero gracias.",
+    "llm_note": "Rechazo genérico sin justificación operativa."
+  },
+  {
+    "call_id": "483519509692",
+    "company": "Power to Hydrogen",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "no tengo el tiempo, venga, pero gracias, eh.",
+    "llm_note": "Excusa estándar para finalizar la llamada rápidamente."
+  },
+  {
+    "call_id": "483519531217",
+    "company": "VOGELSANG S.L.U.",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "de momento está todo bien, la verdad.",
+    "llm_note": "Respuesta genérica para evitar profundizar en el dolor de la gestión del CRM."
+  },
+  {
+    "call_id": "483519531217",
+    "company": "VOGELSANG S.L.U.",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "delay",
+    "quote": "mándame la información y yo lo escalo",
+    "llm_note": "Típica respuesta de cortesía para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "483521631470",
+    "company": "EarthDaily",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "ya no no llevo un equipo comercial, entonces no no es un tópico",
+    "llm_note": "El prospecto se desvincula de la responsabilidad para evitar la conversación."
+  },
+  {
+    "call_id": "483521631470",
+    "company": "EarthDaily",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "no soy yo la persona para para para este tema",
+    "llm_note": "Cliché de cierre para evitar la venta."
+  },
+  {
+    "call_id": "483534296271",
+    "company": "KNAUF INDUSTRIES ESPAÑA",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "deberías contactar con la gente de marketing o de IT de la compañía.",
+    "llm_note": "Intento de desviar la llamada hacia otros departamentos tras confirmar que ya tienen la solución."
+  },
+  {
+    "call_id": "483534310590",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Yo trabajo en una empresa muy grande, yo no no no no gestiono temas de CRM, o sea, tenemos departamentos de TIC, de informática, de procesos, de mil cosas.",
+    "llm_note": "Uso de la burocracia corporativa para desviar la venta sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "483534310590",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Yo no llevo mi pero es en plan, yo no no no, de hecho no trabajo con CRM yo.",
+    "llm_note": "Afirmación de falta de uso de la herramienta para cerrar la puerta a la propuesta."
+  },
+  {
+    "call_id": "483535039718",
+    "company": "Topcret",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "la verdad que ahora mismo no, porque estamos en una reestructuración interna y también tenemos un montón de de procesos nuevos",
+    "llm_note": "Argumento genérico para posponer sin detallar el impacto real en la operativa de ventas."
+  },
+  {
+    "call_id": "483535039718",
+    "company": "Topcret",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "tampoco tengo ni ni el momento ni ni los recursos",
+    "llm_note": "Escudo para evitar la conversación sin entrar en detalles de capacidad operativa."
+  },
+  {
+    "call_id": "483536082147",
+    "company": "Lagun Machine Tools",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "delay",
+    "quote": "en este momento no, me pillas en mal momento",
+    "llm_note": "Excusa estándar para terminar la llamada."
+  },
+  {
+    "call_id": "483537884370",
+    "company": "Vitrolife",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "handoff",
+    "function": "status_protect",
+    "quote": "Sí, no, porque trabajamos con teléfonos, eh se pueden reportar las visitas eh registrándolas con con voz",
+    "llm_note": "Intento inicial de desestimar la necesidad alegando que ya tienen una solución."
+  },
+  {
+    "call_id": "483538098367",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "tampoco tenemos nosotros tantas interacciones",
+    "llm_note": "Intenta minimizar la necesidad del producto basándose en el volumen de clientes."
+  },
+  {
+    "call_id": "483538098367",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "tampoco es nuestra principal vía de guardar la información o trasladar la información dentro de la compañía, o sea, más bien un backup.",
+    "llm_note": "Justifica la falta de uso del CRM para evitar la fricción de cambiar su proceso actual."
+  },
+  {
+    "call_id": "483903519947",
+    "company": "Scientific Products",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "de momento no era una prioridad",
+    "llm_note": "Es una excusa estándar para evitar la conversación sin profundizar en el proceso actual de gestión de datos."
+  },
+  {
+    "call_id": "483903519947",
+    "company": "Scientific Products",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Efectivamente.",
+    "llm_note": "Cierre definitivo de la conversación ante la pregunta directa del vendedor."
+  },
+  {
+    "call_id": "483903936707",
+    "company": "Presstour",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "ya tenemos una herramienta de eso, ya sé de de qué va el tema. La tenemos en marcha ya. Así que nada, te agradezco muchísimo la llamada, pero pero no estoy interesado",
+    "llm_note": "Respuesta estándar de rechazo sin especificar qué herramienta usan, cómo funciona o por qué no necesitan mejorarla."
+  },
+  {
+    "call_id": "483905329372",
+    "company": "Talenom España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No, la verdad que en este momento no y tenemos, digamos, el trabajo bastante bien afinado de de CRM",
+    "llm_note": "Afirmación genérica sin evidencia operativa inicial para cerrar la puerta."
+  },
+  {
+    "call_id": "483905329372",
+    "company": "Talenom España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "En este momento no no nos interesaría.",
+    "llm_note": "Cierre definitivo de la conversación."
+  },
+  {
+    "call_id": "483906025696",
+    "company": "UATP",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Eh, ahora mismo no.",
+    "llm_note": "Respuesta evasiva estándar para finalizar la interacción sin entrar en detalles."
+  },
+  {
+    "call_id": "483921431793",
+    "company": "Tbsweb",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "en ese ámbito te garantizo que es que no nos hace falta absolutamente nada",
+    "llm_note": "Defensa de su stack actual sin evaluar la propuesta."
+  },
+  {
+    "call_id": "483921431793",
+    "company": "Tbsweb",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "yo ahí poco puedo hacer",
+    "llm_note": "Desvío de responsabilidad hacia los socios/CEO."
+  },
+  {
+    "call_id": "483922767038",
+    "company": "Vitaqua",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "No. No, la verdad es que no no no no nos pasa esto.",
+    "llm_note": "Negación genérica del problema antes de explicar su operativa."
+  },
+  {
+    "call_id": "483938583766",
+    "company": "INDIBA",
+    "sector": "healthcare_pharma",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "envíame alguna información y yo se la pasaré a las personas adecuadas",
+    "llm_note": "Típica táctica de derivar la responsabilidad a un tercero para finalizar la llamada."
+  },
+  {
+    "call_id": "483942670531",
+    "company": "INCIPY",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "ya tenemos el tema del CRM resuelto y somos pocos, no es no somos empresa un poco atractiva para lo que dices.",
+    "llm_note": "Usa el tamaño del equipo y una supuesta solución ya implementada como excusa para cerrar la conversación sin profundizar en el proceso actual."
+  },
+  {
+    "call_id": "483943910618",
+    "company": "Fiction Express",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "Bueno, nosotros no mucho esto, pero sí.",
+    "llm_note": "Intento inicial de minimizar el problema antes de admitir que sí ocurre."
+  },
+  {
+    "call_id": "483943910618",
+    "company": "Fiction Express",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Uf, no, paso, ahora tengo mucho lío y estoy en mi, en mi final de campaña, ¿no? No, no me lo voy a plantear esto hasta, no sé, quizás septiembre.",
+    "llm_note": "Uso de la carga de trabajo estacional como excusa para evitar la reunión sin evaluar la propuesta."
+  },
+  {
+    "call_id": "484252900590",
+    "company": "Sequra",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Yo preferiría que se lo comentaras directamente a ella.",
+    "llm_note": "El prospecto se quita la responsabilidad de encima delegando en marketing."
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "ahora en la situación que estamos, que está todo muy parado, incumpliendo objetivos, presupuestos, es es inviable una inversión de este tipo.",
+    "llm_note": "Uso de la situación macro/interna como excusa para cerrar la conversación sin evaluar la herramienta."
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "polite_exit",
+    "quote": "no te quiero marear ahora porque sé que va a ser un no rotundo",
+    "llm_note": "Cierre social para finalizar la llamada de forma educada."
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "Entonces, bueno, todo lo que sea ayudar al departamento siempre vendría bien. Entonces, yo no sé si es posible que me puedas mandar la información, en vez de por LinkedIn, me la puedes mandar por correo electrónico",
+    "llm_note": "Intento de desviar la llamada hacia un email para evitar el compromiso inmediato."
+  },
+  {
+    "call_id": "484665019620",
+    "company": "Zumex Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "no requerimos de esta solución, ¿vale? Un servicio, no tenemos ese problema y ni ni tampoco esa prioridad de resolución",
+    "llm_note": "Rechazo estándar sin aportar detalles sobre su proceso actual o stack tecnológico."
+  },
+  {
+    "call_id": "484665019620",
+    "company": "Zumex Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "tenemos un buen reporting, con lo cual no no nos haría falta de momento este servicio",
+    "llm_note": "Afirmación genérica para cerrar la conversación sin evidencia operativa."
+  },
+  {
+    "call_id": "484665579715",
+    "company": "Secuoya Studios",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "tenemos clientes como muy establecidos y muy pocos, entonces los controlamos todos bastante con una relación muy personal.",
+    "llm_note": "Justificación para mantener el status quo y evitar la adopción de tecnología."
+  },
+  {
+    "call_id": "484665579715",
+    "company": "Secuoya Studios",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "si quieres contáctame por por LinkedIn y me lo me lo comentas ahí",
+    "llm_note": "Intento de mover la conversación a un canal asíncrono para no comprometerse."
+  },
+  {
+    "call_id": "484665579715",
+    "company": "Secuoya Studios",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "envíame un poquito de información para que yo me lo pueda leer y y lo vemos",
+    "llm_note": "Táctica clásica de 'send me info' para cerrar la llamada sin intención real de evaluar."
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "kill",
+    "quote": "No.",
+    "llm_note": "Respuesta corta inicial para cerrar la llamada."
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "Es que no le veo mucho mucho sentido",
+    "llm_note": "Defensa ante una solución que no comprenden inicialmente."
+  },
+  {
+    "call_id": "484666124521",
+    "company": "Vaughan Systems",
+    "sector": "other",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "O sea, envíalo si quieres por por correo, etcétera, y a ver un poco más con detalle",
+    "llm_note": "Típica táctica de evasión para terminar la llamada sin comprometerse."
+  },
+  {
+    "call_id": "484666124521",
+    "company": "Vaughan Systems",
+    "sector": "other",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "No, no, no, no es algo que que suceda, que lo tengamos.",
+    "llm_note": "Negación genérica del problema sin aportar contexto operativo."
+  },
+  {
+    "call_id": "484666124521",
+    "company": "Vaughan Systems",
+    "sector": "other",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "No, no, la parte de gestión del CRM no no no es algo, me refiero, que que sea un que no No es algo que tengas que ir detrás de los comerciales ni nada por el estilo.",
+    "llm_note": "Afirmación defensiva para cerrar la línea de indagación del vendedor."
+  },
+  {
+    "call_id": "484666456274",
+    "company": "Pulverizadores Fede",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "he hablado con un compañero ya tuyo y está en contacto con mi compañera, porque es que no me encargo de eso.",
+    "llm_note": "Intento de desviar la llamada alegando falta de autoridad y contacto previo."
+  },
+  {
+    "call_id": "484666607864",
+    "company": "Japonal",
+    "sector": "travel_leisure",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Entonces, si me puedes llamar la que viene, ¿vale?",
+    "llm_note": "Postergación estándar para finalizar la llamada sin entrar en materia."
+  },
+  {
+    "call_id": "484666723528",
+    "company": "Delta Tecnic",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "La verdad es que hoy me pillas muy mal.",
+    "llm_note": "Excusas genéricas de disponibilidad sin entrar en materia."
+  },
+  {
+    "call_id": "484666723528",
+    "company": "Delta Tecnic",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "estoy toda la semana en una feria y tengo que cerrar miles de cosas.",
+    "llm_note": "Justificación de tiempo para evitar la conversación actual."
+  },
+  {
+    "call_id": "484666962169",
+    "company": "Cleverea",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "prefiero que inviertas tu tiempo en alguien que sí va a tener mayor injerencia",
+    "llm_note": "Aunque es una excusa de autoridad, la justificación de 'nuevo puesto' le da un matiz de realidad operativa."
+  },
+  {
+    "call_id": "484667001044",
+    "company": "Dogfy Diet",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Envia'm per allà la proposta si vols i, o sigui, una mica el que feu i tal, jo m'ho estudio i si ens quadra i és algo que forma part de les nostres prioritats, jo et contacto per tenir una reunió.",
+    "llm_note": "Respuesta estándar para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "484667119828",
+    "company": "Nordy",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "En algún porcentual se puede dar. No suele ser así, pero pero bueno, cuéntame.",
+    "llm_note": "Minimiza el problema operativo para evitar parecer desorganizado."
+  },
+  {
+    "call_id": "484667175118",
+    "company": "CyberProof",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Nada, hasta luego.",
+    "llm_note": "Cierre definitivo de la comunicación tras detectar el error del vendedor."
+  },
+  {
+    "call_id": "484667204841",
+    "company": "SPG",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "kill",
+    "function": "delay",
+    "quote": "Mándame un mail si quieres, yo la próxima semana estaré por fábrica, lo comentaré con el responsable de IA y si me dice que sí, pues con un contacto",
+    "llm_note": "Típica técnica de 'mandar a la papelera' delegando la decisión a un tercero para finalizar la llamada."
+  },
+  {
+    "call_id": "484668191945",
+    "company": "Saint-Gobain Weber España",
+    "sector": "manufacturing_industrial",
+    "outcome": "wrong_person",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No, no trabajo con ese tipo de No, no llevo No, no utilizáis CRM.",
+    "llm_note": "Intento inicial de desviar la conversación antes de admitir que sí usan CRM pero no lo gestiona él."
+  },
+  {
+    "call_id": "484668258500",
+    "company": "mediasmart",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "el paso es que solo tenemos lo tenemos cubierto y de momento no necesitamos ahí ayuda con eso.",
+    "llm_note": "Respuesta estándar de rechazo sin especificar qué herramienta usan o cómo lo resuelven."
+  },
+  {
+    "call_id": "484668258500",
+    "company": "mediasmart",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "De momento además no tengo yo mucho equipo, entonces eh nosotros lo estamos gestionando con las herramientas que tenemos ya por parte de la de la compañía.",
+    "llm_note": "Argumento de cierre para evitar profundizar, escudándose en la estructura corporativa."
+  },
+  {
+    "call_id": "484668420294",
+    "company": "Betterfly",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "Alan es tan grande que el y y se toma todo de Francia, que va a ser muy complicado meter tecnología nueva y lo más probable es que ya la tengamos",
+    "llm_note": "El prospecto utiliza el tamaño de la empresa y la centralización como barrera defensiva para evitar evaluar el producto."
+  },
+  {
+    "call_id": "484668595414",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "me es interesante lo que decís, pero por el momento no no lo voy a usar",
+    "llm_note": "Cierre amable basado en su situación laboral actual."
+  },
+  {
+    "call_id": "484668712151",
+    "company": "CyberProof",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "yo ni tengo capacidad de decisión ni influencia, ¿vale? Me vienen dadas desde Estados Unidos.",
+    "llm_note": "Aunque puede ser real, es la respuesta estándar para cerrar la puerta a un vendedor sin entrar en detalles de su stack."
+  },
+  {
+    "call_id": "484668899526",
+    "company": "Gabriel",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "creo que tenemos las herramientas adecuadas",
+    "llm_note": "Afirmación genérica para cerrar la puerta a la propuesta sin entrar en detalles técnicos."
+  },
+  {
+    "call_id": "484677283027",
+    "company": null,
+    "sector": "it_saas_consulting",
+    "outcome": "wrong_person",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "Всё, спасибо.",
+    "llm_note": "Cierre cortés para finalizar la interacción sin dar pie a una conversación de ventas."
+  },
+  {
+    "call_id": "484677908677",
+    "company": null,
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "unclear",
+    "function": "status_protect",
+    "quote": "Escuchando atentamente.",
+    "llm_note": "El prospecto evita interactuar o comprometerse, manteniendo una postura pasiva para finalizar la llamada sin dar información."
+  },
+  {
+    "call_id": "484677908677",
+    "company": null,
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "unclear",
+    "function": "status_protect",
+    "quote": "Asintiendo.",
+    "llm_note": "Acción no verbal utilizada para cerrar la interacción sin validar el interés ni la propuesta."
+  },
+  {
+    "call_id": "484865093837",
+    "company": "Cabka",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "kill",
+    "quote": "Dudo que me interese.",
+    "llm_note": "Resistencia inicial sin conocer el valor del producto."
+  },
+  {
+    "call_id": "484865350854",
+    "company": "Broadvoice",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "si quieres, escríbeme por LinkedIn y te digo con quién podrías hablar",
+    "llm_note": "Típica salida cortés para terminar la llamada sin comprometerse a nada."
+  },
+  {
+    "call_id": "484877203696",
+    "company": "Delta Tecnic",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "yo soy responsable comercial, no no me no no no no no no podré hacer nada conmigo, o hablas con el departamento de IT",
+    "llm_note": "Uso de la jerarquía como barrera para evitar la conversación comercial."
+  },
+  {
+    "call_id": "484883906757",
+    "company": "REGUSA",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "este año no vamos a hacer nada, ¿sabes? A partir del que viene veremos a ver.",
+    "llm_note": "Cierre de conversación estándar sin intención de evaluar a corto plazo."
+  },
+  {
+    "call_id": "484961150154",
+    "company": "Nomad Solar",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "¿Te puedo pedir un favor? Me envías un email y eh y luego y luego hablamos.",
+    "llm_note": "Típica táctica de evasión para terminar la llamada sin comprometerse a una reunión real."
+  },
+  {
+    "call_id": "484961735902",
+    "company": "Hanbai",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "unclear",
+    "function": "status_protect",
+    "quote": "Sí, explica, que digues què necessites.",
+    "llm_note": "Acepta escuchar por cortesía o curiosidad mínima, pero no muestra interés activo ni compromiso."
+  },
+  {
+    "call_id": "484980098264",
+    "company": "INBISA",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "esto son temas que solucionamos internamente y no, la verdad es que no me interesa.",
+    "llm_note": "Respuesta genérica para cerrar la conversación sin explicar el proceso o herramienta actual."
+  },
+  {
+    "call_id": "485045051597",
+    "company": "Evolf, a Merkle solution",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Pues la verdad es que me pillas en un momento un poco raro porque estoy en el tema profesional cambiando, así que igual no es el mejor momento para ti, yo creo.",
+    "llm_note": "Uso de su situación laboral como excusa para evitar la prospección."
+  },
+  {
+    "call_id": "485249624266",
+    "company": "Innova",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "unclear",
+    "function": "kill",
+    "quote": "No, lo tenemos bastante resuelto.",
+    "llm_note": "Afirmación genérica sin aportar detalles sobre cómo lo resuelven o qué herramientas usan."
+  },
+  {
+    "call_id": "485258985700",
+    "company": "H2SITE",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "la verdad es que no no estaríamos demasiado interesados en ese en ese tipo de solución ahora mismo",
+    "llm_note": "Respuesta estándar de rechazo sin aportar contexto operativo o razones específicas."
+  },
+  {
+    "call_id": "485259923681",
+    "company": "Hallon_es",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "precisamente no nos coges en el mejor momento del mundo de mi empresa ahora mismo.",
+    "llm_note": "Cliché de posposición sin justificación operativa."
+  },
+  {
+    "call_id": "485259923681",
+    "company": "Hallon_es",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "kill",
+    "quote": "ahora mismo es que no vamos a contratar absolutamente nada por la situación en que estamos viviendo",
+    "llm_note": "Barrera defensiva genérica para cerrar la conversación."
+  },
+  {
+    "call_id": "485266289879",
+    "company": "Mazda Automóviles España",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Si quieres llámame en otro momento.",
+    "llm_note": "Respuesta evasiva estándar para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "485267121344",
+    "company": "V-Valley España - enhancing your business",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Cualquier cualquier tipo de servicio que nos proporcione, este no no no es que no entregue en cavidad, sino que no la compañía no lo va no no lo.",
+    "llm_note": "Intento de cerrar la conversación antes de entender la propuesta técnica."
+  },
+  {
+    "call_id": "485268052165",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "estoy pendiente de un posible viaje, ¿vale? Entonces, que me tienen que confirmar.",
+    "llm_note": "Excusa clásica para patear la decisión de agenda sin comprometerse a una fecha concreta."
+  },
+  {
+    "call_id": "485268191470",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Ah, no, nosotros trabajamos con HubSpot y la verdad que nos lo pone muy fácil.",
+    "llm_note": "Respuesta estándar para evitar profundizar en el problema de carga de datos."
+  },
+  {
+    "call_id": "485285274818",
+    "company": "Girbau",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "si me puedes enviar esto, si lo envío a quien lleva el Salesforce y se lo mira, que yo no entiendo de estos temas.",
+    "llm_note": "Típica excusa de delegación para cerrar la llamada sin comprometerse."
+  },
+  {
+    "call_id": "485286027476",
+    "company": "Top Cable",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "No, tenemos un CRM bastante potente y bien montado.",
+    "llm_note": "Respuesta defensiva estándar para evitar la venta sin aportar detalles técnicos."
+  },
+  {
+    "call_id": "485306821878",
+    "company": "Zeppo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "mándame un un mail un poco con opciones para reunirnos.",
+    "llm_note": "Típica táctica de 'mándame info' para cerrar la llamada, aunque en este caso el prospecto sí da disponibilidad concreta después."
+  },
+  {
+    "call_id": "485459633392",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Eh, la verdad es que no.",
+    "llm_note": "Respuesta automática inicial negando el problema de CRM antes de explicar su proceso real."
+  },
+  {
+    "call_id": "485459633392",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "No hay mucho que rascar, la verdad.",
+    "llm_note": "Cierre social para finalizar la llamada sin dejar puerta abierta."
+  },
+  {
+    "call_id": "485460220131",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "function": "handoff",
+    "quote": "si me puedes pasar un poco propuesta y y que cuesta y todo esto y yo así se lo paso a la directora de ventas",
+    "llm_note": "Intento de delegar la evaluación a un tercero (directora de ventas) para cerrar la llamada."
+  },
+  {
+    "call_id": "485464004855",
+    "company": "Star1Rocket Group",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Yo es que ya no estoy en trabajando ahora mismo.",
+    "llm_note": "Declaración de cese de actividad profesional para cerrar la conversación de forma definitiva."
+  },
+  {
+    "call_id": "485467454686",
+    "company": "Sonpura",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "function": "delay",
+    "quote": "si me puedes mandar una presentación por email y y lo y lo conversamos más adelante",
+    "llm_note": "El prospecto usa el envío de información como una forma de cerrar la llamada al reconocer que no tienen la infraestructura necesaria para el producto."
+  },
+  {
+    "call_id": "485467559115",
+    "company": "Ecoforest",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "no tengo tampoco poder de decisión en en en implantar o no esta herramienta",
+    "llm_note": "El prospecto se desvincula de la decisión para terminar la llamada."
+  },
+  {
+    "call_id": "485467559115",
+    "company": "Ecoforest",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "tampoco mucho problema en rellenar HubSpot en realidad",
+    "llm_note": "Minimiza el problema operativo para evitar profundizar en la venta."
+  },
+  {
+    "call_id": "485468002517",
+    "company": "JSC Ingenium",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "Lo que pasa es que es que ahora mismo no está en la estrategia de la compañía hacer ese ese cambio en cuanto a parte de de CRM.",
+    "llm_note": "Excusa genérica de alineación estratégica sin profundizar en el stack actual o problemas operativos."
+  },
+  {
+    "call_id": "485474931922",
+    "company": "Solfy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "polite_exit",
+    "quote": "Sería buena opción. Es es es interesante.",
+    "llm_note": "Respuesta genérica para cerrar la conversación sin compromiso real."
+  },
+  {
+    "call_id": "486484709621",
+    "company": "Bizneo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "status_protect",
+    "quote": "de primeras te digo que Carete lo hemos visto",
+    "llm_note": "Usa el precio como barrera defensiva sin profundizar en el valor o presupuesto real."
+  },
+  {
+    "call_id": "486484709621",
+    "company": "Bizneo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "déjanos que nos volvamos a sentar la semana que viene",
+    "llm_note": "Postergación estándar para cerrar la llamada."
+  },
+  {
+    "call_id": "486551282935",
+    "company": "What's Up!",
+    "sector": "education_training",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "Eh, no. No me pasa.",
+    "llm_note": "Negación genérica del problema sin explicar su flujo de trabajo actual."
+  },
+  {
+    "call_id": "486551282935",
+    "company": "What's Up!",
+    "sector": "education_training",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "esto lo tendría que llevar la central, ¿eh? No, o sea, que yo poco te puedo ayudar con eso.",
+    "llm_note": "Excusarse en la falta de autoridad para evitar la conversación."
+  },
+  {
+    "call_id": "486554505444",
+    "company": "Voxel, an Amadeus company",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "function": "kill",
+    "quote": "desgraciadamente no estoy interesado, yo formo parte de la empresa donde todos los sistemas ya hm los gestionamos internamente.",
+    "llm_note": "Respuesta estándar de rechazo sin detallar qué sistema usan o por qué su proceso interno es suficiente."
+  },
+  {
+    "call_id": "486676157676",
+    "company": "Apen Soluciones Informáticas",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "Es que ahora estos temas no no me interesa mirar, ¿eh?",
+    "llm_note": "Rechazo genérico sin justificación operativa inicial."
+  },
+  {
+    "call_id": "486676157676",
+    "company": "Apen Soluciones Informáticas",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "no no no estoy interesado, ¿vale?",
+    "llm_note": "Cierre definitivo de la conversación tras la insistencia del vendedor."
+  },
+  {
+    "call_id": "487973665990",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "es que ahora no vamos a hacer ninguna inversión en en en nada de software, ¿eh?",
+    "llm_note": "Cliché de cierre sin evidencia de que hayan evaluado el ROI o el coste de oportunidad."
+  },
+  {
+    "call_id": "487973665990",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "polite_exit",
+    "quote": "Entonces, te te me lo piensas y te llamo, ¿de acuerdo?",
+    "llm_note": "Intento de finalizar la conversación sin compromiso real."
+  },
+  {
+    "call_id": "487973665990",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "kill",
+    "quote": "pero no no ahora no, que estoy muy liado ahora, la verdad. Eh ya te llamaré yo, ¿vale?",
+    "llm_note": "Excusa estándar de falta de tiempo para cerrar la puerta a la reunión."
+  },
+  {
+    "call_id": "487973686471",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "no soy la persona adecuada",
+    "llm_note": "Cliché de rechazo estándar para evitar la venta."
+  },
+  {
+    "call_id": "487973686471",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "no te puedo ayudar en este caso",
+    "llm_note": "Cierre educado para finalizar la interacción."
+  },
+  {
+    "call_id": "487975557339",
+    "company": "Paymentology",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Mándame eh lo que pasa es que yo no soy directamente el que lo lleva. O sea, eso se lo tienes que vender a la CMO",
+    "llm_note": "Aunque es una delegación real, se usa para quitarse la presión de la venta directa."
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "Bueno, actualmente lo tenemos bastante al día",
+    "llm_note": "Respuesta defensiva estándar para evitar admitir ineficiencias en el CRM."
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "Yo creo que esa aplicación existe ya en Salesforce",
+    "llm_note": "Intento de desestimar la propuesta basándose en una suposición sin conocimiento técnico real."
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Vale, ¿me puedes mandar unas líneas o no sé, la propuesta tuya comercial o lo que fuere vía email?",
+    "llm_note": "Típica táctica de 'mándame info' para terminar la llamada sin compromiso."
+  },
+  {
+    "call_id": "489039619303",
+    "company": "Now Health",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "handoff",
+    "quote": "lo tenemos todo centralizado, somos una empresa internacional y lo llevan desde Dubái, yo no tengo nada que que ver con esto.",
+    "llm_note": "Aunque menciona Dubái, es una excusa estándar para desviar la responsabilidad y cerrar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "489040849128",
+    "company": "Pulverizadores Fede",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "no tenemos CRM y no no no estamos trabajando con eso.",
+    "llm_note": "Afirmación categórica para cerrar la llamada, aunque podría ser real, se usa como escudo ante la insistencia de la prospección."
+  },
+  {
+    "call_id": "489041038569",
+    "company": "Gosbi Pet Food",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "yo pertenezco a una organización y nada de esto decido yo.",
+    "llm_note": "Uso de la falta de autoridad para cerrar la conversación."
+  },
+  {
+    "call_id": "489041038569",
+    "company": "Gosbi Pet Food",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "polite_exit",
+    "quote": "Escribe a info@vocify.com y quizá te derivan a IT, a dirección comercial o no lo sé.",
+    "llm_note": "Desvío hacia un canal genérico para finalizar la interacción sin compromiso."
+  },
+  {
+    "call_id": "489784255680",
+    "company": "T2O Media",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, no, no, no te quiero hacer perder el tiempo porque yo creo que ahora mismo no no estamos en el en el momento de de, o sea, no no no es un pain ahora ese el nuestro",
+    "llm_note": "Cierre directo sin dar espacio a profundizar, etiquetado como falta de dolor."
+  },
+  {
+    "call_id": "489784255680",
+    "company": "T2O Media",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "De todas formas me guardo tu contacto",
+    "llm_note": "Cierre de cortesía para finalizar la llamada."
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "function": "delay",
+    "quote": "ya esto lo tenemos resuelto, pero vamos, que no es que el tema de CRM y demás ahora mismo, así que no, digo, si si son soluciones de tema de hecho, estamos en un punto ahora mismo de de standby",
+    "llm_note": "Cliché de rechazo estándar antes de revelar el stack tecnológico."
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "function": "handoff",
+    "quote": "si me quieres pasar un mail, pues me pasa pásame un mail con información y demás, ¿vale? Porque y se lo paso ya a la compañera que lleva la parte de de CRM",
+    "llm_note": "Intento de terminar la llamada delegando la decisión a un tercero."
+  },
+  {
+    "call_id": "489801151707",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "no tenemos la potestad ni para poder decidir, ni para incorporar, porque son sistemas que ya vienen derivados.",
+    "llm_note": "Aunque es una realidad operativa en instituciones, se usa para cerrar la puerta a la venta directa."
+  },
+  {
+    "call_id": "490013022444",
+    "company": "Numarine",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Do you mind send do you have a like a product brochure or some communication material which you can send email to me?",
+    "llm_note": "Petición de información para terminar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "490013148358",
+    "company": "CTAIMA",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "No, pero es que esto no lo llevo yo en mi empresa",
+    "llm_note": "Afirmación de falta de responsabilidad para cerrar la conversación."
+  },
+  {
+    "call_id": "490016509158",
+    "company": "City Sightseeing Spain",
+    "sector": "travel_leisure",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "status_protect",
+    "quote": "¿Esto es para trabajo?",
+    "llm_note": "Intento de filtrar la naturaleza de la llamada antes de comprometerse."
+  },
+  {
+    "call_id": "490344271056",
+    "company": "Hikvision Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "No, no, visitas y llamadas y eso no, nos volveríamos locos.",
+    "llm_note": "Justificación vaga para evitar el registro de actividad."
+  },
+  {
+    "call_id": "490344271056",
+    "company": "Hikvision Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "tenemos un CRM eh que lo tenemos hecho a medida.",
+    "llm_note": "Uso de 'CRM a medida' como barrera estándar para cerrar la conversación."
+  },
+  {
+    "call_id": "490347052231",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "Digo, algo parecido a lo que ya más o menos tenemos, ¿vale?",
+    "llm_note": "Afirmación vaga para cerrar la conversación sin entrar en detalles técnicos."
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "Yo lo voy a comentar, porque nosotros al final somos parte de un grupo y este tipo de cosas al final nos las suelen decidir a nivel grupo.",
+    "llm_note": "Uso de la estructura corporativa para delegar la responsabilidad de la decisión."
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "polite_exit",
+    "quote": "Si me mandas un LinkedIn, pues me lo apuntaré.",
+    "llm_note": "Cierre social para finalizar la llamada sin compromiso real."
+  },
+  {
+    "call_id": "490484716777",
+    "company": "Cerdá Group Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "kill",
+    "quote": "no interesa nada.",
+    "llm_note": "Respuesta automática de rechazo ante llamada en frío, condicionada por su situación personal."
+  },
+  {
+    "call_id": "491317511379",
+    "company": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "Bueno, lo llevamos bien, lo llevamos bien.",
+    "llm_note": "Respuesta evasiva inicial para evitar profundizar en el problema."
+  },
+  {
+    "call_id": "491317511379",
+    "company": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "No te quiero hacer perder el tiempo.",
+    "llm_note": "Cliché de cortesía para finalizar la conversación."
+  },
+  {
+    "call_id": "491318226166",
+    "company": "Amenitiz",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "function": "handoff",
+    "quote": "Si quieres, puede",
+    "llm_note": "Intento de desviar la llamada hacia un canal asíncrono o dejar un mensaje."
+  },
+  {
+    "call_id": "491672633576",
+    "company": "Interempresas",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "no soy la persona indicada con la que tienes que hablar estos temas.",
+    "llm_note": "Desvío de responsabilidad hacia otros perfiles."
+  },
+  {
+    "call_id": "491672633576",
+    "company": "Interempresas",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "nosotros ya estamos en conversaciones con automatizaciones, eh, más en base a lo que tú me estás explicando, de CRM y yo no me quiero meter ahí",
+    "llm_note": "Uso de un proceso en curso para evitar profundizar en la llamada."
+  },
+  {
+    "call_id": "492126257343",
+    "company": "ARBENTIA",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "unclear",
+    "function": "handoff",
+    "quote": "Lo siento, pero esta persona no está disponible. Si quieres, puedes dejar",
+    "llm_note": "Intento de desviar la llamada hacia un mensaje o buzón para finalizar la interacción."
+  },
+  {
+    "call_id": "494477333703",
+    "company": "Aryan Comunicaciones.S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "a mí en principio no es algo que me interese.",
+    "llm_note": "Rechazo directo sin profundizar en el proceso actual."
+  },
+  {
+    "call_id": "494477333703",
+    "company": "Aryan Comunicaciones.S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "Yo estoy más enfocado ahora en la captación de clientes",
+    "llm_note": "Justificación para desviar la atención de la eficiencia operativa."
+  },
+  {
+    "call_id": "494477333703",
+    "company": "Aryan Comunicaciones.S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "handoff",
+    "quote": "Yo tampoco hago compras de aplicaciones aquí en la compañía.",
+    "llm_note": "Escudo de falta de autoridad para cerrar la conversación."
+  },
+  {
+    "call_id": "495244065013",
+    "company": "Soprema Iberia",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "No, para nada, para nada, para nada.",
+    "llm_note": "Rechazo absoluto del problema planteado sin ofrecer contexto sobre su proceso real de gestión de CRM."
+  },
+  {
+    "call_id": "495413790929",
+    "company": "Zumex Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "no estoy interesada, no tengo ese problema.",
+    "llm_note": "Respuesta estándar para finalizar la llamada sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "496813562076",
+    "company": "Hidroconta",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "Podrías. Pero te puedo indicar un contacto que es María Ruano, la persona que lleva todo el tema de CRM y de control comercial en Hidroconta.",
+    "llm_note": "El prospecto evita validar el problema (pain) delegando la responsabilidad en otra persona para cerrar la llamada rápidamente."
+  },
+  {
+    "call_id": "496821613803",
+    "company": "Nomad Solar",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "status_protect",
+    "quote": "yo en el grupo en el que trabajo tenemos todo eso bien cubierto.",
+    "llm_note": "Afirmación genérica sin evidencia operativa que busca cerrar la conversación sin entrar en detalles."
+  },
+  {
+    "call_id": "496821613803",
+    "company": "Nomad Solar",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "kill",
+    "quote": "es algo que que no me interesa.",
+    "llm_note": "Cierre directo de la oportunidad sin justificación técnica."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "kill",
+    "quote": "bueno, nosotros ahora mismo no estamos interesados",
+    "llm_note": "Cierre estándar sin justificación operativa profunda en ese momento."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "delay",
+    "quote": "no es algo que tengamos en mente ni ni en el roadmap",
+    "llm_note": "Uso de terminología corporativa para cerrar la puerta a la conversación."
+  },
+  {
+    "call_id": "497350575347",
+    "company": "Comprarcasa la Red Inmobiliaria",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "nuestra empresa está cubierto de todo",
+    "llm_note": "Afirmación genérica para cerrar la puerta sin entrar en detalles operativos."
+  },
+  {
+    "call_id": "497350575347",
+    "company": "Comprarcasa la Red Inmobiliaria",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "polite_exit",
+    "quote": "a mí me da igual escucharte 2 minutos porque por por cortesía yo te te escucho, pero que no no necesitamos nada",
+    "llm_note": "Uso de la cortesía como barrera para evitar una venta real."
+  },
+  {
+    "call_id": "497376724194",
+    "company": "Axial Structural Solutions",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "function": "polite_exit",
+    "quote": "No te preocupes, no te No, te cuelgo, te cuelgo ya, lo último que quieres es molestarte.",
+    "llm_note": "Cierre cortés para finalizar la interacción sin entrar en materia."
+  },
+  {
+    "call_id": "497408309460",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "function": "delay",
+    "quote": "Sí, mándame un WhatsApp si quieres, lo miro y te contesto cuando pueda, ¿vale?",
+    "llm_note": "Táctica estándar para terminar la llamada sin compromiso real de seguimiento."
+  },
+  {
+    "call_id": "497408325867",
+    "company": "AirDNA",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "handoff",
+    "quote": "creo que no soy la persona correcta para para para quien hablar",
+    "llm_note": "Intento de desviar la llamada antes de conocer la propuesta de valor."
+  },
+  {
+    "call_id": "497408325867",
+    "company": "AirDNA",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "function": "status_protect",
+    "quote": "tengo mi tengo mi propio como rol y no estoy involucrado con esto.",
+    "llm_note": "Cierre social para evitar profundizar en la operativa de ventas."
+  },
+  {
+    "call_id": "497694669048",
+    "company": "LATI Benefit Corporation",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "function": "status_protect",
+    "quote": "aquí a Espanya som tres i no tenim cap problema per mantenir el CRM, perquè tampoc és tan difícil.",
+    "llm_note": "Minimización del problema para evitar la venta, contradiciendo la realidad operativa de que ya están buscando soluciones de IA."
+  }
+]

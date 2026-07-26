@@ -1,0 +1,65 @@
+{
+  "call_id": "478595715308",
+  "hubspot": {
+    "call_title": "Call with Miguel Angel Martin",
+    "contact_id": "735849710807",
+    "firstname": "Miguel Angel",
+    "lastname": "Martin",
+    "email": null,
+    "jobtitle": "Responsable de ventas",
+    "company_name": "Virtual Desk",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "wrong_person",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto está jubilado y no tiene relación con la actividad comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que está jubilado y solicita que se le marque como tal en el sistema, finalizando la llamada inmediatamente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pero es que no sé cuál es el objetivo.",
+        "note": "Fricción inicial típica de una llamada en frío donde el prospecto no conoce el contexto."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Este señor está ya jubilado.",
+        "type": "fit_break",
+        "note": "El prospecto confirma que ya no está en activo, lo que invalida cualquier posibilidad de venta."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1567,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nHola, mi nombre es Dani. Quiero llamar para tener una demo con mis.\nSPEAKER: S3\nNúmeros, bro.\nSPEAKER: S1\nGracias, Dani. No cuelgues por favor.\nSPEAKER: S3\nHola. Buenas.\nSPEAKER: S4\nSí, dígame.\nSPEAKER: S5\nHola, Miguel Ángel.\nSPEAKER: S4\nSí, dígame.\nSPEAKER: S5\nHola?\nSPEAKER: S4\nSí, dígame. Dígame.\nSPEAKER: S5\nPerdone que se haya cortado. Hola, Miguel. Soy Dani, fundador de Vocify y no sé si me ubicas ahora mismo. No, no vale nada. Yo estoy llamado en frío. Vale. Sí. Sé que no te gusta recibir estas llamadas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja, pues cortamos un problema.\nSPEAKER: S4\nPero es que no sé cuál es el objetivo.\nSPEAKER: S5\nTe lo comento por eso quería saber si tienes los 30 segundos.\nSPEAKER: S4\nSí, sí. Dime. Dime.\nSPEAKER: S5\nSí. Vale, perfecto. Eh, Básicamente te llamo Miguel Ángel, porque ahora me estoy riendo con directores comerciales. Vale. Eh, Del sector. Sobre todo porque yo también estaba trabajando en el campo y porque nos dimos cuenta de un problema que es bastante común, que es que al acabar cualquier reunión llamada interacción con clientes, los comerciales o no actualizar el CRM, o simplemente pierden demasiado tiempo en ello. No sé si nada de eso ya.\nSPEAKER: S4\nPonme, ponme ahí un check in. Este señor está ya jubilado.\nSPEAKER: S3\nEstá jubilado. Ahhh! Venga.\nSPEAKER: S4\nHasta luego.\nSPEAKER: S5\nVale. Buena hombre. Miguel Ángel. Que vaya bien. Disfruta."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

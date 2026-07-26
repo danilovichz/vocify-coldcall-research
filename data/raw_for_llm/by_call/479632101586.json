@@ -1,0 +1,78 @@
+{
+  "call_id": "479632101586",
+  "hubspot": {
+    "call_title": "Call with Fernando Rumoroso",
+    "contact_id": "737755300077",
+    "firstname": "Fernando",
+    "lastname": "Rumoroso",
+    "email": null,
+    "jobtitle": null,
+    "company_name": null,
+    "industry_raw": null,
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": null,
+    "sector_final": "unknown",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "La empresa está en proceso de adquisición y migración de sistemas, lo que congela cualquier nueva inversión o cambio de stack hasta el próximo año.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite que su equipo sufre de falta de actualización en el CRM, pero descarta cualquier implementación debido a un proceso de venta y migración de la empresa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Sí, ahora puedo, dime.",
+        "note": "Aceptación de la llamada tras la interrupción inicial."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "nosotros es que ahora mismo estamos en venta",
+        "function": "kill",
+        "note": "Aunque parece una excusa, el contexto de integración operativa es una barrera real para la adopción de software."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí, es el caso",
+        "type": "pain",
+        "note": "Confirma que el equipo comercial no actualiza el CRM correctamente."
+      },
+      {
+        "quote": "estamos en un proceso de venta de la empresa... migrar todo al entorno del nuevo propietario",
+        "type": "process_control",
+        "note": "El prospecto explica que su stack tecnológico actual será reemplazado por el del comprador, bloqueando cualquier decisión de compra."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "El equipo comercial no actualiza el CRM o lo deja para después, perdiendo tiempo en tareas administrativas."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3293,
+    "text": "SPEAKER: S1\nTe voy a dar día.\nSPEAKER: S2\nHola, buenos días. ¿Fernando? Soy Dani.\nSPEAKER: S1\nSí, señor.\nSPEAKER: S2\nEh, ¿te cojo un poco mejor ahora?\nSPEAKER: S1\nSí, ahora puedo, dime.\nSPEAKER: S2\nAhora, bueno, perfecto. Eh, nada, eh Fernando, soy, bueno, Dani, fundador de de Vocify, ¿vale? Eh, lo que te había comentado antes, que te llamo completamente en frío, no hemos hablado antes. Eh, no sé si tienes, bueno, ahora me has contado que tienes más tiempo. Eh, básicamente te llamaba Fernando porque me estoy riendo con directores comerciales, ¿vale? Sobre todo pues el sector automoción, leasing, etc. Eh, más que nada, porque nosotros, bueno, también éramos eh comerciales. Y eh porque encontramos con un problema que era brutalmente común, que es básicamente, pues de cada llamada, reunión, interacción con cliente, los comerciales o no actualizaban el CRM, o solo dejaban para luego, o perdían mucho tiempo en ello. No sé si es el caso con tu equipo.\nSPEAKER: S1\nSí, es el caso, pero bueno, cuéntame un poco más, porque nosotros tenemos una situación especial en la empresa ahora mismo y y bueno, cuento, cuéntame, pero.\nSPEAKER: S2\nTe cuento, sí. Eh, y básicamente nosotros pensamos, vale, este problema existe y pensamos, oye, ¿cómo lo podemos solucionar de la forma más fácil? Ahora encima que estamos con el mundo de de la IA y pensamos que eh una solución que es básicamente enviando una nota de WhatsApp a un contacto o apretando un botón eh en el ordenador, hablar durante 30 segundos, al estilo, he hablado con Fernando, tiene X presupuesto, quiere este modelo y pam, directamente se coja y se actualice el CRM. Eh, básicamente esta es la solución. Bueno, mi propuesta para ti, Fernando, era eh básicamente cuadrar 20 minutos, sobre todo tener tu perspectiva, escucharte. Si por lo que sea trabajamos juntos, yo por mí encantado, pero sobre todo tener tu tu feedback. No sé si sería mala idea.\nSPEAKER: S1\nSí, es que mira, nosotros es que ahora mismo estamos en estamos en venta, ¿sabes? Estamos en un proceso de venta de la empresa, ¿sabes? Ajá, okay. Entonces, eh no estamos haciendo, o sea, está vendida, está en el proceso de integración y tal y demás. Entonces, no estamos haciendo nada de ninguna cosa nueva, ni ningún desarrollo ni nada, porque ya todo todo lo que vayamos a hacer va a migrar todo al entorno del nuevo propietario, ¿sabes? Con lo cual, Claro. Claro. no no es nada. Ah, claro, qué entendido. Eh, ¿cuándo crees que sería igual mejor un momento igual, porque estas cosas toman mucho tiempo, lo conozco. Sí, por eso te digo, por lo menos por lo menos hasta el año que viene nada. ¿Sabes? Ah, o sea, para el año que viene está casi está, tipo, sin nada, claro. Claro. Claro, sí, sí, no, a ver, me refiero, nosotros con nosotros por nuestra parte, por nuestra empresa, ya no hacemos nada y ahora el nuevo propietario pues dirá, esto lo pasamos a nuestro sistema, esto lo hacemos así, esto tal y eso ya habrá que hablarlo luego en un futuro más adelante ya con los nuevos, ¿sabes? Mmm, okay, okay, entendido. Vale, perfecto. Vale, okay. Vale, Fernando, pues nada, mil gracias, que vaya bien la la integración y estamos en contacto para lo que sea. Muchísimas gracias. Vale. Venga, muchas gracias. Gracias, hasta luego, adiós. Gracias, hasta luego. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

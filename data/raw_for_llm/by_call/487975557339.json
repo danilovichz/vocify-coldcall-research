@@ -1,0 +1,98 @@
+{
+  "call_id": "487975557339",
+  "hubspot": {
+    "call_title": "Call with Ignacio Gironella Merino",
+    "contact_id": "747156391148",
+    "firstname": "Ignacio",
+    "lastname": "Gironella Merino",
+    "email": "ignacio.merino@paymentology.com",
+    "jobtitle": "Head of Sales Europe",
+    "company_name": "Paymentology",
+    "industry_raw": "financial services",
+    "domain": "paymentology.com",
+    "website": "paymentology.com",
+    "company_object_id": "423653574850"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "financial_insurance",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto está convencido del valor pero no tiene la autoridad de compra, actuando como facilitador para la CMO.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra interés inicial, valida el problema con su flujo de trabajo actual (envía notas de voz a un subordinado) y delega la decisión de compra a la CMO, solicitando información por email en inglés para filtrarlo internamente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Vale.",
+        "note": "Aceptación inicial para escuchar el pitch."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Mándame eh lo que pasa es que yo no soy directamente el que lo lleva. O sea, eso se lo tienes que vender a la CMO",
+        "function": "handoff",
+        "note": "Aunque es una delegación real, se usa para quitarse la presión de la venta directa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Me cuadra porque es que eso es lo que hago yo en los eventos eh tal cual, hago un voice note que se lo mando a un pavo de mi equipo y es el que me lo hace eso",
+        "type": "process_control",
+        "note": "Evidencia clara de un proceso manual ineficiente que el producto puede automatizar."
+      },
+      {
+        "quote": "Ella es la que contrata las porque luego las utiliza ella para es la de marketing, es la CMO",
+        "type": "buying_process",
+        "note": "Identifica al decisor real y el departamento donde reside el presupuesto (Marketing)."
+      }
+    ],
+    "eval_questions": [
+      "¿Es un CRM propio o un plugin para cualquier CRM?",
+      "¿Puede ser cualquier idioma?"
+    ],
+    "business_pain_evidence": [
+      "Dependencia de un tercero (miembro del equipo) para transcribir y volcar notas de voz de eventos al CRM."
+    ]
+  },
+  "web_enrich": {
+    "domain": "paymentology.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://paymentology.com/",
+    "title": "The Ultimate Global Card Issuer Processor | Paymentology",
+    "meta": "Paymentology's card issuing & processing platform helps banks & Fintechs to launch innovative, secure, and flexible card payment products in weeks.",
+    "what_they_sell_llm": "Paymentology provides a cloud-based card issuing and processing platform for banks and fintechs to launch and manage card payment products.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Paymentology's card issuing & processing platform helps banks & Fintechs to launch innovative, secure, and flexible card payment products",
+      "Lume is our platform that lets you build and scale card issuance tech"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4328,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nBuenas tardes, ¿hablo con Ignacio?\n\nSPEAKER: S1\nSí, cuéntame.\n\nSPEAKER: S2\nIgnacio, soy David, fundador de Vocify y bueno, te llamo en frío, te lo digo de entrada, que sé que no te gustará recibir estas llamadas y a mí tampoco soy muy fan de hacerlas, la verdad. Pero si me dejas 30 segundos te explico y si no te encaja cortamos, ¿te parece?\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, pues mira, no sé si me ubicaste LinkedIn o de mail, pero yo ahora mismo estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que cuando hay una visita o una demo, hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza o o esas cosas, no sé si te suena.\n\nSPEAKER: S1\nBueno, no mucho, pero puede ser. Sí, cuéntame más.\n\nSPEAKER: S2\nPues mira, nosotros básicamente lo que hemos hecho para mejorar esto y solucionar este problema es que en vez de escribir, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador hablando 30 segundos, básicamente a través de notas de voz y, por ejemplo, dice, he hablado con Daniel, tiene 3000 € de presupuesto, el próximo paso es quedar con él el viernes y el CRM se actualiza solo, además que también manda tareas, manda mails y todo es a través de notas de voz.\n\nSPEAKER: S1\nPero es un CRM tuyo o es un plugin para cualquier CRM?\n\nSPEAKER: S2\nEs un plugin para cualquier CRM. Nosotros trabajamos con Salesforce, con empresas que utilizan CRMs interno, con HubSpot, trabajamos con con cualquier CRM.\n\nSPEAKER: S1\nY puede ser y puede ser cualquier eh cualquier idioma?\n\nSPEAKER: S2\nSí, sí, sí, en tema de idioma, o sea, trabajamos también con empresas de habla inglesa y el tema del idioma no no es un problema, con cualquiera, sí.\n\nSPEAKER: S1\nVale, eh me mola. Mándame eh lo que pasa es que yo no soy directamente el que lo lleva. O sea, eso se lo tienes que vender a la CMO, pero si me mandas un email, yo la copio en el email.\n\nSPEAKER: S2\nPara que le hagas la demo, lo que sea. Luego ya si ella si pasa ella el filtro, entonces pasará mi filtro después, pero primero tiene que pasar el suyo.\n\nSPEAKER: S1\nVale, y a ver, igual lo veo complicado si me dices que depende también de otra persona, pero yo creo que para sobre todo para tener vuestro feedback, sería, o sea, lo que solemos hacer es una videollamada de nada, 10, 15 minutos y os lo explicamos todo mejor para que veáis cómo funcionaría exactamente.\n\nSPEAKER: S1\nPerfecto.\n\nSPEAKER: S2\nVale, y cuando Me cuadra porque es que eso es lo que hago yo en los eventos eh tal cual, hago un voice note que se lo mando a un pavo Sí. de mi equipo y es el que me lo es el que es el que me hace eso, con lo cual es exactamente lo que yo hago. Perfecto. Eh, que me hace gracia. Eh, así que no, mándamelo. ¿Tienes mi email?\n\nSPEAKER: S2\nSí, sí, sí, o sea, bueno, es ignacio.merino@paymentology.com, ¿no?\n\nSPEAKER: S1\nNo, es ignacio.gironilla.\n\nSPEAKER: S2\nAh, vale. Ignacio.gironilla, gironella, ¿no?\n\nSPEAKER: S1\nSí, gironilla.\n\nSPEAKER: S2\nSí, gironilla. @paymentology.com.\n\nSPEAKER: S1\nVale, perfecto. Eh, me lo tienes que poner en inglés el email.\n\nSPEAKER: S2\nOkay. Vale, y es es lo que te he dicho antes, que que una videollamada a, o sea, aparte del del mail no te no lo verías bien para que también pudieras verlo, que es lo que te he dicho, que no te quitaría mucho tiempo.\n\nSPEAKER: S1\nEh, sí, a mí yo yo ya lo entiendo, a mí me tienes convencido. Eh, lo que pasa es que yo le tengo que yo le tengo que forwardear algo a esta tipa, yo no le voy a no le voy a no le voy a agendar una reunión. Yo prefiero mandárselo, hablo con ella, le digo, oye, ¿qué te ha parecido esto? Esto funciona así. Eh, claro, porque yo no sé si está viendo otras cosas parecidas, si ya dentro de poco va a contratar otra cosa. Ella es la que contrata las porque luego las utiliza ella para es la de marketing, es la CMO, eh para pues para cosas, pues para eventos, para, o sea, eh eh para hacer campañas de marketing, todo lo que tiene que ver con eh sí, bueno, no sé por qué, pero cae debajo de ella.\n\nSPEAKER: S2\nVale, vale, pues nada, sí, sin problema, sin problema. O sea, te entiendo perfectamente. Vale, pues nada, hoy mismo te mando el email, ¿vale?\n\nSPEAKER: S1\nVenga.\n\nSPEAKER: S2\nVale, un placer, hasta luego, buen día.\n\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

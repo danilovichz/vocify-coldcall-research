@@ -1,0 +1,80 @@
+{
+  "call_id": "478575675593",
+  "hubspot": {
+    "call_title": "Call with Juanjo Aracil  Chamorro",
+    "contact_id": "735902111986",
+    "firstname": "Juanjo",
+    "lastname": "Aracil  Chamorro",
+    "email": null,
+    "jobtitle": "Director comercial Hegahogar",
+    "company_name": "Hega Hogar",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto utiliza la falta de tiempo por viajes como excusa para posponer la evaluación y desplazar la conversación al email.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto (Javi/Juanjo) reconoce que tienen un CRM y que, aunque hay despistes, mantienen un control sobre la actualización de datos. Rechaza la reunión inmediata alegando una agenda cargada por viajes y solicita información por email."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, es que el este de teléfonos de empresa.",
+        "note": "Confusión inicial sobre la procedencia de la llamada."
+      },
+      {
+        "quote": "esta semana es que esta semana me viene un poco fatal y la siguiente también, porque estoy de viaje",
+        "note": "Fricción logística típica de agenda ocupada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "tenemos un CRM que luego bueno, prácticamente lo llevamos al día, o sea que hay algunos despistes, pero bueno, lo mantenemos. Normalmente hay un control de eso.",
+        "function": "status_protect",
+        "note": "Minimiza el problema de la carga de datos para evitar la necesidad de la solución."
+      },
+      {
+        "quote": "si quieres pasarme un correo electrónico con lo en qué consiste y le pego un vistazo en cuanto pueda.",
+        "function": "delay",
+        "note": "Táctica clásica de 'send me info' para terminar la llamada sin compromiso."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos un CRM que luego bueno, prácticamente lo llevamos al día",
+        "type": "stack_crm",
+        "note": "Confirma que ya utilizan un CRM y tienen un proceso establecido, aunque sea manual."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4749,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Juanjo.\nSPEAKER: S1\nHola. Buenos días. No nos. Hola. Buenas. No está. Soy Javi, su compañero.\nSPEAKER: S2\nJuanjo. Soy, eh. Soy Dani, eh, fundador de Vocify. No sé si te equivocas.\nSPEAKER: S1\nMmm. De qué? Perdona.\nSPEAKER: S2\nSí. Eh, Dani, fundador de Vocify. No sé si me ubicas. No sé si de LinkedIn o del correo.\nSPEAKER: S1\nEr. Um. No, es que el este de teléfonos de empresa.\nSPEAKER: S2\nVale, pero. Ah, vale, perfecto. Es que te llamaba referente a hogar. No sé. Si.\nSPEAKER: S1\nSi, si esto llega. Sí.\nSPEAKER: S2\nAh, vale, vale, vale, perfecto. Eh. Básicamente, Juanjo. Bueno, primero de todo, te llamo en frío. Vale. Eh. Y básicamente, aún nos conocemos. Aún no hemos hablado. Pero no sé si tienes 30 segundos. Y si no encaja, pues vale. Perfecto.\nSPEAKER: S1\nDígame.\nSPEAKER: S2\nPues básicamente, Juanjo, te llamo porque nosotros hemos sido comerciales y ahora me estamos reuniendo con directores comerciales simplemente porque nos encontramos con un problema que era bastante común y creo que lo sigue siendo, que básicamente cuando hay una visita o una llamada, Cualquier interacción, no con clientes. Básicamente los comerciales o se olvidan de actualizar el CRM o directamente no lo hacen porque da pereza. Entonces no sé si te suena esto o tienes este problema con con tu equipo.\nSPEAKER: S1\nSí, bueno, he aquí bueno, tenemos un CRM que luego bueno, prácticamente lo llevamos al día, o sea que hay algunos despistes, pero bueno, lo mantenemos. Normalmente hay un control de eso.\nSPEAKER: S2\nSí, y Y ahí es cuando nos dimos cuenta. Viene el segundo problema de que al final, por día os hemos hecho los cálculos y estamos hablando con muchas empresas y de media cada comercial son entre tres y cinco horas a la semana que se pierden por reinando CRM, enviando correos de seguimiento, todas estas cosas. Entonces, básicamente lo que hemos pensado es oye, y si en vez de escribir el comercial coge, manda un audio de WhatsApp o aprieta un botón en el ordenador, habla durante 30 segundos al estilo He hablado con Juanjo, tiene X presupuesto, próximo paso es tal y el CRM se se actualiza solo.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nEntonces, eh? Básicamente la idea sería contigo. Juanjo. No sé si te parece mala idea cuadrar 20 minutos cuando te venga bien, sobre todo para para escucharte tener tu feedback. Si acabamos trabajando juntos. Oye. Por mí encantado. Pero sobre todo, lo que más interesa es saber tu opinión. Entonces no sé si tendrías un hueco mañana por la mañana o por la tarde.\nSPEAKER: S1\nPero para hacer una videollamada o algo.\nSPEAKER: S2\nSí, sí, sí. Una llamada, Un Google Meet. Te pasé la invitación y nos sentamos ahí 20 minutos y. Y te lo enseñamos y nos íbamos. Tú, tu opinión. Y oye, si hay cabida, perfecto. Sí, pero sobre todo escucharte.\nSPEAKER: S1\nPues a ver, esta semana es que esta semana me viene un poco fatal y la siguiente también, porque estoy de viaje y la verdad que el tiempo mío es un poco limitado. Entonces, si quieres pasarme un correo electrónico con lo en qué consiste y le pego un vistazo en cuanto pueda. Porque claro, es que hacer una videollamada me rompe, me rompe el día. Te entiendo y si quieres pasarme un correo y lo leo lo. O sea, o si es una presentación o un vídeo tutorial o algo.\nSPEAKER: S2\nSí, por supuesto.\nSPEAKER: S1\nEn algún momento le pego un vistazo y y así no te tampoco te. Te quito tu tiempo también porque si te voy a decir mañana quedamos y no voy a poder, pues me sabe mal que esta gente es esta cita.\nSPEAKER: S2\nSi no, no, si, sin problema, si, si quieres. Yo lo que suelo hacer en estos casos como él llama un poco así a largo, a largo plazo. Bueno, la larga lista son dos semanas. Lo que si quieres podemos hacer es así. Te paso ese correo con toda la info que le eches un vistazo con calma. Si quieres te paso algo. Nada a nivel tentativo para la semana del 30 de marzo y ya conforme se va acercando la fecha pues te pregunto que me dices? Oye Dani que al final este hueco no me cuadra tal lo hacemos para para otro momento o si no lo movemos te parece? Quedamos así?\nSPEAKER: S1\nVale, venga, vale.\nSPEAKER: S2\nVale, perfecto. A qué mail te lo te lo puedo pasar?\nSPEAKER: S1\nJuanjo a J.\nSPEAKER: S2\nFerri j Ferri Ok.\nSPEAKER: S1\nArroba punto com.\nSPEAKER: S2\nArroba de hogar punto com. Vale, fenomenal. Perfecto. Pues te paso eso Y eso a un nivel a nivel tentativo, algo por esa semana que hay un huequito y tú ya me puedes me dices Oye Dani, al final no, o al final este hueco mejor y ya vemos.\nSPEAKER: S1\nVale, okay, fenomenal.\nSPEAKER: S2\nPues nada, eh, Que vaya bien el viaje la semana que viene.\nSPEAKER: S1\nVenga igualmente, que vaya bien.\nSPEAKER: S2\nUn saludo.\nSPEAKER: S1\nAdiós. Hasta luego. Adiós.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "call_id": "488274200809",
+  "hubspot": {
+    "call_title": "Call with Gonzalo Del Rio",
+    "contact_id": "747115687113",
+    "firstname": "Gonzalo",
+    "lastname": "Del Rio",
+    "email": null,
+    "jobtitle": "Director de Desarrollo Empresarial y Ventas",
+    "company_name": "Elmya Instalaciones",
+    "industry_raw": "renewables & environment",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no muestra dolor operativo y delega la evaluación a un departamento técnico (sistemas) para evitar avanzar en la llamada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra escepticismo sobre la novedad de la solución, sugiriendo que Salesforce ya podría cubrir esa funcionalidad, y deriva la decisión técnica a su departamento de sistemas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De qué? Perdona.",
+        "note": "Fricción inicial por no reconocer la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bueno, actualmente lo tenemos bastante al día",
+        "function": "status_protect",
+        "note": "Respuesta defensiva estándar para evitar admitir ineficiencias en el CRM."
+      },
+      {
+        "quote": "Yo creo que esa aplicación existe ya en Salesforce",
+        "function": "status_protect",
+        "note": "Intento de desestimar la propuesta basándose en una suposición sin conocimiento técnico real."
+      },
+      {
+        "quote": "Vale, ¿me puedes mandar unas líneas o no sé, la propuesta tuya comercial o lo que fuere vía email?",
+        "function": "delay",
+        "note": "Típica táctica de 'mándame info' para terminar la llamada sin compromiso."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "trabajamos con Salesforce",
+        "type": "stack_crm",
+        "note": "Confirmación del CRM utilizado."
+      },
+      {
+        "quote": "estas integraciones y más lo a través lo lo digamos, lo que hacen es a través de sistemas que es nuestro departamento y ellos son los que valoran las necesidades y demás.",
+        "type": "buying_process",
+        "note": "Identifica que el departamento de sistemas es el gatekeeper/decisor técnico para integraciones."
+      }
+    ],
+    "eval_questions": [
+      "¿Es esta funcionalidad nativa de Salesforce o un plugin externo?",
+      "¿Cómo se integra con los procesos de automatización de tareas ya existentes en nuestro stack?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4619,
+    "text": "SPEAKER: S1\nBuenas tardes, ¿hablo con Gonzalo?\n\nSPEAKER: S2\nEl mismo.\n\nSPEAKER: S1\nBueno, encantado Gonzalo, soy David, fundador de Vocify. ¿Y qué? Perdona.\n\nSPEAKER: S2\n¿De qué? Perdona.\n\nSPEAKER: S1\nEh, fundador de Vocify.\n\nSPEAKER: S2\nAh, perdona, perdona.\n\nSPEAKER: S1\nSí, bueno, es que antes que nada te iba a decir que te llamo en frío, o sea, te lo digo de entrada, porque sé que no te gusta recibir estas llamadas y la verdad que tampoco me gusta hacerlas, pero bueno, si me dejas 30 segundos, te explico y si no cortamos, ¿te parece?\n\nSPEAKER: S2\nCuéntame.\n\nSPEAKER: S1\nPues mira, eh, yo ahora estoy reuniéndome con directores comerciales, que supongo que tú serás director comercial, ¿no?\n\nSPEAKER: S2\nYo llevo una parte comercial, sí.\n\nSPEAKER: S1\nVale, pues lo que nos pasa es que nos hemos encontrado con un problema que que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza. No sé si esto te suena a ti.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\n¿Te suele te suele pasar?\n\nSPEAKER: S2\nBueno, hay algunas cosas que, bueno, pero bueno, actualmente lo tenemos bastante al día, pero bueno, cuéntame.\n\nSPEAKER: S1\nVale. Pues mira, nosotros lo que estamos haciendo es que en vez de escribir, el comercial manda un audio de WhatsApp, aprieta un botón en el ordenador hablando 30 segundos, que, o sea, me lo invento, digo, he hablado con Daniel, tiene 3000 € de presupuesto, el próximo paso es quedar con él el viernes y el CRM se actualiza solo, o sea, es actualizar el CRM, pero solamente a través de notas de voz y y es básicamente eso, es una solución al problema de que se pierde mucho tiempo y eso.\n\nSPEAKER: S2\nVale. Eh, perfecto. Vale, yo creo que esa aplicación existe ya en Salesforce, lo lo proporciona. Pero bueno, me imagino que es una aplicación para que te lo mande a Salesforce, ¿no? Lo que me me estás comentando, ¿no?\n\nSPEAKER: S1\nSí, sí, sí, trabajamos con Salesforce y eso se incorpora, o sea, se incorpora en Salesforce y funciona así, pero pero dudo de que lo tenga Salesforce ahora, o sea, eso será que tenéis otro plugin o.\n\nSPEAKER: S2\nA ver, yo no lo utilizo, pero me suena a mí que esa aplicación pudiera estar activa. Mhm. A lo mejor me equivoco, ¿eh?\n\nSPEAKER: S1\nBueno, cuéntame.\n\nSPEAKER: S2\nPues nosotros, o sea, es básicamente eso, nosotros lo hemos traído de Estados Unidos, porque aquí en España hay muy pocas empresas que que actualicen el CRM es a través de notas de voz, porque también además de actualizarlo, también hay CRMs que mandan tareas, el nuestro también eh manda emails y cualquier tarea que necesites también a través de audio se puede hacer. Y también lo bueno es que aparte del tiempo que que se que se gana con esta herramienta y los los comerciales pueden dedicarlo a vender, también es que es algo automático, que en la cabeza del comercial, pues tú terminas algo y ya pones como automático mandar una una nota de voz y te cuesta menos. No sé si.\n\nSPEAKER: S1\nSí, sí. Mhm.\n\nSPEAKER: S2\nEs básicamente eso, entonces yo creo que, a ver, si ya lo estáis utilizando, pues no te puedo ayudar, pero bueno, o sea, me parece No, yo no lo utilizo, pero que me suena que a mí que existiera esa aplicación, lo que te comentaba.\n\nSPEAKER: S1\nVale. Pues si quieres consultarlo, es que no sé qué.\n\nSPEAKER: S2\nVale, ¿me puedes mandar unas líneas o no sé, la propuesta tuya comercial o lo que fuere vía email? Vale. Email, g.sanchez@elmia.com, ¿te parece?\n\nSPEAKER: S1\ng.sanchez@elmia.com.\n\nSPEAKER: S2\nElmia con I latina, ¿no? Sí. Sí, porque estas integraciones y más lo a través lo lo digamos, lo que hacen es a través de sistemas que es nuestro departamento y ellos son los que valoran las necesidades y demás. Entonces, lo mismo ya he planteado una cosa así o lo que fuere, ¿vale? Entonces, bueno, pues darle un poquito de de interés al al asunto que me comentas. ¿Te parece?\n\nSPEAKER: S1\nPerfecto, y de todas formas, nosotros para que nos deis feedback y y que lo veáis bien, lo que suelo hacer es agendar videollamadas de unos 15 minutos con con las empresas que trabajan con nosotros, antes de incorporarnos con ellas. Entonces, entonces, bueno, supongo que, oye, si quieres te lo mando por email, que no pasa nada. Y y bueno, y si y si estás interesado me contestas ese email.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nY y agendamos una videollamada, ¿te parece bien?\n\nSPEAKER: S2\nVenga, pues mándamelo, le echo un vistazo y te comento, ¿vale?\n\nSPEAKER: S1\nPerfecto, vale, pues nada, que tengas un buen día, muy amable.\n\nSPEAKER: S2\nIgualmente, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

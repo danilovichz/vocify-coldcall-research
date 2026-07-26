@@ -1,0 +1,87 @@
+{
+  "call_id": "479631742189",
+  "hubspot": {
+    "call_title": "Call with Iñaki Morteruel Peña",
+    "contact_id": "735876671736",
+    "firstname": "Iñaki",
+    "lastname": "Morteruel Peña",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "Segurma",
+    "industry_raw": "Security and Investigations",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "Odoo",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está satisfecho con su desarrollo a medida actual y ha derivado la evaluación a IT para evitar el compromiso comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto niega tener problemas de actualización de CRM, afirma que su sistema Odoo está altamente personalizado por equipos internos y externos, y finalmente solicita información por email para delegar la evaluación a su departamento de IT."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De qué, fundador de?",
+        "note": "Falta de reconocimiento de la marca/llamada."
+      },
+      {
+        "quote": "¿tenéis el mío? Si tenéis el teléfono, entiendo que tenéis el número.",
+        "note": "Fricción sobre la procedencia de los datos de contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no, no, no nos pasa, no.",
+        "function": "status_protect",
+        "note": "Negación automática de dolor operativo sin profundizar."
+      },
+      {
+        "quote": "Si quieres me mandas, si tenéis alguna solución, me mandas un dossier o información un poco de lo que ofrecéis, me lo envías por correo electrónico",
+        "function": "delay",
+        "note": "Típica táctica de 'send me info' para terminar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "si funcionamos con Odoo, que es una herramienta de movilidad online, que funciona muy bien, eh, que se desarrolla internamente con gente de equipo nuestro y gente externa",
+        "type": "stack_crm",
+        "note": "Uso de Odoo con desarrollo a medida (interno + externo), lo que implica alta complejidad de integración."
+      },
+      {
+        "quote": "en caso de que nos encaje se lo paso a la gente de IT y lo valoramos.",
+        "type": "buying_process",
+        "note": "El prospecto no es el decisor técnico; IT tiene la última palabra en la integración."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se integra una solución externa con un Odoo altamente personalizado por desarrolladores internos y externos?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4787,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nMi nombre es Dani, quiero hablar con Iñaki.\n\nSPEAKER: S1\nGracias. No cuelgues, por favor.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nHola, ¿Iñaki?\n\nSPEAKER: S2\nSí, soy yo.\n\nSPEAKER: S1\nHola, Iñaki. Soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\n\nSPEAKER: S2\n¿De qué, fundador de?\n\nSPEAKER: S1\nFundador de Vocify.\n\nSPEAKER: S2\nNo me suena.\n\nSPEAKER: S1\nNo, vale, es normal. Bueno, primero de todo te quiero avisar que te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo soy tampoco muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundos y si no encaja, cortamos.\n\nSPEAKER: S2\nSí, dime.\n\nSPEAKER: S1\nVale, perfecto. Eh, básicamente te llamo Iñaki porque me estoy reuniendo con directores comerciales del sector alarmas, seguridad, eh, más que nada porque nosotros también hemos trabajado en el sector, eh, y porque encontramos un problema que era muy común, que básicamente después de cada interacción con clientes, llamadas, reuniones, eh, los comerciales o no actualizan el CRM, o lo dejan para luego, o directamente pierden mucho tiempo en ello. No sé si te pasa con tu equipo, que tienes que estar detrás de ellos para para este tema.\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\n¿No? Perfecto.\n\nSPEAKER: S2\nNo, no, no, no nos pasa, no.\n\nSPEAKER: S1\nPerfecto. Y aquí es donde encontramos el el segundo problema, que básicamente con la base de clientes que tenemos del sector de sector alarmas, eh, vimos que un comercial tarda, eh, gasta de media 5 horas a la semana en, eh, pues actualizar todo el tema de CRM, enviar correos. Te digo más que nada, si la si la llamada es para intentar ofrecerme un CRM, el nuestro es relativamente nuevo y no no vamos a cambiar.\n\nSPEAKER: S1\nPara nada, para nada es trabajar con un CRM al revés. Nosotros lo que estamos haciendo es trabajar con CRMs, eh, incluso si es uno nuevo, mejor. Básicamente porque lo que pensamos es, oye, y si en vez de estar ahí manualmente rellenando notas, apretando botones, pensamos, y si enviando mensaje de WhatsApp, sobre todo para los comerciales de calle, o apretando un botón a los que están en el ordenador, hablar por 30 segundos, al estilo, he hablado con Iñaki, tiene este presupuesto, está en esta zona y pam, directamente se coge y se actualiza el CRM. Básicamente es lo que pensamos y nos integramos pues con con los CRMs.\n\nSPEAKER: S2\nNo, no. Lo único que te digo es si quieres me mandas, si tenéis alguna solución, me mandas un dossier o información un poco de lo que ofrecéis, me lo envías por correo electrónico, lo echamos un vistazo y si veo que puede encajar, os digo algo.\n\nSPEAKER: S1\nVale. Por por lo que te he comentado, eh, ¿por qué crees que no no podría llegar a encajar? Eso sobre todo más que nada por saber un poco el contexto de del equipo.\n\nSPEAKER: S2\nNo, es que lo único que me has dicho es que tenéis una aplicación que es maravillosa, que haces un, sí, ¿no?\n\nSPEAKER: S1\nBueno, exactamente, pero o sea, quiero saber si hace sentido exactamente, que es lo que Es que es que un un un CRM contar por teléfono 30 segundos diciéndome que me vais a poner un un sistema que me va a evitar no sé cuántos problemas que puedo tener ahora mismo, que no tengo, si funcionamos con Odoo, que es una herramienta de movilidad online, que funciona muy bien, eh, que se desarrolla internamente con gente de equipo nuestro y gente externa, con lo cual es difícil que vaya a encajar algo externo.\n\nSPEAKER: S1\nEh, es que justamente estamos trabajando con con Odoo, literalmente estamos con eso. O sea, con la empresa que tiene Odoo, del sector alarmas, básicamente lo que hacemos es, en vez de que los comerciales manualmente estén en Odoo, básicamente lo que hacemos es, eh, con nuestro con nuestra soluciones que envían un WhatsApp, un contacto o con un botón, hablan por 30 segundos y directamente todas las acciones que harían en Odoo manualmente, se hagan por por voz. Básicamente esto es lo que hacemos.\n\nSPEAKER: S2\nPues eso es lo que me gustaría que me enviéis por correo, lo echamos un vistazo, en caso de que nos encaje se lo paso a la gente de IT y lo valoramos.\n\nSPEAKER: S1\nVale, okay, de acuerdo. ¿A qué correo te lo te lo puedo pasar, Iñaki?\n\nSPEAKER: S2\nEh, ¿tenéis el mío? Si tenéis el teléfono, entiendo que tenéis el número.\n\nSPEAKER: S1\nSí, me lo ha pasado el equipo de marketing, corrígeme si es correcto. Eh, tengo el de eh iñaki. eh iñaki.morteruel@ eh eh segurma.com. No sé si es correcto.\n\nSPEAKER: S2\nCorrecto, eso es. Sí.\n\nSPEAKER: S1\nVale, perfecto. Vale, pues te lo paso por ahí y vemos si tiene sentido entonces. Muchas gracias.\n\nSPEAKER: S2\nPerfecto, muy bien. Nada, hasta luego.\n\nSPEAKER: S1\nMuy bien, hasta luego, que vaya bien. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

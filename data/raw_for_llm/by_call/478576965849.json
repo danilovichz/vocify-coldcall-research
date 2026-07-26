@@ -1,0 +1,76 @@
+{
+  "call_id": "478576965849",
+  "hubspot": {
+    "call_title": "Call with Gabi C.",
+    "contact_id": "735839884498",
+    "firstname": "Gabi",
+    "lastname": "C.",
+    "email": null,
+    "jobtitle": "Inside Sales Manager",
+    "company_name": "SCATI",
+    "industry_raw": "Security and Investigations",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto se siente cómodo con su proceso actual y utiliza la falta de autoridad como barrera final para terminar la interacción.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su CRM está bajo control mediante alertas y seguimiento, y finalmente declina la oferta alegando falta de autoridad en la toma de decisiones."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, No, ahora no caigo. Perdóname.",
+        "note": "Fricción inicial típica de no reconocer al interlocutor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no, la verdad que no, porque lo llevamos bastante al día el CRM, la verdad.",
+        "function": "status_protect",
+        "note": "Respuesta defensiva estándar para evitar profundizar en la ineficiencia operativa."
+      },
+      {
+        "quote": "No, lo siento, pero realmente no. No, no estoy interesado. Porque además, no soy yo quien decide estas cosas.",
+        "function": "handoff",
+        "note": "Uso de la falta de autoridad como excusa final para cerrar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos bastante, hemos hacemos seguimiento, tenemos informes y tenemos unos unas alertas que nos avisan cuando cuando se suerte para el seguimiento",
+        "type": "process_control",
+        "note": "El prospecto describe un proceso de control basado en alertas automáticas para asegurar la actualización del CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2641,
+    "text": "SPEAKER: S1\nSí. Dígame.\nSPEAKER: S2\nHola, David. Sí, soy yo. Hola, Gaby. Soy Danny, fundador de Vocify. No sé si me ubicas ahora mismo. Hola.\nSPEAKER: S1\nEh, No, ahora no caigo. Perdóname.\nSPEAKER: S2\nNo te preocupes. Es realmente normal. Primero lo primero. Otro día más frío. Vale. Te lo digo de entrada, porque sé que no te gusta recibir estas llamadas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos y si no te encaja, cortamos sin compromiso alguno.\nSPEAKER: S1\nDe qué se trata? Perdona.\nSPEAKER: S2\nTe lo comento. Eh? Te estoy llamando porque me estoy riendo ahora con directores comerciales del sector. Bueno, seguridad, alarmas. Básicamente porque nos encontramos con un problema que parece bastante común y nada. Quería saber si lo tienes tú también, Eh? Básicamente, cuando hay una visita, una llamada, una interacción con cualquier cliente, los comerciales o se olvidan de actualizar el CRM o directamente lo actualizan porque da pereza. Entonces, no sé si esto te ha pasado Gaby, con con tus comerciales.\nSPEAKER: S1\nMmm no, no, la verdad que no, porque lo llevamos bastante al día el CRM, la verdad. Vale, tenemos bastante, hemos hacemos seguimiento, tenemos informes y tenemos unos unas alertas que nos avisan cuando cuando se suerte para el seguimiento y y todo eso y tenerlo un poco al día. O sea que en principio no está todo controlado.\nSPEAKER: S2\nVale, perfecto. Y aquí es cuando hemos descubierto el segundo problema. El primer problema es que no lo hace y el segundo es que suelen tardar bastante tiempo. O sea, una cantidad de tiempo brutal durante el día en estar ahí metidos en la pantalla en vez de estar pues vendiendo. Y hemos calculado que de media cada comercial, pues son unas cuatro o cinco horas a la semana que el comercial pierde. Entonces te lo digo más que nada porque lo que estamos haciendo es que en vez de escribir el comercial, pues manda un audio de WhatsApp o aprieta un botón en el ordenador. Habla 30 segundos al estilo oye, he hablado con Gabi, tiene X presupuesto, quiere esta zona y el CRM pues se actualiza solo. Entonces no sé si te parece mala idea Gabi. Cuadrar nada 20 minutos. La idea es sobre todo recolectar tu feedback. Oye, sigamos trabajando juntos. Yo más que encantado. Pero sobre todo, lo que más interesa es escucharte.\nSPEAKER: S1\nNo? Lo siento, pero realmente no. No, no estoy interesado. Porque además, no soy yo quien decide estas cosas. Mmm.\nSPEAKER: S2\nVale. Ok. Entendido.\nSPEAKER: S1\nVale. Pero te lo agradezco. Muy interesante.\nSPEAKER: S2\nMuchísimas gracias, Gaby. Vale, perfecto.\nSPEAKER: S1\nVenga. Hasta luego.\nSPEAKER: S2\nChao. Chao. Buen día."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "call_id": "484677283027",
+  "hubspot": {
+    "call_title": "Call with test test",
+    "contact_id": "755172251846",
+    "firstname": "test",
+    "lastname": "test",
+    "email": "test@test.com",
+    "jobtitle": null,
+    "company_name": null,
+    "industry_raw": null,
+    "domain": "test.com",
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "wrong_person",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "La llamada fue una prueba técnica del emisor y el prospecto no mostró ninguna intención de compra ni perfil de cliente.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto responde a preguntas técnicas sobre la naturaleza de la llamada y la tecnología de VoIP utilizada, sin mostrar interés comercial."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Что такое?",
+        "note": "El prospecto cuestiona el origen y motivo de la llamada al no reconocer el número."
+      },
+      {
+        "quote": "С испанского номера?",
+        "note": "Fricción inicial sobre la procedencia de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Всё, спасибо.",
+        "function": "polite_exit",
+        "note": "Cierre cortés para finalizar la interacción sin dar pie a una conversación de ventas."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "test.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "http://www.test.com/",
+    "title": "Test.com — Premium Domain For Sale | Atom",
+    "meta": "Test.com is a verified premium domain available for purchase. Buy now or pay in installments. Free transaction support, no extra fees.",
+    "what_they_sell_llm": "They operate a marketplace for buying and selling premium domain names and provide AI-powered naming services.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Premium Domain Marketplace",
+      "Explore 400,000+ expert-curated, brandable domains",
+      "AI-powered naming contest"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 912,
+    "text": "SPEAKER: S1\nAló.\n\nSPEAKER: S2\nAló, привет.\n\nSPEAKER: S1\nПривет. Что такое?\n\nSPEAKER: S2\nЭ-э, не, я просто пробую сделать звонок на на обычный телефон.\n\nSPEAKER: S1\nС испанского номера?\n\nSPEAKER: S2\nЭ-э, с испанского номера, я могу это диджитал сделать звонок. Типа, я коннектю к телефону, чтобы делали звонки, чтобы им просто звонить. Вот, и А.\n\nSPEAKER: S1\nА, ну нормально, просто пробую.\n\nSPEAKER: S2\nА, ну смотри, у тебя не не снимут на роуминг?\n\nSPEAKER: S1\nНе, не снимут. Не, не, не, не снимут, потому что это как бы я мада виртуаль.\n\nSPEAKER: S2\nТипа на роуминг.\n\nSPEAKER: S1\nА, ты ты звонишь через какое-то приложение и показывается этот номер? А, ну я, типа как VoIP-дискаунт, там всякие Skype.\n\nSPEAKER: S2\nДа, да, да, да, да, да. Вот, я звоню, чтобы проверить.\n\nSPEAKER: S1\nА, ну, понятно.\n\nSPEAKER: S2\nВот.\n\nSPEAKER: S1\nВсё, спасибо.\n\nSPEAKER: S2\nСпасибо.\n\nSPEAKER: S1\nЛадно, давай.\n\nSPEAKER: S2\nПока."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

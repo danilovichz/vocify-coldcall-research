@@ -1,0 +1,82 @@
+{
+  "call_id": "479631297745",
+  "hubspot": {
+    "call_title": "Call with Alejandro Medina Arocha",
+    "contact_id": "735845436624",
+    "firstname": "Alejandro",
+    "lastname": "Medina Arocha",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "Atlantis Technology",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto tiene una política de 'build vs buy' donde priorizan el desarrollo interno de soluciones de IA sobre la adquisición de software externo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM, pero rechaza la propuesta argumentando que tienen capacidad técnica interna para desarrollar soluciones de IA y que no es su prioridad actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no te ubico. Cuéntame.",
+        "note": "Fricción inicial de cold call."
+      },
+      {
+        "quote": "A ver, no sé quién te dio mi teléfono, pero te están dando mi número personal en vez del del trabajo",
+        "note": "Queja sobre el canal de contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no está en mi escenario mental ahora.",
+        "function": "delay",
+        "note": "Vaguedad para evitar profundizar."
+      },
+      {
+        "quote": "No estoy, no estoy. Ahora tengo nada. Tengo demasiado curro para ver si no estoy en ese momento.",
+        "function": "polite_exit",
+        "note": "Excusa de falta de tiempo para cerrar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "si lo fuéramos a desarrollar en un departamento de IA, lo podríamos hacer nosotros. No comprarías soluciones.",
+        "type": "process_control",
+        "note": "El prospecto afirma tener capacidad técnica interna (departamento de IA) para construir herramientas propias en lugar de comprar SaaS."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento explícito de que la actualización manual del CRM es un problema común en su día a día."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3431,
+    "text": "SPEAKER: S1\nHola. Hola, Alejandro. Sí. Buenas, Alejandro. Soy Tony, fundador de Bulls y París. No sé si me ubicas ahora mismo.\nSPEAKER: S2\nPues no te ubico. Cuéntame.\nSPEAKER: S1\nSin problema. Mira. Antes de nada, te quería decir que te llamo en frío. Te lo digo de entrada, porque sé que no te gusta recibir estas llamadas, igual que a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos en una caja. Cortamos.\nSPEAKER: S2\nVenga, dime.\nSPEAKER: S1\nMira, últimamente me estoy reuniendo con diferentes directores comerciales en tu sector porque nos estamos encontrando un problema bastante común en nuestro trabajo como comerciales, como directores. Y es que después de una visita, una llamada o una demo, cualquier tipo de interacción con algún cliente, los comerciales o se olviden de actualizar el CRM, o directamente no lo hacen por pereza, o cuando te pones encima de ellos para que lo tengan que hacer, pierden muchísimo tiempo en ello. No sé si eso te suena o tienes algo parecido.\nSPEAKER: S2\nSí, sí, sí, me suena. Claro, el día a día.\nSPEAKER: S1\nSí, total. Pues mira lo que lo que vimos nosotros era eso también. Y viendo la época en la que estamos, en la era en la que estamos. Lo que hemos visto es que, pues, es bastante desfasado tener que estar actualizando el CRM a mano en cada comercial después de una visita. Y lo que hemos dicho oye, por qué no? Después de cada visita, el comercial, en vez de ponerse a hacerlo a mano, puede grabar un audio de WhatsApp, enviarlo a un contacto de 30 segundos o apretar un botón en el ordenador hablando igual 30 segundos en el estilo de. He hablado con Alejandro, me dice que tiene X presupuesto. Los próximos pasos serían tal. Quiero hablar con él el miércoles de la semana que viene. Y todo esto se actualiza solo a tu CRM, ya tengas HubSpot Salesforce cualquiera. No sé si esto.\nSPEAKER: S2\nTe puede ayudar. Sí, sí, sé lo que estás diciendo, pero bueno, no está en mi escenario mental ahora. Eso vale si no es normal. Bueno, también es verdad que A ver, no sé quién te dio mi teléfono, pero te están dando mi número personal en vez del del trabajo y ostras, no, no, no lo sé. No sé.\nSPEAKER: S1\nA veces me sale mal. Alejandro. Eh.\nSPEAKER: S2\nNo, no, no te preocupes. Lo único es que. No, no, no lo sé. Pero bueno, da igual. La historia es. Yo no estoy ahora mismo en el punto s de meter soluciones de inteligencia artificial en mi área de comercial. Sé que lo que dices tiene sentido. Bueno, puede ser interesante, pero si lo fuéramos a desarrollar en un departamento de IA, lo podríamos hacer nosotros. No comprarías soluciones. Vale, entonces. No lo veo. No lo veo dentro de mi portafolios. Vale. Ni para meterlo. Alejandro.\nSPEAKER: S1\nEntiendo que tenéis el departamento este día y que. Y que podéis hacerlo vosotros también. No sé si básicamente también por inspiración vuestra que os enseñamos nuestro producto, eh? Os enseñamos cómo podría funcionar en vuestro caso. Hacemos una reunión de diez, diez minutos. Te enseño mi producto. Ves? Qué tal si te podría funcionar a ti? Si te parece bien, lo desarrollas tú internamente. Si ves que es muy, muy frío.\nSPEAKER: S2\nNo estoy, no estoy. Ahora tengo nada. Tengo demasiado curro para ver si no estoy en ese momento. Vale.\nSPEAKER: S1\nDe acuerdo. De acuerdo. Alejandro.\nSPEAKER: S2\nGracias. Vale. Por la.\nSPEAKER: S1\nPerfecto. Alejandro. Pues muchas gracias.\nSPEAKER: S2\nVenga, Chao.\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

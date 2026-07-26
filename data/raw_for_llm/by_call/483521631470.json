@@ -1,0 +1,107 @@
+{
+  "call_id": "483521631470",
+  "hubspot": {
+    "call_title": "Call with Andres Umana",
+    "contact_id": "747119148255",
+    "firstname": "Andres",
+    "lastname": "Umana",
+    "email": "andres.umana@earthdaily.com",
+    "jobtitle": "Head of Sales EMEA",
+    "company_name": "EarthDaily",
+    "industry_raw": "aviation & aerospace",
+    "domain": "earthdaily.com",
+    "website": "earthdaily.com",
+    "company_object_id": "423624262891"
+  },
+  "sector": {
+    "sector_hs": "other",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Gong",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto confirma que no tiene autoridad sobre el tooling y que la decisión reside en la sede central en Canadá.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que su rol es Business Development, no gestiona equipos comerciales y que la toma de decisiones sobre herramientas está centralizada en su sede en Canadá."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no te ubico de nada.",
+        "note": "Fricción inicial típica de cold call."
+      },
+      {
+        "quote": "creo que es que me me me habéis llamado otra vez también",
+        "note": "Queja sobre la frecuencia de contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ya no no llevo un equipo comercial, entonces no no es un tópico",
+        "function": "status_protect",
+        "note": "El prospecto se desvincula de la responsabilidad para evitar la conversación."
+      },
+      {
+        "quote": "no soy yo la persona para para para este tema",
+        "function": "handoff",
+        "note": "Cliché de cierre para evitar la venta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "la empresa tiene headquarters en Canadá y todo el tema de tooling, etcétera, eh se se se genera eh eh",
+        "type": "buying_process",
+        "note": "Indica que la decisión de compra y el stack tecnológico están centralizados fuera de su alcance."
+      },
+      {
+        "quote": "utilizamos eh Gong, eh que es una plataforma que tiene, digamos, la mayoría de las funcionalidades",
+        "type": "stack_crm",
+        "note": "Identifica el stack actual (Gong) y lo compara funcionalmente con la propuesta."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se integra Vocify con Gong?",
+      "¿Qué valor diferencial aporta Vocify frente a las capacidades de transcripción y análisis de Gong?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "earthdaily.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://earthdaily.com/",
+    "title": "Change Detection at scale | Daily Earth Observation Data | EarthDaily",
+    "meta": "Experience daily change detection at scale with EarthDaily's advanced satellite technology, delivering actionable insights for agriculture, mining, and defense through AI-powered analytics.",
+    "what_they_sell_llm": "EarthDaily provides daily satellite imagery and AI-powered analytics for change detection across various industries.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Experience daily change detection at scale with EarthDaily's advanced satellite technology",
+      "delivering actionable insights for agriculture, mining, and defense through AI-powered analytics",
+      "Data Subscriptions",
+      "Vertical Market Solutions"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2283,
+    "text": "SPEAKER: S1\nHola, muy buenas. ¿Hablo con Andrés?\n\nSPEAKER: S2\nBuenos días. Hola, buenos días, Andrés. Soy David, fundador de Vocify. No sé si me ubicas ahora de LinkedIn o de mail.\n\nSPEAKER: S1\nNo, no te ubico de nada.\n\nSPEAKER: S2\nBueno, no te preocupes, es normal. O sea, bueno, y antes que nada decirte que te estoy llamando en frío, pero bueno, si me das 30 segundos para explicarte rápido, te te comento un poco el motivo de la llamada, ¿te parece bien?\n\nSPEAKER: S1\nVale, sí.\n\nSPEAKER: S2\nVale. Pues mira, ahora mismo, Andrés, estoy reuniéndome con directores comerciales del sector porque nos hemos encontrado con un problema que es muy común, que cuando hay una visita, una llamada, una demo, pues hay muchos comerciales o que se olvidan de actualizar el CRM o directamente no lo actualizan o que pierden demasiado tiempo con eso. No sé si te suena y ha sido un problema para ti.\n\nSPEAKER: S1\nPues es que estoy en otra, yo estoy en el área de Business Development y y y ya no no llevo un equipo comercial, entonces no no es un tópico, digamos, que con el que esté en este momento trabajando.\n\nSPEAKER: S2\nY dentro de la empresa ahora quién, o sea, me eh hay una persona que sí que se encarga de los comerciales, supongo, ¿no?\n\nSPEAKER: S1\nSí, sí, pero básicamente la empresa tiene headquarters en Canadá y todo el tema de tooling, etcétera, eh se se se genera eh eh pero creo que es que me me me habéis llamado otra vez también, o sea, no sé por qué razón ya ya ya me habéis llamado. O sea, que el CRM lo tenéis como medio, es es es para actualizar directamente el CRM con base en las reuniones, ¿verdad?\n\nSPEAKER: S2\nSí, con notas de voz. O sea, a través de Me acabo me acabo de me acabo de acordar que ya me habíais llamado otra vez. Eh todo el tema de de tooling lo tenemos eh eh centralizado y utilizamos eh en este mismo tópico que que que que manejáis vosotros, eh utilizamos eh Gong, eh que es una plataforma que tiene, digamos, la mayoría de las funcionalidades que me comentaste la vez pasada, pues las tiene y la verdad no soy yo la persona para para para esta para este tema.\n\nSPEAKER: S1\nVale, pues te disculpa y ya no no te volveremos a llamar, ¿vale?\n\nSPEAKER: S2\nVale, perfecto, gracias.\n\nSPEAKER: S1\nQue tengas buen día, hasta luego.\n\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

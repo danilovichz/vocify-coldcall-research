@@ -1,0 +1,75 @@
+{
+  "call_id": "483518154951",
+  "hubspot": {
+    "call_title": "Call with Sergio Martin Cruzado",
+    "contact_id": "747142964456",
+    "firstname": "Sergio",
+    "lastname": "Martin Cruzado",
+    "email": null,
+    "jobtitle": "Director Comercial | Girbau Andalucía",
+    "company_name": "Girbau",
+    "industry_raw": "machinery",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite que no tiene capacidad de decisión sobre herramientas, pero actúa como facilitador dirigiendo al vendedor hacia el stakeholder correcto.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto declina la oferta alegando falta de autoridad y procesos corporativos impuestos, pero identifica proactivamente a la persona responsable de la experiencia de usuario y herramientas internas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Perdón?",
+        "note": "Falta de reconocimiento inicial del interlocutor."
+      },
+      {
+        "quote": "Eh, no. No, no te, ¿de qué se trataba, David?",
+        "note": "Fricción inicial por llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "tenemos ya una operativa instalada por parte de corporativo y y en ese sentido utilizamos la herramienta que nos que nos aportan",
+        "function": "status_protect",
+        "note": "Argumento estándar para evitar la venta, aunque luego revela detalles operativos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "ella es la que implementa o la que debe valorar toda la experiencia de de los usuarios internos en cuanto a la operativa de con Salesforce, que es el sistema que utilizamos, con con SAP y tal.",
+        "type": "stack_crm",
+        "note": "Confirma el uso de Salesforce y SAP, y define el rol de Lua Pedrola como decisor de herramientas internas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3398,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con Sergio?\n\nSPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nBuenas, encantado. Soy David, soy el fundador de Vocify. No sé si me ubicas ahora mismo de LinkedIn o de mail.\n\nSPEAKER: S1\n¿Perdón?\n\nSPEAKER: S2\nEl, soy, soy David, el fundador de Vocify. Que digo que Vocify? Sí, no sé si me ubicas de email o de LinkedIn, igual no, eh.\n\nSPEAKER: S1\nEh, no. No, no te, ¿de qué se trataba, David?\n\nSPEAKER: S2\nMira, eh, bueno, antes que nada decirte que te estoy llamando en frío, que, o sea, te lo he ido a entrar porque no me gusta hacer estas llamadas, la verdad, pero si tienes 30 segundos te lo explico rápido, ¿te parece bien?\n\nSPEAKER: S1\nEh, sí.\n\nSPEAKER: S2\nVale, pues mira, estoy ahora reuniéndome con directores comerciales de del sector, porque nos hemos encontrado un problema que, tipo, cuando hay una visita, una llamada o una demo, pues hay muchos comerciales que se olvidan de actualizar el CRM o que directamente no lo no lo actualizan porque o les da pereza o también o pierden demasiado tiempo actualizándolo, no sé si te suena.\n\nSPEAKER: S1\nEh, sí, pero David, eh, me adelanto, tenemos ya una operativa instalada por parte de corporativo y y en ese sentido utilizamos la herramienta que nos que nos aportan, o sea, que que no podemos decidir con qué herramienta trabajar. Al menos en mi posición.\n\nSPEAKER: S2\nClaro, claro.\n\nSPEAKER: S1\nMira, sí, sí, no, te entiendo perfectamente, pero para nosotros eso no es problema. O sea, mira, yo, o sea, nosotros nos implantamos con cualquier CRM, porque lo que hacemos es que en vez de escribir, o sea, nosotros nos conectamos al CRM que tengáis y a través de una nota de voz, pues dices, por ejemplo, he hablado con, o sea, después de una reunión o de una llamada o lo que sea, dices, he hablado, por ejemplo, con Daniel, tiene presupuesto 3.000 €. El próximo paso es lo que sea, quedar con él el viernes.\n\nSPEAKER: S1\nMira, David, voy a hacerte una cosa, que va a ser más David, discúlpame, voy a hacer una cosa, que va a ser más interesante. Eh, te voy a poner en contacto con eh la persona que podría eh gestionar esta información, ¿vale? Eh, por parte de mi empresa. ¿Porque a qué empresa estás llamando?\n\nSPEAKER: S2\nPues mira, estoy llamando ahora a varias empresas, pero esta es eh Company Girbau Group, ¿no?\n\nSPEAKER: S1\nVale, pues eh dirigiéndote a Girbau, eh podrías eh contactar con Lua Pedrola, ¿vale? La puedes buscar por por LinkedIn.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nY ella es la persona eh a cargo de la experiencia de usuarios internos con aplicaciones eh o herramientas de trabajo. Eh, ella es la que implementa o la que eh debe valorar toda la experiencia de de los usuarios internos en cuanto a al a la operativa de hm con Salesforce, que es el sistema que utilizamos, con con SAP y tal. Entonces, eh te va a resultar más interesante trasladarle esta información a ella, ¿vale? Porque eh hm por mucho que a mí me pueda parecer eh eh una una buena funcionalidad implementarla, no voy a poder eh avanzarla. Entonces, eh Claro. Mhm. hm no sé si has tomado nota de del nombre.\n\nSPEAKER: S2\nSí, Lua Pedrola, ¿no?\n\nSPEAKER: S1\nLua Pedrola de Girbau.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nPues le te va te va a resultar más interesante hablar con ella.\n\nSPEAKER: S2\nVale, vale, pues nada. Muchas gracias, muy amable. Que tengas buen día.\n\nSPEAKER: S1\nNada, hasta luego. Adiós, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

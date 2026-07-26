@@ -1,0 +1,90 @@
+{
+  "call_id": "495244065013",
+  "hubspot": {
+    "call_title": "Call with Fabrice Perez",
+    "contact_id": "747142964455",
+    "firstname": "Fabrice",
+    "lastname": "Perez",
+    "email": "fperez@soprema.es",
+    "jobtitle": "Sales Director Spain & Portugal",
+    "company_name": "Soprema Iberia",
+    "industry_raw": "building materials",
+    "domain": "soprema.es",
+    "website": "soprema.es",
+    "company_object_id": "423669759189"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto cerró la conversación inmediatamente al negar la existencia del problema sin dar pie a profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva desde el inicio, cuestionando la procedencia de la llamada y rechazando categóricamente tener problemas con la actualización del CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Dani, ¿de dónde?",
+        "note": "Fricción inicial por no reconocer al interlocutor."
+      },
+      {
+        "quote": "No, y además te escucho muy, de Vocify, ¿qué qué es eso?",
+        "note": "Fricción por calidad de audio y falta de contexto."
+      },
+      {
+        "quote": "Pero, ¿cuál es el motivo de tu llamada? No entiendo.",
+        "note": "Resistencia a la llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, para nada, para nada, para nada.",
+        "function": "kill",
+        "note": "Rechazo absoluto del problema planteado sin ofrecer contexto sobre su proceso real de gestión de CRM."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "soprema.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://soprema.es/",
+    "title": "SOPREMA Iberia | Soluciones Constructivas en Impermeabilización y Aislamiento",
+    "meta": "SOPREMA Iberia es referente en soluciones constructivas para impermeabilización, aislamiento y eficiencia energética, combinando innovación, sostenibilidad y experiencia técnica.",
+    "what_they_sell_llm": "Soprema Iberia vende soluciones constructivas para impermeabilización, aislamiento y eficiencia energética.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Soluciones Constructivas en Impermeabilización y Aislamiento",
+      "referente en soluciones constructivas para impermeabilización, aislamiento y eficiencia energética"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1532,
+    "text": "SPEAKER: S1\nSí, ya me.\nSPEAKER: S2\nHola, Fariz.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Fariz. Soy Dani, director de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nDani, ¿de dónde?\nSPEAKER: S2\nDe Vocify. No sé si me ubicas.\nSPEAKER: S1\nNo, y además te escucho muy, de Vocify, ¿qué qué es eso?\nSPEAKER: S2\nVocify. Eh, nada, nuestra nuestra startup. Espera, ¿ahora me escuchas un poquito mejor? ¿Puede ser?\nSPEAKER: S1\nSí, sí, bueno.\nSPEAKER: S2\nVale. Eh, bueno, primero te quería preguntarte si no sé si tienes 30 segundos, más que nada porque te llamo en frío, sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé si si tienes 30 segundillos y si no encaja, cortamos.\nSPEAKER: S1\nPero, ¿cuál es el motivo de tu llamada? No entiendo.\nSPEAKER: S2\nEh, por eso, por eso te lo te lo consultaba. Básicamente te llamo, Fariz, porque me estoy riendo con directores comerciales ahora, eh sobre todo pues de equipos de España, de Portugal. Eh, más que nada porque encontramos con un problema que es brutalmente común, que es que básicamente después de cada visita, cada demo, eh cada reunión con clientes, los comerciales, eh o no actualizan el CRM o se lo dejan para luego o pierden mucho tiempo en ello. Básicamente hemos visto que es algo muy común. Entonces, no sé si eso es el problema contigo, Fariz, o con tu equipo, que tienes que estar detrás en el No, no, para nada, para nada, para nada.\nSPEAKER: S1\nPara nada.\nSPEAKER: S2\nVenga, pues te dejo, estoy en otras cosas. Hasta luego, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

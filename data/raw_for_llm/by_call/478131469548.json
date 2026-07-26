@@ -1,0 +1,75 @@
+{
+  "call_id": "478131469548",
+  "hubspot": {
+    "call_title": "Call with Rafael Barge Cebrián",
+    "contact_id": "735842103502",
+    "firstname": "Rafael",
+    "lastname": "Barge Cebrián",
+    "email": null,
+    "jobtitle": "Jefe de Ventas Retail",
+    "company_name": "Vitrinor",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión, aunque el modelo de negocio (comerciales externos a comisión) sugiere un fit muy bajo para una herramienta de automatización de CRM.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que no utiliza CRM porque su equipo comercial es externo y trabaja puramente a comisión, aceptando una reunión fuera de su horario laboral."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que estaba en el recibidor y no tenía casi cobertura.",
+        "note": "Problema técnico de conexión al inicio de la llamada."
+      },
+      {
+        "quote": "Estoy trabajando ahora mismo. No sé cuál es el planteamiento.",
+        "note": "Fricción inicial por interrupción en horario laboral."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres. No tengo ningún problema en que charlemos un rato, pero debería de ser esta tarde a partir de las cinco que ya no me pides en la oficina.",
+        "function": "delay",
+        "note": "El prospecto pospone la llamada para evitar la interrupción actual, aunque accede a hablar."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "No, no, porque son son comerciales siempre que son externos. Van a comer así de todas maneras. Van a comisión.",
+        "type": "team_structure",
+        "note": "El prospecto explica su modelo operativo: fuerza de ventas externa y remuneración basada exclusivamente en comisión, lo cual justifica la ausencia de CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2592,
+    "text": "SPEAKER: S1\nDiga.\nSPEAKER: S2\nRafael. Qué tal que os hemos cortado antes?\nSPEAKER: S3\nA ver. Es que estaba en el recibidor y no tenía casi cobertura. Entonces no te oía nada.\nSPEAKER: S2\nAhora me escuchas mejor.\nSPEAKER: S3\nAhora te escucho. Algo mejor. Si algo hemos ganado.\nSPEAKER: S2\nPerfecto. Mira, te. Te llamo de Vocify. Bueno, lo primero, te quería decir que eso es una llamada en frío. Vale. Porque sé que no te gusta recibirlas, pero a mí tampoco hacerlas. Simplemente me gustaría conectar contigo 20 segunditos. Y si no encaja, cortamos.\nSPEAKER: S3\nEstoy trabajando ahora mismo. No sé cuál es el planteamiento. Si son 20 segundos, perfecto. Si no.\nSPEAKER: S2\nEfectivamente, sí. De hecho. De hecho, últimamente me estoy intentando reunir con directores comerciales como tú, porque estamos construyendo un proyecto para ayudar a equipos de ventas que pasan demasiado tiempo actualizando el CRM después de cada reunión o llamada. Y bueno, ahora, ahora mismo no te llamo para venderte nada, sino lo que más me interesa ahora mismo. Como estamos en una fase muy inicial, es llevarme un poquito tu feedback, ya que como director comercial entiendo que me podrás, que podrás darme un buen feedback y entiendo que tienes un equipo comercial y que utilizáis un CRM correcto?\nSPEAKER: S3\nLo primero sí, lo segundo no.\nSPEAKER: S2\nNo utilizáis CRM?\nSPEAKER: S3\nNo, no, porque son son comerciales siempre que son externos.\nSPEAKER: S2\nEr, son externos. Digamos subcontratados.\nSPEAKER: S3\nUm.\nSPEAKER: S2\nOh.\nSPEAKER: S3\nVan a comer así de todas maneras. Van a comisión. Er. Si quieres. No tengo. No tengo ningún problema en que charlemos un rato, pero debería de ser esta tarde a partir de las cinco que ya no me pides en la oficina. Que tengo a gente esperando que les haga caso.\nSPEAKER: S2\nVale. Y es que esta tarde también la tengo yo también un poquito liada. No sé si te iría bien que te enviara un para la semana que viene. El día lunes, martes?\nSPEAKER: S3\nSí, pero va a ser a partir de las 06:15, 18:30 de la tarde. Sí.\nSPEAKER: S2\nPerfecto. Me puedes dejar tu tu correo y te envío el el el link.\nSPEAKER: S3\nRafael Rafael.\nSPEAKER: S2\nPunto.\nSPEAKER: S3\nBarge.\nSPEAKER: S2\nBarge.\nSPEAKER: S3\nBarge vía RCF.\nSPEAKER: S2\nVale.\nSPEAKER: S3\nArroba. Hornillo.\nSPEAKER: S2\nHornillo.\nSPEAKER: S3\nHornillo con.\nSPEAKER: S2\nPórtico.\nSPEAKER: S3\nPunto net.\nSPEAKER: S2\nPunto. Genial, Rafael. Muchísimas gracias.\nSPEAKER: S3\nMuy bien.\nSPEAKER: S2\nAhora te envío. Te envío la invitación. De acuerdo.\nSPEAKER: S3\nPerfecto.\nSPEAKER: S2\nPerfecto, Rafael. Muchas gracias.\nSPEAKER: S3\nChao. Hasta."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

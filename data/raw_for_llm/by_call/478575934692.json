@@ -1,0 +1,85 @@
+{
+  "call_id": "478575934692",
+  "hubspot": {
+    "call_title": "Call with Antonio Pérez Cama",
+    "contact_id": "735875676393",
+    "firstname": "Antonio",
+    "lastname": "Pérez Cama",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "GRUPO SOLUTIO",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Oracle",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto está satisfecho con su proceso actual tras una migración reciente y no percibe el tiempo administrativo como un problema.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su equipo es disciplinado, pequeño y que recientemente migraron a Oracle, prefiriendo mantener su proceso manual actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que no te oigo bien. Discúlpame.",
+        "note": "Fricción técnica inicial para evitar la llamada."
+      },
+      {
+        "quote": "La verdad es que ahora mismo no.",
+        "note": "No reconoce al vendedor ni el contacto previo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "La verdad es que no, que somos bastante, bastante disciplinados.",
+        "function": "status_protect",
+        "note": "Afirmación genérica para cerrar la puerta al problema planteado sin evidencia operativa."
+      },
+      {
+        "quote": "En principio ya te digo que lo tenemos muy muy muy de la mano y muy muy actualizado",
+        "function": "kill",
+        "note": "Resistencia estándar para evitar profundizar en la ineficiencia."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "De hecho, hace un par de semanas que hemos cambiado de de CRM hemos pasado a Oracle porque Oracle si somos internacionales y genial.",
+        "type": "stack_crm",
+        "note": "Información relevante: uso de Oracle y reciente migración por ser una empresa internacional."
+      },
+      {
+        "quote": "No somos muchos comerciales.",
+        "type": "team_structure",
+        "note": "Define el tamaño del equipo como pequeño."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4851,
+    "text": "SPEAKER: S1\nHola, Antonio.\nSPEAKER: S2\nSí, soy yo.\nSPEAKER: S1\nBuenas, Antonio. Soy Tony, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S2\nEl fundador. Es que no te oigo bien. Discúlpame. Hola. Disculpa.\nSPEAKER: S1\nMe escucha? Mejor ahora?\nSPEAKER: S2\nSí, Dime.\nSPEAKER: S1\nSoy Tony, fundador de Vocify. No sé si me ubicas ahora mismo por mail. LinkedIn.\nSPEAKER: S2\nPues la verdad, La verdad es que ahora mismo no.\nSPEAKER: S1\nNi ningún problema. Totalmente normal. Mira, antes de nada, te quería decir que te llamo en frío. Lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco hacerlas, pero no sé si tienes 30 segunditos. Si no te encaja, podemos cortar.\nSPEAKER: S2\nDime, dime.\nSPEAKER: S1\nMira, te llamaba porque estoy reuniéndome con directores comerciales. Jefes de venta al final, gente que dirige equipos comerciales en tu sector. Porque, bueno, nosotros también hace años estamos trabajando como comerciales y nos encontrábamos con un problema bastante común que es el de alguna visita interacción con clientes, una demo, una reunión. A la hora de actualizar el CRM muchos comerciales se olvidan o directamente por pereza no lo hacen. Entonces el director normalmente tiene que estar persiguiendo a mil personas para que rellenen el CRM. No sé si a ti también te pasa.\nSPEAKER: S2\nLa verdad es que no, que somos bastante, bastante disciplinados.\nSPEAKER: S1\nGenial, genial. Mira, porque también nos hemos encontrado con estos dos tipos de empresas. La que no lo rellena porque no, porque no hay seguimiento en los comerciales. Y luego la otra que sí que lo rellena, pero pasa muchísimo tiempo haciéndolo y al final haciendo cálculos rápidos. Nosotros con nuestra base de datos hemos calculado que entre media entre tres cinco horas semanales se van por comercial rellenando CRM simplemente. Entonces lo que estamos haciendo nosotros ahora al ver estos problemas que veían estos dos tipos de empresas de o la que nunca rellena el CRM, la que se tira todo el día rellenando CRM al final cinco o cuatro horas semanales es una barbaridad. Entonces lo que hemos dicho es y si en vez de ponerte a escribir tú a rellenar el CRM, ponerte a a hacerlo manual, pues pudieras escribir un mensaje de voz A1A1 contacto de WhatsApp o simplemente apretando un botón en un ordenador. Pues pudieras grabar un mensaje de voz hablando 30 segundos. Lo he hablado con X persona tiene X presupuesto o lo que sea que tú quieras actualizar el CRM y se actualice completamente automático el CRM. Entonces ahí evitas la fricción a la hora de que el comercial tenga que pasar tiempo rellenándolo y luego también ahorras muchísimo tiempo. No sé si esto igual te podría resonar un poquito.\nSPEAKER: S2\nPues la verdad es que no, ya te digo, no somos muchos comerciales. De hecho, hace un par de semanas que hemos cambiado de de CRM hemos pasado a Oracle porque Oracle si somos internacionales y genial.\nSPEAKER: S1\nPorque nosotros justamente nos nos hemos centrado en Oracle a la hora de hacer el el el volcado de información. En el.\nSPEAKER: S2\nCaso de. Si no dime en el caso de mi de mi equipo ya te digo que que nos dedica mucho tiempo y si fuera Y si fuera así tienen que hacerlo no?\nSPEAKER: S1\nY tanto y.\nSPEAKER: S2\nTanto.\nSPEAKER: S1\nSi, si encima es súper importante rellenar el CRM eso al final todo el mundo lo sabe, pero al final si podrías ahorrar estas tres cuatro horas semanales de cada empleado, porque al final, o sea, posiblemente te hayas puesto a calcularlo. También ayudamos a calcular esto en tu caso en específico, Em, pero pero al final son. Es tiempo que ahorras del comercial y tiempo que pueda estar vendiendo.\nSPEAKER: S2\nMmm.\nSPEAKER: S1\nEntonces no sé si te parecería mala idea tener una llamada de diez minutos. Te ayudamos a calcular este tiempo que tus comerciales pierden esto, darte un coste, el coste, el coste administrativo que esto tiene y obviamente presentar también nuestro producto si te encaja perfecto y si no, no hay ningún tipo de compromiso. Al final también ayudarte a ti a ver realmente este problema.\nSPEAKER: S2\nMmm pues te agradezco la llamada pero. Pero en principio ya te digo que lo tenemos muy muy muy de la mano y muy muy actualizado y y las horas que que se dedican a ello. No, no, no hay no hay ningún problema, que fueran las horas que fueran hay que hay que hacerlo y y yo prefiero prefiero que sea que se haga como se está haciendo y.\nSPEAKER: S1\nSi se pudiera minimizar, o sea, el el hecho también del factor humano a la hora de tener errores, también al al al pasar los datos al CRM o despistes o lo que sea, eso no te no te podría interesar también.\nSPEAKER: S2\nNo, la verdad es que no, la verdad es que no, ya te digo que no son muchos y lo tenemos. De acuerdo. Muchas gracias por tu llamada.\nSPEAKER: S1\nGracias por tu tiempo, Antonio.\nSPEAKER: S2\nOk, Chao. Chao.\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

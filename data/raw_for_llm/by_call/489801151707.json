@@ -1,0 +1,96 @@
+{
+  "call_id": "489801151707",
+  "hubspot": {
+    "call_title": "Call with Albert Riera Roig",
+    "contact_id": "747097673922",
+    "firstname": "Albert",
+    "lastname": "Riera Roig",
+    "email": "aroig@firabarcelona.com",
+    "jobtitle": "Industrials Business Unit Sales Director",
+    "company_name": "Fira de Barcelona",
+    "industry_raw": "events services",
+    "domain": "firabarcelona.com",
+    "website": "firabarcelona.com",
+    "company_object_id": "423801691334"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "other",
+    "sector_final": "travel_leisure",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto es un usuario afectado pero carece de autoridad de compra debido a la estructura de concursos públicos de la institución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM como un clásico, pero deriva la responsabilidad de decisión al departamento de TIC y compras debido a que operan bajo un modelo de concursos públicos en Fira Barcelona."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "supongo que lo habrás mirado o no sé dónde has sacado el número de teléfono",
+        "note": "Fricción inicial sobre la procedencia del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no tenemos la potestad ni para poder decidir, ni para incorporar, porque son sistemas que ya vienen derivados.",
+        "function": "handoff",
+        "note": "Aunque es una realidad operativa en instituciones, se usa para cerrar la puerta a la venta directa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros al ser institución, cualquier tema que hagamos tiene que ir a través de concursos.",
+        "type": "buying_process",
+        "note": "El prospecto define claramente el proceso de adquisición (licitación pública)."
+      },
+      {
+        "quote": "todo esto está derivado a TIC. Entonces, para poder, no es que me lo propongas a mí, sino que igual esto tendrías que hablar con gente de TIC dentro de Fira",
+        "type": "team_structure",
+        "note": "Identifica al departamento de TI como el decisor técnico y gatekeeper."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento de que los comerciales no actualizan el CRM por pereza: 'Eso pasa en todas partes. Es un clásico'."
+    ]
+  },
+  "web_enrich": {
+    "domain": "firabarcelona.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://firabarcelona.com/",
+    "title": "Fira de Barcelona",
+    "meta": "Coneix quins són els pròxims esdeveniments de Fira de Barcelona i les últimes notícies. Descobreix tota la informació sobre els seus recintes…",
+    "what_they_sell_llm": "Fira de Barcelona organiza ferias, congresos y eventos profesionales en sus recintos feriales.",
+    "sector_web_llm": "other",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Organitzador Expositor Visitant Serveis firals",
+      "Coneix quins són els pròxims esdeveniments de Fira de Barcelona",
+      "Descobreix tota la informació sobre els seus recintes"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3904,
+    "text": "SPEAKER: S1\nDime.\nSPEAKER: S2\nHola, buenas. ¿Hablo con Albert?\nSPEAKER: S1\nSí, yo mismo. Dígame.\nSPEAKER: S2\nAlbert, bueno, encantado. Soy David, fundador de Vocify.\nSPEAKER: S1\nSí, dime.\nSPEAKER: S2\nSí, eh, bueno, te estoy llamando en frío, pero si me dejas 30 segundos te explico, ¿vale?\nSPEAKER: S1\nDime.\nSPEAKER: S2\nEh, mira, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada, una demo, hay muchos comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza. No sé si esto te suena.\nSPEAKER: S1\nEso pasa en todas partes. Es un clásico.\nSPEAKER: S2\nPor eso, sí, exactamente. Pues mira, nosotros para poner una solución a eso, lo que estamos haciendo es que en vez de escribir, o sea, en vez de rellenarlo manualmente, el comercial manda un audio de WhatsApp o aprieta un botón al ordenador hablando 30 segundos a través de notas de voz, que dices, por ejemplo, he hablado con Albert, el próximo paso es quedar con él el viernes, tiene 2000 € de presupuesto y el CRM se actualiza solo y también manda tareas, o sea, de mail, etcétera.\nSPEAKER: S1\nMhm.\nSPEAKER: S2\nEntonces,\nSPEAKER: S1\nAh, no, es que se había cortado, disculpa. Dime.\nSPEAKER: S2\nNada, tranquilo.\nSPEAKER: S1\nEntonces, yo no sé, tú a cargo de cuántos comerciales estás, más o menos, si te puedo preguntar.\nSPEAKER: S2\nYo de unos cuantos. Lo que pasa es que yo estoy en Fira Barcelona, supongo que lo habrás mirado o no sé dónde has sacado el número de teléfono, esto sí que lo desconozco. Ah, entonces, nosotros toda la parte de, no soy el único, hay distintos directores de venta, hay distintos espacios donde se trabaja con CRM, por tanto, todo esto está derivado a TIC. Entonces, para poder, no es que me lo propongas a mí, sino que igual esto tendrías que hablar con gente de de TIC dentro de Fira, incluso a través de compras, porque esto nos viene dado de alguna manera. Luego nos lo dan a probar o si hay algún cambio, alguna cosa y a partir de ahí, ah, nos informan. Pero nosotros como tal, no tenemos la potestad ni para poder decidir, ni para incorporar, porque son son sistemas que ya vienen derivados.\nSPEAKER: S1\nOkay, y y cómo podría contactar con con esa parte de de la empresa?\nSPEAKER: S2\nClaro, en principio, creo que está abierto a través de la web, porque nosotros al ser institución, cualquier tema que hagamos tiene que ir a través de concursos. Entonces, ah, claro, darte un nombre no no te servirá, porque seguramente aunque aunque se lo pasemos y tal, no ah, ostras, ¿cómo te lo podría decir? Yo creo que en la web tienes un contacto directo para poder enviar, para poder proponer. De todas maneras, si quieres, si me lo quieres hacer llegar y yo miro a ver si si internamente les puede interesar. Pero sí que tiene, sí que tiene que ir a través de ellos, entonces no es para no marearte. Lo digo porque a mí no me lo, aunque me lo expliques y me parezca muy bien, no ni lo puedo ni lo puedo coger ni no. Oye, yo llevo una parte de la empresa, llevo la la dirección de ventas de una de las unidades de negocio. Entonces, esto es es un tema transversal.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, perfecto. Pues lo miro a través de la web, sin ningún problema.\nSPEAKER: S1\nSí, o si quieres, mira, mándamelo por email, que es ariera@firabarcelona.com, si quieres.\nSPEAKER: S2\nAlbert Riera @ A Riera, A Riera.\nSPEAKER: S1\nA Riera.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale, perfecto, pues sí te lo mando.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nY y A Riera con una R solo.\nSPEAKER: S2\nSí, sí, correcto.\nSPEAKER: S1\nVale, perfecto.\nSPEAKER: S2\nVale, pues hoy mismo te lo mando, te mando la información de lo que sería la herramienta, ¿vale?\nSPEAKER: S1\nPerfecto, pues muy agradecido.\nSPEAKER: S2\nNada, agradecido a ti, muy amable. Que tengas un buen día.\nSPEAKER: S1\nIgualmente, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

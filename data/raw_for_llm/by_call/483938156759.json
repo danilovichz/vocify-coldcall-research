@@ -1,0 +1,79 @@
+{
+  "call_id": "483938156759",
+  "hubspot": {
+    "call_title": "Call with Jorge Martinez Ortega",
+    "contact_id": "747156391151",
+    "firstname": "Jorge",
+    "lastname": "Martinez Ortega",
+    "email": "jmartinezortega@loganfinance.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Logan Finance",
+    "industry_raw": "financial services",
+    "domain": "loganfinance.com",
+    "website": "loganfinance.com",
+    "company_object_id": "423748399338"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "unknown",
+    "sector_final": "financial_insurance",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya no pertenece a la empresa ni al rol comercial que el vendedor buscaba contactar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que ya no ocupa el cargo de director comercial en la empresa mencionada y que actualmente se dedica al sector financiero."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, la verdad es que no.",
+        "note": "El prospecto no reconoce al vendedor ni a la empresa (cold call friction)."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "he estado en Logan, ahora ya no. En tema, sí, de financiero, sí.",
+        "type": "team_structure",
+        "note": "El prospecto aclara su situación laboral actual, invalidando el perfil de cliente objetivo del vendedor."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "loganfinance.com",
+    "fetch_ok": false,
+    "fetch_error": "HTTP Error 403: Forbidden",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1368,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, Jorge.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Jorge. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, la verdad es que no.\nSPEAKER: S2\nNo, vale. Nada, no, no hay problema. Eh, bueno, primero de todo, te llamo en frío, ¿vale, Jorge? Sé que no eres muy fan de recibir estas llamadas, yo tampoco eh de hacerlas. Lo que no sé si tienes 30 segundillos y si no encaja, pues cortamos.\nSPEAKER: S1\nSí, dime. Sí, sí.\nSPEAKER: S2\nVale. Eh, básicamente, Jorge, bueno, corrígeme si me equivoco, ¿vale? Eh, pero he visto que llevas el equipo comercial en Logan. ¿Es correcto?\nSPEAKER: S1\nEh, bueno, es eh he estado en Logan, ahora ya no.\nSPEAKER: S2\nAh, vale.\nSPEAKER: S1\nEn tema, sí, de financiero, sí.\nSPEAKER: S2\nAh, vale. Es que te lo preguntaba porque, claro, como vi lo que estabas como abierto a oportunidades y demás, vale.\nSPEAKER: S1\nHm.\nSPEAKER: S2\nVale, vale. Bueno, era más que nada porque nosotros estamos como reuniendo con directores comerciales, más que nada por por un producto que hemos desarrollado y tal, pero claro, si ya no estás en en la posición, pues igual es un poco más complejo. Vale.\nSPEAKER: S1\nNo. No.\nSPEAKER: S2\nBueno, te lo te lo agradezco muchísimo igualmente, Jorge.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nGracias y disculpa, ¿eh? Que vaya genial.\nSPEAKER: S1\nSaludos.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

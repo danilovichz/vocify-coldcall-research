@@ -1,0 +1,95 @@
+{
+  "call_id": "482238186728",
+  "hubspot": {
+    "call_title": "Call with Carla Solidoro",
+    "contact_id": "747159100620",
+    "firstname": "Carla",
+    "lastname": "Solidoro",
+    "email": "csolidoro@themindhubcompany.com",
+    "jobtitle": "Sales Director",
+    "company_name": "The Mind Hub Company",
+    "industry_raw": "online media",
+    "domain": "themindhubcompany.com",
+    "website": "themindhubcompany.com",
+    "company_object_id": "423750218981"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "unknown",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto está ocupada con el cierre de mes y ha solicitado explícitamente ser contactada en otro momento.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que tiene problemas de audio, desconoce el origen de la llamada y solicita posponer el contacto debido a que se encuentra en periodo de cierre de mes."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Sí, te oigo muy mal.",
+        "note": "Problema técnico de audio."
+      },
+      {
+        "quote": "no entiendo de dónde me llamas",
+        "note": "Falta de reconocimiento de la marca o contexto de la llamada."
+      },
+      {
+        "quote": "me puedes llamar, casi que mejor el jueves.",
+        "note": "Solicitud de reprogramación por falta de tiempo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "me pillas mal",
+        "function": "delay",
+        "note": "Frase estándar para evitar la conversación sin entrar en detalles."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "estoy de cierre de mes",
+        "type": "process_control",
+        "note": "Identifica un momento de alta carga operativa y presión administrativa en su rol."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "themindhubcompany.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://themindhubcompany.com/",
+    "title": "The Mind Hub Company",
+    "meta": "The Mind Hub Company website",
+    "what_they_sell_llm": "The provided text does not contain information about the company's products or services.",
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": "unknown",
+    "b2b_or_b2c_llm": "unknown",
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": [
+      "The Mind Hub Company website"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1021,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, Carla.\nSPEAKER: S1\nSí, te oigo muy mal.\nSPEAKER: S2\nAhora, espera. A ver, un segundito. Espera. ¿Ahora un poquito mejor, Carla? ¿Puede ser?\nSPEAKER: S1\nCreo que sí.\nSPEAKER: S2\nAhora sí, vale, perfecto. Eh, hola, hola, Carla. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nEh, me pillas mal, pero no entiendo de dónde me llamas, ¿ves?\nSPEAKER: S2\nEh, de de Vocify. Eh, bueno, más que si te pillo mal, te viene bien que te pego un toque en otro momento, ¿no? Imagino. No sé si mañana o semana que viene. Imaginando que estás de vacaciones. En Semana Santa.\nSPEAKER: S1\nEh, no. Sí, Semana Santa, sí, estoy de vacaciones. Ahora no estoy de vacaciones, estoy de cierre de mes, que es peor. Eh, me puedes llamar, casi que mejor el jueves.\nSPEAKER: S2\nEl jueves, perfecto. Pues me lo anoto y te pego un toque el jueves entonces, ¿de acuerdo? Que vaya bien el cierre de mes, ¿eh? Que va genial eso.\nSPEAKER: S1\nGracias.\nSPEAKER: S2\nQue vaya bien. Hasta luego. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

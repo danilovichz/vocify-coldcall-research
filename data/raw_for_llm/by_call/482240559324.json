@@ -1,0 +1,87 @@
+{
+  "call_id": "482240559324",
+  "hubspot": {
+    "call_title": "Call with Maria Moreno Mars",
+    "contact_id": "747152330972",
+    "firstname": "Maria",
+    "lastname": "Moreno Mars",
+    "email": "maria.moreno@huakai.es",
+    "jobtitle": "Head of Sales and Customer Care",
+    "company_name": "Huakai",
+    "industry_raw": "leisure, travel & tourism",
+    "domain": "huakai.es",
+    "website": "huakai.es",
+    "company_object_id": "423687976128"
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": "unknown",
+    "sector_final": "travel_leisure",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto está fuera de la oficina y ha desviado la conversación hacia el correo electrónico para posponer cualquier interacción comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que está de vacaciones y solicita que se le envíe la información por correo electrónico para revisarla a su regreso."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ahora mismo me pillas, me pillas un poco desubicada",
+        "note": "Fricción inicial por interrupción inesperada."
+      },
+      {
+        "quote": "Estoy justo en la playa, que estoy de vacaciones.",
+        "note": "Contexto de disponibilidad inmediata nula."
+      },
+      {
+        "quote": "Si me quieres enviar un correo y así en cuanto vuelva te aviso.",
+        "note": "Solicitud estándar de canal asíncrono para evitar la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si me quieres enviar un correo y así en cuanto vuelva te aviso.",
+        "function": "delay",
+        "note": "Es una táctica de postergación clásica para finalizar la llamada sin comprometerse."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "huakai.es",
+    "fetch_ok": false,
+    "fetch_error": "HTTP Error 403: Forbidden",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 901,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, María.\nSPEAKER: S1\nSí, dígame, ¿quién es?\nSPEAKER: S2\nHola, María, eh soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nAhora mismo me pillas, me pillas un poco desubicada, pero cuéntame, claro.\nSPEAKER: S2\nSí, bueno, no sé, escucho un poco de ruido de fondo, no sé si está reunida, ocupada.\nSPEAKER: S1\nEstoy justo en la playa, que estoy de vacaciones.\nSPEAKER: S2\nAh, y de vacaciones, pues no te molesto, hombre. Te pregunto que la semana que viene mejor.\nSPEAKER: S1\nVenga, si quieres, ¿tienes mi correo? Si me quieres enviar un correo y así en cuanto vuelva te aviso.\nSPEAKER: S2\nVale, vale, sí. Sí, sí, sí, sería incluso mejor. Lo hacemos así. El que tengo por aquí es maria.moreno@j.es, ¿puede ser?\nSPEAKER: S1\nEse es, ese es.\nSPEAKER: S2\nVale, perfecto. Te lo mandamos a la vuelta. Hasta luego.\nSPEAKER: S1\nVenga, genial. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

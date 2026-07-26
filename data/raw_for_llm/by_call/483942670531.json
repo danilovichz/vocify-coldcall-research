@@ -1,0 +1,85 @@
+{
+  "call_id": "483942670531",
+  "hubspot": {
+    "call_title": "Call with Cristina Fisas",
+    "contact_id": "747150442735",
+    "firstname": "Cristina",
+    "lastname": "Fisas",
+    "email": "cfisas@incipy.com",
+    "jobtitle": "Director of Sales and Business Development",
+    "company_name": "INCIPY",
+    "industry_raw": "management consulting",
+    "domain": "incipy.com",
+    "website": "incipy.com",
+    "company_object_id": "423650215110"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "unknown",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha cerrado la puerta de forma definitiva alegando que su necesidad está cubierta y que su estructura no encaja con el perfil de cliente del vendedor.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra desinterés inicial, confirma que su equipo comercial es pequeño y rechaza la propuesta alegando que ya tienen resuelta la gestión del CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta monosilábica inicial ante la pregunta de si conoce al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ya tenemos el tema del CRM resuelto y somos pocos, no es no somos empresa un poco atractiva para lo que dices.",
+        "function": "kill",
+        "note": "Usa el tamaño del equipo y una supuesta solución ya implementada como excusa para cerrar la conversación sin profundizar en el proceso actual."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "somos pocos",
+        "type": "team_structure",
+        "note": "Confirma que el equipo comercial es reducido, lo cual es un dato operativo real."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "incipy.com",
+    "fetch_ok": false,
+    "fetch_error": "HTTP Error 500: Internal Server Error",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1482,
+    "text": "SPEAKER: S1\nDiga.\nSPEAKER: S2\nHola.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nHola, Cristina. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S2\nNo.\nSPEAKER: S1\nNo, vale. Es es normal. Eh, bueno, primero de todo, te llamo en en frío, ¿vale, Cristina? Eh, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundos y si no encaja, cortamos.\nSPEAKER: S2\nBueno, dime, dime de qué va.\nSPEAKER: S1\nSí, vale. Eh, te llamo, Cristina, principalmente porque me estoy riendo con directores comerciales, ¿vale? Eh, bueno, sé que vosotros apostáis eh por la IA, básicamente ahora, brutalmente. Eh, que bueno, que es justamente lo que nos dedicamos nosotros, pero nosotros algo muy especializado. Entonces, antes de avanzar mucho, quería saber eh por lo que he visto en LinkedIn, vuestro equipo comercial no es tan grande, de momento, ¿verdad?\nSPEAKER: S2\nNo.\nSPEAKER: S1\nVale. Eh, más que nada porque nosotros trabajamos eh con empresas pues para hacer eh la parte del CRM, pues actualizarlo por voz en vez de No, no, ya ya ya.\nSPEAKER: S2\nSí, no, no, ya tenemos el tema del CRM resuelto y y somos pocos, no es no somos empresa un poco atractiva para para lo que dices.\nSPEAKER: S1\nMhm, vale, vale, de acuerdo, de acuerdo. Eh, entendido, entonces, Cristina, gracias y y disculpa, ¿eh? Que te haya molestado.\nSPEAKER: S2\nNo, no pasa nada. Hasta luego, adiós.\nSPEAKER: S1\nHasta luego, que vaya genial. Saludos."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

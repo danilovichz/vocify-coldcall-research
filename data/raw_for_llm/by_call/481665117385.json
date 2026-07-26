@@ -1,0 +1,102 @@
+{
+  "call_id": "481665117385",
+  "hubspot": {
+    "call_title": "Call with Javier Camus",
+    "contact_id": "747154986180",
+    "firstname": "Javier",
+    "lastname": "Camus",
+    "email": "jcamus@nalandaglobal.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Nalanda Global",
+    "industry_raw": "online media",
+    "domain": "nalandaglobal.com",
+    "website": "nalandaglobal.com",
+    "company_object_id": "423624262896"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto tiene un modelo de ventas de bajo volumen que no justifica la automatización de entrada de datos y carece de autoridad sobre el CRM (gestionado en UK).",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su volumen de ventas es bajo y de ciclo largo, y que la gestión de Salesforce está centralizada en UK."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, de de Anem, ¿has dicho que me llamas?",
+        "note": "Fricción inicial por no reconocer al vendedor."
+      },
+      {
+        "quote": "Pues no, no te conozco, no sé.",
+        "note": "Fricción por llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Pero no no tengo ese problema de momento.",
+        "function": "status_protect",
+        "note": "Negación inicial de un problema común sin justificación operativa."
+      },
+      {
+        "quote": "Es que ya me han llamado de de la misma empresa o de alguna muy parecida y y para nosotros no tiene sentido eso.",
+        "function": "kill",
+        "note": "Descarte basado en experiencias previas con competidores sin profundizar."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros tenemos muy poquitas gestiones. Entonces, las gestiones que hacemos son grandes... a lo mejor tiene una cada tres días.",
+        "type": "process_control",
+        "note": "Define su modelo de negocio: bajo volumen, alta complejidad, ciclo largo."
+      },
+      {
+        "quote": "es desde UK donde manejan todo el tema Salesforce",
+        "type": "buying_process",
+        "note": "Identifica que la toma de decisiones y la gestión del stack tecnológico no dependen de él."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "nalandaglobal.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://nalandaglobal.com/",
+    "title": "Nalanda | Plataforma de Coordinación Empresarial y PRL",
+    "meta": "Prevención de riesgos laborales: Aplicación CAE, Software PRL, Homologación de Proveedores, Facturación electrónica, y más. ¡Reduce costes y riesgos!",
+    "what_they_sell_llm": "Ofrecen una plataforma de software para la coordinación de actividades empresariales, prevención de riesgos laborales y homologación de proveedores.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Plataforma de Coordinación Empresarial y PRL",
+      "Aplicación CAE, Software PRL, Homologación de Proveedores"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3035,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con Javier?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nBuenas, mira, soy David, fundador de Vocify. No sé si ahora mismo me ubicas de LinkedIn o de mail.\n\nSPEAKER: S1\nEh, de de Anem, ¿has dicho que me llamas?\n\nSPEAKER: S2\nSoy soy el fundador de Vocify.\n\nSPEAKER: S1\nAjá. Pues no, no, no te conozco, no sé.\n\nSPEAKER: S2\nNo, no te preocupes. Mira, eh, bueno, antes que nada, te voy a ser sincero, o sea, te estoy llamando en frío, pero bueno, si tienes 30 segundos te lo explico muy rápido y si no te parece bien, pues nada, te parece.\n\nSPEAKER: S1\nBueno, pues dime.\n\nSPEAKER: S2\nVale. Eh, mira, eh, ahora mismo pues estoy reuniéndome con directores comerciales de del sector, porque nos estamos encontrando con un problema que es muy común, ¿sabes? Que cuando hay una visita, una llamada o una demo, los comerciales se olvidan de actualizar el CRM o muchas veces ni lo actualizan porque les da pereza, no sé si te suena eso.\n\nSPEAKER: S1\nEh, ¿te suena? Suele pasar.\n\nSPEAKER: S2\nPues no, no suele pasar, la verdad. Porque porque me tengo mucha caña con la cumplimentación de datos en Salesforce. Pero no no no tengo ese problema de momento.\n\nSPEAKER: S1\nVale. A ver, eh, o sea, sí, yo te entiendo que no tengas ese problema ahora mismo, pero mira, nosotros hemos hecho un estudio y los comerciales a la semana suelen perder de media unas 5 horas solo rellenando el CRM. Nosotros hemos puesto una solución a eso, que es que lo que estamos haciendo es que en vez de tenerlo que escribir y ponerlo a mano, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador hablando 30 segundos, diciendo, por ejemplo, he hablado con Luis, tiene este presupuesto, el próximo paso es tal, y el CRM se actualiza solo con una nota de voz, ¿sabes?\n\nSPEAKER: S1\nAjá. Entonces, Bueno. Es que yo creo que el el el volumen de gestiones no no es el mismo. Nosotros tenemos muy poquitas gestiones. Entonces, las gestiones que hacemos son grandes y y no es es algo de una reunión y me voy a otra y tengo que hacer esto, es es es distinto, ¿sabes? Es que es que ya me han llamado de de la misma empresa o de alguna muy parecida y y para nosotros no tiene sentido eso.\n\nSPEAKER: S2\nVale, y de todas formas, después de la venta, ¿no tenéis que andar rellenando datos a veces o has tenido algún problema para rellenar los datos?\n\nSPEAKER: S1\nPues no, la verdad es que no tengo ese problema. Tengo otros muchos, pero ese no no es el problema ahora mismo. Y y sinceramente, no no se va a invertir nada en esto ahora mismo, ¿sabes? Eh, primero porque es desde UK, eh, en la que ya pintamos poco, es es desde UK donde manejan todo el tema Salesforce y y nuestras oportunidades son oportunidades grandes, eh, que no tenemos 14 al día, ¿sabes? Por comercial, que que no da abasto, sino que a lo mejor tiene una cada tres días, ¿sabes? Entonces, no para para para nosotros esto no tiene mucho sentido.\n\nSPEAKER: S2\nVale, pues nada, no te preocupes. Que tengas buena tarde.\n\nSPEAKER: S1\nIgualmente, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

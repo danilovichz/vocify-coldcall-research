@@ -1,0 +1,81 @@
+{
+  "call_id": "479625199813",
+  "hubspot": {
+    "call_title": "Call with Jose de Francisco",
+    "contact_id": "735875609833",
+    "firstname": "Jose",
+    "lastname": "de Francisco",
+    "email": null,
+    "jobtitle": "Pre-sales Manager",
+    "company_name": "Altostratus Cloud Consulting",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto no tiene autoridad sobre el proceso comercial ni sobre la gestión del CRM al estar delegada a otra entidad del grupo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que su rol es Business Development, no comercial, y explica que la gestión comercial está delegada a Telefónica España, por lo que no tiene control sobre el CRM ni el proceso."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues ahora mismo me pillas. No te ubico. Perdóname.",
+        "note": "Fricción inicial de cold call, no reconoce al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo no soy director comercial, ni siquiera soy comercial entonces.",
+        "function": "status_protect",
+        "note": "El prospecto se desvincula del problema para terminar la conversación."
+      },
+      {
+        "quote": "No me afecta en primera persona.",
+        "function": "polite_exit",
+        "note": "Cierre social para evitar profundizar en el dolor."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros somos una empresa dentro del grupo telefónica. Entonces todo lo que es la parte comercial está delegada en Telefónica España.",
+        "type": "process_control",
+        "note": "El prospecto confirma que no tiene autoridad ni operativa sobre el proceso comercial."
+      },
+      {
+        "quote": "Sé que el los CRM que utilizamos nos tienen subcontratados a terceros",
+        "type": "stack_crm",
+        "note": "Evidencia de que el stack tecnológico está gestionado por terceros, no por el prospecto."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2835,
+    "text": "SPEAKER: S1\nHola. Buenas, José. Sí, buenas. Soy Toni, fundador de Vocify. No sé si me ubicas. Fundador. Fundador de Vocify.\nSPEAKER: S2\nPues ahora mismo me pillas. No te ubico. Perdóname.\nSPEAKER: S1\nSí, sin problema. Sí. Mira, es la primera vez que te llamo. Te lo digo porque entiendo que esta llamada. Pues igual te te pidan un mal momento. A mí tampoco me gusta mucho hacer estas llamadas, pero no sé si tienes 30 segunditos. Si no te encaja, cortamos.\nSPEAKER: S2\nVale. En relación a qué es?\nSPEAKER: S1\nMira, últimamente me estoy reuniendo con diferentes directores comerciales de tu sector porque, bueno, nosotros también hemos trabajado en el sector como comerciales, como directores, eh. Y nos hemos encontrado con un problema bastante común en la mayoría de empresas, que es que cuando hay alguna visita, una llamada con algún cliente, cualquier interacción de cualquier tipo con un cliente, los comerciales o se olvidan de actualizar el CRM o directamente no lo actualizan por pereza. Y aparte de eso, si es que lo actualizan, pues pierden muchísimo tiempo en ello. No sé si este problema te suena o lo has visto también en tu empresa.\nSPEAKER: S2\nMe puedes ignorar, pero creo que te estás equivocando en el perfil. Yo no soy director comercial, ni siquiera soy comercial entonces. Pero sí me suena que que le puede pasar a ese tipo de perfiles, pero no es mi función.\nSPEAKER: S1\nEntonces Vale, entonces a ti No. Este problema en particular. No te. No lo verías. No.\nSPEAKER: S2\nNo, no, no me. Vamos. No me afecta en primera persona.\nSPEAKER: S1\nOk. Ok.\nSPEAKER: S2\nLo siento.\nSPEAKER: S1\nEntonces tú eres el manager, por lo que me. Por lo que tengo aquí apuntado.\nSPEAKER: S2\nNo. Yo soy de Business Development. De. De altos tratos. Soy desarrollador de negocio.\nSPEAKER: S1\nVale, vale, vale. Er, más que nada te llamaba porque. Bueno, estamos ofreciendo nuestra solución, que es básicamente que lo puedan actualizar los comerciales. Eh, Con un audio de WhatsApp un poco apretando algún botón en el CRM que pueden actualizar el el el el CRM de una forma mucho más automática y que puedan pues ganar mucho más tiempo y eficacia a la hora de rellenarlo. Eh, No sé si sabes de algún apartado en tu empresa en el que sí que podría encajar esto.\nSPEAKER: S2\nEs que nosotros somos una empresa dentro del grupo telefónica. Entonces todo lo que es la parte comercial está delegada en Telefónica España. Entonces ahí la verdad es que no te sabría decir ni quién lleva eso. Sé que el los CRM que utilizamos nos tienen subcontratados a terceros, o sea que no sabrían. No te sabría indicar lo siento.\nSPEAKER: S1\nPerfecto José. Bueno, de todos modos muchísimas gracias por tu tiempo, por haberme indicar mi nada. Que pases un buen viernes y un buen fin de semana.\nSPEAKER: S2\nIgualmente. Hasta luego.\nSPEAKER: S1\nChao. Muchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

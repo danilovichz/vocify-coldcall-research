@@ -1,0 +1,3442 @@
+[
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "Tenemos un equipo de marketing que se encarga un poco de toda esta gestión. Y lo tienen todo a través de aplicaciones, automatizaciones.",
+    "llm_note": "El prospecto no pica datos manualmente; marketing gestiona el flujo de entrada."
+  },
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "Qué CRM utilizáis? AI Drive. Pipedrive.",
+    "llm_note": "Confirmación de stack tecnológico."
+  },
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "El campo, los campos de seguimiento. Eso sí que lo hacemos nosotros. Vale. Ese es nuestro día a día. Pero ya están metidos dentro.",
+    "llm_note": "El equipo comercial realiza el seguimiento, pero la carga inicial de datos está automatizada por marketing."
+  },
+  {
+    "call_id": "478107538655",
+    "company": "Prosolia Energy",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "Como sé que nosotros también trabajamos con Genesis.",
+    "llm_note": "Menciona una herramienta de automatización/gestión que ya utilizan."
+  },
+  {
+    "call_id": "478131469548",
+    "company": "Vitrinor",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "No, no, porque son son comerciales siempre que son externos. Van a comer así de todas maneras. Van a comisión.",
+    "llm_note": "El prospecto explica su modelo operativo: fuerza de ventas externa y remuneración basada exclusivamente en comisión, lo cual justifica la ausencia de CRM."
+  },
+  {
+    "call_id": "478131739888",
+    "company": "Jema Energy SA",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "No, no tengo equipo.",
+    "llm_note": "Confirmación de falta de estructura comercial dedicada."
+  },
+  {
+    "call_id": "478131739888",
+    "company": "Jema Energy SA",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "teníamos un director que se ha ido, así que ya no tenemos.",
+    "llm_note": "Evidencia de rotación de personal clave y vacante en la dirección comercial."
+  },
+  {
+    "call_id": "478131739888",
+    "company": "Jema Energy SA",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "type": "buying_process",
+    "quote": "es el director general que tenéis que hablar con José María de Río.",
+    "llm_note": "Identificación del tomador de decisiones (Director General) para cualquier iniciativa comercial."
+  },
+  {
+    "call_id": "478133113059",
+    "company": "Grupo Cuatrogasa",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "Estamos con Business Central. O sea, el nativo propio del ERP.",
+    "llm_note": "Identificación clara del stack tecnológico."
+  },
+  {
+    "call_id": "478133113059",
+    "company": "Grupo Cuatrogasa",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "El problema es que tenemos tenemos comerciales externos e internos. Vale, entonces los externos, que son la gran la gran parte no, no rellenan nada en el CRM.",
+    "llm_note": "Evidencia clara de un problema de adopción y estructura de equipo."
+  },
+  {
+    "call_id": "478133229813",
+    "company": "AuraCar Automóviles, S.L.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "fit_break",
+    "quote": "no estoy ya en el automóvil.",
+    "llm_note": "El prospecto confirma que ha cambiado de rol o empresa, invalidando el perfil de cliente objetivo."
+  },
+  {
+    "call_id": "478266227936",
+    "company": "Mazda Automóviles España",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "Nosotros utilizamos a Next Line Annex Lane.",
+    "llm_note": "Identificación clara del CRM actual de la empresa."
+  },
+  {
+    "call_id": "478266533105",
+    "company": "Seidor Tech",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "team_structure",
+    "quote": "es una multinacional muy grande.",
+    "llm_note": "Contexto de empresa que implica procesos de compra complejos y centralizados."
+  },
+  {
+    "call_id": "478276482258",
+    "company": "Evolk",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "nosotros migramos de Odoo para para hace menos de un año",
+    "llm_note": "Evidencia operativa: migración reciente de Odoo a HubSpot."
+  },
+  {
+    "call_id": "478276482258",
+    "company": "Evolk",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "eso está bastante capado con el tema de de de IT",
+    "llm_note": "El prospecto identifica a IT como el gatekeeper que controla las integraciones y cambios en el CRM."
+  },
+  {
+    "call_id": "478276494534",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "somos como 30 más o menos",
+    "llm_note": "Tamaño del equipo comercial definido."
+  },
+  {
+    "call_id": "478276494534",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "Tyromotion toxico del fabricante y un una gestión comercial nuestra interna desarrollado por nosotros. Tres CRM.",
+    "llm_note": "Evidencia clara de un stack fragmentado y complejo (3 CRMs)."
+  },
+  {
+    "call_id": "478276626650",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "hay gente que le lleva mucho tiempo porque me reporta muchas, muchas cosas, sabes? O le dedica mucho tiempo a dejarlo todo muy bien y hay gente que pues que le dedica 30 segundos o 60 segundos",
+    "llm_note": "Evidencia clara de falta de estandarización en el reporte de datos al CRM."
+  },
+  {
+    "call_id": "478276626650",
+    "company": "Automoviles Axel (Lexus Madrid)",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "además incorpora gente en el equipo",
+    "llm_note": "El equipo está en fase de crecimiento/expansión."
+  },
+  {
+    "call_id": "478276705499",
+    "company": "SferaOne",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "hacemos licitación pública, tenemos contratado pues plataformas y nos llegan las oportunidades. Así de una manera automática.",
+    "llm_note": "Explica su modelo de captación de leads y operativa de ventas."
+  },
+  {
+    "call_id": "478276705499",
+    "company": "SferaOne",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "no tenemos un CRM. Si no el CRM se llama Excel.",
+    "llm_note": "Confirma la ausencia de software de gestión comercial y el uso de hojas de cálculo."
+  },
+  {
+    "call_id": "478277504198",
+    "company": "Stern Motor, Mercedes-Benz.",
+    "sector": "auto_mobility",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "nosotros somos una empresa muy grande dentro de un grupo muy grande. Entonces todas las soluciones de IT y todas las integraciones y todo el software no depende de nosotros.",
+    "llm_note": "El prospecto explica claramente que la decisión de compra está centralizada en la empresa matriz (Moventia)."
+  },
+  {
+    "call_id": "478277504198",
+    "company": "Stern Motor, Mercedes-Benz.",
+    "sector": "auto_mobility",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Como CRM tenemos IMAP y como DMS tenemos Quitter.",
+    "llm_note": "Identificación clara del stack tecnológico actual."
+  },
+  {
+    "call_id": "478277554414",
+    "company": "IMENERGY Power Plants S.L",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "yo he salido Jiménez y justo la semana pasada.",
+    "llm_note": "El prospecto confirma que ya no ocupa el cargo ni pertenece a la empresa objetivo."
+  },
+  {
+    "call_id": "478278262993",
+    "company": "DIBAL",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "he dejado el rol de dirección comercial que tenía en otras empresas y ahora soy el más de responsable de área, pero luego un tema de de de nuevas alianzas.",
+    "llm_note": "Cambio de rol operativo a estratégico/alianzas."
+  },
+  {
+    "call_id": "478278262993",
+    "company": "DIBAL",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "tenemos aquí en debate? Tenemos Dynamics de como CRM. Lleva como un año, un año, algo así, año y pico, y. Y todavía están. Todavía están implantando cosas",
+    "llm_note": "Uso de Microsoft Dynamics con un proceso de implementación largo y en curso."
+  },
+  {
+    "call_id": "478278650057",
+    "company": "iAhorro.com",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "Tengo un equipo de de 100 gestores",
+    "llm_note": "Escala operativa significativa."
+  },
+  {
+    "call_id": "478278650057",
+    "company": "iAhorro.com",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "no tenemos un CRM in-house construido por nosotros.",
+    "llm_note": "El prospecto utiliza tecnología propia, lo que complica la integración de soluciones externas."
+  },
+  {
+    "call_id": "478278650057",
+    "company": "iAhorro.com",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "el cliente. Ya, ya. Rellena el formulario y luego hay que corroborar ciertos datos.",
+    "llm_note": "El proceso de entrada de datos está basado en formularios de cliente, no en transcripción de llamadas."
+  },
+  {
+    "call_id": "478279194854",
+    "company": "GJ Automotive",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "other",
+    "quote": "Pásamelo a Simon@JJAutomotive.com",
+    "llm_note": "Confirma su rol en el sector automoción (JJ Automotive)."
+  },
+  {
+    "call_id": "478279585017",
+    "company": "Aresol Renovables",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "fit_break",
+    "quote": "he dejado la parte de de vamos de de dirección comercial. Estoy ahora mismo en otra en un sector además de de de fabricación de envases de plástico.",
+    "llm_note": "Cambio de rol y sector que invalida el perfil original de buyer persona del vendedor."
+  },
+  {
+    "call_id": "478279585017",
+    "company": "Aresol Renovables",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "pain",
+    "quote": "lo que más tiempo cuesta siempre reportar y transcribir. Vamos a decir si esas reuniones, esos acuerdos no y pasarlos, bueno, volcarlos al CRM",
+    "llm_note": "El prospecto valida el problema operativo de la carga manual de datos en el CRM."
+  },
+  {
+    "call_id": "478300443846",
+    "company": "CTI Soluciones",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "estamos teniendo muchos cambios y yo no... de dentro de poco no voy a tener ese rol, voy a tener otro",
+    "llm_note": "El prospecto confirma una reestructuración interna y un cambio de rol inminente."
+  },
+  {
+    "call_id": "478300996832",
+    "company": "Logalty",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "Yo acabo de dejarlo. He dejado Logalty hace 15 días. Vale. Porque me. Me he jubilado.",
+    "llm_note": "El prospecto ya no tiene autoridad ni relación operativa con la empresa objetivo."
+  },
+  {
+    "call_id": "478574791887",
+    "company": "RD Sistemas, S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "El actual director comercial es Ignacio Loureiro... es la persona que preparé y que quedó en sustitución mía.",
+    "llm_note": "Identifica claramente al tomador de decisiones actual y su relación profesional con él."
+  },
+  {
+    "call_id": "478575675593",
+    "company": "Hega Hogar",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "tenemos un CRM que luego bueno, prácticamente lo llevamos al día",
+    "llm_note": "Confirma que ya utilizan un CRM y tienen un proceso establecido, aunque sea manual."
+  },
+  {
+    "call_id": "478575934692",
+    "company": "GRUPO SOLUTIO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "De hecho, hace un par de semanas que hemos cambiado de de CRM hemos pasado a Oracle porque Oracle si somos internacionales y genial.",
+    "llm_note": "Información relevante: uso de Oracle y reciente migración por ser una empresa internacional."
+  },
+  {
+    "call_id": "478575934692",
+    "company": "GRUPO SOLUTIO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "team_structure",
+    "quote": "No somos muchos comerciales.",
+    "llm_note": "Define el tamaño del equipo como pequeño."
+  },
+  {
+    "call_id": "478576205034",
+    "company": "Cuatroochenta",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Tenemos un target en España de menos de 100 empresas.",
+    "llm_note": "Define su modelo de venta como B2B corporate de nicho."
+  },
+  {
+    "call_id": "478576205034",
+    "company": "Cuatroochenta",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Nosotros sí que nos nutrimos mucho de información de CRM, y un poco lo que intentamos es, pues ir avanzando los clientes en el funnel de forma proactiva.",
+    "llm_note": "Confirma que el CRM es central en su operativa y que tienen un proceso de funnel activo."
+  },
+  {
+    "call_id": "478576205034",
+    "company": "Cuatroochenta",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "Somos 3633",
+    "llm_note": "Tamaño del equipo comercial (o empresa) muy pequeño."
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "Tenemos un controller comercial en plantilla que se dedica con reuniones estructuradas de verificar con los comerciales que se hace",
+    "llm_note": "El proceso actual es manual y basado en supervisión humana (reuniones)."
+  },
+  {
+    "call_id": "478576294115",
+    "company": "By Demes Group",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "Pásalo a Ferran... que él también le vea la utilidad que al final está más controlando esto él ahora mismo.",
+    "llm_note": "Identificación del decisor técnico/operativo (Ferran, el controller)."
+  },
+  {
+    "call_id": "478576485622",
+    "company": "NUADI Brakes",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "Intentamos que el comercial aporte su valor añadido dentro del CRM en lugar de simplemente transcribirlo.",
+    "llm_note": "El prospecto revela su filosofía de gestión: priorizan la calidad de la entrada de datos sobre la velocidad de la misma."
+  },
+  {
+    "call_id": "478576965849",
+    "company": "SCATI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "tenemos bastante, hemos hacemos seguimiento, tenemos informes y tenemos unos unas alertas que nos avisan cuando cuando se suerte para el seguimiento",
+    "llm_note": "El prospecto describe un proceso de control basado en alertas automáticas para asegurar la actualización del CRM."
+  },
+  {
+    "call_id": "478577730774",
+    "company": "NCS Software",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "O sea que lo que que lo que queréis es desarrollar un sistema para poder gestionar que los CRM se actualicen directamente a través de un mensaje de voz",
+    "llm_note": "El prospecto confirma entender el flujo operativo de la solución (input de voz a CRM)."
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "Nosotros tenemos un CRM que ya tiene más de 20 años... trabajamos con Salesforce.",
+    "llm_note": "Confirma el uso de Salesforce y la antigüedad de su infraestructura."
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "tengo un departamento únicamente que cada X tiempo pues verifica todo lo que es el tema de las bases de datos.",
+    "llm_note": "Detalla cómo gestionan la calidad de datos actualmente (proceso manual con equipo dedicado)."
+  },
+  {
+    "call_id": "478591621340",
+    "company": "Sumauto",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "como están comprando y vendiendo continuamente concesionarios, pues eso es lo que se actualiza.",
+    "llm_note": "Explica la complejidad operativa de su sector (automoción) y la alta rotación de datos."
+  },
+  {
+    "call_id": "478593574121",
+    "company": "Evolf, a Merkle solution",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "trabajáis con Salesforce",
+    "llm_note": "El vendedor confirma el uso de Salesforce, lo cual es validado implícitamente por la prospecto al no negarlo."
+  },
+  {
+    "call_id": "478594158838",
+    "company": "GRUPO VELASCO",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "Después de cada. En cada entrevista, tenemos que actualizar los datos de nuestros clientes.",
+    "llm_note": "Confirma que tienen un proceso manual estricto de actualización post-reunión."
+  },
+  {
+    "call_id": "478594651346",
+    "company": "INDUSTRIAS DOLZ S.A.",
+    "sector": "auto_mobility",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "yo no soy la persona adecuada",
+    "llm_note": "Indica que el prospecto podría no ser el tomador de decisiones o el usuario final del proceso comercial."
+  },
+  {
+    "call_id": "478595021007",
+    "company": "Axial Structural Solutions",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "Nosotros sí usamos HubSpot",
+    "llm_note": "Confirmación del stack tecnológico actual."
+  },
+  {
+    "call_id": "478595021007",
+    "company": "Axial Structural Solutions",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "Por entender, ahí está vinculado con un CRM al cual tendrás que tener acceso... ¿Cómo llevas el dato del CRM con... con la API?",
+    "llm_note": "El prospecto evalúa la viabilidad técnica y seguridad de la integración."
+  },
+  {
+    "call_id": "478595715308",
+    "company": "Virtual Desk",
+    "sector": "it_saas_consulting",
+    "outcome": "wrong_person",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "Este señor está ya jubilado.",
+    "llm_note": "El prospecto confirma que ya no está en activo, lo que invalida cualquier posibilidad de venta."
+  },
+  {
+    "call_id": "478670175418",
+    "company": "Logalty",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "Yo soy el responsable de Canal, no soy director comercial. Tenemos un nuevo director comercial.",
+    "llm_note": "El prospecto define su rol y la existencia de un nuevo decisor en el área comercial."
+  },
+  {
+    "call_id": "478670175418",
+    "company": "Logalty",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "Donde se puso mucho énfasis en este tema. Se consiguió resolver. Y ahora? Pues estamos. Estamos en ello. Estamos empezando a tratarlo.",
+    "llm_note": "Indica que el problema de la actualización del CRM es un foco actual de la dirección comercial."
+  },
+  {
+    "call_id": "478670216441",
+    "company": "Tecalis",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "No, porque no, ya tenemos una herramienta que lo hace. Si me me pone puntos fuertes me pone esta todo, incluso la puedo autorizar desde el whatsapp.",
+    "llm_note": "El prospecto identifica una solución actual (Piper) y describe funcionalidades específicas (resumen, puntos fuertes, integración con WhatsApp)."
+  },
+  {
+    "call_id": "479333933285",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "tenemos un chatbot instalado en el CRM, vale? Y sé que están también grabando, que están grabando el tema de la con HubSpot.",
+    "llm_note": "El prospecto identifica el uso de HubSpot y herramientas de grabación/automatización como parte de su stack actual."
+  },
+  {
+    "call_id": "479339960526",
+    "company": "ICONO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "yo utilizo mi teléfono personal. Yo ahora mismo no tengo que reportar las visitas de la empresa donde estoy.",
+    "llm_note": "El prospecto opera fuera del sistema corporativo, usando notas personales."
+  },
+  {
+    "call_id": "479339960526",
+    "company": "ICONO",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "Yo salgo de un cliente, yo mi teléfono me apunto. En notas está como enanito. Hemos hablado esto y demás.",
+    "llm_note": "Describe su flujo de trabajo actual: notas manuales post-visita."
+  },
+  {
+    "call_id": "479481442540",
+    "company": "SILENCE l Urban Ecomobility",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "nosotros trabajamos con HubSpot, OK y y estamos obligados a reportar. Er, de la visita. Vale. Y tenemos ahí lo usamos. Esto de CRM además es obligatorio y hay seguimiento.",
+    "llm_note": "Confirma el uso de HubSpot y un proceso de reporte obligatorio ya establecido."
+  },
+  {
+    "call_id": "479481442540",
+    "company": "SILENCE l Urban Ecomobility",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "Se lo comentaré y le digo Oye, mira. Y esto? Si, con la gente de de marketing que lleva el tema de HubSpot.",
+    "llm_note": "Identifica que el equipo de marketing es el responsable de la gestión de HubSpot y la toma de decisiones sobre herramientas relacionadas."
+  },
+  {
+    "call_id": "479489707195",
+    "company": "Fractalia Cybersecurity",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Nosotros hacemos una venta consultiva, un segmento corporate.",
+    "llm_note": "Define su modelo de venta como de bajo volumen y alta cualificación."
+  },
+  {
+    "call_id": "479489707195",
+    "company": "Fractalia Cybersecurity",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "No es un pool de mucha gente haciendo muchos contactos y rellenando CRM.",
+    "llm_note": "Confirma que su equipo no tiene una carga operativa de entrada de datos masiva."
+  },
+  {
+    "call_id": "479489707195",
+    "company": "Fractalia Cybersecurity",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "El CRM lo tiene en el móvil, por lo cual está bastante automatizado.",
+    "llm_note": "Indica que ya tienen una solución de movilidad que satisface sus necesidades actuales."
+  },
+  {
+    "call_id": "479491793096",
+    "company": "KPS Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "somos una filial española, somos ocho, somos ocho ubicaciones. Esto se lleva desde Headquarters en en Múnich.",
+    "llm_note": "Estructura de filial con dependencia de toma de decisiones en la matriz alemana."
+  },
+  {
+    "call_id": "479491793096",
+    "company": "KPS Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Tenemos un CRM muy pequeño. No es. No tenemos el carácter multinacional de rellenar todos los campos. Tal vez nada -4 cosas.",
+    "llm_note": "Evidencia operativa: CRM con uso mínimo y baja carga de datos manuales."
+  },
+  {
+    "call_id": "479503071426",
+    "company": "ESRI España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Básicamente porque es un CRM propio que tenemos hecho a medida y que tenemos una empresa que lo soporte y demás y que hace todas las modificaciones que queremos.",
+    "llm_note": "El prospecto revela que utilizan software propietario (in-house) con mantenimiento externo, lo cual es una barrera técnica alta para una solución SaaS estándar."
+  },
+  {
+    "call_id": "479505539309",
+    "company": "Syspro Automation",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "nosotros no tenemos una cantidad de de de visitas, de de reuniones, etcétera Tan relevante una cantidad tan grande como para que esta herramienta pues nos pueda ser, eh Bueno, pues de una utilidad",
+    "llm_note": "El prospecto define su modelo de negocio como de bajo volumen de reuniones, lo que invalida el caso de uso principal de Vocify."
+  },
+  {
+    "call_id": "479505539309",
+    "company": "Syspro Automation",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "No controlo el tiempo que dedican a eso, la verdad.",
+    "llm_note": "Evidencia de falta de supervisión operativa sobre la carga administrativa del CRM."
+  },
+  {
+    "call_id": "479551563999",
+    "company": "Roibos",
+    "sector": "it_saas_consulting",
+    "outcome": null,
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "Sí, bueno, siempre hay esa pelea, aquella que ya conoces.",
+    "llm_note": "Confirma que la falta de actualización del CRM es un problema real y recurrente en su equipo."
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Yo uso el Gemini en el yemení.",
+    "llm_note": "El prospecto ya está experimentando con herramientas de IA para voz/texto en su flujo de trabajo."
+  },
+  {
+    "call_id": "479551760608",
+    "company": "Kinetico Spain",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "si estás en una etapa primera de creación de la cartera de clientes. Mmm. Entonces una cosa y segunda cuando ya pasas de cantidad a calidad",
+    "llm_note": "El prospecto entiende su proceso comercial como una transición de prospección masiva a gestión de calidad."
+  },
+  {
+    "call_id": "479555558645",
+    "company": "ACTIVE BUSINESS AND TECHNOLOGY",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "Bueno, como todos los directores comerciales, hay que estar encima de la gente.",
+    "llm_note": "Confirma que el problema de actualización de CRM y supervisión de equipo es real y actual."
+  },
+  {
+    "call_id": "479555558645",
+    "company": "ACTIVE BUSINESS AND TECHNOLOGY",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "Hasta después de Semana Santa. Imposible.",
+    "llm_note": "Establece una restricción temporal clara para cualquier interacción comercial."
+  },
+  {
+    "call_id": "479625199813",
+    "company": "Altostratus Cloud Consulting",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Nosotros somos una empresa dentro del grupo telefónica. Entonces todo lo que es la parte comercial está delegada en Telefónica España.",
+    "llm_note": "El prospecto confirma que no tiene autoridad ni operativa sobre el proceso comercial."
+  },
+  {
+    "call_id": "479625199813",
+    "company": "Altostratus Cloud Consulting",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Sé que el los CRM que utilizamos nos tienen subcontratados a terceros",
+    "llm_note": "Evidencia de que el stack tecnológico está gestionado por terceros, no por el prospecto."
+  },
+  {
+    "call_id": "479628015813",
+    "company": "Construsoft España y Latinoamérica",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "como comercial pues me da un poco de pereza el no disponer de algún sistema que fuera fácil y automático para tener la información luego centralizada toda en el CRM.",
+    "llm_note": "Confirma que el dolor de la carga manual es real y actual en su operativa."
+  },
+  {
+    "call_id": "479628015813",
+    "company": "Construsoft España y Latinoamérica",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "tengo unas semanas un poco complicadas... acabo de aterrizar entonces con toda la parte del onboarding",
+    "llm_note": "Contexto operativo: está en fase de adaptación, lo que limita su capacidad de decisión inmediata."
+  },
+  {
+    "call_id": "479628015813",
+    "company": "Construsoft España y Latinoamérica",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "es algo vuestro interno o es un HubSpot Salesforce dinámico? Vale, perfecto. Con dinámica fenomenal.",
+    "llm_note": "Confirma que utilizan Microsoft Dynamics como CRM."
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "Si, bueno, a ver si puede ser el pan nuestro de cada día. Si no, lo que menos nos gusta es en la parte administrativa.",
+    "llm_note": "Confirma que la carga administrativa es un problema real y recurrente en su operación."
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "Nosotros estamos trabajando con Monday",
+    "llm_note": "Identificación clara del CRM actual."
+  },
+  {
+    "call_id": "479628189927",
+    "company": "CON&SEL15, Consultoría y Selección",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "buying_process",
+    "quote": "Yo al final. Luego si lo veo interesante, veo interesante el producto y lo que son los los las, los precios vuestros. Lo lo tendría que hablar con dirección general.",
+    "llm_note": "Define claramente su rol como evaluador inicial y la necesidad de escalar a Dirección General para la aprobación final."
+  },
+  {
+    "call_id": "479628266745",
+    "company": "Toyota Medimotors Premium",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "Tenemos una herramienta de la marca. Sí, sí, vale. La propia herramienta de la marca en el CRM y una y una empresa contratada para este servicio.",
+    "llm_note": "El prospecto detalla que su proceso de actualización de CRM está externalizado y automatizado mediante herramientas nativas."
+  },
+  {
+    "call_id": "479628403958",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "La tengo siempre a las 12:30 y los viernes.",
+    "llm_note": "El prospecto revela su rutina operativa de reuniones comerciales, lo cual es un dato de contexto sobre su carga de trabajo."
+  },
+  {
+    "call_id": "479628502247",
+    "company": "Virtual Desk",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "yo estoy jubilado, yo ya no tengo empresa.",
+    "llm_note": "El prospecto confirma que no es el perfil objetivo al estar retirado."
+  },
+  {
+    "call_id": "479631297745",
+    "company": "Atlantis Technology",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "si lo fuéramos a desarrollar en un departamento de IA, lo podríamos hacer nosotros. No comprarías soluciones.",
+    "llm_note": "El prospecto afirma tener capacidad técnica interna (departamento de IA) para construir herramientas propias en lugar de comprar SaaS."
+  },
+  {
+    "call_id": "479631373561",
+    "company": "Domus RS",
+    "sector": "real_estate",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "se coordinan entre marketing y y y los coordinadores",
+    "llm_note": "Aporta contexto sobre cómo se gestiona la información y quiénes son los stakeholders involucrados en el proceso."
+  },
+  {
+    "call_id": "479631742189",
+    "company": "Segurma",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "si funcionamos con Odoo, que es una herramienta de movilidad online, que funciona muy bien, eh, que se desarrolla internamente con gente de equipo nuestro y gente externa",
+    "llm_note": "Uso de Odoo con desarrollo a medida (interno + externo), lo que implica alta complejidad de integración."
+  },
+  {
+    "call_id": "479631742189",
+    "company": "Segurma",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "en caso de que nos encaje se lo paso a la gente de IT y lo valoramos.",
+    "llm_note": "El prospecto no es el decisor técnico; IT tiene la última palabra en la integración."
+  },
+  {
+    "call_id": "479632101586",
+    "company": null,
+    "sector": "unknown",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "pain",
+    "quote": "Sí, es el caso",
+    "llm_note": "Confirma que el equipo comercial no actualiza el CRM correctamente."
+  },
+  {
+    "call_id": "479632101586",
+    "company": null,
+    "sector": "unknown",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "estamos en un proceso de venta de la empresa... migrar todo al entorno del nuevo propietario",
+    "llm_note": "El prospecto explica que su stack tecnológico actual será reemplazado por el del comprador, bloqueando cualquier decisión de compra."
+  },
+  {
+    "call_id": "479632284902",
+    "company": "Infoport",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "somos una empresa muy de nicho dedicada al sector portuario... las operaciones son muy pocas y con periodos de maduración muy largos",
+    "llm_note": "Describe su modelo de negocio: venta consultiva a administración pública."
+  },
+  {
+    "call_id": "479632284902",
+    "company": "Infoport",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "el periodo promedio de maduración se mueve entre 14 y 19, 20 meses",
+    "llm_note": "Evidencia clara de la naturaleza del ciclo de venta."
+  },
+  {
+    "call_id": "479632284902",
+    "company": "Infoport",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "las tres personas que que componen el equipo comercial más más yo, están utilizándolo",
+    "llm_note": "Tamaño del equipo comercial: 4 personas."
+  },
+  {
+    "call_id": "479635937495",
+    "company": "Athlon España",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "other",
+    "quote": "jo estic a l'hospital des de fa un mes i encara em tiraré dos o tres mesos a l'hospital",
+    "llm_note": "Evidencia operativa real: incapacidad temporal absoluta para gestionar procesos de negocio o ventas."
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "nosotros tenemos un RP propio porque desarrollamos RP, y el CRM lo utilizamos en el en el propio, bueno, en nuestro propio RP",
+    "llm_note": "El prospecto utiliza un software propietario, lo que implica una barrera técnica para integraciones externas."
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "cuando tú, por ejemplo, estás en el CRM y vas a llamar a un interlocutor, pues tú haces la llamada y cuando cuelgas, te salta un pop-up y te dice, ¿Quieres registrar la llamada?",
+    "llm_note": "Describe el flujo de trabajo actual: registro manual mediante pop-up tras la llamada."
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "Eva Miras, que es la directora comercial",
+    "llm_note": "Identifica al decisor real y su rol."
+  },
+  {
+    "call_id": "481223323845",
+    "company": "Zucchetti Spain, Soluciones TI",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "sí que hay una cultura internamente... de cumplir la entrada del CRM y darle seguimiento y sí que nosotros hacemos un seguimiento semanal",
+    "llm_note": "Confirma que la higiene del CRM es una prioridad operativa y un KPI de gestión."
+  },
+  {
+    "call_id": "481228354808",
+    "company": "IMC Toys",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "actualmente yo no utilizo CRM. Básicamente porque el volumen de de datos con los que nosotros trabajamos en la compañía, no es muy alto.",
+    "llm_note": "Evidencia operativa: el modelo de negocio (distribución) y el bajo volumen de contactos (30-50) hacen que el CRM no sea una herramienta necesaria para ellos."
+  },
+  {
+    "call_id": "481228517565",
+    "company": "INDUSTRIAS DOLZ S.A.",
+    "sector": "auto_mobility",
+    "outcome": null,
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "el equipo comercial de la empresa es muy pequeño, sobre todo nos valemos de gente externos y somos dos personas en el equipo comercial",
+    "llm_note": "Define claramente el tamaño y composición del equipo (2 internos + externos)."
+  },
+  {
+    "call_id": "481228517565",
+    "company": "INDUSTRIAS DOLZ S.A.",
+    "sector": "auto_mobility",
+    "outcome": null,
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "la función comercial en nuestro sector no es tanto de de prospección, sino es más de mantener relaciones",
+    "llm_note": "Explica la naturaleza de su ciclo de ventas, lo cual justifica por qué no ven valor en una herramienta de actualización rápida de CRM."
+  },
+  {
+    "call_id": "481651032305",
+    "company": "Infinitum Resort",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "treballem amb Copilot, que Copilot algo fa, però evidentment no fa això.",
+    "llm_note": "Confirma el uso de herramientas de IA actuales (Copilot) y su limitación funcional."
+  },
+  {
+    "call_id": "481651032305",
+    "company": "Infinitum Resort",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "jo treballo en Infinitum, Infinitum és una empresa que forma part del grup Criteri a CaixaBank... Tot, tot, absolutament tot a nivell tecnològic ve a través de Criteri a CaixaBank.",
+    "llm_note": "Evidencia una estructura de toma de decisiones centralizada y corporativa (Enterprise)."
+  },
+  {
+    "call_id": "481651032305",
+    "company": "Infinitum Resort",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Correcte, ve ve tot, em ve donat tot de d'Immo Caixa, que és que és la part de la que pengem de Criteri a CaixaBank.",
+    "llm_note": "Identifica la entidad específica (Immo Caixa) que dicta el stack tecnológico."
+  },
+  {
+    "call_id": "481651084499",
+    "company": "What's Up! Living English",
+    "sector": "education_training",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "pain",
+    "quote": "Sí, sí, es habitual.",
+    "llm_note": "Confirma que el problema de la carga del CRM es un punto de dolor real en su operativa diaria."
+  },
+  {
+    "call_id": "481653890289",
+    "company": "Prime Invest",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "nuestro CRM está preparado para que cuando ya han tenido la visita, el CRM automáticamente les les recuerda que tienen que hacer seguimiento",
+    "llm_note": "El prospecto describe un proceso de control basado en recordatorios automáticos del CRM para asegurar que los comerciales no olviden el seguimiento."
+  },
+  {
+    "call_id": "481663998177",
+    "company": "Allergopharma J. Ganzer KG Pharmazeutische Erzeugnisse",
+    "sector": "healthcare_pharma",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "a mí me gusta mucho que lo hagan manualmente, porque así los implico en en muchas más cosas.",
+    "llm_note": "El prospecto tiene una filosofía de gestión donde el registro manual es una herramienta de control y compromiso del equipo."
+  },
+  {
+    "call_id": "481664050370",
+    "company": "AirDNA",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "ella maneja un equipo como más grande así",
+    "llm_note": "El prospecto identifica que la gestión de equipos comerciales de mayor tamaño es el target relevante para la herramienta."
+  },
+  {
+    "call_id": "481664193781",
+    "company": "Scientific Products",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "pain",
+    "quote": "siempre hay problemas de actualización de de CRM.",
+    "llm_note": "Reconocimiento implícito de que el problema existe en su organización, aunque no lo admite como crítico."
+  },
+  {
+    "call_id": "481664835821",
+    "company": "Bequant",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "trabajo en un nicho muy de nicho. [...] mi número de clientes es contadito, el número de de registros que yo tengo que hacer es limitadísimo",
+    "llm_note": "El prospecto explica su operativa: bajo volumen de clientes y registros, lo que invalida la propuesta de valor de ahorro de tiempo en CRM."
+  },
+  {
+    "call_id": "481665007841",
+    "company": "Ukio",
+    "sector": "real_estate",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "nosotros estamos trabajando en un proyecto interno parecido, no tan tan tan tan avanzado, pero sí muy parecido",
+    "llm_note": "Evidencia de que la empresa ya ha identificado el problema y está invirtiendo recursos en una solución propia (Build vs Buy)."
+  },
+  {
+    "call_id": "481665117385",
+    "company": "Nalanda Global",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Nosotros tenemos muy poquitas gestiones. Entonces, las gestiones que hacemos son grandes... a lo mejor tiene una cada tres días.",
+    "llm_note": "Define su modelo de negocio: bajo volumen, alta complejidad, ciclo largo."
+  },
+  {
+    "call_id": "481665117385",
+    "company": "Nalanda Global",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "buying_process",
+    "quote": "es desde UK donde manejan todo el tema Salesforce",
+    "llm_note": "Identifica que la toma de decisiones y la gestión del stack tecnológico no dependen de él."
+  },
+  {
+    "call_id": "481665392828",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "nuestra venta es totalmente diferente. La venta y después, nosotros no hacemos una venta masiva de nada.",
+    "llm_note": "El modelo de negocio es de ciclo largo y bajo volumen, lo que reduce la fricción administrativa que Vocify resuelve."
+  },
+  {
+    "call_id": "481665392828",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "nuestra cartera es súper reducida, ¿vale? O sea, nosotros es un nicho muy concreto",
+    "llm_note": "Define su estructura de mercado y volumen de clientes."
+  },
+  {
+    "call_id": "481665392828",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "el soporte o la preventa que tenemos en interno, directamente son llamadas que están interactuando y está grabando directamente",
+    "llm_note": "Describe su flujo operativo actual para la gestión de información de llamadas."
+  },
+  {
+    "call_id": "481665655020",
+    "company": "H2SITE",
+    "sector": "manufacturing_industrial",
+    "outcome": null,
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "Yo yo estoy usando HubSpot.",
+    "llm_note": "Confirmación del stack tecnológico actual."
+  },
+  {
+    "call_id": "481665804535",
+    "company": "Morgan Philips Executive Search",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "Es uno interno de la compañía internacional.",
+    "llm_note": "Utilizan un CRM propietario, lo que implica posibles barreras de integración."
+  },
+  {
+    "call_id": "481665804535",
+    "company": "Morgan Philips Executive Search",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "esto ya lo hacemos por voz. O otra cosa es que incluso así se olvidan, ¿sabes? Pero lo hacemos ya por voz",
+    "llm_note": "El prospecto confirma que el problema de adopción persiste incluso con una solución de voz básica."
+  },
+  {
+    "call_id": "481665804535",
+    "company": "Morgan Philips Executive Search",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "esto es relativamente nuevo que lo hemos puesto con con la voz, con lo cual vamos a ver cómo cómo evoluciona",
+    "llm_note": "Están en fase de adopción/prueba de su solución actual, lo que bloquea cualquier cambio a corto plazo."
+  },
+  {
+    "call_id": "481666138350",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "trabajan con Salesforce, trabajan con Navision",
+    "llm_note": "Identifica el stack tecnológico actual de la empresa."
+  },
+  {
+    "call_id": "481666138350",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "somos varias personas en la compañía que nos dedicamos a la parte de, digamos, de contacto con los clientes",
+    "llm_note": "Confirma que hay un equipo comercial activo que interactúa con clientes."
+  },
+  {
+    "call_id": "481666193632",
+    "company": "Ucademy",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "tampoco somos tantos",
+    "llm_note": "El prospecto admite un tamaño de equipo reducido (confirmado por el vendedor como 9 personas)."
+  },
+  {
+    "call_id": "481693433077",
+    "company": "POWER SOLUTION",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "nosotros tenemos un equipo muy muy pequeño, de hecho, a ver, aunque figuro como director comercial, pues básicamente estoy estoy yo solo.",
+    "llm_note": "Estructura unipersonal, no hay equipo de ventas que gestionar."
+  },
+  {
+    "call_id": "481693433077",
+    "company": "POWER SOLUTION",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "es muy prematuro para nosotros contratar un CRM o hacer cualquiera de estas cosas, porque todavía no estamos en ese estado.",
+    "llm_note": "Falta de madurez operativa y ausencia de stack tecnológico comercial."
+  },
+  {
+    "call_id": "481693433077",
+    "company": "POWER SOLUTION",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "estamos en una fase muy inicial. Pues nada, todo lo que es la actividad comercial y y bueno, pues estamos un poquito tratando de cambiar la compañía, muy de de partners tecnológico a también un poquito más generalista",
+    "llm_note": "El prospecto está en un proceso de transformación de modelo de negocio, no de optimización de ventas."
+  },
+  {
+    "call_id": "481695679689",
+    "company": "Bienna",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "tenemos un director comercial corporativo, entonces no depende ni el el de seguido, no, sobre estos asuntos.",
+    "llm_note": "Identifica claramente que él no es el decisor y quién ostenta el cargo."
+  },
+  {
+    "call_id": "481695679689",
+    "company": "Bienna",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Trabajamos, trabajamos con Salesforce",
+    "llm_note": "Confirma el CRM utilizado por la empresa."
+  },
+  {
+    "call_id": "481722379465",
+    "company": "Sotogrande SA",
+    "sector": "real_estate",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "Sí, sí, utilizamos.",
+    "llm_note": "Confirma que existe un CRM en uso, aunque no especifica cuál."
+  },
+  {
+    "call_id": "481723114731",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "tenemos un programa que es MB Plus y claro, esto aquí tiene una ventaja, que si no lo actualizas te bloquea al día siguiente el el el programa",
+    "llm_note": "El prospecto tiene un sistema de control de cumplimiento estricto (hard-stop) que elimina el dolor de la falta de actualización."
+  },
+  {
+    "call_id": "481723114731",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "team_structure",
+    "quote": "yo controlo, por ejemplo, si entran leads, soy yo el que los distribuyo",
+    "llm_note": "El prospecto tiene un rol activo en la gestión y distribución de leads."
+  },
+  {
+    "call_id": "481723114731",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "fit_break",
+    "quote": "Wolku está trabajando con con algunas marcas y justamente dentro del mismo grupo utilizan... esto es un problema.",
+    "llm_note": "Preocupación real por la fuga de datos o mezcla de información entre marcas del mismo grupo automotriz."
+  },
+  {
+    "call_id": "482235226317",
+    "company": "F. Tomé S.A.",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "nosotros tenemos nuestros procesos controlados por otros medios y otras formas",
+    "llm_note": "Menciona que ya tienen un sistema establecido, aunque no especifica herramientas ni metodología."
+  },
+  {
+    "call_id": "482236434638",
+    "company": "Inibsa Grupo",
+    "sector": "healthcare_pharma",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "Sí, sí, és algo habitual, sí, sí.",
+    "llm_note": "Confirma que la falta de actualización del CRM es un problema real en su equipo."
+  },
+  {
+    "call_id": "482236434638",
+    "company": "Inibsa Grupo",
+    "sector": "healthcare_pharma",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "estem treballant amb MicroStrategy. Ehm, de fet, fa molt de temps que estem valorant un canvi de de CRM, fem servir HubSpot per tot el que és màrqueting digital i per la e-shop, però la xarxa de vendes, de moment, tirem amb amb MicroStrategy",
+    "llm_note": "Detalla su stack actual (MicroStrategy para ventas, HubSpot para marketing/e-shop) y su intención de migración."
+  },
+  {
+    "call_id": "482236434638",
+    "company": "Inibsa Grupo",
+    "sector": "healthcare_pharma",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "estàvem plantejant-nos de de fer un canvi de de CRM i havíem començat a investigar una mica de, pues, bueno, Salesforce, HubSpot",
+    "llm_note": "El prospecto está en fase de investigación para cambiar su CRM principal."
+  },
+  {
+    "call_id": "482237641949",
+    "company": "Now Health",
+    "sector": "financial_insurance",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "la verdad es que los comerciales siempre son muy desorganizados",
+    "llm_note": "Confirma el problema de adopción de CRM y falta de disciplina en el equipo comercial."
+  },
+  {
+    "call_id": "482237803723",
+    "company": "QDQmedia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "no a mí directamente, sino a los distribuidores que trabajan para mí.",
+    "llm_note": "El prospecto define su modelo de negocio: ventas indirectas a través de distribuidores."
+  },
+  {
+    "call_id": "482237803723",
+    "company": "QDQmedia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "O sea, ahora mismo no, o sea, me refiero directamente no, de forma indirecta.",
+    "llm_note": "Confirma que no tiene control directo sobre la operativa de CRM de los comerciales."
+  },
+  {
+    "call_id": "482237896896",
+    "company": "BTSA",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "fit_break",
+    "quote": "Yo me encuentro de en baja médica desde octubre. Vale, eh no voy a estar trabajando actualmente ya varios meses.",
+    "llm_note": "El prospecto no está operativo, lo que invalida cualquier posibilidad de venta a corto plazo."
+  },
+  {
+    "call_id": "482237907187",
+    "company": "Lucas Fox",
+    "sector": "real_estate",
+    "outcome": "gatekeeper_redirect",
+    "posture": "kill",
+    "type": "buying_process",
+    "quote": "Bàsicament, si contactes a la central, lo que soc a Barcelona i a partir d'allà, en funció del que necessitis, et derivaran amb el departament que que correspongui.",
+    "llm_note": "El prospecto confirma que la toma de decisiones comerciales está centralizada y requiere pasar por un filtro corporativo."
+  },
+  {
+    "call_id": "482238186728",
+    "company": "The Mind Hub Company",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "estoy de cierre de mes",
+    "llm_note": "Identifica un momento de alta carga operativa y presión administrativa en su rol."
+  },
+  {
+    "call_id": "482238267635",
+    "company": "City Sightseeing Spain",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "en el CRM sí que tenemos tenemos CRM.",
+    "llm_note": "Confirma uso de CRM pero no especifica cuál."
+  },
+  {
+    "call_id": "482238267635",
+    "company": "City Sightseeing Spain",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "todavía no lo hemos implementado, pero pero lo vamos a implementar.",
+    "llm_note": "Indica que tienen intención de mejorar la gestión de datos/CRM en el futuro cercano."
+  },
+  {
+    "call_id": "482238365922",
+    "company": "Cires21",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "yo como estoy solo de comercial, pues no tengo problema",
+    "llm_note": "El prospecto es un perfil individual (solopreneur/freelance), lo cual invalida el caso de uso de Vocify (gestión de equipos)."
+  },
+  {
+    "call_id": "482238365922",
+    "company": "Cires21",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Yo relleno en el CRM lo que a mí me va apareciendo.",
+    "llm_note": "Confirma que el proceso de entrada de datos es manual y personal, sin supervisión externa."
+  },
+  {
+    "call_id": "482238559465",
+    "company": "Otovo",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "nosotros nos eh nos fusionamos con con una empresa norteamericana en en noviembre y eh estamos cambiando el modelo de negocio. Eh vamos a dejar de eh vender paneles solares como tal para empezar a vender servicios.",
+    "llm_note": "Cambio estratégico profundo en el modelo de negocio y estructura operativa."
+  },
+  {
+    "call_id": "482238559465",
+    "company": "Otovo",
+    "sector": "energy_renewables",
+    "outcome": "callback_scheduled",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "estamos cambiando todos los equipos comerciales, estamos reestructurando los equipos. Yo mismo eh voy a dejar de ser VP of Global Sales.",
+    "llm_note": "El prospecto confirma que su rol actual va a desaparecer, lo cual es un fit_break crítico para la venta."
+  },
+  {
+    "call_id": "482238690535",
+    "company": "IRTA Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "pain",
+    "quote": "Pues depende de las personas, depende de las personas.",
+    "llm_note": "Reconocimiento implícito de que la actualización del CRM es un problema inconsistente en su equipo."
+  },
+  {
+    "call_id": "482238728426",
+    "company": "Founderz",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "el CRM que utilizamos es HubSpot",
+    "llm_note": "Identificación clara del stack tecnológico actual."
+  },
+  {
+    "call_id": "482239845596",
+    "company": "The Mind Hub Company",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "estamos muy contentos con HubSpot",
+    "llm_note": "Confirma el uso de HubSpot, aunque no aporta detalles sobre el proceso de carga de datos."
+  },
+  {
+    "call_id": "482240631018",
+    "company": "Telergon",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Nuestro CRM es grupal, del grupo Gorland... usamos HubSpot y es el que cumplimentamos y lo complementamos luego con nuestro LN, que es el ERP.",
+    "llm_note": "Identifica el stack tecnológico actual."
+  },
+  {
+    "call_id": "482240631018",
+    "company": "Telergon",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "Yo no tengo ninguna capacidad de elegir o no elegir un CRM.",
+    "llm_note": "Confirma falta de autoridad decisoria."
+  },
+  {
+    "call_id": "482240631018",
+    "company": "Telergon",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "El grupo somos ocho empresas... el tema corporativo se lleva desde el País Vasco y el tema de desarrollo de TIC lo llevan en el País Vasco.",
+    "llm_note": "Estructura de decisión centralizada."
+  },
+  {
+    "call_id": "482240631018",
+    "company": "Telergon",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "other",
+    "quote": "Ahora estamos con el tema de la IA, que se está, una de las aplicaciones que se está desarrollando es esta.",
+    "llm_note": "El grupo ya tiene iniciativas internas de desarrollo de IA."
+  },
+  {
+    "call_id": "482240719043",
+    "company": "Ampt",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "Estamos trabajando en un una mercado muy nicho y al final, eh eh porque solo eh eh solo a ver de de gran escala.",
+    "llm_note": "El prospecto justifica su operativa basándose en el volumen de negocio (gran escala) y el nicho, lo que implica ciclos de venta largos y menos volumen de reuniones."
+  },
+  {
+    "call_id": "482240719043",
+    "company": "Ampt",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "Este tipo de cosas no es mi responsabilidad, porque al final este tipo de cosas está gestionado por eh de la oficina central en Estados Unidos.",
+    "llm_note": "Identifica claramente que la toma de decisiones sobre herramientas y stack tecnológico está centralizada en EE. UU."
+  },
+  {
+    "call_id": "482256357613",
+    "company": "Advantage",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "yo soy el comercial a cargo, no no tengo aún equipo que se encargue de las actualizaciones de CRM",
+    "llm_note": "Confirma que es un contribuidor individual sin equipo a cargo."
+  },
+  {
+    "call_id": "482256357613",
+    "company": "Advantage",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "champion_no_authority",
+    "type": "other",
+    "quote": "es una empresa internacional, son todos expats",
+    "llm_note": "Contexto operativo relevante: empresa multinacional con cultura de expats."
+  },
+  {
+    "call_id": "482264645859",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Es que el el tema es que yo estoy enfocado al B2C. Sí. Y no y lo hacemos todo por venta telefónica.",
+    "llm_note": "Define su modelo de negocio y canal de ventas."
+  },
+  {
+    "call_id": "482264645859",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Estamos trabajando con ellos para que para que lo lo meta todo en el CRM, que que la gente directamente no haga nada. Ya lo estamos viendo con ellos.",
+    "llm_note": "Evidencia de que están en fase de implementación de una solución de automatización con su proveedor de CTI actual."
+  },
+  {
+    "call_id": "482264645859",
+    "company": "Holaluz",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "De hecho, lo hacemos ya con agentes virtuales, que no son agentes reales, sino virtuales, y ya con ellos ya se está rellenando el dato.",
+    "llm_note": "Detalla su stack tecnológico actual y nivel de automatización."
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "en nuestro caso usamos HubSpot.",
+    "llm_note": "Confirmación del stack tecnológico."
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "eso ya no lo decido yo, eso ya tiene que decidir más arriba, en este en nuestro caso son son la gente de Inglaterra, de la de la sede de la empresa que lo decide.",
+    "llm_note": "Identificación clara de que el poder de decisión reside en la sede central (Inglaterra)."
+  },
+  {
+    "call_id": "483509325023",
+    "company": "HRS Heat Exchangers",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "En el caso de interés positivo, esto se podría hacer en inglés, porque tendré compañeros también de de Inglaterra que estarían interesados.",
+    "llm_note": "Confirma que la evaluación involucrará a stakeholders internacionales."
+  },
+  {
+    "call_id": "483518154951",
+    "company": "Girbau",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "ella es la que implementa o la que debe valorar toda la experiencia de de los usuarios internos en cuanto a la operativa de con Salesforce, que es el sistema que utilizamos, con con SAP y tal.",
+    "llm_note": "Confirma el uso de Salesforce y SAP, y define el rol de Lua Pedrola como decisor de herramientas internas."
+  },
+  {
+    "call_id": "483518231785",
+    "company": "Roser Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "tenemos interna y externamente tenemos una empresa que se ocupa de gestionarnos todos esos temas.",
+    "llm_note": "El prospecto delega la gestión del CRM en una empresa externa."
+  },
+  {
+    "call_id": "483518231785",
+    "company": "Roser Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "se puede, se le puede hablar sin ningún problema.",
+    "llm_note": "El prospecto afirma que su sistema actual ya cuenta con capacidades de entrada por voz."
+  },
+  {
+    "call_id": "483518231785",
+    "company": "Roser Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "nosotros con trabajamos mucho con inteligencia artificial en la empresa.",
+    "llm_note": "Indica un nivel de madurez tecnológica donde ya integran IA en sus procesos."
+  },
+  {
+    "call_id": "483519149286",
+    "company": "PPG Refinish Iberia",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "Sí, pero yo ya he pasado a a la jubilación.",
+    "llm_note": "El prospecto confirma que ya no es el tomador de decisiones ni el usuario objetivo."
+  },
+  {
+    "call_id": "483519149286",
+    "company": "PPG Refinish Iberia",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "type": "buying_process",
+    "quote": "puedes hablar con José Manuel Carrascal.",
+    "llm_note": "El prospecto identifica al nuevo responsable del área comercial."
+  },
+  {
+    "call_id": "483519531217",
+    "company": "VOGELSANG S.L.U.",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "estamos trabajando con Salesforce",
+    "llm_note": "Confirma el uso de Salesforce como CRM principal."
+  },
+  {
+    "call_id": "483519531217",
+    "company": "VOGELSANG S.L.U.",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "al ser una filial de de Alemania, lo llevan todo desde Alemania, en principio.",
+    "llm_note": "Evidencia clara de falta de autonomía en la toma de decisiones de software."
+  },
+  {
+    "call_id": "483519531217",
+    "company": "VOGELSANG S.L.U.",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "programas que hemos puesto de ficheros y vacaciones y historias de estas de recursos humanos, está todo pasa por Alemania",
+    "llm_note": "Confirma que el proceso de decisión y compra está centralizado en la sede alemana."
+  },
+  {
+    "call_id": "483521631470",
+    "company": "EarthDaily",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "la empresa tiene headquarters en Canadá y todo el tema de tooling, etcétera, eh se se se genera eh eh",
+    "llm_note": "Indica que la decisión de compra y el stack tecnológico están centralizados fuera de su alcance."
+  },
+  {
+    "call_id": "483521631470",
+    "company": "EarthDaily",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "utilizamos eh Gong, eh que es una plataforma que tiene, digamos, la mayoría de las funcionalidades",
+    "llm_note": "Identifica el stack actual (Gong) y lo compara funcionalmente con la propuesta."
+  },
+  {
+    "call_id": "483534296271",
+    "company": "KNAUF INDUSTRIES ESPAÑA",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "tenemos un un departamento de IT que está hay dos, de hecho, uno en Berlín y otro en Chicago, y ellos son los que establecen un poco las aplicaciones, desde el CRM que lo hemos hecho nosotros",
+    "llm_note": "Evidencia de CRM propietario y centralización de decisiones tecnológicas en IT internacional."
+  },
+  {
+    "call_id": "483534296271",
+    "company": "KNAUF INDUSTRIES ESPAÑA",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "pain",
+    "quote": "lo implementamos el año pasado precisamente porque encontrábamos muchos problemas a la hora de que los el equipo comercial, pues bueno, es un tiempo que no tienen",
+    "llm_note": "Validación de que el dolor de la carga administrativa era real y fue resuelto internamente."
+  },
+  {
+    "call_id": "483534296271",
+    "company": "KNAUF INDUSTRIES ESPAÑA",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "buying_process",
+    "quote": "Yo las implemento, digamos, pero no soy el que decide.",
+    "llm_note": "Clarificación de su rol: ejecutor sin autoridad de compra."
+  },
+  {
+    "call_id": "483534310590",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "somos tres socios",
+    "llm_note": "Mención a la estructura de propiedad/gestión de su unidad o empresa."
+  },
+  {
+    "call_id": "483535039718",
+    "company": "Topcret",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "estamos implementando herramientas de IA nosotros mismos",
+    "llm_note": "Indica que ya están en un proceso activo de adopción tecnológica."
+  },
+  {
+    "call_id": "483535039718",
+    "company": "Topcret",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "tenemos nuestro propio eh bueno, como la la agencia que nos está llevando esto y bueno, acabamos de empezar con ellos, sé que no vamos a a comenzar a a implantar ningún tipo de cambio hasta que no hayamos visto esto y mínimo le daremos un año",
+    "llm_note": "Evidencia clara de un ciclo de decisión bloqueado por un contrato/proyecto externo de 12 meses."
+  },
+  {
+    "call_id": "483535330519",
+    "company": "Clearview",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "Sí, actualizar el CRM, sí. Es algo que no le gusta a la gente.",
+    "llm_note": "Confirma que el problema de adopción del CRM es real y operativo en su equipo."
+  },
+  {
+    "call_id": "483535330519",
+    "company": "Clearview",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "buying_process",
+    "quote": "Vale, si quieres, el jueves podría. Pues, por ejemplo, a las 12:00.",
+    "llm_note": "El prospecto toma el control de la agenda para concretar la reunión, mostrando intención de avanzar."
+  },
+  {
+    "call_id": "483536082147",
+    "company": "Lagun Machine Tools",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "además ya estoy jubilado",
+    "llm_note": "El prospecto ya no está en activo, lo que invalida cualquier posibilidad de venta."
+  },
+  {
+    "call_id": "483537884370",
+    "company": "Vitrolife",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "handoff",
+    "type": "stack_crm",
+    "quote": "entramos a Salesforce, tenemos Salesforce, tenemos la cuenta, entramos al contacto y ahí ya hacemos registro con voz. Eso sí lo estamos haciendo, pero sí que tenemos que entrar a la aplicación.",
+    "llm_note": "Confirma el uso de Salesforce y el flujo actual de trabajo (entrar a la app para registrar voz)."
+  },
+  {
+    "call_id": "483537884370",
+    "company": "Vitrolife",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "handoff",
+    "type": "buying_process",
+    "quote": "el director que lleva el proyecto de Salesforce para comercial.",
+    "llm_note": "Identifica al decisor técnico/operativo para la implementación de herramientas en el CRM."
+  },
+  {
+    "call_id": "483538098367",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "no es la gente no trabaja tampoco aquí en el día a día con el CRM como igual en otros sitios. No es tan crítico para nosotros.",
+    "llm_note": "Evidencia clara de baja madurez en el uso de herramientas de gestión comercial."
+  },
+  {
+    "call_id": "483538098367",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "estamos empezando, por así decirlo",
+    "llm_note": "Indica una etapa temprana de la empresa o del departamento comercial."
+  },
+  {
+    "call_id": "483904471238",
+    "company": "Aurora Live",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "I just resigned from my work. I didn't like the job there, so I actually have nowhere to work at the moment.",
+    "llm_note": "Evidencia operativa clara: la prospecto no tiene rol activo ni empresa donde aplicar la solución."
+  },
+  {
+    "call_id": "483905329372",
+    "company": "Talenom España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "trabajamos con una aplicación de de llamada que automáticamente va haciendo la la transcripción eh y con inteligencia artificial no solo nos da la transcripción, sino que nos va recomendando eh preguntas",
+    "llm_note": "El prospecto detalla su stack actual: herramienta de transcripción con IA que sugiere preguntas en tiempo real."
+  },
+  {
+    "call_id": "483905329372",
+    "company": "Talenom España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "lo único que no nos hace es generar el el siguiente evento dentro del CRM.",
+    "llm_note": "Identifica claramente la brecha operativa: la falta de automatización en la creación de eventos/tareas en el CRM."
+  },
+  {
+    "call_id": "483905329372",
+    "company": "Talenom España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "es muy reciente el sistema que utilizamos, no podemos estar haciendo cambios permanentemente.",
+    "llm_note": "Barrera de adopción: el sistema actual es nuevo y hay resistencia al cambio por fatiga de implementación."
+  },
+  {
+    "call_id": "483921431793",
+    "company": "Tbsweb",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "tenemos HubSpot... integrado con Ringover... Fathom",
+    "llm_note": "Detalla su stack actual de ventas y automatización."
+  },
+  {
+    "call_id": "483921431793",
+    "company": "Tbsweb",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "tenemos dos programadores muy muy buenos",
+    "llm_note": "Indica capacidad técnica interna para desarrollar soluciones propias."
+  },
+  {
+    "call_id": "483921431793",
+    "company": "Tbsweb",
+    "sector": "education_training",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "tenemos un CMO y un director técnico, que es el que maneja todas estas cosas, junto a los CEO",
+    "llm_note": "Identifica claramente quiénes son los decisores técnicos y estratégicos."
+  },
+  {
+    "call_id": "483922767038",
+    "company": "Vitaqua",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Nosotros el tipo de venta que hacemos es una venta consultiva, son proyectos de negociación larga, pero son menos, digamos, o sea, no no no es mucho volumen y y se actualiza el CRM sin problemas.",
+    "llm_note": "Define su modelo operativo: venta consultiva, ciclo largo, bajo volumen de interacciones, lo cual justifica la baja fricción administrativa."
+  },
+  {
+    "call_id": "483938156759",
+    "company": "Logan Finance",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "he estado en Logan, ahora ya no. En tema, sí, de financiero, sí.",
+    "llm_note": "El prospecto aclara su situación laboral actual, invalidando el perfil de cliente objetivo del vendedor."
+  },
+  {
+    "call_id": "483938583766",
+    "company": "INDIBA",
+    "sector": "healthcare_pharma",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "Yo tengo siete jefes de venta y los comerciales están colgando de los jefes de venta y los jefes de venta están colgando de mí.",
+    "llm_note": "Estructura jerárquica clara: 7 jefes de venta, equipos mixtos (empleados, agentes, distribuidores)."
+  },
+  {
+    "call_id": "483938583766",
+    "company": "INDIBA",
+    "sector": "healthcare_pharma",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "tenemos redes conectadas con HubSpot de diferentes índoles",
+    "llm_note": "Confirmación de uso de HubSpot con ecosistema complejo."
+  },
+  {
+    "call_id": "483938583766",
+    "company": "INDIBA",
+    "sector": "healthcare_pharma",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "tengo un responsable de toda la parte corporate digital, en la que se incluye el CRM... está haciendo el chatbot de inteligencia artificial",
+    "llm_note": "Identificación del decisor técnico/operativo y contexto de proyectos actuales de IA."
+  },
+  {
+    "call_id": "483942670531",
+    "company": "INCIPY",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "team_structure",
+    "quote": "somos pocos",
+    "llm_note": "Confirma que el equipo comercial es reducido, lo cual es un dato operativo real."
+  },
+  {
+    "call_id": "483943910618",
+    "company": "Fiction Express",
+    "sector": "education_training",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "yo tengo HubSpot y no lo voy a cambiar.",
+    "llm_note": "Confirmación de uso de HubSpot como CRM principal."
+  },
+  {
+    "call_id": "484252900590",
+    "company": "Sequra",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "nosotros justo acabamos de firmar un acuerdo con HubSpot. Y y en y de hecho tenemos gente de ellos externa que ahora mismo nos está customizando todo.",
+    "llm_note": "Evidencia clara de proceso de implementación activa y stack tecnológico (HubSpot)."
+  },
+  {
+    "call_id": "484252900590",
+    "company": "Sequra",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "La persona que lleva todo esto eh está desde el equipo de marketing, que se llama Mirella Fernández.",
+    "llm_note": "Identificación del decisor operativo/funcional para el CRM."
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "nosotros no tenemos ni ni CRM, así que no estamos ni en eso, estamos en la prehistoria.",
+    "llm_note": "Confirmación de ausencia total de software de gestión comercial."
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "tira, pues de como antes, eh, de memoria o de report, básicamente en un Excel, cuatro cosas y listo.",
+    "llm_note": "Descripción clara del proceso actual de gestión de datos comerciales."
+  },
+  {
+    "call_id": "484259177681",
+    "company": "Gassó",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "budget",
+    "quote": "ahora el presupuesto es cero",
+    "llm_note": "Declaración explícita de falta de capacidad financiera actual."
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "nosotros tenemos un CRM, trabajamos con HubSpot",
+    "llm_note": "Identificación clara del stack tecnológico actual."
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "somos solamente cuatro personas en el departamento en el departamento comercial",
+    "llm_note": "Tamaño del equipo comercial definido."
+  },
+  {
+    "call_id": "484260333754",
+    "company": "GRUPO CALDERERIA ROVIRA",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "buying_process",
+    "quote": "yo se lo hago llegar también a Mar Rubira, que es nuestro CEO",
+    "llm_note": "Identificación del decisor final (CEO)."
+  },
+  {
+    "call_id": "484665579715",
+    "company": "Secuoya Studios",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "el sector en el que trabajo yo tenemos clientes como muy establecidos y muy pocos",
+    "llm_note": "Define su modelo de negocio: baja transaccionalidad, alta personalización."
+  },
+  {
+    "call_id": "484665579715",
+    "company": "Secuoya Studios",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "tenemos este este esta necesidad.",
+    "llm_note": "Reconocimiento explícito de que el problema de gestión de información existe en su operativa."
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "hemos implementado un nuevo CRM, HubSpot",
+    "llm_note": "Confirmación de stack tecnológico actual."
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "trabajamos con leads caliente y tenemos la contactabilidad plena con Meninchat también integrado",
+    "llm_note": "Detalle sobre su flujo de captación y automatización actual."
+  },
+  {
+    "call_id": "484665958602",
+    "company": "Axion Logistics",
+    "sector": "it_saas_consulting",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "buying_process",
+    "quote": "te ya da el el contacto de Josémi, para que te pongan contacto con él directamente",
+    "llm_note": "El prospecto delega la evaluación técnica a un compañero (Josémi) que gestiona el área."
+  },
+  {
+    "call_id": "484666124521",
+    "company": "Vaughan Systems",
+    "sector": "other",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "HubSpot.",
+    "llm_note": "Único dato operativo real proporcionado durante la llamada."
+  },
+  {
+    "call_id": "484666456274",
+    "company": "Pulverizadores Fede",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "No.",
+    "llm_note": "Confirma explícitamente que no utilizan un CRM."
+  },
+  {
+    "call_id": "484666456274",
+    "company": "Pulverizadores Fede",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Nosotros con otro sistema que tenemos de BI y demás y dentro del ERP",
+    "llm_note": "Describe su stack tecnológico actual para la gestión de datos."
+  },
+  {
+    "call_id": "484666456274",
+    "company": "Pulverizadores Fede",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Haimfor.",
+    "llm_note": "Identifica el ERP específico que utilizan en lugar de un CRM."
+  },
+  {
+    "call_id": "484666962169",
+    "company": "Cleverea",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "lamentablemente entré a un trabajo nuevo hace una semana",
+    "llm_note": "Evidencia clara de cambio de rol y falta de conocimiento actual sobre el stack o procesos de la empresa."
+  },
+  {
+    "call_id": "484667001044",
+    "company": "Dogfy Diet",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "tenim un in-house.",
+    "llm_note": "Confirmación de que no usan herramientas estándar del mercado (HubSpot/Salesforce), lo cual es un reto técnico para la integración de Vocify."
+  },
+  {
+    "call_id": "484667119828",
+    "company": "Nordy",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "nosotros es que no no nos reunimos con clientes. Yo tengo automatizaciones que ya directamente ellos rellenan los datos y vuelcan.",
+    "llm_note": "El prospecto opera mediante un modelo de autoservicio/automatizado sin interacción humana en la captación."
+  },
+  {
+    "call_id": "484667119828",
+    "company": "Nordy",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "una vez que ya es partner nuestro, puede ser que cuando tenga que gestionar algún tipo de cosa de de venta o lo que sea en el CRM, Sí, de la account management, sí.",
+    "llm_note": "Identifica que el uso del CRM ocurre en la fase de post-venta/account management, no en la prospección."
+  },
+  {
+    "call_id": "484667204841",
+    "company": "SPG",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "Tenemos HubSpot",
+    "llm_note": "Confirma el CRM que utilizan."
+  },
+  {
+    "call_id": "484667204841",
+    "company": "SPG",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "team_structure",
+    "quote": "tenemos un equipo de 14 informáticos y un y una persona que que es responsable de IA",
+    "llm_note": "Detalla la capacidad técnica interna para desarrollar soluciones propias."
+  },
+  {
+    "call_id": "484667204841",
+    "company": "SPG",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "se está trabajando en eso, en que directamente a través de un chat o a través de mensajes de voz, se pueda estar actualizando toda la parte de HubSpot",
+    "llm_note": "Evidencia de que el prospecto ya tiene un roadmap de desarrollo interno para la funcionalidad que ofrece Vocify."
+  },
+  {
+    "call_id": "484668191945",
+    "company": "Saint-Gobain Weber España",
+    "sector": "manufacturing_industrial",
+    "outcome": "wrong_person",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Sí, sí, lo utilizamos, no lo utilizo yo, lo llevan desde desde oficina.",
+    "llm_note": "El prospecto revela que el CRM es gestionado centralizadamente por la oficina, no por los comerciales de campo."
+  },
+  {
+    "call_id": "484668258500",
+    "company": "mediasmart",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "buying_process",
+    "quote": "pertenecemos a una multinacional en Asia, entonces ahí yo ahí no puedo meter mano",
+    "llm_note": "El prospecto confirma que la decisión tecnológica está centralizada en la matriz internacional."
+  },
+  {
+    "call_id": "484668420294",
+    "company": "Betterfly",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "La realidad es que sí, es un problema que hemos visto",
+    "llm_note": "Reconocimiento explícito de que la falta de actualización del CRM es un problema operativo real."
+  },
+  {
+    "call_id": "484668420294",
+    "company": "Betterfly",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "las decisiones se toman desde desde Chile",
+    "llm_note": "Identificación de la estructura de toma de decisiones en su empresa actual (Betterfly)."
+  },
+  {
+    "call_id": "484668420294",
+    "company": "Betterfly",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "Yo entro como Team Lead",
+    "llm_note": "Confirmación de su nuevo rol y nivel de responsabilidad en su próximo destino."
+  },
+  {
+    "call_id": "484668420294",
+    "company": "Betterfly",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "other",
+    "quote": "Alan, que es una aseguradora y una Insurtech",
+    "llm_note": "Contexto sobre el tipo de empresa y sector al que se incorpora."
+  },
+  {
+    "call_id": "484668556491",
+    "company": "Opensignal",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "Lamentablemente no tengo ningún equipo a cargo, entonces no tengo ese problema.",
+    "llm_note": "El prospecto aclara su rol individual y la inexistencia de subordinados, lo cual invalida el caso de uso de Vocify."
+  },
+  {
+    "call_id": "484668595414",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "me fui de Paui, en este momento estoy sin trabajo, Paui cerró en España",
+    "llm_note": "El prospecto ya no pertenece a la empresa objetivo, invalidando el lead."
+  },
+  {
+    "call_id": "484668712151",
+    "company": "CyberProof",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "nosotros tenemos un sistema basado en inteligencia artificial y esto esto esto es corporativo, ¿eh? O sea, yo soy director comercial, pero esto es una multinacional.",
+    "llm_note": "Confirma estructura corporativa multinacional y dependencia de decisiones centralizadas en EE. UU."
+  },
+  {
+    "call_id": "484668712151",
+    "company": "CyberProof",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "Estamos estrenándolo desde hace unos tres meses... termina la reunión, se queda registrado en el CRM, tienes la conversación totalmente analizada, los puntos de seguimiento",
+    "llm_note": "Evidencia operativa: ya tienen una solución de IA implementada que automatiza el registro en CRM y el seguimiento."
+  },
+  {
+    "call_id": "484668899526",
+    "company": "Gabriel",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "la estructura es muy pequeña en España, somos tres personas y y trabajamos muy coordinados y y muy y sí que seguimos el CRM a la rajatabla.",
+    "llm_note": "Define tamaño de equipo local y nivel de cumplimiento de CRM."
+  },
+  {
+    "call_id": "484668899526",
+    "company": "Gabriel",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "la empresa es una empresa danesa y sí que el equipo es mucho mayor, pero las decisiones se toman en otro sitio",
+    "llm_note": "Identifica que el poder de decisión y la escala real están en la sede central (Dinamarca)."
+  },
+  {
+    "call_id": "484865093837",
+    "company": "Cabka",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Nosotros trabajamos con HubSpot y ahora no sé si son 15 o 18.",
+    "llm_note": "Confirma el CRM utilizado y el tamaño del equipo comercial."
+  },
+  {
+    "call_id": "484865093837",
+    "company": "Cabka",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "Esto lo llevan a través de marketing, tendrías que hablar con con el que lleva todo el tema del CRM de HubSpot, que es Micael Rojeras.",
+    "llm_note": "Identifica al decisor técnico/operativo y el proceso de gestión del CRM."
+  },
+  {
+    "call_id": "484865350854",
+    "company": "Broadvoice",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "yo no estoy mucho en la parte comercial, yo estoy más en la parte de preventa.",
+    "llm_note": "El prospecto aclara su rol funcional dentro de la organización."
+  },
+  {
+    "call_id": "484865350854",
+    "company": "Broadvoice",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "esta compañía es americana, todo está fuera, es bastante más complicado ver el decisor concreto",
+    "llm_note": "Evidencia operativa sobre la centralización de decisiones en una empresa multinacional."
+  },
+  {
+    "call_id": "484877203696",
+    "company": "Delta Tecnic",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "todo esto se se canaliza a través de informática.",
+    "llm_note": "El prospecto identifica que el proceso de decisión/implementación de software depende de IT."
+  },
+  {
+    "call_id": "484877203696",
+    "company": "Delta Tecnic",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "Busca Carlos Martín, el el el responsable de informática.",
+    "llm_note": "Identificación del decisor técnico/gatekeeper en la organización."
+  },
+  {
+    "call_id": "484883906757",
+    "company": "REGUSA",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "team_structure",
+    "quote": "yo ahora en el departamento comercial estoy solo, ¿sabes? Lo estoy impulsando yo.",
+    "llm_note": "El prospecto confirma que no tiene equipo comercial, lo que elimina la necesidad operativa actual de la herramienta."
+  },
+  {
+    "call_id": "484883906757",
+    "company": "REGUSA",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "process_control",
+    "quote": "realmente pues me lo controlo yo, ¿sabes? No, no, no tengo a nadie que controlar.",
+    "llm_note": "Confirma que no hay fricción en la actualización del CRM porque no hay delegación de tareas."
+  },
+  {
+    "call_id": "484961150154",
+    "company": "Nomad Solar",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "Sí, eso eso son cosas que suelen pasar.",
+    "llm_note": "Valida que el problema de la carga de CRM existe en su entorno actual."
+  },
+  {
+    "call_id": "485045051597",
+    "company": "Evolf, a Merkle solution",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "other",
+    "quote": "estoy en el tema profesional cambiando",
+    "llm_note": "El prospecto confirma que está en un proceso de cambio de empresa."
+  },
+  {
+    "call_id": "485259923681",
+    "company": "Hallon_es",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "other",
+    "quote": "nosotros estamos en una fase también muy inicial de de nuestro proyecto",
+    "llm_note": "El prospecto revela el estado de madurez de su empresa (early stage)."
+  },
+  {
+    "call_id": "485259956433",
+    "company": "InmoCaixa",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "yo ahora no estoy, o sea, ya no estoy en en en la empresa en la que estaba",
+    "llm_note": "El prospecto confirma un cambio de rol/empresa, lo que rompe el fit para la prospección actual."
+  },
+  {
+    "call_id": "485267121344",
+    "company": "V-Valley España - enhancing your business",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "tenemos nuestro propio desarrollo de de CRM y nuestros propios protocolos.",
+    "llm_note": "El prospecto utiliza un CRM propietario, no una solución comercial estándar."
+  },
+  {
+    "call_id": "485267121344",
+    "company": "V-Valley España - enhancing your business",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "cuando tenemos una reunión, acabamos la reunión, simplemente le damos un mensaje de WhatsApp y automáticamente el CRM se actualiza.",
+    "llm_note": "Evidencia clara de un flujo de trabajo automatizado mediante voz y WhatsApp ya implementado."
+  },
+  {
+    "call_id": "485267621053",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "nosotros en automoción trabajamos por desgracia con muchos CRMs obligatorios de la marca... ese CRM es totalmente opaco. Es decir, no se puede acceder... no se permiten las integraciones.",
+    "llm_note": "Describe la imposibilidad técnica de integrar herramientas externas debido a políticas de marca."
+  },
+  {
+    "call_id": "485267621053",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "nosotros tenemos 25 CRMs distintos y después tenemos un DMS",
+    "llm_note": "Detalla la complejidad operativa y la fragmentación de su stack tecnológico."
+  },
+  {
+    "call_id": "485267621053",
+    "company": "Autovidal",
+    "sector": "auto_mobility",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "Ellos tienen unos protocolos de seguridad, de ciberseguridad y eso es lo primero que nos dicen, no hay integración, está prohibido",
+    "llm_note": "Barrera técnica y legal insalvable para el producto de Vocify."
+  },
+  {
+    "call_id": "485268191470",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "el equipo de desarrollo de negocio no trabaja con cliente final, trabajamos todo a través de partners",
+    "llm_note": "Define su modelo de negocio indirecto."
+  },
+  {
+    "call_id": "485268191470",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "quien se encarga de... gestionar toda esa información es el equipo de back office, que es bastante, son cuatro o cinco personas",
+    "llm_note": "Detalla quién realiza la carga de datos y el tamaño del equipo administrativo."
+  },
+  {
+    "call_id": "485268191470",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "nosotros trabajamos con HubSpot",
+    "llm_note": "Confirma el CRM utilizado."
+  },
+  {
+    "call_id": "485269554398",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "Sí, bueno, yo yo también lo llevo viendo años. Sí, ¿no? Es un problema, hombre, claro. Eh, Claro. eh clásico modus operandi de los comerciales.",
+    "llm_note": "Confirma que el problema de la carga manual de datos es un dolor persistente y reconocido en su operativa."
+  },
+  {
+    "call_id": "485269554398",
+    "company": "Quantica Renovables",
+    "sector": "energy_renewables",
+    "outcome": "meeting_booked",
+    "posture": "evaluate",
+    "type": "eval_question",
+    "quote": "Vale, bueno, sí, entiendo que obviamente con IA, con que te escuchen y rellenen, a día de hoy es posible hacer eso, está claro.",
+    "llm_note": "Valida la viabilidad técnica de la solución propuesta (IA/transcripción)."
+  },
+  {
+    "call_id": "485285274818",
+    "company": "Girbau",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "tema de Salesforce",
+    "llm_note": "Confirma que utilizan Salesforce como CRM principal."
+  },
+  {
+    "call_id": "485286027476",
+    "company": "Top Cable",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "nosotros el CRM que tenemos es propio, es un sistema hecho por nosotros.",
+    "llm_note": "El prospecto confirma que utilizan un desarrollo a medida (in-house), lo cual es un factor crítico de integración."
+  },
+  {
+    "call_id": "485306821878",
+    "company": "Zeppo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "en el equipo hay un BDR manager eh que va, justo acaba de entrar y está un poco manejando ahora más esto y luego yo también llevo pues eh el equipo de Account Executives",
+    "llm_note": "Define claramente la jerarquía y los responsables de la operación comercial."
+  },
+  {
+    "call_id": "485306821878",
+    "company": "Zeppo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "buying_process",
+    "quote": "a partir del 22, 23, 23 mejor... esta semana imposible y semana que viene 20, 21 tampoco, y 22 tampoco",
+    "llm_note": "El prospecto tiene una agenda muy cargada y define una ventana temporal específica para la evaluación."
+  },
+  {
+    "call_id": "485459633392",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "nosotros es un equipo pequeño... no es una venta de consumo ni ni una venta rápida... su cartera de clientes no es muy grande.",
+    "llm_note": "Define el tamaño y la naturaleza de su ciclo de venta."
+  },
+  {
+    "call_id": "485459633392",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "somos desarrolladores de software, no utilizamos ni un estándar, de hecho, nuestro propio CRM... grabamos en voz, nos pasan las cosas, directos... con un agente lo transcribimos.",
+    "llm_note": "Detalla su stack tecnológico: CRM propio y proceso manual de transcripción por agentes."
+  },
+  {
+    "call_id": "485459633392",
+    "company": "Grupo Quiter",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "tenemos 30, 40 operaciones así más o menos abiertas... prácticamente mentalmente las tengo controladas todas.",
+    "llm_note": "Volumen de negocio bajo que justifica su falta de necesidad de automatización avanzada."
+  },
+  {
+    "call_id": "485460060362",
+    "company": "EAVE",
+    "sector": "energy_renewables",
+    "outcome": "gatekeeper_redirect",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "nosotros ahora mismo somos muy poquitos y el todo lo que hacemos es inbound y y self service, no no tenemos equipo comercial",
+    "llm_note": "El prospecto define claramente su modelo operativo y la ausencia de equipo comercial, lo cual es un fit_break directo para Vocify."
+  },
+  {
+    "call_id": "485460220131",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "en la actual no, porque llevo tres días",
+    "llm_note": "El prospecto es nuevo en la posición, lo que explica su falta de contexto operativo actual."
+  },
+  {
+    "call_id": "485460220131",
+    "company": "Powy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "type": "budget",
+    "quote": "es totalmente startup que todo el presupuesto va para para crecimiento",
+    "llm_note": "Contexto financiero: empresa en fase de crecimiento con presupuesto enfocado a expansión, no necesariamente a herramientas de eficiencia."
+  },
+  {
+    "call_id": "485467454686",
+    "company": "Sonpura",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "donde estoy ahora no tenemos ni CRM, imagínate.",
+    "llm_note": "Evidencia operativa clara: carecen de software de gestión comercial."
+  },
+  {
+    "call_id": "485467454686",
+    "company": "Sonpura",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "estamos considerando hacer algo, pero pero no tenemos ni CRM.",
+    "llm_note": "Indica que están en una fase de evaluación interna para implementar herramientas de gestión."
+  },
+  {
+    "call_id": "485467559115",
+    "company": "Ecoforest",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "acabamos de implantamos el CRM hace poco y estamos en ese proceso de aprendizaje",
+    "llm_note": "Etapa actual de madurez tecnológica."
+  },
+  {
+    "call_id": "485467559115",
+    "company": "Ecoforest",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Es, es HubSpot",
+    "llm_note": "Confirmación del stack tecnológico."
+  },
+  {
+    "call_id": "485467559115",
+    "company": "Ecoforest",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "ya no solo depende un poco del departamento comercial, sino ya entra también pues marketing y demás",
+    "llm_note": "Estructura de decisión compleja y multifuncional."
+  },
+  {
+    "call_id": "485468002517",
+    "company": "JSC Ingenium",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "buying_process",
+    "quote": "me imagino que aquí no sé si habría algún tipo de pliego, RCP o similar, ¿vale? Para que os consideren, ¿vale? Para futuras licitaciones.",
+    "llm_note": "El prospecto revela que su empresa opera bajo procesos de compra corporativos rígidos (licitaciones/pliegos)."
+  },
+  {
+    "call_id": "485468650698",
+    "company": "Etxetar",
+    "sector": "manufacturing_industrial",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "other",
+    "quote": "mañana está todavía el cliente aquí. Y la semana que viene tengo chinos",
+    "llm_note": "Evidencia de un modelo de negocio que requiere atención presencial intensiva con clientes internacionales."
+  },
+  {
+    "call_id": "485474931922",
+    "company": "Solfy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "pain",
+    "quote": "ya hemos pasado esa fase de de estar detrás de ellos y ahora ya lo lo gestionan bien. Pero me ha costado mucho, la verdad.",
+    "llm_note": "Confirma dolor histórico en la adopción del CRM por parte del equipo comercial."
+  },
+  {
+    "call_id": "485474931922",
+    "company": "Solfy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "yo ya no soy el director comercial, yo ahora estoy en operaciones",
+    "llm_note": "Clarificación de su rol actual y falta de autoridad directa sobre el proceso comercial."
+  },
+  {
+    "call_id": "485474931922",
+    "company": "Solfy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "deberías de de hablarlo con con Atomic, que son los que nos llevan todas las automatizaciones.",
+    "llm_note": "Identifica a un tercero externo como el decisor técnico/implementador."
+  },
+  {
+    "call_id": "485474931922",
+    "company": "Solfy",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Con HubSpot.",
+    "llm_note": "Confirmación del stack tecnológico."
+  },
+  {
+    "call_id": "486484709621",
+    "company": "Bizneo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "la feature esta que comentaste de que cuando acabe la llamada salgan los campos, eso que era lo más importante para ti, ya está metida",
+    "llm_note": "El prospecto tenía un problema operativo claro (picar datos tras llamada) que era un bloqueador para la adopción."
+  },
+  {
+    "call_id": "486484709621",
+    "company": "Bizneo",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "yo se lo digo a Pau esto",
+    "llm_note": "Identifica a Pau como parte del proceso de decisión o influencia."
+  },
+  {
+    "call_id": "486551282935",
+    "company": "What's Up!",
+    "sector": "education_training",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "Sí.",
+    "llm_note": "Confirma el uso de un CRM, aunque no especifica cuál."
+  },
+  {
+    "call_id": "486554505444",
+    "company": "Voxel, an Amadeus company",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "yo formo parte de la empresa donde todos los sistemas ya hm los gestionamos internamente.",
+    "llm_note": "Indica que tienen un proceso de gestión de sistemas centralizado/interno, aunque es vago."
+  },
+  {
+    "call_id": "486676157676",
+    "company": "Apen Soluciones Informáticas",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "hemos hecho una integración con otra solución también que tiene IA y también adaptada al CRM",
+    "llm_note": "Confirma que ya tienen una solución de IA integrada en su CRM actual."
+  },
+  {
+    "call_id": "486676157676",
+    "company": "Apen Soluciones Informáticas",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Ah, es manualmente, pero las graba y te las deja en el CRM y con eso tenemos suficiente.",
+    "llm_note": "Describe su flujo actual: grabación manual que se vuelca al CRM, lo cual consideran suficiente."
+  },
+  {
+    "call_id": "486677178586",
+    "company": "Valley Advanced Solutions España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "muchos muchos trabajan con con Excel, entonces ya lo actualizarán más tarde",
+    "llm_note": "El prospecto confirma una realidad operativa común en equipos comerciales (uso de Excel y falta de actualización en tiempo real)."
+  },
+  {
+    "call_id": "486677178586",
+    "company": "Valley Advanced Solutions España",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "La verdad, si te digo la verdad, estoy en búsqueda activa de trabajo.",
+    "llm_note": "El prospecto confirma que no tiene capacidad de decisión ni rol actual en la empresa."
+  },
+  {
+    "call_id": "487973686471",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "tenemos Salesforce como CRM, lo están actualizando una versión nueva",
+    "llm_note": "Evidencia de stack tecnológico y proceso de migración/actualización en curso."
+  },
+  {
+    "call_id": "487973686471",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "han conectado Salesforce con SAP",
+    "llm_note": "Evidencia de integración compleja entre sistemas core."
+  },
+  {
+    "call_id": "487973686471",
+    "company": "Synthesia Technology Group",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "buying_process",
+    "quote": "la decisión está hecha, lo llevan haciendo hace tiempo",
+    "llm_note": "Evidencia de que el ciclo de compra está cerrado y el proyecto en fase de ejecución."
+  },
+  {
+    "call_id": "487975557339",
+    "company": "Paymentology",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "Me cuadra porque es que eso es lo que hago yo en los eventos eh tal cual, hago un voice note que se lo mando a un pavo de mi equipo y es el que me lo hace eso",
+    "llm_note": "Evidencia clara de un proceso manual ineficiente que el producto puede automatizar."
+  },
+  {
+    "call_id": "487975557339",
+    "company": "Paymentology",
+    "sector": "financial_insurance",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "Ella es la que contrata las porque luego las utiliza ella para es la de marketing, es la CMO",
+    "llm_note": "Identifica al decisor real y el departamento donde reside el presupuesto (Marketing)."
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "trabajamos con Salesforce",
+    "llm_note": "Confirmación del CRM utilizado."
+  },
+  {
+    "call_id": "488274200809",
+    "company": "Elmya Instalaciones",
+    "sector": "energy_renewables",
+    "outcome": "send_email",
+    "posture": "delay",
+    "type": "buying_process",
+    "quote": "estas integraciones y más lo a través lo lo digamos, lo que hacen es a través de sistemas que es nuestro departamento y ellos son los que valoran las necesidades y demás.",
+    "llm_note": "Identifica que el departamento de sistemas es el gatekeeper/decisor técnico para integraciones."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "team_structure",
+    "quote": "yo tengo a mi cargo cuatro comerciales, tres Hunters y un Farmer",
+    "llm_note": "Define claramente el tamaño y rol del equipo comercial."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "HubSpot",
+    "llm_note": "Identifica el CRM actual."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "tenemos una serie de un template... hacemos un copy-paste en la nota de la reunión... lo compartimos en un canal de Teams",
+    "llm_note": "Describe el flujo de trabajo actual y la necesidad de visibilidad interdepartamental."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "process_control",
+    "quote": "el equipo comercial mío hace end-to-end desde la prospección... hasta el cierre",
+    "llm_note": "Explica la carga de trabajo y por qué el tiempo es limitado."
+  },
+  {
+    "call_id": "488614883545",
+    "company": "PROEDUCA",
+    "sector": "education_training",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "concatenan ellos tres reuniones seguidas y a lo mejor cuando van a hacer el debrief de la primera, ya no lo tienen fresca la información",
+    "llm_note": "Identifica el problema real: pérdida de datos por latencia en el registro tras reuniones consecutivas."
+  },
+  {
+    "call_id": "489039619303",
+    "company": "Now Health",
+    "sector": "financial_insurance",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "lo tenemos todo centralizado, somos una empresa internacional y lo llevan desde Dubái",
+    "llm_note": "Indica que la toma de decisiones y la gestión del stack tecnológico no reside en la oficina local."
+  },
+  {
+    "call_id": "489040849128",
+    "company": "Pulverizadores Fede",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "no tenemos CRM y no no no estamos trabajando con eso.",
+    "llm_note": "El prospecto declara explícitamente la ausencia de un sistema de gestión de clientes, lo cual invalida el fit del producto."
+  },
+  {
+    "call_id": "489041038569",
+    "company": "Gosbi Pet Food",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "soy responsable de un pequeño equipo comercial en Madrid",
+    "llm_note": "Define su rol y alcance dentro de la organización."
+  },
+  {
+    "call_id": "489784255680",
+    "company": "T2O Media",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "vamos con con HubSpot bastante bien",
+    "llm_note": "Confirma el uso de HubSpot como CRM principal."
+  },
+  {
+    "call_id": "489784255680",
+    "company": "T2O Media",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "no hay 10 reuniones diarias ni ni ni muchísimo menos... el modelo de ventas es un modelo más consultivo y de de de gran account",
+    "llm_note": "Define su operativa: bajo volumen de reuniones, ciclo consultivo, enfoque en grandes cuentas."
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "type": "stack_crm",
+    "quote": "No, tenemos utilizamos Vtiger",
+    "llm_note": "Identificación clara del CRM actual."
+  },
+  {
+    "call_id": "489790416064",
+    "company": "KEYTER",
+    "sector": "manufacturing_industrial",
+    "outcome": "send_email",
+    "posture": "evaluate",
+    "type": "pain",
+    "quote": "me parece más interesante para la compañera de servicio que para la parte comercial. Eh, para para tema de partes de servicio y demás, ¿no? Que muchas veces requieren requieren de no salir del salir del del la parte de trabajo",
+    "llm_note": "Identifica un caso de uso operativo real: técnicos de campo que necesitan reportar sin abandonar su tarea."
+  },
+  {
+    "call_id": "489801151707",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "buying_process",
+    "quote": "nosotros al ser institución, cualquier tema que hagamos tiene que ir a través de concursos.",
+    "llm_note": "El prospecto define claramente el proceso de adquisición (licitación pública)."
+  },
+  {
+    "call_id": "489801151707",
+    "company": "Fira de Barcelona",
+    "sector": "travel_leisure",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "todo esto está derivado a TIC. Entonces, para poder, no es que me lo propongas a mí, sino que igual esto tendrías que hablar con gente de TIC dentro de Fira",
+    "llm_note": "Identifica al departamento de TI como el decisor técnico y gatekeeper."
+  },
+  {
+    "call_id": "490013148358",
+    "company": "CTAIMA",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "además estamos implantando Salesforce ahora.",
+    "llm_note": "Evidencia operativa clara: están en proceso de migración o implementación de Salesforce."
+  },
+  {
+    "call_id": "490344271056",
+    "company": "Hikvision Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "nosotros no registramos nada de eso. Sí, pero solamente para proyectos y cosas así.",
+    "llm_note": "Evidencia clara de que el CRM no se usa para el ciclo de ventas."
+  },
+  {
+    "call_id": "490344271056",
+    "company": "Hikvision Iberia",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "Tenemos unos clientes muy concisos, muy pocas cuentas y es todo muy muy muy pequeño",
+    "llm_note": "Define el tamaño de la operación y el volumen de cuentas, lo que invalida el caso de uso de Vocify."
+  },
+  {
+    "call_id": "490344399056",
+    "company": "Amenitiz",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "evaluate",
+    "type": "other",
+    "quote": "Os os conozco, creo, ¿eh?",
+    "llm_note": "El prospecto indica conocimiento previo de la marca, lo cual es un dato operativo relevante para el seguimiento."
+  },
+  {
+    "call_id": "490347052231",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "ahora mismo estamos con cambios también precisamente en el equipo comercial.",
+    "llm_note": "Indica inestabilidad o reestructuración interna que afecta la prioridad de adopción de herramientas."
+  },
+  {
+    "call_id": "490347052231",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "stack_crm",
+    "quote": "De forma manual y también con IA.",
+    "llm_note": "Confirma que ya tienen un stack tecnológico híbrido implementado."
+  },
+  {
+    "call_id": "490347052231",
+    "company": "GM Technology Es",
+    "sector": "it_saas_consulting",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "Lo lleva, lo lleva, lo lleva, lo lleva sistemas, no te sabría decir qué qué qué aplicaciones son las que están utilizando",
+    "llm_note": "El prospecto no es el decisor técnico ni el usuario final del stack de ventas."
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "stack_crm",
+    "quote": "Estamos moviéndonos a, a Salesforce.",
+    "llm_note": "Evidencia clara de migración tecnológica en curso."
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "pain",
+    "quote": "El que tenemos se hace todo muy manual.",
+    "llm_note": "Identificación del problema operativo actual (carga manual de datos)."
+  },
+  {
+    "call_id": "490466830522",
+    "company": "Exclusive Networks España",
+    "sector": "it_saas_consulting",
+    "outcome": "callback_scheduled",
+    "posture": "delay",
+    "type": "budget",
+    "quote": "No van a invertir ni van a comprar nada... nos iríamos al año que viene.",
+    "llm_note": "Restricción presupuestaria y temporal confirmada por el ciclo de decisión del grupo."
+  },
+  {
+    "call_id": "490485507259",
+    "company": "SferaOne",
+    "sector": "energy_renewables",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "nosotros... no trabajamos con un CRM, ¿vale? Y son muy pocos proyectos de importe muy grande",
+    "llm_note": "El prospecto explica su modelo operativo (proyectos grandes, baja frecuencia) que justifica la ausencia de CRM, invalidando el caso de uso de Vocify."
+  },
+  {
+    "call_id": "491317511379",
+    "company": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "Tenemos una oficina técnica de proyectos, que lo que hacemos es hay una persona que se encarga de que eso se lleve a cabo.",
+    "llm_note": "Estructura operativa definida para la gestión de datos."
+  },
+  {
+    "call_id": "491317511379",
+    "company": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "Tenemos un SDR que se dedica solo a eso, solo a eso.",
+    "llm_note": "Confirmación de rol dedicado a la entrada de datos en CRM."
+  },
+  {
+    "call_id": "491317511379",
+    "company": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "Nosotros trabajamos con los usuarios finales, no es B2B, sino es B2C, o sea, y trabajamos con gran cuenta.",
+    "llm_note": "El modelo de negocio B2C de gran cuenta invalida el caso de uso de alta frecuencia de Vocify."
+  },
+  {
+    "call_id": "491317511379",
+    "company": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "Se saca dos, tres leads al día como mucho.",
+    "llm_note": "Volumen operativo bajo que justifica el proceso manual actual."
+  },
+  {
+    "call_id": "491672633576",
+    "company": "Interempresas",
+    "sector": "it_saas_consulting",
+    "outcome": "send_email",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "nosotros ya estamos en conversaciones con automatizaciones, eh, más en base a lo que tú me estás explicando, de CRM",
+    "llm_note": "Confirma que la empresa tiene un proyecto activo de automatización de CRM."
+  },
+  {
+    "call_id": "494477333703",
+    "company": "Aryan Comunicaciones.S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "stack_crm",
+    "quote": "nosotros usamos de estos de de la nube, el tipo Pipedrive, Table y si te sirve de herramienta, pues los de estos que hay 20.000.",
+    "llm_note": "Confirma el uso de herramientas en la nube como Pipedrive."
+  },
+  {
+    "call_id": "494477333703",
+    "company": "Aryan Comunicaciones.S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "process_control",
+    "quote": "Al final es hacer unos parámetros muy sistematizados de llamada, visita, reunión, demo, pedido y fuera",
+    "llm_note": "Describe un proceso comercial muy simplificado y poco intensivo en datos."
+  },
+  {
+    "call_id": "494477333703",
+    "company": "Aryan Comunicaciones.S.A.",
+    "sector": "it_saas_consulting",
+    "outcome": "not_interested",
+    "posture": "kill",
+    "type": "team_structure",
+    "quote": "Hacemos una empresa muy grande, al final los veo aquí a todos a mi alrededor",
+    "llm_note": "Indica una estructura de equipo presencial y centralizada."
+  },
+  {
+    "call_id": "496813562076",
+    "company": "Hidroconta",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "team_structure",
+    "quote": "María Ruano, la persona que lleva todo el tema de CRM y de control comercial en Hidroconta.",
+    "llm_note": "Identifica a la persona responsable del stack tecnológico y control comercial."
+  },
+  {
+    "call_id": "496813562076",
+    "company": "Hidroconta",
+    "sector": "manufacturing_industrial",
+    "outcome": "gatekeeper_redirect",
+    "posture": "champion_no_authority",
+    "type": "process_control",
+    "quote": "Ella está en horario matutino, de 8 a 12.",
+    "llm_note": "Aporta información operativa sobre la disponibilidad de la persona clave."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "fit_break",
+    "quote": "nosotros ahora mismo no estamos interesados... nosotros es todo online, o sea, los pisos que vendemos y tal, es todo online. No no no tenemos a gente por la calle a día de hoy",
+    "llm_note": "El prospecto identifica que su modelo de venta es 100% online, lo que disminuye la necesidad de captura de datos en movilidad."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "estamos con HubSpot, sí.",
+    "llm_note": "Confirmación de stack tecnológico."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "hacemos Google Meet para videollamada y entonces con Piper AI ahí nos coge las notas y las traslada al CRM.",
+    "llm_note": "Detalle operativo: ya utilizan una herramienta de IA (Piper AI) para automatizar el volcado de notas desde videollamadas."
+  },
+  {
+    "call_id": "497112473827",
+    "company": "PropHero",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "las llamadas telefónicas las hacemos a través de HubSpot.",
+    "llm_note": "Detalle operativo sobre el canal de voz."
+  },
+  {
+    "call_id": "497350575347",
+    "company": "Comprarcasa la Red Inmobiliaria",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "nosotros somos una empresa donde somos casi 500 personas... tenemos nuestro departamento, es decir, con Inmovilla, que aparte soy socio fundador",
+    "llm_note": "Identifica el CRM (Inmovilla) y su rol como socio fundador, lo cual valida su autoridad."
+  },
+  {
+    "call_id": "497350575347",
+    "company": "Comprarcasa la Red Inmobiliaria",
+    "sector": "real_estate",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "tenemos cada semana... para todos los comerciales de la red, que están entre 1,500, 1,600 comerciales... tenemos cursos que le hacemos para ellos",
+    "llm_note": "Aporta datos reales sobre el tamaño del equipo comercial y su metodología de formación interna."
+  },
+  {
+    "call_id": "497694669048",
+    "company": "LATI Benefit Corporation",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "team_structure",
+    "quote": "el volum de la meva empresa són tres comercials",
+    "llm_note": "Tamaño del equipo comercial definido."
+  },
+  {
+    "call_id": "497694669048",
+    "company": "LATI Benefit Corporation",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "process_control",
+    "quote": "som purament una filial de d'un, o sigui, som una branch d'una empresa italiana on està tot centralitzat. Nosaltres no tenim autonomia ni per triar res.",
+    "llm_note": "Evidencia clara de falta de autoridad de compra y dependencia de la matriz."
+  },
+  {
+    "call_id": "497694669048",
+    "company": "LATI Benefit Corporation",
+    "sector": "manufacturing_industrial",
+    "outcome": "not_interested",
+    "posture": "fit_break",
+    "type": "stack_crm",
+    "quote": "És que estan implementant això a Itàlia amb un amb una IA.",
+    "llm_note": "La empresa ya tiene una iniciativa de IA en curso para el CRM a nivel global."
+  }
+]

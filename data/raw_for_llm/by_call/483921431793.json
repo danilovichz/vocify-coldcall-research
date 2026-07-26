@@ -1,0 +1,100 @@
+{
+  "call_id": "483921431793",
+  "hubspot": {
+    "call_title": "Call with Alejandro Gomez Avila",
+    "contact_id": "747119148256",
+    "firstname": "Alejandro",
+    "lastname": "Gomez Avila",
+    "email": "agomez@tbsweb.es",
+    "jobtitle": "Sales Director",
+    "company_name": "Tbsweb",
+    "industry_raw": "professional training & coaching",
+    "domain": "tbsweb.es",
+    "website": "tbsweb.es",
+    "company_object_id": "423704112375"
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": "unknown",
+    "sector_final": "education_training",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está satisfecho con su solución actual y ha pospuesto la decisión a una revisión interna con sus socios tras recibir información por email.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que ya tienen un stack tecnológico muy avanzado (HubSpot, Ringover, Fathom) y procesos automatizados, delegando la decisión final a sus socios/CEO."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "estaba en medio de una reunión exponiendo, era imposible poder hablar contigo",
+        "note": "Fricción inicial por disponibilidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "en ese ámbito te garantizo que es que no nos hace falta absolutamente nada",
+        "function": "status_protect",
+        "note": "Defensa de su stack actual sin evaluar la propuesta."
+      },
+      {
+        "quote": "yo ahí poco puedo hacer",
+        "function": "handoff",
+        "note": "Desvío de responsabilidad hacia los socios/CEO."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos HubSpot... integrado con Ringover... Fathom",
+        "type": "stack_crm",
+        "note": "Detalla su stack actual de ventas y automatización."
+      },
+      {
+        "quote": "tenemos dos programadores muy muy buenos",
+        "type": "team_structure",
+        "note": "Indica capacidad técnica interna para desarrollar soluciones propias."
+      },
+      {
+        "quote": "tenemos un CMO y un director técnico, que es el que maneja todas estas cosas, junto a los CEO",
+        "type": "buying_process",
+        "note": "Identifica claramente quiénes son los decisores técnicos y estratégicos."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "tbsweb.es",
+    "fetch_ok": false,
+    "fetch_error": "thin_content",
+    "url": null,
+    "title": null,
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 7325,
+    "text": "SPEAKER: S1\nHola, buenas. Alejandro.\n\nSPEAKER: S2\nHola.\n\nSPEAKER: S1\nSí, que te había llamado antes y me dijiste que te llamara sobre las dos.\n\nSPEAKER: S2\nSí, sí, sí, perdona, es que estaba en medio de una reunión exponiendo, era imposible poder hablar contigo.\n\nSPEAKER: S1\nNada, no te preocupes y perdón por interrumpirte.\n\nSPEAKER: S2\nNada, nada, nada.\n\nSPEAKER: S1\nVale, pues mira, yo, bueno, me llamo David, te llamo porque soy el fundador de Vocify y bueno, antes que nada decirte que en verdad te llamo en frío, pero bueno, si me das 30 segundos te explico rápido. ¿Te parece?\n\nSPEAKER: S2\nVale, vale.\n\nSPEAKER: S1\nAhora mismo estoy reuniéndome con directores comerciales porque nos hemos encontrado con un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza o pierden mucho tiempo. No sé si te ha pasado o te suena eso.\n\nSPEAKER: S2\nEs que se te ha cortado un poco, no me he enterado de eh de cuando me has dicho que cuando un comercial llama al qué, perdón?\n\nSPEAKER: S1\nSí, que cuando hay una, o sea, cuando un comercial llama, cuando hay una visita o una llamada, una demo, pues los comerciales a veces se olvidan de actualizar el CRM o a veces pierden tiempo actualizándolo o o ¿Sabes lo que pasa? Que nosotros en la en la empresa en la que yo estoy, o sea, tienen eh la tecnología puntera, inteligencia artificial en todo y tenemos varios programadores que de hecho hoy lo hemos estrenado, cuando tú me has llamado estaba en esa reunión, una centralita que lo hace todo automático, es decir, no tenemos el no tenemos que depender del factor humano, digamos.\n\nSPEAKER: S1\nAh, perfecto. O sea, vale, pues entonces mira, vais a entender mejor la la herramienta que tenemos nosotros. Porque porque nosotros lo que hacemos es que en vez de tener que escribir, el comercial manda un audio de WhatsApp o aprieta un botón hablando 30 segundos, por ejemplo, y he hablado con Alejandro, tiene 3000 € de presupuesto, el próximo paso es una llamada el el viernes y el CRM se actualiza solo, además que manda emails, hace tareas.\n\nSPEAKER: S2\nEntonces, sabes lo que pasa, que nosotros tenemos HubSpot, eh que está bien, no es Salesforce, pero pero está muy bien y automáticamente, es que ni el comercial no tiene que hacer eso. Automáticamente está integrado con Ringover, que es el CTI que nosotros tenemos y bueno, que el comercial lo único que tiene que es pulsar, llamar otro día, no le interesa, cierra ganado o cuelga el teléfono, ya está, o sea, menos de un segundo y tú te metes en la ficha del cliente, por ejemplo, a posterior y te sale absolutamente todo ya escrito. Incluso te sale el enlace para que lo escuches. No tienes que hacer nada.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nO sea, que en eso estamos súper avanzados.\n\nSPEAKER: S1\nVale, no, si me parece me parece perfecto, pero o sea, igual nuestra herramienta también se podría incorporar a lo que ya tenéis, igual podríamos mejorar algo.\n\nSPEAKER: S2\nBueno, no, yo, o sea, yo nosotros estamos abiertos a cualquier mejora, pero es que en ese ámbito te garantizo que es que no nos hace falta absolutamente nada. Es que está todo ya eh que todo con inteligencia artificial, cuando vendemos por teléfono, te estoy contando, cuando vendemos por videollamada, tal como acaba la videollamada, tenemos un resumen literal de lo que he escrito sin ningún fallo, utilizamos Fathom y y tanto lo recibe el cliente como nosotros la videollamada con un informe escrito de todo y encima un resumen que te garantiza eso, que es que, bueno, cuando yo vi eso por primera vez, que fue hace un mes, o sea, un resumen espectacular de todo lo que ha pasado en la llamada sin tener que leer realmente la llamada. O sea, que es que me gustaría ayudarte, pero eh y todo lo que tenemos es puntera, hermano, súper optimizado, tenemos dos programadores muy muy buenos, es que A ver, o sea, si yo mira, cuando cuando yo hablo con empresas que ya lo tienen todo tan optimizado y con inteligencia artificial, o sea, yo lo prefiero, porque luego cuando se lo enseñamos, o sea, lo entienden mucho mejor que gente que no utiliza estas cosas, porque nosotros no es que, o sea, te vayamos a cambiar lo que tienes, que ya está bien, sino que nosotros lo que hacemos ya, o sea, incluso te hace tareas, te manda emails, te hace te hace un montón de cosas. También, o sea, actualiza, aparte de actualizar todos los campos, es que hace tareas que que luego las puedes optimizar y al fin y al cabo, aunque pienses que ya lo tienes todo, pues siempre en todas las empresas con las que hemos trabajado, siempre les hemos podido mejorar algo. Entonces, a ver, que yo No sé si quieres mándame un vídeo, una demo, algo y se lo paso, porque esto yo no lo llevo. Evidentemente tenemos un CMO y un y un director técnico, que es el que maneja todas estas cosas, junto a los CEO, ¿no? Pero que mándamelo si quieres y si no veo ahora cuando llegue a casa, que sigo trabajando, veo algo que nos puede interesar, pues te lo digo y se lo paso directamente a ellos para que hablen contigo. Yo ahí poco puedo hacer.\n\nSPEAKER: S1\nVale, y si te parece mejor, que que no es no es larga, eh, lo cuadramos en una videollamada de 10 minutos esta tarde si te parece o mañana y y lo ves, porque en un vídeo igual O sea, 10 minutos, eh, de verdad que no es más tiempo, cuando te venga bien.\n\nSPEAKER: S2\nEh, tendría que ver ahora mismo la agenda, porque mañana nos vamos de viaje. Bueno, mañana no, mañana nos vamos de viaje, pero a mitad de mañana y volvemos el viernes. Eh, algo algo que tengas preparado y en caso de que nos interese generar una videollamada sería mejor, si puede ser, ¿eh?\n\nSPEAKER: S1\nMmm. Vale, venga, pues te lo mando, pero a ver, o sea, de todas formas es que es eso, o sea, yo creo que sinceramente, explicándolo también con mis socios, pues es que en una videollamada lo vas a entender mucho mejor, porque los vídeos que tenemos pues tampoco, o sea, igual lo ves y tampoco te queda claro del todo. Entonces, es eso, o sea, no te quito tiempo, incluso estamos perdiendo Mándame, mira, mándame un mándame un mándame un correo con lo que tengas y yo te contesto eh sobre la marcha, como voy a estar con los jefes mañana con los CEO de viaje, los dos días, se lo puedo comentar por encima, pero por lo menos tener algo preparado. Y en caso afirmativo, pues le digo, no, que nos metamos los tres contigo en la reunión. Mándame lo que tengas eh intenta que sea hoy, por si puedo verlo por la noche y ya mañana cuando esté yo se lo comento por encima y si podemos buscar 10 minutos, pues te contesto sobre la marcha en el correo y te digo, mira, tienes hoy un hueco detrás de la tal hora, es que más no puedo hacer.\n\nSPEAKER: S1\nVale, pues quedamos en eso, vale.\n\nSPEAKER: S2\nVale, pues ¿Te digo mi correo?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nA Gómez @ tbs, las iniciales de la empresa Trader Business School, TBS web, web.es.\n\nSPEAKER: S1\nWeb.es. ¿Me lo puedes repetir rápido así por encima?\n\nSPEAKER: S2\nA Gómez @ tbsweb.es.\n\nSPEAKER: S1\nVale, perfecto.\n\nSPEAKER: S2\nVale, vale, pues pues quedamos en eso.\n\nSPEAKER: S1\nPues muchísimas gracias por la llamada, ¿eh?\n\nSPEAKER: S2\nNada, un placer y muy amable, de verdad.\n\nSPEAKER: S1\nGracias por todo.\n\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

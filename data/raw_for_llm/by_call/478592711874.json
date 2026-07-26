@@ -1,0 +1,70 @@
+{
+  "call_id": "478592711874",
+  "hubspot": {
+    "call_title": "Call with Javier Irazoqui",
+    "contact_id": "735875609834",
+    "firstname": "Javier",
+    "lastname": "Irazoqui",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "Oreka IT",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto no mostró interés ni validó el problema, cerrando la comunicación de forma tajante.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra dificultades técnicas para escuchar al inicio y rechaza la propuesta de valor de forma inmediata sin entrar en detalles operativos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdona. No, no te escucho. Bien.",
+        "note": "Problemas técnicos de audio al inicio de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Eh? No, es que no.",
+        "function": "status_protect",
+        "note": "Negación automática del problema planteado por el vendedor sin justificación."
+      },
+      {
+        "quote": "Vale, vale, pero no, no me interesa. Eh?",
+        "function": "kill",
+        "note": "Cierre directo de la conversación sin dar espacio a profundizar."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1997,
+    "text": "SPEAKER: S1\nSí. Déjame.\nSPEAKER: S2\nHola, Javier.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas. Soy Tony de Vocify. No sé si me ubicas.\nSPEAKER: S1\nPerdona. No, no te escucho. Bien.\nSPEAKER: S2\nSoy. Soy Tony de Vocify. No sé si me lo digas.\nSPEAKER: S1\nEs que. No, no te he oído bien. Perdona. Qué?\nSPEAKER: S2\nEres quien Tony de Boy se vaya.\nSPEAKER: S1\nNo, no.\nSPEAKER: S2\nNo. No te preocupes. Mira, antes de nada, quería decir que te llamo en frío. Más que nada, te lo digo porque sé que no te gusta recibir estas llamadas ni tampoco hacerlas. Pero si tienes 30 segundos. Si no te encaja, cortamos.\nSPEAKER: S1\nA ver, cuéntame.\nSPEAKER: S2\nAh, perfecto. Mira, estoy reuniéndome con directores comerciales de tu sector porque nos hemos encontrado que hay un gran problema y es bastante común en todas las empresas. Y de hecho yo trabajaba anteriormente en alguna de estas. Y es básicamente cuando hay alguna visita, una llamada o una demo o cualquier interacción con algún cliente. A muchos comerciales se les olvida actualizar el CRM o directamente por pereza no lo hacen. No sé si también te pasa.\nSPEAKER: S1\nEh? No, es que no.\nSPEAKER: S2\nNo te pasa. Vale, entonces ahí es donde nos encontramos con el segundo tipo de empresas, que son las que ponen muchísimo tiempo en actualizar el CRM. Y al final, pues con los cálculos que nosotros hemos hecho con nuestra base de datos, hemos tenido unos resultados de igual 4 a 5 horas semanales. Simplemente trabaja rellenando campos en el CRM. Entonces lo que estamos haciendo nosotros es intentar pasar de en vez de escribir con un simple mensaje de WhatsApp, un audio de WhatsApp o apretando una simple tecla en el ordenador, pues puedas rellenar el Excel. Se actualiza todo automáticamente con voz, digamos. Entonces lo que conseguimos así es reducir en un 90% el tiempo de Hamming.\nSPEAKER: S1\nVale, vale, pero no, no me interesa. Eh?\nSPEAKER: S2\nDe acuerdo. De acuerdo, entonces.\nSPEAKER: S1\nVenga. Gracias. Hasta luego. Adiós.\nSPEAKER: S2\nMuchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

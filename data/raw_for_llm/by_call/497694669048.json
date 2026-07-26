@@ -1,0 +1,85 @@
+{
+  "call_id": "497694669048",
+  "hubspot": {
+    "call_title": "Call with Marta Clotet",
+    "contact_id": "747152425171",
+    "firstname": "Marta",
+    "lastname": "Clotet",
+    "email": null,
+    "jobtitle": "Sales Director - LATI ES",
+    "company_name": "LATI Benefit Corporation",
+    "industry_raw": "plastics",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "La prospecto carece de autonomía para decidir herramientas y la matriz ya está ejecutando una solución corporativa para el problema planteado.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que su equipo es pequeño (3 comerciales), que no tienen autonomía al ser una filial de una empresa italiana y que la matriz ya está implementando una solución de IA para el CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ah, perdona, torna-m'ho a dir, és que estava, estava com amb el telèfon i no m'he entès.",
+        "note": "Fricción inicial por mala calidad de audio y falta de contexto."
+      },
+      {
+        "quote": "Sí, digues, digues, però és que se sent fatal, eh?",
+        "note": "Queja sobre la calidad de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "aquí a Espanya som tres i no tenim cap problema per mantenir el CRM, perquè tampoc és tan difícil.",
+        "function": "status_protect",
+        "note": "Minimización del problema para evitar la venta, contradiciendo la realidad operativa de que ya están buscando soluciones de IA."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "el volum de la meva empresa són tres comercials",
+        "type": "team_structure",
+        "note": "Tamaño del equipo comercial definido."
+      },
+      {
+        "quote": "som purament una filial de d'un, o sigui, som una branch d'una empresa italiana on està tot centralitzat. Nosaltres no tenim autonomia ni per triar res.",
+        "type": "process_control",
+        "note": "Evidencia clara de falta de autoridad de compra y dependencia de la matriz."
+      },
+      {
+        "quote": "És que estan implementant això a Itàlia amb un amb una IA.",
+        "type": "stack_crm",
+        "note": "La empresa ya tiene una iniciativa de IA en curso para el CRM a nivel global."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3302,
+    "text": "SPEAKER: S1\nDigui?\n\nSPEAKER: S2\nHola, Marta?\n\nSPEAKER: S1\nSí, hola.\n\nSPEAKER: S2\nHola, Marta, sóc el Toni, fundador de Vocify. No sé si m'ubiques ara mateix.\n\nSPEAKER: S1\nAh, perdona, torna-m'ho a dir, és que estava, estava com amb el telèfon i no m'he entès. Digues, digues.\n\nSPEAKER: S2\nDisculpa. El Toni?\n\nSPEAKER: S1\nToni, fundador de Vocify.\n\nSPEAKER: S2\nNo sé si m'ubiques ara mateix per LinkedIn o per algun mail que t'hagi enviat, Marta.\n\nSPEAKER: S1\nToni de què? M'ho pots dir més a poc a poc?\n\nSPEAKER: S2\nEl fundador de Vocify.\n\nSPEAKER: S1\nNo, no ho sé, no, potser sí que ho he vist.\n\nSPEAKER: S2\nNo sé, no et preocupis, no et preocupis. Mira, Marta, t'ho dic d'entrada, això és una trucada en fred. T'ho dic d'entrada perquè sé que no t'agrada rebre aquest tipus de trucades. Jo tampoc sóc molt fan de fer-les, però no et vull treure 30 segons, Marta.\n\nSPEAKER: S1\nSí, digues, digues, però és que se sent fatal, eh?\n\nSPEAKER: S2\nOstres.\n\nSPEAKER: S1\nBueno. Vale, vale, digues, digues.\n\nSPEAKER: S2\nFaig sento regular, digues, digues.\n\nSPEAKER: S1\nDisculpi. Eh, mira, més que res he trucat perquè les últimes dues setmanes m'he estat reunint amb diversos eh, directors eh, comercials, eh, mànagers eh, de la teva indústria, perquè bueno, jo també he treballat com a director, he treballat com a comercial, i és que totes les empreses a les que he pogut treballar i he pogut veure, he vist un problema que semblava bastant comú, i és que els comercials, a l'hora de omplir el CRM, o s'obliden de fer-ho, o ho deixen per més tard, o no ho fan per mandra. Aleshores, Marta, jo volia preguntar si això és un problema que tu has pogut veure a la teva empresa.\n\nSPEAKER: S1\nEscolta, eh, és que tu saps que el volum de la meva empresa són tres comercials, eh? I, per tant, el el CRM és rejatabla i jo també. Saps? Però és que a part, a part, eh, eh, nosaltres som purament una filial de d'un, o sigui, som una branch d'una empresa italiana on està tot centralitzat. Nosaltres no tenim autonomia ni per triar res.\n\nSPEAKER: S2\nD'acord. Bueno, nosaltres, a veure, lo de molta gent em pregunta, no? Si estem venent un un CRM. Però nosaltres no no no estaríem canviant de cap. Això lo que nosaltres més que res aportem és facilitats als comercials o a les persones que estiguin omplint el CRM, perquè ho facin d'una forma més fàcil. És a dir, eh, amb la nostra eina, doncs, podries, eh, bàsicament enviar un missatge de 10, a l'estil, l'acabo de parlar amb la Marta, m'ha dit això.\n\nSPEAKER: S1\nÉs que estan implementant això a Itàlia amb un amb una IA.\n\nSPEAKER: S2\nD'acord, o sigui, ja ja ho estan fent la matriu.\n\nSPEAKER: S1\nSí. Vam anar, vam tenir una reunió a l'abril i ens van dir que estaven modificant el CRM per incorporar una IA per facilitar la, eh, eh, fer-lo. Que de totes maneres, ja et dic, que aquí a Espanya som tres i no tenim cap problema per mantenir el CRM, perquè tampoc és tan difícil. Saps? Però, però realment, ja et dic, o sigui, no, no ens deixaran implementar un un un afegit per per fer una gestió de CRM, perquè l'estan intentant implementar ells a nivell global de grup.\n\nSPEAKER: S2\nD'acord. D'acord, Marta. Doncs, doncs és moltíssima gràcies.\n\nSPEAKER: S1\nDe res, home, que tinguis sort. Vale.\n\nSPEAKER: S2\nMoltes gràcies. Adéu.\n\nSPEAKER: S1\nVinga, que vagi bé, adéu."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

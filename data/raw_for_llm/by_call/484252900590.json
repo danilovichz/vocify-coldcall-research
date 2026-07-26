@@ -1,0 +1,97 @@
+{
+  "call_id": "484252900590",
+  "hubspot": {
+    "call_title": "Call with Jonathan Vega Diaz",
+    "contact_id": "747124519100",
+    "firstname": "Jonathan",
+    "lastname": "Vega Diaz",
+    "email": "jonathan.vega@sequra.com",
+    "jobtitle": "Head of Sales SeQura | Business Development Manager",
+    "company_name": "Sequra",
+    "industry_raw": "financial services",
+    "domain": "sequra.com",
+    "website": "sequra.com",
+    "company_object_id": "423694976232"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "financial_insurance",
+    "sector_final": "financial_insurance",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto reconoce el valor pero delega la decisión técnica y operativa en el departamento de marketing.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite el problema de actualización de CRM pero deriva la decisión a una responsable de marketing (Mirella) debido a una implementación reciente con HubSpot."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Sí, pero hazme un resumen, please, porque o sea, pronto pronto entraré a una reunión.",
+        "note": "Fricción temporal estándar para acortar la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo preferiría que se lo comentaras directamente a ella.",
+        "function": "handoff",
+        "note": "El prospecto se quita la responsabilidad de encima delegando en marketing."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros justo acabamos de firmar un acuerdo con HubSpot. Y y en y de hecho tenemos gente de ellos externa que ahora mismo nos está customizando todo.",
+        "type": "stack_crm",
+        "note": "Evidencia clara de proceso de implementación activa y stack tecnológico (HubSpot)."
+      },
+      {
+        "quote": "La persona que lleva todo esto eh está desde el equipo de marketing, que se llama Mirella Fernández.",
+        "type": "team_structure",
+        "note": "Identificación del decisor operativo/funcional para el CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento implícito de la fricción en el CRM al no negar el problema planteado por el vendedor."
+    ]
+  },
+  "web_enrich": {
+    "domain": "sequra.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://sequra.com/",
+    "title": "Compra y paga a plazos en tus tiendas favoritas - seQura",
+    "meta": "Financia tus compras online con seQura. Compra ahora y paga a plazos, sin papeleo y sin intereses ocultos en cómodas cuotas. Rápido y seguro.",
+    "what_they_sell_llm": "Ofrecen soluciones de pago a plazos, financiación de compras y servicios de protección de pagos para consumidores en comercios online.",
+    "sector_web_llm": "financial_insurance",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Compra y paga a plazos en tus tiendas favoritas",
+      "Financia tus compras online con seQura",
+      "Para empresas",
+      "añadir la protección de pagos para cubrirte frente a desempleo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3273,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nBuenas, ¿hablo con Jonathan?\nSPEAKER: S1\nSí, yo mismo.\nSPEAKER: S2\nJonathan, soy David, fundador de Vocify. No sé si me ubicas ahora de LinkedIn o de mail.\nSPEAKER: S1\nSí, sí, sí.\nSPEAKER: S2\nSí, eh, pero ¿y ya habíamos hablado antes? Es que como hablo con tanta gente al día.\nSPEAKER: S1\nYo creo que no.\nSPEAKER: S2\nAh, vale, pues mira, te explico para lo que te llamo, porque es que, bueno, antes que nada decirte que te estoy llamando en frío, pero es que no me gusta hacer estas llamadas, pero si me das 30 segundos te explico, ¿te parece?\nSPEAKER: S1\nSí, pero hazme un resumen, please, porque o sea, pronto pronto entraré a una reunión.\nSPEAKER: S2\nTe lo te lo digo súper rápido, mira.\nSPEAKER: S1\nVenga.\nSPEAKER: S2\nO sea, yo ahora, mira, me estoy reuniendo con directores comerciales porque nos hemos encontrado con un problema que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o muchas veces no lo actualizan porque les da pereza. No sé si te suena esto.\nSPEAKER: S1\nSí. Lo único lo único que nosotros justo acabamos de firmar un acuerdo con HubSpot.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nY y en y de hecho tenemos gente de ellos externa que ahora mismo nos está customizando todo.\nSPEAKER: S2\nPerfecto, perfecto. Mira, nosotros trabajamos con Salesforce, con HubSpot también y con con más CRMs. Pero mira, nosotros lo lo que estamos haciendo es que en vez de escribir el comercial, o sea, mandando un audio de WhatsApp o apretando un botón en el ordenador, habla 30 segundos, o sea, por nota de voz, diciendo, por ejemplo, he quedado con Jonathan, el presupuesto es de 3.000. El próximo paso es quedar con él el viernes. Y así el CRM se actualiza solo y da igual el CRM que sea. Con HubSpot funciona perfectamente. Entonces, es esto lo que hacemos y la verdad que pues oye, sí que con la gente que estamos trabajando sí que le estamos solucionando pues problemas de actualizar el CRM, de pérdida de tiempo también.\nSPEAKER: S1\nA ver, a ver. La persona que lleva todo esto eh está desde el equipo de marketing, que se llama Mirella Fernández.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nYo preferiría que se lo comentaras directamente a ella.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale, porque depende más todo de ella.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nY eh Mirella Fernández es mi, o sea, es Mirella con LL.\nSPEAKER: S2\nAh, vale.\nSPEAKER: S1\nMirella.fernandez@secura.es.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nMirella@fernandez, o sea, mirella.fernandez@secura.es, ¿no?\nSPEAKER: S1\n.es, exacto.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale, entonces ella como se ocupa como se se ocupa de estos temas, pues directamente que lo revise contigo, ¿sabes?\nSPEAKER: S2\nVale. Y y para contactarla ella aparte de por mail para, porque es que yo, o sea, prefiero hablar por teléfono, la verdad. O sea, que si no es posible no pasa nada.\nSPEAKER: S1\nEs que ella ella teléfono de empresa me parece que no tiene.\nSPEAKER: S2\nAh, vale, vale. Pues nada, sin problema.\nSPEAKER: S1\nY sí, pero bueno, si le envías el correo te contestará seguro, ¿eh?\nSPEAKER: S2\nVale, vale, perfecto.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPerfecto, pues nada, muy amable y y nada, que tengas buen día.\nSPEAKER: S1\nVenga, igualmente. Gracias, hasta ahora."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

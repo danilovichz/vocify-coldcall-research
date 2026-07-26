@@ -1,0 +1,73 @@
+{
+  "call_id": "481651084499",
+  "hubspot": {
+    "call_title": "Call with Armando Nunez Fernanzez",
+    "contact_id": "747113269497",
+    "firstname": "Armando",
+    "lastname": "Nunez Fernanzez",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "What's Up! Living English",
+    "industry_raw": "professional training & coaching",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": null,
+    "sector_final": "education_training",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto valida el problema y la solución, pero confirma explícitamente que carece de poder de decisión y deriva a la central.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce que el problema de la carga del CRM es habitual en su operativa, pero declina la reunión indicando que no tiene autoridad de decisión y que la gestión está centralizada en su sede corporativa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no te ubico.",
+        "note": "Fricción inicial estándar al no reconocer al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo no soy la persona que toma esta decisión. Yo soy director de una academia de franquicia, pero claro, al final ten en cuenta que esto es esto va todo centralizado.",
+        "function": "handoff",
+        "note": "El prospecto utiliza la estructura jerárquica como motivo para declinar la reunión, redirigiendo a la central."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí, sí, es habitual.",
+        "type": "pain",
+        "note": "Confirma que el problema de la carga del CRM es un punto de dolor real en su operativa diaria."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento explícito de que la falta de actualización o la pereza al rellenar el CRM es un problema habitual en su equipo."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3724,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nBuenas, Armando.\n\nSPEAKER: S1\nHola, ¿qué tal?\n\nSPEAKER: S2\nBuenas, Armando, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S1\nNo, no te ubico.\n\nSPEAKER: S2\nAh, bueno, no te preocupes, mira, era por si me habías visto por LinkedIn o por algún mail que te haya mandado. Eh, antes de nada, Armando, decirte que te llamo en frío, es decir, es la primera vez que hablamos. Te lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si me dejas 30 segunditos y si no te encaja, cortamos.\n\nSPEAKER: S1\nVenga, dale.\n\nSPEAKER: S2\nPerfecto, mira, eh te llamaba porque últimamente me estoy reuniendo con diferentes directores comerciales de tu sector, eh porque nos estamos encontrando con un problema bastante común entre todos vosotros y es que eh los comerciales, después de una demo, una llamada, una reunión con cualquier cliente, al final, cualquier interacción con algún cliente, eh o no rellena el CRM por pereza, o se olvidan o lo dejan para luego, eh o hay problemas ahí en el en el relleno de del CRM. No sé si este problema también lo tenéis vosotros, Armando.\n\nSPEAKER: S1\nSí, sí, es habitual.\n\nSPEAKER: S2\nSí, ¿no? Es lo que nos estamos encontrando. Luego están otro tipo de de empresas que sí que lo tienen todo súper bien estructurado, todo el mundo tiene que rellenarlo, pero luego pierden muchísimo tiempo en ello. Entonces, lo que nosotros hemos dicho aquí es, dado el momento en el que estamos de la tecnología, ¿por qué tiene que estar un comercial teniendo que rellenar el CRM manualmente, cuando realmente pues podría enviar un audio de WhatsApp a un contacto o apretando un botón en el ordenador, grabar un audio de 30 segundos al estilo, eh acabo de hablar con Armando, me dice que tienen este presupuesto, están en esta zona, eh los siguientes pasos son tal, quiero enviarle un mail de seguimiento el martes y quiero volverle a llamar el lunes. Y todo esto automáticamente se te actualiza en el CRM y el comercial prácticamente ni tiene que entrar.\n\nSPEAKER: S1\nSí, sí, sí.\n\nSPEAKER: S2\nEntonces, eh no sé si te encajaría, Armando, que tengamos una reunión de 10 minutitos, te explico un poquito mejor esto. Eh estamos en una fase bastante inicial, así que también me vendrá súper bien tu feedback, Armando. Eh si podemos trabajar genial, pero básicamente explicártelo bien, ver si esto podríamos aplicarlo contigo y y echarte una mano ahí. Y si no, pues nada, no sé si tienes un hueco en esta semana.\n\nSPEAKER: S1\nMira, me parece me parece una idea una idea estupenda. Lo único que claro, yo no soy la persona que toma esta decisión. Yo soy yo soy director de una academia de franquicia, pero claro, al final ten en cuenta que esto es esto va todo centralizado. No soy yo la persona con la que tendrías que hablar.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale, entonces eh tú no podrías Igual no, yo no te puedo dar yo no te puedo dar teléfono, pero pero en la página web lo lo vas a encontrar. O sea, si si pones nuestra empresa que es WhatsApp, eh está todo centralizado, son de Barcelona y en este caso serían las personas con las que te tendrías que poner en contacto.\n\nSPEAKER: S2\nVale, no no me podrías dar un un nombre, Armando?\n\nSPEAKER: S1\nNo, ya te digo, es que depende, depende de quién te coja el teléfono, pero allí está todo centralizado, ya te digo, y entonces ellos ya te pasarán con la persona pertinente.\n\nSPEAKER: S2\nVale, perfecto, Armando, entonces llamo a a Barcelona.\n\nSPEAKER: S1\nSí, pero bueno, muy muy buena llamada en frío, ¿eh? Eh, felicidades. Lo has hecho muy bien, sí, sí, de verdad.\n\nSPEAKER: S2\nMuchas gracias, Armando.\n\nSPEAKER: S1\nVenga, muchas gracias.\n\nSPEAKER: S2\nIgualmente, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

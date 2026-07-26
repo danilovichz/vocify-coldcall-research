@@ -1,0 +1,94 @@
+{
+  "call_id": "483535330519",
+  "hubspot": {
+    "call_title": "Call with Andres Carrillo Serrano",
+    "contact_id": "747150442737",
+    "firstname": "Andres",
+    "lastname": "Carrillo",
+    "email": "andres.carrillo@clearview-imaging.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Clearview",
+    "industry_raw": "industrial automation",
+    "domain": "clearview-imaging.com",
+    "website": "clearview-imaging.com",
+    "company_object_id": "423653574842"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha validado el problema y ha agendado activamente una reunión para ver la solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM como un punto de dolor real en su equipo y accede a una reunión de evaluación tras una breve explicación de la solución."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Fundador de qué, perdón?",
+        "note": "Fricción inicial por no reconocer la marca o el emisor."
+      },
+      {
+        "quote": "Eh, no, no te ubico.",
+        "note": "Fricción estándar de cold call al no identificar al emisor."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Sí, actualizar el CRM, sí. Es algo que no le gusta a la gente.",
+        "type": "pain",
+        "note": "Confirma que el problema de adopción del CRM es real y operativo en su equipo."
+      },
+      {
+        "quote": "Vale, si quieres, el jueves podría. Pues, por ejemplo, a las 12:00.",
+        "type": "buying_process",
+        "note": "El prospecto toma el control de la agenda para concretar la reunión, mostrando intención de avanzar."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Resistencia del equipo comercial a actualizar el CRM manualmente."
+    ]
+  },
+  "web_enrich": {
+    "domain": "clearview-imaging.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://clearview-imaging.com/",
+    "title": "Machine Vision Systems, Components & Support | Clearview",
+    "meta": "UK & EU supplier of machine vision components, systems & solutions. From single cameras to full vision systems, get expert specification & lifetime support",
+    "what_they_sell_llm": "Clearview supplies machine vision components, cameras, and custom vision systems for industrial applications.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "UK & EU supplier of machine vision components, systems & solutions",
+      "From single cameras to full vision systems",
+      "Custom Vision Solutions"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3936,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nBuenas, Andrés.\n\nSPEAKER: S1\nBuenas, sí.\n\nSPEAKER: S2\nHola, Andrés, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S1\n¿Fundador de qué, perdón?\n\nSPEAKER: S2\nDe Vocify.\n\nSPEAKER: S1\nEh, no, no te ubico.\n\nSPEAKER: S2\nBueno, no te preocupes, Andrés, era por si me habías visto por LinkedIn o por algún mail. Pero nada, bueno, antes de nada, Andrés, te lo digo de primeras, eh, esto es una llamada en frío. Te lo digo de primeras porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero a veces es lo que toca cuando estás empezando algo, algo tú y yo. Y nada, Andrés, no sé si tienes 30 segunditos para que te comente un poquito, si no encaja cortamos sin problema.\n\nSPEAKER: S1\nVenga, cuéntame.\n\nSPEAKER: S2\nPues mira, Andrés, eh te llamaba porque últimamente me estoy eh reuniendo con diferentes directores comerciales de tu sector, porque bueno, nosotros también hemos trabajado en el sector, eh hemos sido directores, hemos sido comerciales y nos hemos encontrado con un problema muy común en diferentes empresas. Y es que eh los comerciales eh a la hora de tener una interacción con un cliente, ya sea una llamada, eh una reunión, una demo, eh cualquier tipo de de meeting con un cliente, eh o después eh después se olvidan de actualizarlo en el CRM o les da pereza actualizarlo o lo dejan para luego, eh o si lo hacen pues tarda muchísimo tiempo en ello. No sé si, Andrés, este es un problema que tú hayas podido ver en tu empresa.\n\nSPEAKER: S1\nSí, actualizar el CRM, sí. Es algo que no le gusta a la gente.\n\nSPEAKER: S2\nEs algo que no le gusta a la gente y al final los directores también tienes que estar todo el rato detrás de ello, ¿no?\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nEntonces, mira, Andrés, lo que lo que hemos visto aquí es eh en la era en la que estamos, ¿no? de la tecnología, que ahora mismo pues podemos hacer muchísimas cosas, hemos dicho, ¿por qué tienen que estar los comerciales rellenando el CRM manualmente cuando, por ejemplo, mandando un mensaje de voz, un audio de WhatsApp o apretando una tecla en el ordenador y hablando al estilo, acabo de hablar con Andrés, tiene este presupuesto, está en esta zona, está en este sector, eh quiero llamarle la semana que viene y agendar una reunión para la otra y enviarle este mail. Todo esto lo dice de una forma eh natural el el comercial al acabar una interacción con un cliente y se actualiza automáticamente en el CRM. Entonces, el el comercial no tiene ni que entrar.\n\nSPEAKER: S1\nMuy bien.\n\nSPEAKER: S2\nNo sé si, Andrés, Vale, sí, a ver, me puede me puede interesar. Eh,\n\nSPEAKER: S1\nPerfecto, Andrés, pues mira, no sé si si para que te lo pueda explicar mejor, yo también lo puedas ver y podamos ver cómo se podría adaptar a tu caso, Sí, sería bien pues tener una reunión de 10 minutitos, eh 10, 15, te lo explicamos y vemos qué tal.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\n¿Sí?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nPerfecto, pues si me dices un eh correo electrónico al que te pueda mandar Bueno, yo tengo aquí andres.carrillo@clearview.com. Sí. Ese es el No, no, clearview.com no, clearview-medio-imaging acabado en ing.com.\n\nSPEAKER: S1\nDisculpa, clear Ah, ahora sí, imaging, okay. Clearview-medio-imaging.com.\n\nSPEAKER: S1\nMhm, sí.\n\nSPEAKER: S2\nPerfecto, pues te mando ahí eh la invitación, ¿de acuerdo? A un Meet. Vale. Eh y te lo explicamos mejor, vemos si podría encajar y y lo vemos mejor, ¿de acuerdo, Andrés?\n\nSPEAKER: S1\nVale, si quieres, el jueves podría.\n\nSPEAKER: S2\n¿El jueves a qué hora?\n\nSPEAKER: S1\nPues, por ejemplo, a las 12:00.\n\nSPEAKER: S2\nJueves a las 12:00, déjame mirar un momento el calendario.\n\nSPEAKER: S2\nPerfecto, el jueves lo tengo bien.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nPerfecto, pues jueves a las 12:00. Te mando ahora la invitación, ¿de acuerdo?\n\nSPEAKER: S1\nVenga, muy bien.\n\nSPEAKER: S2\nMuchas gracias, Andrés.\n\nSPEAKER: S1\nA ti, hasta ahora.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

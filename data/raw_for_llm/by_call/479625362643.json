@@ -1,0 +1,67 @@
+{
+  "call_id": "479625362643",
+  "hubspot": {
+    "call_title": "Call with Fernando Rumoroso",
+    "contact_id": "737755300077",
+    "firstname": "Fernando",
+    "lastname": "Rumoroso",
+    "email": null,
+    "jobtitle": null,
+    "company_name": null,
+    "industry_raw": null,
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": null,
+    "sector_final": "unknown",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha aceptado una llamada posterior, pero no ha mostrado interés ni ha revelado información operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto está en medio de otra llamada y solicita posponer la conversación para las 13:30."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No sé si me ubicas ahora mismo.",
+        "note": "El vendedor pregunta si es reconocido, el prospecto no confirma."
+      },
+      {
+        "quote": "Es que estoy fatal.",
+        "note": "Fricción técnica/contextual de la llamada."
+      },
+      {
+        "quote": "Sí, porque me pillas en mitad de una llamada.",
+        "note": "Interrupción operativa inmediata."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 953,
+    "text": "SPEAKER: S1\nBuenos días. Buenos días, Fernando. Sí, soy yo. Hola, Fernando. Soy Dani, director de director de Vocify. No sé si me ubicas ahora mismo. Director de. Director de Vocify. No, no te oigo. Es que estoy fatal. No. Ostras! Espera. Ahora un poquito mejor. Puede ser. Tengo un poco de ruido de fondo, pero. Bueno. Vale, vale, Ok. Básicamente. Bueno, primero te estoy llamando en frío. Fernando, No hemos hablado antes, Eh? Lo que sé que no te gusta recibir estas llamadas. A mí tampoco hacerlas. Lo que no sé. Si tienes 30 segundos. Y si no, pues cortamos. Sí, son 30 segundos. Sí, porque me pillas en mitad de una llamada. Sabes? Entonces la que esperas en un segundo. Ostras! Y te va bien, que igual te pego un toque. Pues del meeting de la llamada igual. No sé, media horita no? Si quieres llamarme a la una y media por ahí más o menos una y media por ahí antes de la comida. Vale, perfecto. Vale, me lo apunto por ahí. Hasta luego. Chao. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

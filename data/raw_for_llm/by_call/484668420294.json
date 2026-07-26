@@ -1,0 +1,111 @@
+{
+  "call_id": "484668420294",
+  "hubspot": {
+    "call_title": "Call with Diego Angulo",
+    "contact_id": "747066734799",
+    "firstname": "Diego",
+    "lastname": "Angulo",
+    "email": "dangulo@betterfly.com",
+    "jobtitle": "Head of Sales",
+    "company_name": "Betterfly",
+    "industry_raw": "insurance",
+    "domain": "betterfly.com",
+    "website": "betterfly.com",
+    "company_object_id": "423770888398"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "financial_insurance",
+    "sector_final": "financial_insurance",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en medio de una transición laboral y no tiene autoridad ni capacidad de implementación en su nuevo rol a corto plazo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que el CRM es un problema real en su empresa actual, pero declina la oportunidad porque está en proceso de transición laboral hacia una gran corporación (Alan) donde la toma de decisiones es centralizada y compleja."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Mmm, no. ¿De dónde, perdón? ¿Fundador de qué?",
+        "note": "Fricción inicial por llamada en frío y falta de reconocimiento de marca."
+      },
+      {
+        "quote": "Vale, ¿tu apellido cuál, tu nombre y apellido cuál es, perdóname?",
+        "note": "Cierre de cortesía para finalizar la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Alan es tan grande que el y y se toma todo de Francia, que va a ser muy complicado meter tecnología nueva y lo más probable es que ya la tengamos",
+        "function": "status_protect",
+        "note": "El prospecto utiliza el tamaño de la empresa y la centralización como barrera defensiva para evitar evaluar el producto."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "La realidad es que sí, es un problema que hemos visto",
+        "type": "pain",
+        "note": "Reconocimiento explícito de que la falta de actualización del CRM es un problema operativo real."
+      },
+      {
+        "quote": "las decisiones se toman desde desde Chile",
+        "type": "buying_process",
+        "note": "Identificación de la estructura de toma de decisiones en su empresa actual (Betterfly)."
+      },
+      {
+        "quote": "Yo entro como Team Lead",
+        "type": "team_structure",
+        "note": "Confirmación de su nuevo rol y nivel de responsabilidad en su próximo destino."
+      },
+      {
+        "quote": "Alan, que es una aseguradora y una Insurtech",
+        "type": "other",
+        "note": "Contexto sobre el tipo de empresa y sector al que se incorpora."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Los comerciales olvidan actualizar el CRM o lo hacen por pereza/falta de tiempo."
+    ]
+  },
+  "web_enrich": {
+    "domain": "betterfly.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://betterfly.com/",
+    "title": "Betterfly: Transforma Hábitos en Impacto Positivo",
+    "meta": "Betterfly redefine el bienestar corporativo, convirtiendo cada acción positiva de tu equipo en beneficios sociales. Descubre cómo hacer la diferencia hoy",
+    "what_they_sell_llm": "Una plataforma de bienestar corporativo que ofrece seguros personalizados, beneficios sociales y herramientas de gestión de equipos.",
+    "sector_web_llm": "financial_insurance",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "redefine el bienestar corporativo",
+      "Protege a tu equipo con seguros personalizados",
+      "Gestiona tu suscripción mensual de manera flexible desde tu portal de administración",
+      "Habla con un experto"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4232,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nSoy Tony, quiero hablar con Diego Angulo.\n\nSPEAKER: S1\nGracias. No cuelgues, por favor.\n\nSPEAKER: S2\nHola.\n\nSPEAKER: S1\nHola, Diego.\n\nSPEAKER: S2\nSí, soy yo. ¿Quién habla?\n\nSPEAKER: S1\nBuenas, Diego. Soy Tony, fundador de Voicify. No sé si me ubicas.\n\nSPEAKER: S2\nMmm, no. ¿De dónde, perdón? ¿Fundador de qué?\n\nSPEAKER: S1\nDe de Voicify.\n\nSPEAKER: S2\nVoicify. No, no lo ubico. Cuéntame.\n\nSPEAKER: S1\nBueno, era por si me habías visto por LinkedIn o por algún mail. Eh, bueno, digo, antes de nada te digo que esto es una llamada en frío, es decir, es la primera vez que hablamos. Te lo digo porque sé que normalmente no te gusta recibir este tipo de llamadas, a mí tampoco me gusta mucho hacerlas, pero bueno, que me empieces algo tuyo es lo que toca, así que no sé si tienes 30 segunditos, digo, si no, caja cortamos.\n\nSPEAKER: S2\nSí, cuéntame.\n\nSPEAKER: S1\nSí, mira, pues mira, te llamaba más que nada porque, bueno, nosotros también hemos hemos trabajado en el sector, hemos sido comerciales, hemos sido directores comerciales y en todas las empresas que hemos trabajado, nos hemos encontrado con un problema que nos parece bastante común y es que los comerciales, eh, a la hora de hacer, de tener cualquier tipo de interacción con un cliente, ya sea una reunión, una llamada, cualquier tipo de interacción, se olvidan de actualizar el CRM o no lo hacen por pereza o lo dejan para luego, o si lo hacen, pues pierden un montón de tiempo. No sé si esto es un problema, digo, que tú hayas podido ver en tu empresa.\n\nSPEAKER: S2\nPues mira, te la la la realidad es que sí. Sí. La realidad es que sí, es un problema que hemos visto, pero te cuento, ¿vale? Para también ser muy transparente contigo. Eh, imagino que habrás visto en mi LinkedIn, eh, que estoy en Betterfly, pero me estoy moviendo a otra empresa, ¿vale? Vale. Entonces, eh, aquí en Betterfly no, o sea, no podemos no no podemos hacer nada porque las decisiones se toman desde desde Chile, ¿vale? Y en cualquier caso, la Ah, vale. Sí, en cualquier caso, la persona correcta a la que te tendrías que dirigir es a Carmen Espinilla.\n\nSPEAKER: S1\nCarmen Espinilla.\n\nSPEAKER: S2\nVale. Sí, es la persona que me que me es la persona que me va a suceder desde ella. Vale. Eh, y nada, y yo no y yo me voy a un grupo muy grande.\n\nSPEAKER: S1\nOstras, vale.\n\nSPEAKER: S2\nEh, sí. Sí, que se llama Alan Alan, que es una aseguradora y una Insurtech. Y allí, eh, Ostras. Sí, y allí tienen 250.000 tipos de tecnologías, EIs, o sea, toda la inversión que tú quieras en tecnología y ahí va a ser poco poco complicado, muy complicado que te pueda ayudar a meterte. Vale. Y, mmm, y eso es desde la semana que viene. Vale.\n\nSPEAKER: S1\nOstras, vale, o sea que tienes poquito tiempo en Betterfly.\n\nSPEAKER: S2\nBetterfly. Sí, nada, de hecho ya estoy fuera de Betterfly, de hecho.\n\nSPEAKER: S1\nOstras, vale, vale, vale.\n\nSPEAKER: S2\nVale, pues nada, digo, muchas gracias por tu tiempo. Bueno, si quieres te explico ya que estamos por si luego en en Alan pues puedes llegar a ver el el hueco. Es muy es muy disruptivo, súper rápido. Pues mira, prefiero que más adelante prefiero que más adelante me conectes y eso, pero digo que es que Alan, Alan es tan grande, Alan es tan grande que el y y se toma todo de Francia, que va a ser muy complicado meter tecnología nueva y lo más probable es que ya la tengamos, es que tienen de todo estos tíos. Vale.\n\nSPEAKER: S1\nSí, sí, bueno, ya me lo imagino. ¿Tú ahí cómo entras, ya por curiosidad?\n\nSPEAKER: S2\nYo entro como Team Lead.\n\nSPEAKER: S1\nMuy bien. Muy bien, pues nada, te deseo mucha suerte en Alan. A ver si tenéis toda la la la tecnología ahí y y no tenéis este problema ahí.\n\nSPEAKER: S2\nVenga.\n\nSPEAKER: S1\nY si no, también guárdate mi número y y te echo una mano si si se puede, ¿vale?\n\nSPEAKER: S2\nVale, ¿tu apellido cuál, tu nombre y apellido cuál es, perdóname?\n\nSPEAKER: S1\nEs Tony Mora, de Voicify.\n\nSPEAKER: S2\nSí, Voicify lo tengo ubicado. Tony Mora. Venga, muy bien, Tony, pues nada, te guardo y estamos en contacto para el futuro, ¿vale? Perfecto.\n\nSPEAKER: S1\nPerfecto, Diego, muchas gracias. Chao.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

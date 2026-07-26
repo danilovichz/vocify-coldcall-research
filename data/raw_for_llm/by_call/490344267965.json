@@ -1,0 +1,67 @@
+{
+  "call_id": "490344267965",
+  "hubspot": {
+    "call_title": "Call with Emilio Marijuan",
+    "contact_id": "735876937956",
+    "firstname": "Emilio",
+    "lastname": "Marijuan",
+    "email": null,
+    "jobtitle": "Export Sales Manager",
+    "company_name": "Grupo Maya",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "wrong_person",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto no es el perfil buscado ni pertenece a la empresa objetivo, por lo que no hay posibilidad de venta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que no es la persona buscada ni tiene relación con la empresa mencionada por el vendedor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Aló.",
+        "note": "Apertura estándar de llamada."
+      },
+      {
+        "quote": "Uy, no, nada, es que tenía tu contacto guardado como Emilio, no sé si de Grupo Maya.",
+        "note": "El prospecto aclara la confusión de identidad desde el inicio."
+      },
+      {
+        "quote": "Disculpe, repite, por favor.",
+        "note": "Fricción por mala calidad de audio o confusión."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1061,
+    "text": "SPEAKER: S1\nAló.\nSPEAKER: S2\nBuenas tardes, ¿hablo con Emilio?\nSPEAKER: S1\nBuenas tardes.\nSPEAKER: S2\n¿Cómo?\nSPEAKER: S1\nUy, no, nada, es que tenía tu contacto guardado como Emilio, no sé si de Grupo Maya.\nSPEAKER: S2\n¿Con Elías?\nSPEAKER: S1\nCon Emilio.\nSPEAKER: S2\nPero no.\nSPEAKER: S1\nNo, Emilio no. Elías.\nSPEAKER: S2\nVale, pues creo que me he confundido entonces.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPero no eres, no eres sales manager de Grupo Maya.\nSPEAKER: S1\n¿Cómo?\nSPEAKER: S2\nSales manager de Grupo Maya.\nSPEAKER: S1\n¿Quién es?\nSPEAKER: S2\nHola, buenas. Eh, no sé si me he confundido, pero no tenéis nada que ver con Grupo Maya.\nSPEAKER: S1\nDisculpe, repite, por favor.\nSPEAKER: S2\nQue no sé si me he confundido, que puede ser que sí, pero no tenéis nada que ver con Grupo Maya.\nSPEAKER: S1\nGrupo Maya, ¿de qué se trata ese grupo?\nSPEAKER: S2\nNada, es que nada, era una llamada de de trabajo, nada, pero creo que debe estar mal el contacto.\nSPEAKER: S1\nAh, vale, pues entonces nada, gracias.\nSPEAKER: S2\nNada, disculpa, hasta luego.\nSPEAKER: S1\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

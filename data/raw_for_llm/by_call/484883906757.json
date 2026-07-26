@@ -1,0 +1,71 @@
+{
+  "call_id": "484883906757",
+  "hubspot": {
+    "call_title": "Call with Ismael De Las Heras",
+    "contact_id": "747192718542",
+    "firstname": "Ismael",
+    "lastname": "De Las Heras",
+    "email": null,
+    "jobtitle": "National Sales Director",
+    "company_name": "REGUSA",
+    "industry_raw": "environmental services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto es un solopreneur que no tiene la necesidad operativa de gestionar equipo comercial actualmente.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce la utilidad de la herramienta pero declina el interés actual argumentando que gestiona el departamento comercial en solitario."
+  },
+  "layered_quotes": {
+    "channel_noise": [],
+    "smoke": [
+      {
+        "quote": "este año no vamos a hacer nada, ¿sabes? A partir del que viene veremos a ver.",
+        "function": "delay",
+        "note": "Cierre de conversación estándar sin intención de evaluar a corto plazo."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo ahora en el departamento comercial estoy solo, ¿sabes? Lo estoy impulsando yo.",
+        "type": "team_structure",
+        "note": "El prospecto confirma que no tiene equipo comercial, lo que elimina la necesidad operativa actual de la herramienta."
+      },
+      {
+        "quote": "realmente pues me lo controlo yo, ¿sabes? No, no, no tengo a nadie que controlar.",
+        "type": "process_control",
+        "note": "Confirma que no hay fricción en la actualización del CRM porque no hay delegación de tareas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2370,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con Ismael?\nSPEAKER: S1\nSí, buenas. Sí, soy yo.\nSPEAKER: S2\nBuenas, encantado. Soy David, fundador de Vocify.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nEh, mira, bueno, antes que nada decirte que no me gusta hacer estas llamadas, pero te estoy llamando en frío. Si me dejas 30 segundos, te lo explico y si no te encaja cortamos, ¿te parece?\nSPEAKER: S1\nBien.\nSPEAKER: S2\nVale. Pues mira, eh, bueno, no sé si me ubicas de LinkedIn o de mail, pero yo ahora estoy reuniéndome con directores comerciales porque cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o pierden demasiado tiempo rellenándolo manualmente. No sé si esto te suena.\nSPEAKER: S1\nSí, me suena, me suena.\nSPEAKER: S2\nYa, pues mira, nosotros, como hemos visto que es un problema que se puede solucionar, lo que estamos haciendo es que en vez de tener que escribir, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador hablando 30 segundos, o sea, por notas de voz básicamente. Y, por ejemplo, dice, \"He hablado con Daniel, tiene 3.000 € de presupuesto, el próximo paso es quedar con él el viernes\", que me lo estoy inventando.\nSPEAKER: S1\nSí, lo que es el pipeline, pero por voz.\nSPEAKER: S2\nClaro, y el CRM se actualiza solo, además que manda tareas, porque hay CRMs que que tienen tareas como mandar mails, etcétera, entonces es básicamente eso lo que estamos haciendo y estamos trabajando con varias empresas.\nSPEAKER: S1\nBien. Eh, yo ahora en el departamento comercial estoy solo, ¿sabes? Lo estoy impulsando yo. Sí. Pero vamos, si para el año que viene ya metemos algún comercial o necesitamos equipo, pues me puede ser más útil ahí.\nSPEAKER: S2\nVale, o sea, que ahora solamente estás tú solo y Ahora estoy solo y y realmente pues me lo controlo yo, ¿sabes? No, no, no tengo a nadie que controlar. Vale.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, perfecto, pues Pero una vez que se crece y se tienen tres, dos, tres personas, pues ya sí empieza a ser rentables.\nSPEAKER: S1\nVale, genial.\nSPEAKER: S2\nPues mira, eso es, te llamo en unos meses y oye, si si al final tenéis este año, este año no vamos a hacer nada, ¿sabes? A partir del que viene veremos a ver.\nSPEAKER: S1\nVale, genial.\nSPEAKER: S2\nVale, pues nada, que muchas gracias y que tengas buen día.\nSPEAKER: S1\nA ti igual, gracias. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

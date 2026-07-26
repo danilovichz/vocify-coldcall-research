@@ -1,0 +1,78 @@
+{
+  "call_id": "485267121344",
+  "hubspot": {
+    "call_title": "Call with Manuel Almodóvar Rodríguez",
+    "contact_id": "735902799042",
+    "firstname": "Manuel",
+    "lastname": "Almodóvar Rodríguez",
+    "email": null,
+    "jobtitle": "Sales Manager, BU NETCOM",
+    "company_name": "V-Valley España - enhancing your business",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya ha desarrollado internamente la solución exacta que ofrece Vocify, eliminando la necesidad de compra.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que ya han desarrollado internamente una solución propia que integra WhatsApp con su CRM para actualizar datos mediante voz."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te no te ubico.",
+        "note": "Fricción inicial de reconocimiento."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Cualquier cualquier tipo de servicio que nos proporcione, este no no no es que no entregue en cavidad, sino que no la compañía no lo va no no lo.",
+        "function": "kill",
+        "note": "Intento de cerrar la conversación antes de entender la propuesta técnica."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenemos nuestro propio desarrollo de de CRM y nuestros propios protocolos.",
+        "type": "stack_crm",
+        "note": "El prospecto utiliza un CRM propietario, no una solución comercial estándar."
+      },
+      {
+        "quote": "cuando tenemos una reunión, acabamos la reunión, simplemente le damos un mensaje de WhatsApp y automáticamente el CRM se actualiza.",
+        "type": "process_control",
+        "note": "Evidencia clara de un flujo de trabajo automatizado mediante voz y WhatsApp ya implementado."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "El prospecto reconoce que la actualización del CRM es un 'mal endémico' en su sector, pero ya lo tiene resuelto internamente."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4329,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, Manuel.\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nBuenas, Manuel, soy Tony, fundador de Vocify. No sé si me ubicas. Soy Tony, fundador de Vocify.\n\nSPEAKER: S1\nNo te no te ubico.\n\nSPEAKER: S2\nAh, no pasa nada, era por si me habías visto por LinkedIn o por algún mail que te haya mandado, Manuel. Eh, bueno, antes de nada, Manuel, te quería eh avisar desde el principio, esto es una llamada en frío. Te lo digo porque sé que no te gusta recibir este tipo de llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos, Manuel. Si no encaja, cortamos.\n\nSPEAKER: S1\nEh, vamos a ser ejecutivos. ¿Para qué es?\n\nSPEAKER: S2\nTe lo explico muy rápido. Llamaba más que nada porque eh desde hace un tiempo me estoy reuniendo con diferentes eh sales managers, directores comerciales de tu sector, porque nosotros también hemos sido directores, hemos sido comerciales, eh y nos hemos encontrado con un problema que parece bastante común en todas las empresas, es que los comerciales, cuando tienen una interacción con algún cliente, ya sea una reunión, una llamada, una demo, lo que sea, o se olvidan de actualizar el CRM, no lo hacen por pereza, eh lo dejan para luego, o si lo hacen, pues pierden mucho tiempo en ello. Entonces, no sé si este problema, Manuel, lo has podido ver tú en tu empresa.\n\nSPEAKER: S1\nEh, por supuesto, ese es un mal endémico. Lo que pasa que nosotros eh Sí. tenemos nuestro propio desarrollo de de CRM y nuestros propios eh protocolos.\n\nSPEAKER: S2\nVale, vosotros tenéis CRM CRM propio.\n\nSPEAKER: S1\nSí, tenemos un CRM propio ajustado a nuestra casuística y por eso mucho hincapié en que en que realmente el el el CRM, ese CRM se lleve se lleve a rajatabla. Entonces, cualquier cualquier tipo de servicio que nos proporcione, este no no no es que no entregue en cavidad, sino que no la compañía no lo va no no lo. Bueno, básicamente.\n\nSPEAKER: S2\nVale, Manuel, ya te digo, nosotros no no vendemos un CRM, lo que hacemos es una integración a cualquier CRM que tú tengas. Entonces, si quieres te explico muy rápidamente. Eh, básicamente no vamos a por lo que me has comentado, no vamos a llegar a buen puerto, entonces tampoco quiero hacerte perder el tiempo a ti. Vale.\n\nSPEAKER: S1\nSí, pero a ver, nosotros lo que lo que no tenemos que hacer es cambiar de CRM, ni nada, o sea, los CRM como tú funciona.\n\nSPEAKER: S2\nNo, no, eh eh por lo que me has comentado y más o menos intuyo lo que me lo que me has explicado, eh no ya te digo, no va a tener cabida en en nuestra en nuestra empresa.\n\nSPEAKER: S1\nBueno, Manuel, para para que lo tengas.\n\nSPEAKER: S2\nPara que para que me puedas decir un no, pero claro, para que me puedas decir un no, pero con información, eh te lo explico superrápido. Básicamente, nosotros lo que hacemos es que el comercial no tenga que estar rellenando el CRM automáticamente manualmente y que en vez de hacerlo manualmente, pues lo haga con o enviando un mensaje de voz por WhatsApp o apretando un botón en el ordenador y grabando un audio.\n\nSPEAKER: S1\nEse tipo de, sí, ese tipo de integraciones son las que tenemos. Nosotros cuando tenemos una reunión, acabamos la reunión, simplemente le damos un mensaje de WhatsApp y automáticamente el CRM se actualiza. Es un desarrollo. Ah, ya lo estáis haciendo vosotros interno.\n\nSPEAKER: S2\nSí, sí, sí, es un desarrollo. Ostras, qué chulo. Te decía que Bueno, es lo mismo que tenéis vosotros, entiendo. Entonces, eh Sí, sí, sí. Sí, pero es la primera empresa que me he encontrado que que, ostras, y con con WhatsApp lo hacéis, lo tenéis integrado con WhatsApp.\n\nSPEAKER: S1\nCon WhatsApp, sí, un mensaje de voz y automáticamente ese mensaje de voz te rellena lógicamente campos básicos, eh pero suficiente como para llevar un control y hacer que no pierda no pierda mucho tiempo.\n\nSPEAKER: S2\nQué guay, Manuel, pues mira.\n\nSPEAKER: S1\nSí, sí, sí, bueno, exactamente es lo que nosotros hacemos también.\n\nSPEAKER: S2\nPues eh pues mira, hay ciertas empresas que también lo lo hacen. No lo vendemos, ¿eh? Es es desarrollo propio.\n\nSPEAKER: S1\nPues es la primera que me encuentro, pues muy bien, muy bien.\n\nSPEAKER: S2\nAh, bueno.\n\nSPEAKER: S1\nQue que Muchas gracias, Manuel, muchas gracias. Muchas gracias también por tu tiempo.\n\nSPEAKER: S2\nA ti. Venga, hasta luego.\n\nSPEAKER: S1\nChao, Manuel."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

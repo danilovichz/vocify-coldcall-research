@@ -1,0 +1,69 @@
+{
+  "call_id": "479505516736",
+  "hubspot": {
+    "call_title": "Call with Pau Fortuny Schleck",
+    "contact_id": "735876730069",
+    "firstname": "Pau",
+    "lastname": "Fortuny Schleck",
+    "email": null,
+    "jobtitle": "Sales Manager MICE & Corporate",
+    "company_name": "Infinitum Resort",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto no mostró interés, interrumpió constantemente y cerró la comunicación sin permitir la exposición de la propuesta de valor.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud evasiva desde el inicio, interrumpiendo al vendedor y finalizando la llamada abruptamente alegando falta de tiempo y disponibilidad."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No sé si me ubicas. [...] No estoy segura. Yo no.",
+        "note": "El prospecto no reconoce al vendedor ni la marca, generando fricción inicial."
+      },
+      {
+        "quote": "Es que por ahora me podría tocar el día lunes. Paso control en vuelo y todo y no estaré.",
+        "note": "El prospecto utiliza una excusa de disponibilidad inmediata para terminar la interacción."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Es que. No sé. No sé qué hizo.",
+        "function": "kill",
+        "note": "Respuesta evasiva para desviar la atención del pitch."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 837,
+    "text": "SPEAKER: S1\nHola. Hola. Hola, Paul. Sí, soy yo. Buenas. Paso. Anthony. Fundadora Vocify. No sé si me ubicas. Da la Vocify en otro lugar. Al otro día y o algo así. No estoy seguro. No estoy segura. Yo no.\nSPEAKER: S2\nEs que. No sé. No sé qué hizo.\nSPEAKER: S1\nAh, mira. No, no te preocupes. Te explico. Te explico bastante rápido. Es el primer. La primera boda que yo creo. Básicamente, me reuní con diferentes directores comerciales de tu sector para que se centre en un problema bastante común. A nosotros también. Trabaja como comerciales, como directores y demás. Y es que. Perdona.\nSPEAKER: S2\nEs que por ahora me podría tocar el día lunes.\nSPEAKER: S1\nQue.\nSPEAKER: S2\nPaso control en vuelo y todo y no estaré. Pero qué me dices? Me metí.\nSPEAKER: S1\nEn problemas. O truco de guiones. Vale. Muchas gracias.\nSPEAKER: S2\nAdiós. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

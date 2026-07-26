@@ -1,0 +1,85 @@
+{
+  "call_id": "481722379465",
+  "hubspot": {
+    "call_title": "Call with Agustin La Rocca Olivero",
+    "contact_id": "735876810940",
+    "firstname": "Agustin",
+    "lastname": "La Rocca Olivero",
+    "email": null,
+    "jobtitle": "Director Comercial Inmobiliario",
+    "company_name": "Sotogrande SA",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha bloqueado activamente la conversación desde el inicio, negando el dolor y utilizando la solicitud de información por escrito como mecanismo de salida.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva inicial, negando tener el problema de actualización de CRM y solicitando información por escrito para finalizar la llamada rápidamente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Fundador de?",
+        "note": "El prospecto no reconoce la marca ni al interlocutor."
+      },
+      {
+        "quote": "No, no sé.",
+        "note": "Falta de contexto sobre la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no mira, mándame algo por escrito si quieres, pero no no no no no primero que no es el caso, no no tenemos ese problema",
+        "function": "kill",
+        "note": "Negación genérica del problema sin explicar cómo gestionan la información comercial actualmente."
+      },
+      {
+        "quote": "si me interesa te llamo de vuelta",
+        "function": "polite_exit",
+        "note": "Cliché de cierre para terminar la interacción sin compromiso."
+      },
+      {
+        "quote": "Vale, mándame un WhatsApp con esto, ¿vale?",
+        "function": "delay",
+        "note": "Intento de desplazar la conversación a un canal asíncrono para cerrar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí, sí, utilizamos.",
+        "type": "stack_crm",
+        "note": "Confirma que existe un CRM en uso, aunque no especifica cuál."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2329,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, Agustín.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Agustín. Eh, soy Dani, fundador de Vocify. No sé si si me ubicas ahora mismo.\nSPEAKER: S1\n¿Fundador de?\nSPEAKER: S2\nDe Vocify.\nSPEAKER: S1\nNo, no sé.\nSPEAKER: S2\nNo, vale, nada, no hay problema. Bueno, primero de todo, Agustín, te llamo en frío, ¿vale? Sé que no te gusta mucho recibir estas llamadas, a mí tampoco me encanta hacerlas. Eh, lo que no sé si tienes 30 minutos y, oye, perdón, 30 segundos y si no encaja, cortamos.\nSPEAKER: S1\nA ver, dime, ¿de qué se trata?\nSPEAKER: S2\nVale, perfecto. Eh, básicamente, te llamo, Agustín, porque estoy hablando con directores comerciales del sector, ¿vale? Eh, y nada, porque nosotros también, bueno, hemos trabajado ahí en el sector de como comerciales y nos dimos cuenta de un problema brutalmente común, que es básicamente eh que después de cada reunión con un cliente, cada interacción, eh los comerciales o no actualizan el CRM o lo dejan para luego, simplemente por pereza o porque no hay tiempo. No sé si si es el problema con tu equipo.\nSPEAKER: S1\nNo. No, mira, mándame algo por escrito si quieres, pero no no no no no primero que no es el caso, no no tenemos ese problema, pero mándame si quieres algo por escrito y yo lo miro y si me interesa te llamo de vuelta, ¿vale?\nSPEAKER: S2\nVale, eh para no perder tiempo, igual puedo por escribir, porque igual, bueno, igual no no tiene sentido ni para ti ni para mí. Eh, vosotros entiendo que sí utilizáis un CRM a día de hoy, ¿verdad?\nSPEAKER: S1\nSí, sí, utilizamos.\nSPEAKER: S2\nVale, perfecto. Entonces, lo que te voy a explicar por correo es esto, básicamente nosotros lo que pensamos es, oye, en vez de estar eh manualmente rellenando todo, ¿qué tal si con una nota de voz, enviando un WhatsApp, una nota de voz o un contacto de WhatsApp o directamente hablando al ordenador, hablas por 30 segundos, al estilo de hablar con Agustín, tiene este presupuesto, quiere comprar en esta zona y directamente esto se te actualice el CRM todo. Básicamente, estos campos se rellenen, se envíen los correos y todo a través de voz.\nSPEAKER: S1\nVale, mándame un WhatsApp con esto, ¿vale?\nSPEAKER: S2\nUn WhatsApp con esto, vale. Pues te lo paso por WhatsApp. Muchas gracias, Agustín. Hasta luego.\nSPEAKER: S1\nSí, gracias. Hasta luego.\nSPEAKER: S2\nQue vaya bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "call_id": "479736224988",
+  "hubspot": {
+    "call_title": "Call with Miguel Angel Ballesteros",
+    "contact_id": "735902929097",
+    "firstname": "Miguel Angel",
+    "lastname": "Ballesteros",
+    "email": null,
+    "jobtitle": "Director EPS (Servicios) y Jefe de Ventas AAPP y Grandes Cuentas",
+    "company_name": "GM Technology Es",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha solicitado posponer la interacción debido a una falta de disponibilidad temporal, sin rechazar el interés.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que no puede atender la reunión programada por estar fuera y solicita reprogramar la llamada para el día siguiente a las 9:00."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Me pilla fuera, sí. Sí, me pilla fuera y me va a resultado, me va a resultar hoy complicado.",
+        "note": "Fricción operativa por disponibilidad inmediata."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 780,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nBuenas, ¿Miguel Ángel?\nSPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nBuenas, Miguel Ángel, soy Dani, eh te llamo de Vocify, que teníamos una reunión eh para hoy a las 11:00, pero creo que no, no has podido.\nSPEAKER: S1\nMe pilla fuera, sí. Sí, me pilla fuera y me va a resultado, me va a resultar hoy complicado. Eh, si puedes llamarme mañana.\nSPEAKER: S2\nNo, no, para para para mí hoy tampoco lo lo tengo muy bien yo, pero no sé si tienes mejor algún otro hueco que mañana.\nSPEAKER: S1\nEh, si puedes llamar llámame mañana si no te importa sobre las 9:00 y sobre las 9:00 intentamos verlo.\nSPEAKER: S2\nPerfecto, perfecto.\nSPEAKER: S1\n¿Vale?\nSPEAKER: S2\nVenga, gracias y perdona, ¿eh?\nSPEAKER: S1\nNo, no te preocupes. Chao.\nSPEAKER: S2\nHasta ahora, chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "call_id": "484668712151",
+  "hubspot": {
+    "call_title": "Call with Salvador Sanchez Taboada",
+    "contact_id": "747144710370",
+    "firstname": "Salvador",
+    "lastname": "Sanchez Taboada",
+    "email": "salvador.sanchez@cyberproof.com",
+    "jobtitle": "Head of Sales Iberia & Latam",
+    "company_name": "CyberProof",
+    "industry_raw": "computer & network security",
+    "domain": "cyberproof.com",
+    "website": "cyberproof.com",
+    "company_object_id": "423748399328"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya tiene una solución de IA implementada a nivel corporativo y carece de autoridad para cambiar el stack tecnológico.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que su empresa es una multinacional con sede en EE. UU. que impone las herramientas de ventas, por lo que carece de capacidad de decisión. Menciona que ya utilizan una solución de IA integrada en el CRM desde hace tres meses."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no, no te ubico. De, nombre de la empresa, perdón.",
+        "note": "Fricción inicial típica de cold call al no reconocer la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo ni tengo capacidad de decisión ni influencia, ¿vale? Me vienen dadas desde Estados Unidos.",
+        "function": "status_protect",
+        "note": "Aunque puede ser real, es la respuesta estándar para cerrar la puerta a un vendedor sin entrar en detalles de su stack."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros tenemos un sistema basado en inteligencia artificial y esto esto esto es corporativo, ¿eh? O sea, yo soy director comercial, pero esto es una multinacional.",
+        "type": "team_structure",
+        "note": "Confirma estructura corporativa multinacional y dependencia de decisiones centralizadas en EE. UU."
+      },
+      {
+        "quote": "Estamos estrenándolo desde hace unos tres meses... termina la reunión, se queda registrado en el CRM, tienes la conversación totalmente analizada, los puntos de seguimiento",
+        "type": "stack_crm",
+        "note": "Evidencia operativa: ya tienen una solución de IA implementada que automatiza el registro en CRM y el seguimiento."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "cyberproof.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://cyberproof.com/",
+    "title": "Threat-Led Defense | Asset, Exposure and Defense Management",
+    "meta": "Delivering a threat-led defense strategy offering asset estate visibility, understanding your threat exposure and optimized defenses,",
+    "what_they_sell_llm": "CyberProof ofrece una plataforma de gestión de exposición a amenazas y servicios de consultoría en ciberseguridad, incluyendo IA, gestión de vulnerabilidades y seguridad en la nube.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "CyberProof Threat Exposure Management Platform",
+      "Transforming business to a modern, cloud first, AI powered, cost-effective security architecture",
+      "Request a Demo",
+      "GRC and Audit Consulting"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3275,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nClaro, ya está. Dani, quiero hablar con Salvador.\n\nSPEAKER: S1\nGracias, claro, Dani. No cuelgues, por favor.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nHola, ¿Salvador?\n\nSPEAKER: S2\nSí, soy yo.\n\nSPEAKER: S1\nHola, Salvador. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S2\nEh, no, no te ubico. De, nombre de la empresa, perdón.\n\nSPEAKER: S1\nEs, es de, es de Vocify. Vale. Es normal que no me ubiques, aún no hemos hablado. Eh, primero de todo, te llamo en frío, ¿vale? Sé que no nos conocemos. Eh, sé que no te gusta recibir estas llamadas, igual que yo tampoco soy muy fan de hacerlas, pero que no sé si tienes 30 segundillos y si no encaja, pues cortamos.\n\nSPEAKER: S2\nVenga, ahora mismo tengo 30 segundos, pero Perfecto, pues empieza el cronómetro.\n\nSPEAKER: S1\nBásicamente, Salvador, mira, te llamo porque estoy reuniendo con directores comerciales del sector, ¿vale? Más que nada, bueno, porque nosotros también venimos de ahí y porque nos encontramos con un problema brutalmente común, que es básicamente cuando hay una reunión, una demo, pues cualquier interacción con clientes, los comerciales o no actualizan el CRM o se lo dejan para luego, eh, o directamente pierden mucho tiempo en ello. No sé si es el caso con tu equipo.\n\nSPEAKER: S2\nEh, no, porque nosotros tenemos un sistema basado en inteligencia artificial y esto esto esto es corporativo, ¿eh? O sea, yo soy director comercial, pero esto es una multinacional. Hay una multinacional que está en Estados Unidos que nos pone estas herramientas, o sea, entonces la llamada es para temas de herramientas comerciales, yo ni tengo capacidad de decisión ni influencia, ¿vale? Me vienen dadas desde Estados Unidos.\n\nSPEAKER: S1\nMhm. Claro. O sea, sí, nosotros somos una herramienta, claro, nosotros ahora es más que nada feedback y era más que nada por por escuchar, ¿vale? Eh, por me me da curiosidad, al hacerlo con con IA, eh, ¿cómo lo cómo lo lo gestionáis? ¿Es con directamente cuando hay un meeting se graba la llamada o algo así y se queda grabado? ¿O cómo es eso?\n\nSPEAKER: S2\nPues es bastante bastante complejo. Estamos estrenándolo desde hace unos tres meses y no sabría decir, pero la verdad es que funciona muy bien. O sea, termina la reunión, se queda registrado en el CRM, tienes la conversación totalmente analizada, los puntos de seguimiento, o sea, está todo resuelto.\n\nSPEAKER: S1\nVale. Claro, se crean las tareas, se rellenan los campos, ¿no? Se envían los correos. Sí, sí. Vale, vale, perfecto. Vale, bueno, es básicamente lo que estamos haciendo nosotros. O sea, lo mismo, pero como llevado al siguiente nivel. Pero claro, si es claro, a nivel corporativo y demás, pues bueno, ahí hay un poco más de complejidad. Hay que ir a California a arreglarnos las cosas.\n\nSPEAKER: S2\nEfectivamente, hay que ir a California. Y estamos estrenándolo lo nuevo, o sea, que veo difícil, pero bueno, nunca se sabe. Vale. Hay que intentarlo.\n\nSPEAKER: S1\nVale, perfecto. Vale, Salvador, pues nada, mil gracias. Eh, te agradezco mucho el feedback, ¿vale? Y estamos estamos en contacto para cualquier cosa. Un saludo.\n\nSPEAKER: S2\nVenga, hasta luego.\n\nSPEAKER: S1\nChao, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

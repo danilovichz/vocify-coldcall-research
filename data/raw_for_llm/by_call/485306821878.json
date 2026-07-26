@@ -1,0 +1,99 @@
+{
+  "call_id": "485306821878",
+  "hubspot": {
+    "call_title": "Call with Sergio Simon",
+    "contact_id": "747115259088",
+    "firstname": "Sergio",
+    "lastname": "Simón",
+    "email": "sergio.simon@zepo.app",
+    "jobtitle": "Director, Sales & Partnerships, EMEA",
+    "company_name": "Zeppo",
+    "industry_raw": "computer & network security",
+    "domain": "zepo.app",
+    "website": "zepo.app",
+    "company_object_id": "423730802910"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado la reunión, ha dado fechas concretas y ha mostrado disposición a involucrar a su equipo en la evaluación.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma su rol como director de MA, menciona la estructura de su equipo (BDR manager y AEs) y acepta agendar una reunión para evaluar la herramienta, delegando la gestión de la fecha al día 23."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no, la verdad.",
+        "note": "Respuesta estándar al no reconocer al vendedor en la apertura."
+      },
+      {
+        "quote": "no no no no la has sacado por ahí por alguna herramienta.",
+        "note": "Fricción menor sobre la procedencia de su contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "mándame un un mail un poco con opciones para reunirnos.",
+        "function": "delay",
+        "note": "Típica táctica de 'mándame info' para cerrar la llamada, aunque en este caso el prospecto sí da disponibilidad concreta después."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "en el equipo hay un BDR manager eh que va, justo acaba de entrar y está un poco manejando ahora más esto y luego yo también llevo pues eh el equipo de Account Executives",
+        "type": "team_structure",
+        "note": "Define claramente la jerarquía y los responsables de la operación comercial."
+      },
+      {
+        "quote": "a partir del 22, 23, 23 mejor... esta semana imposible y semana que viene 20, 21 tampoco, y 22 tampoco",
+        "type": "buying_process",
+        "note": "El prospecto tiene una agenda muy cargada y define una ventana temporal específica para la evaluación."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "zepo.app",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://zepo.app/",
+    "title": "Home",
+    "meta": "Zepo protects your people from AI-driven social engineering. Simulate real attacks, identify vulnerabilities, and train employees across every channel. Book a free demo.",
+    "what_they_sell_llm": "Zepo provides a cybersecurity platform that uses AI to detect social engineering threats and automate employee training based on real-time risk signals.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Zepo protects your people from AI-driven social engineering",
+      "One connected solution to defend people from AI Social Engineering",
+      "Book a free demo",
+      "Zepo brings every layer of human cybersecurity into one platform"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 5435,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola.\nSPEAKER: S1\nHola, Sergio.\nSPEAKER: S2\nSí, soy yo.\nSPEAKER: S1\nHola, Sergio. Soy Dani, fundador de Vocify. No sé si si me ubicas ahora mismo.\nSPEAKER: S2\nEh, no, la verdad.\nSPEAKER: S1\nVale, nada, completamente normal. Es la primera vez que hablamos. Eh, bueno, primero de todo, eh te llamo, eso, completamente en frío. Sé que vienes de de Covy, ¿vale? Yo vengo de de, bueno, de Coverflex, ¿vale? O sea, hemos sido competidores, hemos competido antes. Eh, y bueno, básicamente te llamo muy rápido, Sergio, porque he fundado mi propia startup, ¿vale? Básicamente para para ayudar a comerciales a trabajar con HubSpot y Salesforce. Entonces, eh te quería preguntar, ¿ahora mismo estás llevando SDRs y Account Executives o estás ya más por encima? Como he visto que eres director de de MA y no sé si llevas partnerships o estás encima de de los eh SDRs.\nSPEAKER: S2\nSí, bueno, hay un eh en el equipo hay un BDR manager eh que va, justo acaba de entrar y está un poco manejando ahora más esto y luego yo también llevo pues eh el equipo de Account Executives y tal, sí, de aquí de MA, o sea, no a nivel regional, sí, sí.\nSPEAKER: S1\nAh, vale.\nSPEAKER: S2\nVale, vale.\nSPEAKER: S1\nPorque vuestra solución qué qué hace exactamente?\nSPEAKER: S2\nSí, básicamente, mira, como yo me di cuenta en tanto llamar en Coverflex y bueno, en Covy era, supongo que será parecido, me di cuenta que a veces o el CRM o no lo actualizas el HubSpot o lo dejas para luego. Básicamente, o pierdes mucho tiempo en ello. Entonces, pensé, pensé, oye, y si en vez de estar manualmente rellenando, ¿vale? Y a veces el Aircall te deja la notita, ¿no? El transcript, pensé, oye, y si al acabar cada llamada, cada demo, eh se coge el transcript de esa llamada o tanto de llamada en fría como de la demo y eso directamente se pasa a HubSpot en acciones ejecutables. Básicamente, que se cree la tarea, se rellenen todos los fields, se creen los follow-ups, se envíen los correos, eh todo pues con aprobación humana, pero básicamente que se actúe de de forma inteligente.\nSPEAKER: S1\nEntonces, nada, o sea, Sergio, quería saber si tendrías algún huequito, que yo sé que ahora como director de MA es es mucho lío, tiene muchas cosas, pero simplemente cuando tengas un hueco de 15, 20 minutos, cuando te venga bien, simplemente para tener tu feedback, escucharte y oye, ver si habría alguna cabida, sobre todo para los SDRs y para los Account Executives de de tu equipo.\nSPEAKER: S2\nEh, sí, si quieres, vamos a una cosa, mándame un un mail un poco con opciones para reunirnos. Eh, yo también involucraría a parte del equipo y y coordinamos, ¿vale?\nSPEAKER: S1\nVale, perfecto. A a qué mail te lo te lo puedo pasar, Sergio?\nSPEAKER: S2\nEh, no no no no la has sacado por ahí por alguna herramienta.\nSPEAKER: S1\nEl que tengo es sergio.simon@cepo.app. No sé si es ese.\nSPEAKER: S2\nEse es, sí.\nSPEAKER: S1\nEse mismo. Vale. Vale, perfecto. ¿Alguna fecha en en particular que te pase disponibilidad?\nSPEAKER: S2\nPues mira, a partir del 22, 23, 23 mejor, ¿vale?\nSPEAKER: S1\nEl 23.\nSPEAKER: S2\nA partir del 23. Vale, porque esta semana imposible y semana que viene 20, 21 tampoco, y 22 tampoco, así que el 23, ¿vale?\nSPEAKER: S1\nEl 23. Vale.\nSPEAKER: S2\nEl 23 ya veo algún espacio y si no la semana siguiente está mejor también.\nSPEAKER: S1\nVale, perfecto. ¿Te te parece incluso si te paso ese mail, si quieres te paso algo a nivel tentativo, por el 23, o sea, te paso el event y tú ya desde el calendar o me lo aceptas o me lo mueves, dependiendo de cómo cómo cómo vaya avanzando, ¿te parece?\nSPEAKER: S2\nVenga, okay.\nSPEAKER: S1\nPerfecto, Sergio. Pues pues hacemos así y nada, oye, mil gracias. Eh, por cierto, la salida de de Covy, ¿qué tal fue? Porque claro, hiciste el exit con Plaxi y después con la integración, que tú ya estabas ahí por ese momento o ya ya saliste?\nSPEAKER: S2\nSí, sí, sí, sí, eh vi pues los, no sé, estuve casi un año un año, ¿no? Eh aproximadamente eh después de de lo que fuera la integración de equipos y tal. Sí, sí, la verdad que bien, o sea, fue muy todo muy muy amistoso, eh por voluntad propia y demás, o sea que bien.\nSPEAKER: S1\nPues bueno, guay. ¿Cuánto tiempo has estado en Coverflex?\nSPEAKER: S2\n¿Cuánto tiempo has estado en Coverflex? ¿Cuánto tiempo?\nSPEAKER: S1\nEstaba un he estado un año. Un año he estado. O sea, cuando empezó el equipo de España, yo fui el primer SDR y básicamente os os robé muchísimos deals.\nSPEAKER: S2\nSiempre llevamos la excusa, \"Ah, estáis con Covy, perfecto. Pues qué qué tal si agendamos una reunión para ahorraros costes y mejorar el producto?\" Y siempre entraba.\nSPEAKER: S1\nMuy bien. Y ahí has conocido algún ex Covy también, ¿no?\nSPEAKER: S2\nAh, eso es, eso es. Jorge, Jorge era un crack. Sí, aún nos llevamos con Jorge, con Anto también. O sea, sí, sí, sí, sí. Eso es, con Antonella y con y con Jorge, principalmente.\nSPEAKER: S1\nY después, pues creo que vino la la chica de marketing, pero bueno, yo estaba ya por irme ahí. No me acuerdo, creo que también era de Covy ella.\nSPEAKER: S2\nEh, Ana, ¿puede ser?\nSPEAKER: S1\nAna, Ana, eso es, Ana. Ana, eso es. Sí, sí, sí, sí.\nSPEAKER: S2\nEso es. Vale.\nSPEAKER: S1\nVale, Sergio, pues qué qué pequeño es el mundo, ¿eh?\nSPEAKER: S2\nSí, sí, sí.\nSPEAKER: S1\nEso es. Vale, Sergio, pues nada, hacemos así, ¿vale? Muchísimas muchísimas gracias y eso. Hablamos de cara al al 23, ¿de acuerdo?\nSPEAKER: S2\nChao.\nSPEAKER: S1\nChao, chao, genial."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

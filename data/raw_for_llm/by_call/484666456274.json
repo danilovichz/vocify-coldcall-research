@@ -1,0 +1,103 @@
+{
+  "call_id": "484666456274",
+  "hubspot": {
+    "call_title": "Call with Jhoanna Medina",
+    "contact_id": "747115259087",
+    "firstname": "Jhoanna",
+    "lastname": "Medina",
+    "email": "jmedina@fedepulverizadores.com",
+    "jobtitle": "Head of Sales and Export Manager",
+    "company_name": "Pulverizadores Fede",
+    "industry_raw": "machinery",
+    "domain": "fedepulverizadores.com",
+    "website": "fedepulverizadores.com",
+    "company_object_id": "423744766147"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "La empresa no utiliza un CRM, lo cual es un requisito técnico indispensable para la integración de Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que no gestiona el área de CRM, menciona haber recibido múltiples llamadas similares y finalmente revela que no utilizan un CRM, sino un ERP llamado Haimfor para su gestión comercial."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no.",
+        "note": "No reconoce al vendedor ni la marca."
+      },
+      {
+        "quote": "esta semana precisamente me han llamado tres en frío",
+        "note": "Fricción por saturación de llamadas en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "he hablado con un compañero ya tuyo y está en contacto con mi compañera, porque es que no me encargo de eso.",
+        "function": "handoff",
+        "note": "Intento de desviar la llamada alegando falta de autoridad y contacto previo."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "No.",
+        "type": "stack_crm",
+        "note": "Confirma explícitamente que no utilizan un CRM."
+      },
+      {
+        "quote": "Nosotros con otro sistema que tenemos de BI y demás y dentro del ERP",
+        "type": "process_control",
+        "note": "Describe su stack tecnológico actual para la gestión de datos."
+      },
+      {
+        "quote": "Haimfor.",
+        "type": "stack_crm",
+        "note": "Identifica el ERP específico que utilizan en lugar de un CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "fedepulverizadores.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://fedepulverizadores.com/",
+    "title": "Pulverizadores Fede | Connected to agriculture",
+    "meta": "En Pulverizadores Fede nos dedicamos única y exclusivamente al diseño y fabricación de atomizadores y nebulizadores para la protección de cultivos y campos",
+    "what_they_sell_llm": "Diseñan y fabrican atomizadores y nebulizadores para la protección de cultivos y campos agrícolas.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "nos dedicamos única y exclusivamente al diseño y fabricación de atomizadores y nebulizadores",
+      "Connected to agriculture",
+      "protección de cultivos y campos"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3840,
+    "text": "SPEAKER: S1\nBuenos días, dígame.\nSPEAKER: S2\nHola, Joana.\nSPEAKER: S1\n¿Con ella? ¿Con quién hablo?\nSPEAKER: S2\nBuenas, soy Tony, fundador de Vocify. Eh, no sé si me ubicas, Joana.\nSPEAKER: S1\nEh, no.\nSPEAKER: S2\nMmm, no, bueno, no pasa nada, era por si me habías visto por LinkedIn o por algún mail que te haya mandado. Eh, Joana, antes de nada te aviso que esto es una llamada en frío. Te lo digo de entrada porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos eh y si no en caja cortamos.\nSPEAKER: S1\nSí, dime, ¿en qué te puedo ayudar?\nSPEAKER: S2\nSí, perfecto. Mira, te llamaba más que nada, Joana, porque últimamente me estoy reuniendo con diferentes eh head of sales eh de tu sector, porque nos hemos, bueno, nosotros también hemos trabajado en el sector, hemos sido comerciales, eh hemos sido directores, eh y nos hemos encontrado con un problema que se repite en todas las empresas, en la mayoría en las que hemos estado, y es que eh los comerciales, después de cualquier interacción con un cliente, ya sea una llamada, una reunión, una demo, cualquier tipo de interacción, o bien se olvidan de actualizar el CRM, no lo hacen por pereza, lo dejan para luego, o si lo hacen, pues pierden muchísimo tiempo en ello. No sé si esto, Joana, es un problema que tú hayas podido ver en tu empresa.\nSPEAKER: S1\nSí, es que no sé, he hablado con un compañero ya tuyo y está en contacto con mi compañera, porque es que no me encargo de eso.\nSPEAKER: S2\nAh, ¿ya hablaste con un compañero mío?\nSPEAKER: S1\nEh, creo que sí, porque es que esta semana precisamente me han llamado tres en frío e igual con la misma cosa, o o le ha salido a todo mi a todos mi contacto o pero es que ya ya los he puesto.\nSPEAKER: S2\n¿Ah, sí? Ostras, pues a mí no me aparece aquí ninguna ninguna llamada realizada como mínimo por Vocify.\nSPEAKER: S1\nYo decía que las empresas de de CRM y demás eh me están buscando trabajar con nosotros.\nSPEAKER: S2\nBueno, eh Joana, pero nosotros esta semana ha pasado tres veces.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBueno, pues eh igual, Joana, no es no es mi empresa porque nosotros no somos ninguna empresa de CRM ni nada, o sea, básicamente nosotros lo que hacemos es eh facilitar facilitar la tarea al comercial para rellenar el CRM de una forma más fácil. Pero vamos, que tu CRM se sigue manteniendo, nosotros simplemente nos integramos a tu CRM eh y bueno, te explico básicamente lo que en qué consiste, es en que el el comercial en vez de tener que estar rellenando el CRM manualmente, lo que hace es enviar una un audio de WhatsApp o apretando una tecla en el ordenador y grabando un audio al estilo, eh acabo de hablar con Joana, eh tiene este presupuesto, está en esta zona, eh quiero hablar con ella la semana que viene y enviarle este mail. Y todo esto pues se actualiza automáticamente al CRM y se crean las tareas, se envían los mails, pero vamos, trabajamos con tu CRM.\nSPEAKER: S1\nSí, necesitas tener un CRM.\nSPEAKER: S2\nSí, ¿vosotros utilizáis CRM o no?\nSPEAKER: S1\nNo.\nSPEAKER: S2\n¿No? Ostras.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nOstras. Vale, vale, vale, vale. Pues pues sí, bueno, ya por curiosidad, Joana, ¿cómo trabajáis vosotros?\nSPEAKER: S1\nNosotros con otro sistema que tenemos de BI y demás y dentro del ERP, pero no tenemos CRM aún.\nSPEAKER: S2\n¿Qué qué ERP utilizáis? ¿Qué utilizáis Odoo? ¿Odoo?\nSPEAKER: S1\nEh, Haimfor.\nSPEAKER: S2\n¿Disculpa?\nSPEAKER: S1\nHaimfor. No creo que lo conozcas.\nSPEAKER: S2\n¿Salesforce? ¿Salesforce?\nSPEAKER: S1\nHaimfor, Haim.\nSPEAKER: S2\n¿Salesforce?\nSPEAKER: S1\nHaim, Haim.\nSPEAKER: S2\nHaimforce, oh.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nOkay, vale, pues pues nada, Joana, eh no somos compatibles, pero encantado de hablar contigo.\nSPEAKER: S1\nVale, perfecto, pues venga. Muchas gracias. Que vaya bien, hasta luego.\nSPEAKER: S2\nA ti."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

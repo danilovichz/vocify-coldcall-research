@@ -1,0 +1,75 @@
+{
+  "call_id": "478279194854",
+  "hubspot": {
+    "call_title": "Call with Enrique Simón Estrella",
+    "contact_id": "735875540207",
+    "firstname": "Enrique",
+    "lastname": "Simón Estrella",
+    "email": null,
+    "jobtitle": "Jefe de ventas en MG - DFSK - SERES - BAIC",
+    "company_name": "GJ Automotive",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión de feedback, mostrando apertura a escuchar la propuesta una vez pase su periodo de exámenes.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto acepta una reunión de feedback tras aclarar que no es una llamada de reclutamiento, posponiendo la cita por carga de trabajo personal (exámenes)."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Lo que pasa es que como no tengo el número, pues no, no sabía muy bien.",
+        "note": "Fricción inicial por llamada de número desconocido."
+      },
+      {
+        "quote": "Es que tal y como me habías llamado. Digo, no sé muy bien si me llaman por una oferta laboral o realmente.",
+        "note": "Confusión sobre el propósito de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bien podría, pero te voy a pedir que para poder hacerlo bien... si te parecería si lo hiciésemos a partir del día 18?",
+        "function": "delay",
+        "note": "Pospone la reunión debido a exámenes y carga personal, no por falta de interés operativa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Pásamelo a Simon@JJAutomotive.com",
+        "type": "other",
+        "note": "Confirma su rol en el sector automoción (JJ Automotive)."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4347,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Enrique. Hola. Sí. Hola, Enrique, que justo se había acordado antes. Eh? Ahora te pido. Bien. No me imagino.\nSPEAKER: S3\nSí, sí, sí. Quién es? Perdona.\nSPEAKER: S2\nAh, vale. Perfecto. Enrique, soy Dani, el fundador de Vocify. No sé si me ubicas ahora mismo. No sé si.\nSPEAKER: S3\nSí, sí, sí, sí, sí, sí, correcto. Sí. Dani. Lo que pasa es que como no tengo el número, pues no, no sabía muy bien. Digo. Bueno, pues como llaman muchos comerciales y demás, pues para, para poder. Pero sí, sí, sí, imagino.\nSPEAKER: S2\nVale, vale, vale. Pues nada, Enrique. Mira, simplemente te. Te llamaba. Vale? Porque te llevo siguiendo la pista por LinkedIn de hace tiempo. Vale, sé que estás llevando a comerciales y demás y te llamo, más que nada porque ahora mismo hemos como lanzado una solución vale para comerciales, sobre todo del sector automoción. Y nada, estamos totalmente inicial y te llamaba porque por tu experiencia, vale, Quería saber si sería mala idea cuadrar un pequeño hueco. Ahora explico un poco por qué he guardado un pequeño hueco cuando a ti te venga bien, para sobre todo tener tu feedback y tu perspectiva y demás. Por una solución que hemos hecho para los comerciales. Básicamente que ahorren tiempo. CRM Básicamente que lo hagan con vos en vez de hacerlo manualmente. Son dos pinceladas. Eso. Entonces sí, perdón.\nSPEAKER: S3\nVale, lo que me estás proponiendo más que nada es dar como una síntesis de opinión. No?\nSPEAKER: S2\nEso es.\nSPEAKER: S3\nVale. Es que tal y como me habías llamado. Digo, no sé muy bien si me llaman por una oferta laboral o realmente. Pues bien, por qué?\nSPEAKER: S2\nAh, no es esto, es una llamada totalmente en frío. Yo te llamo como fundador de Startup y estamos aquí simplemente pues queriendo tener opinión sobre lo que hemos montado y pues oye, directores de comerciales que tienen bagaje ya y tiempo en esto, pues oye, escuchad, si esto es algo que vale la pena o no, ya te digo, no te digo ya trabajar juntos. Yo por mí encantado, pero sobre todo pues tener la oportunidad de oye, de escucharte y saber tu opinión, básicamente.\nSPEAKER: S3\nBien podría, pero te voy a pedir que para poder hacerlo bien, porque ya que. Oye, mira, me parece bien que que me contactes y oye poder ayudarte en ese sentido, pues está bien y más para el crecimiento de de pues todas las soluciones de este tipo. Si en te parecería si lo hiciésemos a partir del día 18?\nSPEAKER: S2\nSí, por supuesto.\nSPEAKER: S3\nSi quieres agendar te lo y hablamos. Genial. Me dejas un whatsapp el día antes o algo así y hablamos porque de aquí al 17 estoy de exámenes, entonces nada me viene fatal. Estoy trabajando, estoy estudiando a la vez que tengo hijas. Qué terrible.\nSPEAKER: S2\nHasta arriba? Sí, sí, sí.\nSPEAKER: S3\nEntonces así, así. Libera un poco la mente y puedo por lo menos analizar bien cada cosa que me planteas.\nSPEAKER: S2\nVale, perfecto. Pues sí, si te parece, podemos hacer así. Te paso como un evento así. Nivel tentativo igual por el 19. Sí, por el 19 18. Vuelves así, un poco liado, te lo paso por el 19 y oye, conforme se va acercando la fecha pues oye, vemos si hablamos, lo movemos, lo que sea, Sin problema. Venga. Perfecto. Perfecto.\nSPEAKER: S3\nVenga.\nSPEAKER: S2\nSobre qué hora te lo. Te lo podría pasar. Perdón. Qué correo? Te lo podría pasar. Sí. A qué hora? Más o menos.\nSPEAKER: S3\nEh. Sí. Er.\nSPEAKER: S2\nSí.\nSPEAKER: S3\nLa hora a la que. La que prefieras. Si quieres mandármelo por aquí por WhatsApp, Sin problema. La hora. La que prefieras. Dentro de horario laboral. Horario comercial, por así decirlo. Sí, correcto. Y. Y bueno, luego ya vamos dando pinceladas cuando nos viene bien a los dos y demás. Vale, vale, perfecto.\nSPEAKER: S2\nVale, fenomenal. A qué correo te lo. Te lo paso, Enrique. Perdona. No lo tengo.\nSPEAKER: S3\nPásamelo a Simon.\nSPEAKER: S2\nEs Simon. Ok.\nSPEAKER: S3\nArroba.\nSPEAKER: S2\nSí.\nSPEAKER: S3\nJJ Automotive.\nSPEAKER: S2\nOk. GJ Automotive punto es o punto com. Perdona.\nSPEAKER: S3\nPunto com. Punto com.\nSPEAKER: S2\nPunto com. Vale, perfecto. Fenomenal. Pues hacemos así. Enrique, te lo paso y ya la semana que viene. Mucha suerte con los exámenes. Dale caña ahí.\nSPEAKER: S3\nGracias.\nSPEAKER: S2\nY hablamos la semana que viene entonces.\nSPEAKER: S3\nVenga. Muchas gracias, Daniel.\nSPEAKER: S2\nUn saludo. Que vaya bien. Muchas gracias. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

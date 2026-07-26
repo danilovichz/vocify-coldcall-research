@@ -1,0 +1,91 @@
+{
+  "call_id": "485286027476",
+  "hubspot": {
+    "call_title": "Call with Guillermo Arola",
+    "contact_id": "747066734798",
+    "firstname": "Guillermo",
+    "lastname": "Arola",
+    "email": "garola@topcable.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Top Cable",
+    "industry_raw": "building materials",
+    "domain": "topcable.com",
+    "website": "topcable.com",
+    "company_object_id": "423709555928"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una llamada de seguimiento tras expresar una duda técnica legítima sobre la compatibilidad de su CRM propietario.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto muestra reticencia inicial por falta de tiempo, pero tras entender la propuesta, plantea una duda técnica sobre la integración con su CRM propietario."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "dime rápido porque estoy con un cliente aquí esperando entrar.",
+        "note": "Fricción operativa por falta de tiempo inmediato."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, tenemos un CRM bastante potente y bien montado.",
+        "function": "status_protect",
+        "note": "Respuesta defensiva estándar para evitar la venta sin aportar detalles técnicos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros el CRM que tenemos es propio, es un sistema hecho por nosotros.",
+        "type": "stack_crm",
+        "note": "El prospecto confirma que utilizan un desarrollo a medida (in-house), lo cual es un factor crítico de integración."
+      }
+    ],
+    "eval_questions": [
+      "¿Cuán se adaptará lo tuyo a cargar la información en nuestro sistema?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "topcable.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://topcable.com/",
+    "title": "Top Cable, a trusted electric cable european manufacturer",
+    "meta": "Top Cable is a european manufacturer of electric cable. We supply cables for construction projects, marine, offshore, OEM's and renewable energy.",
+    "what_they_sell_llm": "Top Cable manufactures and supplies a wide range of electric cables for construction, marine, offshore, OEM, and renewable energy sectors.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Top Cable is a european manufacturer of electric cable",
+      "We supply cables for construction projects, marine, offshore, OEM's and renewable energy",
+      "We deliver high quality cables to customers worldwide"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3797,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nHola, Guillermo.\n\nSPEAKER: S1\nSí, hola.\n\nSPEAKER: S2\nHola, Guillermo. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\nNo, vale. Nada, es lo normal. Bueno, primero de todo, Guillermo, te llamo en frío, ¿vale? No hemos hablado nunca. Eh, sé que no no te gusta recibir estas llamadas y tampoco soy muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundos y si no, en caja cortamos.\n\nSPEAKER: S1\nBueno, dime rápido porque estoy con un cliente aquí esperando entrar.\n\nSPEAKER: S2\nSi me A ver, si si es por entrar, igual después, después del cliente, ¿eh? Eh, son 30 segundos, ¿eh? Por eso.\n\nSPEAKER: S1\nPero, ¿de qué es? ¿De qué es?\n\nSPEAKER: S2\nSí, mira, te te cuento muy rápido. Pues mira, justamente me estoy riendo de directores comerciales eh pues del sector, ¿vale? Eh, más que nada por por este mismo problema, porque después de ahora esta visita con el cliente, ¿vale? Lo más seguro es que vayas al CRM y lo rellenes a mano todo y o a veces se te deja, tienes que apuntar en notas, tienes que ir corriendo al coche y a veces se deja para luego. ¿Es esto suele pasar esto en en tu equipo?\n\nSPEAKER: S1\nNo, tenemos No, tenemos un CRM bastante eh potente y bien montado.\n\nSPEAKER: S2\nHm. No, la la cosa es que no es que si no es que si no es un CRM, es la cosa es que nosotros lo que pensamos es, oye, en vez de estar manualmente rellenándolo, que es lo que más suele pasar, que entre visita y visita, pues entre que vas al coche, apuntas en notas, a veces dejas cosas, entonces lo que pensamos es eh pues conectar con los CRM principales, que imagino que tendréis un Salesforce, un HubSpot o algo así. Eh y básicamente lo que hemos hecho es que en vez de estar manualmente rellenándolo, eh el comercial lo que puede hacer es enviar una nota de voz a un contacto de WhatsApp o apretar un botón en el ordenador, hablar por 30 segundos al estilo, he hablado eh con José, tiene este presupuesto, próximo paso es tal y todo esto se rellena los campos del CRM, eh crea las tareas, o sea, básicamente se convierte en acciones dentro del del CRM, básicamente.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nEntonces, nada, lo que te quería proponer eh no es nada más que, Guillermo, que cuadrar un hueco de 15, 20 minutos cuando te venga bien, simplemente para tener tu feedback, escucharte eh y saber pues, oye, si si es algo ni siquiera útil para para vosotros. No sé si sería mala idea.\n\nSPEAKER: S1\nYa, ya, pero ¿quieres venir a verme o por teléfono?\n\nSPEAKER: S2\nEh, no, una videollamada de de Google Meet. Una videollamada de Google Meet cuando cuando más te convenga.\n\nSPEAKER: S1\nVale, pero nosotros el CRM que tenemos es propio, ¿eh? Es es es eh con en en en en nuestro sistema, que es un sistema hecho por nosotros, ¿vale? Entonces, yo no sé cuán se adaptará lo tuyo a a cargar la información en en nuestro en nuestro sistema, ¿sabes?\n\nSPEAKER: S2\nSí, eso no suele ser problema. O sea, nosotros si si si a ti te encaja y dices, \"Ostras, esto es algo útil\", nosotros con el equipo técnico ya nos encargamos de eso. O sea, no suele ser muy muy lioso. O por lo que hemos visto. Y también sois de Rubí, ¿verdad?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nPor lo que he visto. Vale, justamente yo vivía en Rubí hace dos meses, en Paseo de las Torres, eh en la zona de Can Zamola. De la Zamola, vivía ahí, justo.\n\nSPEAKER: S1\nYa.\n\nSPEAKER: S2\nEh, pues eh nada, Guillermo, no sé si te vendría bien cuadrar un hueco de 15, 20 minutos esta semana o la que viene por un Google Meet rápido y enseñártelo un poco.\n\nSPEAKER: S1\nLa que viene, llámame el lunes.\n\nSPEAKER: S2\nEl lunes te llamo, perfecto, que ahora estás ahí liado en la visita.\n\nSPEAKER: S1\nSí, sí, sí. Venga, perfecto.\n\nSPEAKER: S2\nVenga, vale, el lunes. Chao, chao. Que vaya bien, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

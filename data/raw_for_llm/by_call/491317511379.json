@@ -1,0 +1,91 @@
+{
+  "call_id": "491317511379",
+  "hubspot": {
+    "call_title": "Call with Ceferino Agüeros",
+    "contact_id": "735902929096",
+    "firstname": "Ceferino",
+    "lastname": "Agüeros",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto opera en un modelo B2C de bajo volumen y alta personalización donde la automatización de CRM no aporta valor operativo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la herramienta argumentando que su modelo B2C de gran cuenta requiere un trato personal y manual, apoyado por un equipo dedicado (SDR y oficina técnica) que gestiona el CRM, lo cual hace que la automatización no sea una prioridad."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ah, me has llamado ya alguna vez, sí, cuéntame.",
+        "note": "Reconocimiento de llamadas previas sin fricción excesiva."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bueno, lo llevamos bien, lo llevamos bien.",
+        "function": "status_protect",
+        "note": "Respuesta evasiva inicial para evitar profundizar en el problema."
+      },
+      {
+        "quote": "No te quiero hacer perder el tiempo.",
+        "function": "polite_exit",
+        "note": "Cliché de cortesía para finalizar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Tenemos una oficina técnica de proyectos, que lo que hacemos es hay una persona que se encarga de que eso se lleve a cabo.",
+        "type": "team_structure",
+        "note": "Estructura operativa definida para la gestión de datos."
+      },
+      {
+        "quote": "Tenemos un SDR que se dedica solo a eso, solo a eso.",
+        "type": "team_structure",
+        "note": "Confirmación de rol dedicado a la entrada de datos en CRM."
+      },
+      {
+        "quote": "Nosotros trabajamos con los usuarios finales, no es B2B, sino es B2C, o sea, y trabajamos con gran cuenta.",
+        "type": "fit_break",
+        "note": "El modelo de negocio B2C de gran cuenta invalida el caso de uso de alta frecuencia de Vocify."
+      },
+      {
+        "quote": "Se saca dos, tres leads al día como mucho.",
+        "type": "process_control",
+        "note": "Volumen operativo bajo que justifica el proceso manual actual."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 5000,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nHola, Ceferino, soy David de Vocify, que ya te llamé anteriormente, pero justo te había pillado conduciendo.\n\nSPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, buenos días.\n\nSPEAKER: S1\nBuenos días.\n\nSPEAKER: S2\nEh, bueno, no sé si te pillo ahora en buen momento.\n\nSPEAKER: S1\nAh, me has llamado ya alguna vez, sí, cuéntame.\n\nSPEAKER: S2\nSí, que justo te pillé conduciendo. Sí, pues mira, te explico, bueno, yo te estoy llamando porque soy el fundador de Vocify, que no sé si ahora me ubicas, este mail o de LinkedIn, ¿puede ser?\n\nSPEAKER: S1\nSí, de de LinkedIn, sí.\n\nSPEAKER: S2\nVale. Pues mira, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada, una demo, hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza. No sé si esto te suena.\n\nSPEAKER: S1\nBueno, lo llevamos bien, lo llevamos bien. Tenemos un un equipo específicamente para eso, ¿sabes? Para que Mhm. ¿Sabes? Tenemos un una, digamos, oficina técnica de proyectos, que lo que hacemos es hay una persona que se encarga de que eso se lleve a cabo.\n\nSPEAKER: S2\nVale. Perfecto, pues mira, entonces, yo creo que podríais entender mejor lo que hacemos nosotros, porque lo que nosotros estamos haciendo es que eh en vez de tener que escribir y rellenar el CRM manualmente, tenemos una herramienta que a través de notas de voz, eh tú lo puedes hacer a través de WhatsApp, apretando un botón al ordenador o hablando 30 segundos que tú dices, por ejemplo, he hablado con Ceferino, el presupuesto que tiene son 3.000 €, el próximo paso es quedar con él el viernes, y el CRM con esa nota de voz se actualiza solo y además que también manda tareas y si tiene que mandar emails y todo a través de notas de voz.\n\nSPEAKER: S1\nBien, bueno, lo hemos solventado, me parece interesante, pero nosotros efectivamente sí teníamos ese asunto y y hemos habilitado un buzón interno que se linka con todas las herramientas internas para que eso salga adelante, con lo cual es menos automático. Mhm. O de momento funciona, que es tampoco tenemos eh demos todos los días, ¿sabes?\n\nSPEAKER: S2\nYa.\n\nSPEAKER: S1\nO sea, vale, o sea, está bien, pero mira, nosotros sobre todo con la herramienta esta, las las ventajas que podríais tener en vuestra empresa es el ahorro de tiempo que cada comercial tiene, porque es terminar una visita, una llamada, que no sé cómo lo hacéis, y ya directamente automático le sale al comercial cuando ya está implementado esto, o sea, automático, mandar la nota de voz y ya se olvida del CRM y el CRM es con inteligencia artificial, o sea, que es inteligente para que me entiendas.\n\nSPEAKER: S1\nBien, pero no no no te quiero hacer perder el tiempo. Mira, es que nosotros tenemos una persona, o sea, aparte, tenemos dos personas, o sea, un equipo y una persona, una persona que se ocupa de su SDR. Se ocupa solo de eso.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nSolo de eso, o sea, ya sé que es un poco No, bueno, está bien, está bien. estilo chinos, o sea, decir, ¿para qué quieres automatizar si tienes una persona que que lo hace? Vale, claro, lo tenemos una persona, un SDR que se dedica solo a eso, solo a eso, y luego sobre eso se hace una cualificación y hay una oficina, digamos, una un un grupo de trabajo que lo que se ocupa de cerrar y concretar con clientes, etcétera, ¿no? Es un poco más manual todo, pero ¿Y no creéis que con esta herramienta podríais ahorrar dinero igual que el que la persona que tenéis contratada, pues lo hiciera en menos tiempo, no sé?\n\nSPEAKER: S1\nEs que no tenemos tanto, o sea, nosotros trabajamos con los usuarios finales, no no es B2B, sino es B2C, o sea, y y trabajamos con gran cuenta, entonces, uf, ya sabes, no no hay o sea, es todo mucho de pegada personal, no es no no no ganamos tiempo por automatizar, francamente, te lo digo en serio.\n\nSPEAKER: S2\nVale, vale, vale.\n\nSPEAKER: S1\nSi trabajásemos en B2B, pues estoy totalmente de acuerdo.\n\nSPEAKER: S2\nQue tendríais más volumen, ¿no? Claro.\n\nSPEAKER: S1\nClaro, pero el volumen que tenemos, pues eso, se saca dos, tres leads al día como mucho.\n\nSPEAKER: S2\nVale, vale, vale. Nada, pues te entiendo perfectamente, no no pasa nada.\n\nSPEAKER: S1\nBueno, pues dicho esto.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nPues si quieres, de todas formas, guárdate mi número de teléfono y si en un futuro pues no sé si, oye, cambias el método o cualquier cosa, eh me puedes contactar.\n\nSPEAKER: S1\nBueno, sí, un día nos metemos en en temas de B2B, pues seguramente sí que que nos haga falta algo algo de eso, ¿no? Pero de momento pues no. Estamos en en una gran cuenta, las cosas son desgraciadamente más lentas que que todo esto.\n\nSPEAKER: S2\nVale. Pues bueno, muy amable y nada, que vaya que vaya muy bien, ¿vale?\n\nSPEAKER: S1\nIgualmente. Hasta luego, buen día.\n\nSPEAKER: S2\nHasta luego, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

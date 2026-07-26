@@ -1,0 +1,102 @@
+{
+  "call_id": "483538098367",
+  "hubspot": {
+    "call_title": "Call with Miguel Aizpun Navarro",
+    "contact_id": "747157692632",
+    "firstname": "Miguel",
+    "lastname": "Aizpun",
+    "email": "maizpun@etxetar.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Etxetar",
+    "industry_raw": "machinery",
+    "domain": "etxetar.com",
+    "website": "etxetar.com",
+    "company_object_id": "423748379837"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "Aunque el prospecto es escéptico sobre la utilidad actual debido a su baja madurez en el uso del CRM, ha aceptado una reunión para ver el producto.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto admite que el CRM no es crítico en su operativa actual, utilizándolo solo como backup y con baja adopción por parte del equipo, aunque acepta una reunión para evaluar la herramienta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no, la verdad.",
+        "note": "No reconoce al vendedor ni la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "tampoco tenemos nosotros tantas interacciones",
+        "function": "delay",
+        "note": "Intenta minimizar la necesidad del producto basándose en el volumen de clientes."
+      },
+      {
+        "quote": "tampoco es nuestra principal vía de guardar la información o trasladar la información dentro de la compañía, o sea, más bien un backup.",
+        "function": "status_protect",
+        "note": "Justifica la falta de uso del CRM para evitar la fricción de cambiar su proceso actual."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "no es la gente no trabaja tampoco aquí en el día a día con el CRM como igual en otros sitios. No es tan crítico para nosotros.",
+        "type": "process_control",
+        "note": "Evidencia clara de baja madurez en el uso de herramientas de gestión comercial."
+      },
+      {
+        "quote": "estamos empezando, por así decirlo",
+        "type": "team_structure",
+        "note": "Indica una etapa temprana de la empresa o del departamento comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Baja adopción del CRM por parte del equipo comercial",
+      "El CRM se utiliza como repositorio pasivo (backup) en lugar de herramienta de gestión activa"
+    ]
+  },
+  "web_enrich": {
+    "domain": "etxetar.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://etxetar.com/",
+    "title": "Etxetar | Partners for advanced productivity systems\nChoose your languageEtxetarChoose your languageEtxetarInzu Group",
+    "meta": "Efficient engineering solutions for manufacturing needs. We are a machine tool builder and partner for advanced productivity systems.",
+    "what_they_sell_llm": "They provide advanced machine tool building, CNC machining, and laser processing solutions for industrial manufacturing.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "We are a machine tool builder and partner for advanced productivity systems",
+      "Machining and laser cutting solutions for structural automotive components",
+      "Modular and flexible machining center solution for various parts and operations"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 6216,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nBuenas, Miguel.\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nHola, Miguel, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S1\nPues no, la verdad.\n\nSPEAKER: S2\nBueno, no pasa nada, la próxima vez por LinkedIn o por algún mail que te haya mandado. Mira, antes de nada, Miguel, te quería decir que esto es una llamada en frío. Eh, te lo digo porque sé que no te gusta recibir estas llamadas. A mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos.\n\nSPEAKER: S1\nDime.\n\nSPEAKER: S2\nMira, eh Miguel, te llamaba porque últimamente me estoy reuniendo con diferentes directores comerciales de tu sector, porque bueno, nosotros también hemos sido comerciales, hemos sido directores comerciales y nos hemos encontrado con un problema muy común en todas las empresas y es que los comerciales, cuando tienen una interacción con un cliente, ya sea una llamada, una reunión, un meeting, una demo, lo que sea, eh justo después o se olvidan de actualizar el CRM o lo dejan para luego o no lo hacen por pereza o si lo hacen pues tardan muchísimo tiempo en ello. No sé si ese es un problema que te hayas podido ver en tu empresa.\n\nSPEAKER: S1\nBueno, a veces pasa, sí, pero A veces pasa, ¿verdad? Sí.\n\nSPEAKER: S2\nEntonces, lo que nosotros hemos pensado diciendo, bueno, en los tiempos en los que estamos hoy en día, es necesario que el comercial tenga que estar actualizando el CRM manualmente, ¿no? Entonces, lo que eh decidimos hacer es enviando un mensaje de voz a por WhatsApp a un contacto o apretando un botón en un ordenador, hablando 30 segundos al estilo, acabo de hablar con Miguel, eh tiene este presupuesto, está en esta zona, quiero hablar con él la semana que viene a las 6 eh y enviarle este mail. Todo esto lo dices en un mensaje de voz o hablando con el ordenador y todo esto automáticamente se te actualiza en tu CRM, en el mismo que estés utilizando tú.\n\nSPEAKER: S1\nMmm, a ver, suena bien, lo que pasa es que tampoco tenemos nosotros tantas interacciones, o sea, no no no somos una empresa que tenga miles de tickets, por así decirlo, ¿no? O sea, tenemos más de pocos clientes. Entonces, tampoco es una cosa que a nosotros nos fuera a suponer, digamos, demasiada ventaja o Claro, entonces, entiendo que a vosotros, o sea, no no tenéis no habláis con muchos clientes nuevos cada día.\n\nSPEAKER: S2\nNo, no, qué va, para nada.\n\nSPEAKER: S1\nY el y el en el ciclo de la venta igual tampoco tenéis muchas integraciones con el cliente o es una venta más en curva?\n\nSPEAKER: S2\nTenemos bastantes, pero es una venta bastante larga, muchas veces puede ser un año.\n\nSPEAKER: S1\nClaro, la cosa es que también ayudamos en ese sentido, no solamente de prospección, es decir, en hablar con una persona nueva, sino también en el proceso de venta. Eh, cuando quieras actualizar, oye, me acaba de llamar esta persona, que el presupuesto que tenía pues ya no es este. Todas estas interacciones que tiene pues de información nueva, no cada día, que al final pues va sumando, pues poder tener la facilidad de hablando 30 segundos, 15 segundos diciendo pues la las cuatro cosas que acabas de tener nuevas de ese cliente y todo esto se te actualiza automáticamente, ¿no? Entonces, puedes ampliar también el rango de cosas que pones en el CRM, que al final siempre es súper útil.\n\nSPEAKER: S1\nEs, sí, a ver, podría ser, pero bueno, tampoco eh no sé si le veo demasiada utilidad ahora mismo. O sea, utilizamos el CRM, pero tampoco es nuestra principal vía de eh guardar la información o o trasladar la información dentro de dentro de la compañía, o sea, más bien un un backup.\n\nSPEAKER: S2\nEs, vale, entonces, no le dais mucha importancia al CRM en este momento.\n\nSPEAKER: S1\nTampoco mucha, la verdad. Estamos empezando, por así decirlo, pero no no, o sea, no es la gente no trabaja tampoco aquí en el día a día con el CRM como igual en otros sitios. No es tan crítico para nosotros.\n\nSPEAKER: S2\nVale, entonces entiendo que las integraciones Diría que tal vez en que en un año pues igual deberíamos estar empezando a observarlo un poco más, pero por ahora mi pelea es que lo usen. Entonces, eh, uf, todavía estamos muy lejos de de llegar a optimizar.\n\nSPEAKER: S1\nClaro, yo entiendo que igual también podría ser un empujón, ¿no? Porque al final aquí en lo que primero miramos a la hora de desarrollar este producto es en eliminar la fricción que tenga el comercial a la hora de querer eh rellenar el CRM. Porque al final el comercial en sí no le interesa rellenar el CRM, al final es una cosa para la empresa, ¿no? Que va a mejorar, que le va bien al director comercial, que le va bien a los directivos para ver el progreso general de la empresa. Pero al final el comercial pues en su día a día pues no es una cosa que a él personalmente le interese hacer. Entonces, si le podemos bajar al máximo la fricción a la hora de hacerlo, que no tenga ni que entrar al CRM, que sea pues enviando un audio de WhatsApp o apretando una tecla en el ordenador si es que están trabajando desde la oficina, eh y todo eso se hace automático, ¿no? Entonces, es una forma pues también muy sencilla de, oye, no tienes ni que entrar al al al CRM, manda un audio aquí o aprieta esta tecla en el ordenador, se te graba el audio y todo esto se te actualiza automáticamente en el CRM, no tienes ni que entrar y ya te olvidas.\n\nSPEAKER: S1\nNo sé si igual, Miguel, para que para que te lo aclaremos un poco y puedas decidir realmente con información, no sé si querrías pues tener una reunión de 10, 15 minutitos, te enseñamos el producto, eh vemos cómo se podría adaptar a tu caso y tanto si sí como si no, pues ni que sea tenemos tu feedback, Miguel.\n\nSPEAKER: S2\nVale, a ver. Eh, el jueves podría ser.\n\nSPEAKER: S1\nEl jueves, ¿sobre qué hora te iría bien?\n\nSPEAKER: S2\nPues por la mañana tipo 9:00.\n\nSPEAKER: S1\nPerfecto, perfecto. Déjame mirar un segundo. Sí. Perfecto, jueves a las 9:00.\n\nSPEAKER: S2\nVenga, pues mándame una convocatoria y y hablamos ahí.\n\nSPEAKER: S1\nVale, ¿a qué mail te iría bien que te lo mandara? Yo aquí tengo el eh my spoon @ @chetar. .com.\n\nSPEAKER: S2\nMy spoon, ¿eh? Perfecto, pues te lo mando ahí, ¿de acuerdo?\n\nSPEAKER: S1\nMuy bien.\n\nSPEAKER: S2\nPerfecto, Miguel. Nos vemos. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

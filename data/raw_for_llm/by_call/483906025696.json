@@ -1,0 +1,90 @@
+{
+  "call_id": "483906025696",
+  "hubspot": {
+    "call_title": "Call with Javier Domaica",
+    "contact_id": "747026709727",
+    "firstname": "Javier",
+    "lastname": "Domaica",
+    "email": "javier.domaica@uatp.com",
+    "jobtitle": "Director, Network Sales, EMEA",
+    "company_name": "UATP",
+    "industry_raw": "financial services",
+    "domain": "uatp.com",
+    "website": "uatp.com",
+    "company_object_id": "423626086609"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "financial_insurance",
+    "sector_final": "financial_insurance",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma tajante y ha expresado una aversión explícita a las llamadas en frío.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada por estar fuera de la oficina y expresa una preferencia clara por canales asíncronos, declinando el interés en la solución de forma genérica."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no, ahora mismo no.",
+        "note": "Fricción inicial al no reconocer al interlocutor."
+      },
+      {
+        "quote": "te lo te agradezco, pero no, me me has sacado una reunión, estoy en Ámsterdam y no puedo atenderte.",
+        "note": "Contexto de interrupción operativa (viaje/reunión)."
+      },
+      {
+        "quote": "utiliza el email o LinkedIn, si no es un tema que tengamos, o sea, no no no no no recibo bien llamadas en frío",
+        "note": "Preferencias de canal y rechazo al formato de prospección."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Eh, ahora mismo no.",
+        "function": "kill",
+        "note": "Respuesta evasiva estándar para finalizar la interacción sin entrar en detalles."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "uatp.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://uatp.com/",
+    "title": "UATP | The World’s Trusted Payment Platform",
+    "meta": "",
+    "what_they_sell_llm": "UATP provides a global payment platform specifically designed for the airline and travel industry.",
+    "sector_web_llm": "financial_insurance",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "The World’s Trusted Payment Platform",
+      "UATP is the airline-owned payment network"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1037,
+    "text": "SPEAKER: S1\nHola, buenas. ¿Hablo con Javier?\nSPEAKER: S2\nSí, soy yo.\nSPEAKER: S1\nBuenas, encantado, Javier. Soy David, fundador de Vocify. No sé si ahora mismo me ubicas.\nSPEAKER: S2\nEh, no, ahora mismo no.\nSPEAKER: S1\nBueno, puede, o sea, es normal, igual era, igual me ubicabas de LinkedIn o mail, pero no te preocupes que no pasa nada. Pues mira, eh, antes que nada decirte que te estoy llamando en frío. Si tienes 30 segundos te explico rápido, que en verdad no me gusta hacer estas llamadas, pero\nSPEAKER: S2\nMmm, te lo te agradezco, pero no, me me has sacado una reunión, estoy en Ámsterdam y no puedo atenderte.\nSPEAKER: S1\nVale, ¿y cuándo te puedo llamar?\nSPEAKER: S2\nPues no lo sé, pero si, o sea, utiliza el email o LinkedIn, si no es un tema que tengamos, o sea, no no no no no recibo bien llamadas en frío, entonces, eh, gracias.\nSPEAKER: S1\nEs un tema de CRM, que lo hacemos por notas de voz y se actualiza solo, no sé si te puede llegar a interesar.\nSPEAKER: S2\nEh, ahora mismo no. Gracias, eh.\nSPEAKER: S1\nVale, pues nada."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

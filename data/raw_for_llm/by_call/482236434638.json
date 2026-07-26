@@ -1,0 +1,99 @@
+{
+  "call_id": "482236434638",
+  "hubspot": {
+    "call_title": "Call with Jordi Morral Padros",
+    "contact_id": "747152425176",
+    "firstname": "Jordi",
+    "lastname": "Morral",
+    "email": "jmorral@inibsa.com",
+    "jobtitle": "International Sales and Marketing Director",
+    "company_name": "Inibsa Grupo",
+    "industry_raw": "pharmaceuticals",
+    "domain": "inibsa.com",
+    "website": "inibsa.com",
+    "company_object_id": "423765491914"
+  },
+  "sector": {
+    "sector_hs": "healthcare_pharma",
+    "sector_web": "healthcare_pharma",
+    "sector_final": "healthcare_pharma",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "HubSpot | MicroStrategy",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión y está activamente buscando cambiar su CRM, lo que lo convierte en un lead con alta intención.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto valida el problema de la carga manual en el CRM y muestra interés en la solución. Confirma que están evaluando un cambio de CRM (de MicroStrategy a HubSpot/Salesforce) y acepta una reunión para el día 10."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Mmm, doncs no, la veritat és que no, disculpa.",
+        "note": "No reconoce al vendedor inicialmente."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Sí, sí, és algo habitual, sí, sí.",
+        "type": "pain",
+        "note": "Confirma que la falta de actualización del CRM es un problema real en su equipo."
+      },
+      {
+        "quote": "estem treballant amb MicroStrategy. Ehm, de fet, fa molt de temps que estem valorant un canvi de de CRM, fem servir HubSpot per tot el que és màrqueting digital i per la e-shop, però la xarxa de vendes, de moment, tirem amb amb MicroStrategy",
+        "type": "stack_crm",
+        "note": "Detalla su stack actual (MicroStrategy para ventas, HubSpot para marketing/e-shop) y su intención de migración."
+      },
+      {
+        "quote": "estàvem plantejant-nos de de fer un canvi de de CRM i havíem començat a investigar una mica de, pues, bueno, Salesforce, HubSpot",
+        "type": "process_control",
+        "note": "El prospecto está en fase de investigación para cambiar su CRM principal."
+      }
+    ],
+    "eval_questions": [
+      "no sé si vosaltres teniu possibilitats d'integració amb MicroStrategy"
+    ],
+    "business_pain_evidence": [
+      "Los comerciales no rellenan el CRM o lo dejan para después.",
+      "Uso de un CRM actual (MicroStrategy) descrito como 'pedestre' y básico."
+    ]
+  },
+  "web_enrich": {
+    "domain": "inibsa.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://inibsa.com/",
+    "title": "Dental Anaesthetics Manufacturers - High Quality Dental Products",
+    "meta": "Dental Anaesthetics Manufacturers. High Quality Dental Products.  Aglobal pharmaceutical company that sells and manufactures dental anaesthetics in Europe, specialised in the manufacture of injectable solutions.",
+    "what_they_sell_llm": "Inibsa manufactures and sells dental anaesthetics, injectable solutions, and dental medical devices.",
+    "sector_web_llm": "healthcare_pharma",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "A global pharmaceutical company that sells and manufactures dental anaesthetics",
+      "specialised in the manufacture of injectable solutions",
+      "We are experts in the manufacture of dental cartridges",
+      "We offer solutions that help and support you in your everyday work"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 5873,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, Jordi.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Jordi. Eh, sóc en Dani, fundador de Vocify, no sé si ara mateix m'ubiques.\n\nSPEAKER: S1\nMmm, doncs no, la veritat és que no, disculpa.\n\nSPEAKER: S2\nNo, no, no hi ha cap problema. Bueno, primer de tot, eh, t'aviso d'entrada, t'estic trucant en fred, d'acord? Sé que no t'agrada molt rebre aquestes trucades, jo tampoc sóc molt molt fan de fer-les. Eh, lo que no sé si tens 30 segons i si no t'encaixa, tallem, no hi ha cap problema.\n\nSPEAKER: S1\nMmm, sí, explica'm, sí.\n\nSPEAKER: S2\nVale, perfecta. Eh, doncs bàsicament et truco, Jordi, perquè m'estic reunint amb directors comercials ara mateix. Eh, bueno, més que res perquè nosaltres també hem sigut comercials i ens hem donat un d'un compte d'un problema molt comú, que és bàsicament, després de cada reunió, interacció amb clients, etcètera, eh, els comercials o no rellenan, eh, no omplen el CRM o directament ho deixen per després. No sé si si et passa amb l'equip això. I és de de re d'ells.\n\nSPEAKER: S1\nSí, sí, és algo habitual, sí, sí.\n\nSPEAKER: S2\nVale, d'acord, perfecta. Llavors, nosaltres el que hem pensat és, eh, home, i si en comptes de fer això, que ara estem amb tot el tema de la IA i demés, eh, en comptes de estar apretant manualment botons, entrar al HubSpot, al Salesforce o, bueno, del CRM que s'utilitzi, puguis enviar un àudio de WhatsApp o directament apretar un botó al en el en el navegador que utilitzis, per les 30 segons a l'estil, eh, per a en Jordi, té aquest tres supòsits, eh, està en aquesta zona i pam, això directament es converteix en un ple els camps del CRM, enviar els correus, crear les les tasques, tota tota aquest tema.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nEhm, llavors, bueno, bàsicament, Jordi, la meva idea no és vendre res. A mi el que m'encantaria és, eh, saber si podríem quadrar 20 minutets quan et vagi millor, per sobretot tenir el teu feedback, eh, escoltar-te, tenir la teva opinió i i saber si, bueno, si arriba a casa per lo que sigui, perfecta, però sobretot, doncs, eh, tenir el teu la teva opinió. No sé si seria mala idea.\n\nSPEAKER: S1\nDoncs no, no, no, la veritat és que amb el que m'has explicat em sembla, em sembla prou interessant, la veritat. Ehm, et semblaria, et donc el meu email i parlem després de Setmana Santa.\n\nSPEAKER: S2\nSí, porfa.\n\nSPEAKER: S1\nSí, per per suposat. Ehm, igual pel dia, eh, pel dia 8 igual, perquè el 7 imagino que estareu atits de tornada. El 8 o el 9 seria millor.\n\nSPEAKER: S2\nSí, el el el 7, mira, el 8 i el 9 tinc el director d'Iberia fora i m'interessaria que estigués ell amb mi, perquè al final és el qui té més el el contacte directe amb els gerents i amb els i amb els delegats. Llavors, necessito parlar amb ell, que ell, jo estic treballant aquests dies, però ell està de vacances, llavors no no podré parlar amb ell fins al dia 7.\n\nSPEAKER: S1\nAh, okay.\n\nSPEAKER: S2\nEhm, si em passes el, o sigui, jo et passo, et donc el meu correu i em passes el teu contacte i i busquem després una data, però necessito primer veure eh, això, viatges i tal.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, sí. Ehm, pues l'email és J Mhm. J? J Morral, okay? @nipsa. Sí. Nipsa. Eh, no sé si m'has trobat a través de LinkedIn, però bueno, allà està el meu número. Sí, LinkedIn, sí, sí, sí. Vale. .com.\n\nSPEAKER: S1\n.com, d'acord. Nipsa.com, d'acord, perfecta.\n\nSPEAKER: S2\nVale, doncs sí, et passo el correu i si vols, puc fer algo més senzill també, jo crec que per per tots, eh, puc enviar algun temptatiu, per exemple, pel dia 10 i tu ja en el calendar lo que pots veure és, eh, ho pots moure, bàsicament, em proposo una altra data i així per no estar enviant-nos correus, eh, cap aquí cap allà, jo crec que és més senzill inclús.\n\nSPEAKER: S1\nVale, pues mira, per per per anar més a tir fet, perquè el dia 10 és un dia un pel complicadill, bueno, no, mira, el el dia el dia 10 a les 9.\n\nSPEAKER: S2\nOkay, sí, està bé.\n\nSPEAKER: S1\nA les 9, podria, podria ser. Si m'ho poses allà, ehm, ho confirmo amb el amb el meu company.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nD'acord, perfecta.\n\nSPEAKER: S2\nSí, podem fer així, d'acord, perfecta.\n\nSPEAKER: S1\nPerfecta.\n\nSPEAKER: S2\nSí, doncs ho passo pel dia 10 a les 9. A tu, Jordi, mil gràcies. I una coseta que volia preparar una mica millor, eh, quin CRM utilitzeu vosaltres a Nipsa? HubSpot, Salesforce, eh, Dynamics? No. Mira, una de les estem molt, la veritat és que em sap greu dir-ho, eh, però estem treballant amb MicroStrategy. Ehm, de fet, fa molt de temps que estem valorant un canvi de de CRM, fem servir HubSpot per tot el que és màrqueting digital i per la e-shop, però la xarxa de vendes, de moment, tirem amb amb MicroStrategy, que és molt, és molt pedestre. I de fet, estàvem plantejant-nos de de fer un canvi de de CRM i havíem començat a investigar una mica de, pues, bueno, Salesforce, HubSpot, bàsicament aquests dos.\n\nSPEAKER: S1\nOkay.\n\nSPEAKER: S2\nPerò, bueno, estem molt verds amb amb això. Llavors, ehm, no sé si vosaltres teniu possibilitats d'integració amb MicroStrategy, al final és molt, és, bueno, és molt, és és bastant bàsic, però no deixa de ser un CRM.\n\nSPEAKER: S1\nSí, normalment sí, o sigui, el 90% dels casos no hi ha cap problema amb qualsevol CRM. O sigui, ens agrada més treballar amb els principals, que és HubSpot, eh, Salesforce, perquè ens ho posen molt fàcil, però amb els que són, eh, com MicroStrategy també, o sigui, podem arribar a treballar, el 90% dels casos. Sí, ja ho veurem, ja ho veurem llavors.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale, pues ho ho mirem.\n\nSPEAKER: S2\nD'acord.\n\nSPEAKER: S1\nPerfecta.\n\nSPEAKER: S2\nPerfecta, doncs, Jordi. Moltes gràcies per la trucada.\n\nSPEAKER: S1\nA tu, Jordi, mil gràcies, mil gràcies i parlem la setmana que ve, que vagi bé la Setmana Santa.\n\nSPEAKER: S2\nPerfecta, igualment, que vagi bé.\n\nSPEAKER: S1\nAdéu, adéu, adéu.\n\nSPEAKER: S2\nVagi bé."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "call_id": "478576205034",
+  "hubspot": {
+    "call_title": "Call with Rafael Gradolí Conejero",
+    "contact_id": "735868691687",
+    "firstname": "Rafael",
+    "lastname": "Gradolí Conejero",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "Cuatroochenta",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto considera que su volumen de clientes es tan bajo que la automatización de la entrada de datos en el CRM no aporta valor a su operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su modelo de negocio es un B2B corporate con un universo de clientes muy reducido (menos de 100), lo que hace que la carga administrativa de su CRM no sea un problema relevante para ellos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que voy conduciendo y te digo regular, pero dime.",
+        "note": "Fricción operativa por estar al volante."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No. A ver, es que tenemos. Nosotros tenemos muy pocos en nuestro público objetivo. Es muy pequeño y lo tenemos bastante controlado.",
+        "function": "kill",
+        "note": "Argumento de 'no tenemos el problema' basado en el tamaño del mercado, no en la ineficiencia del proceso."
+      },
+      {
+        "quote": "No es que somos 3633 y si no, no, no aplica. Lo siento.",
+        "function": "kill",
+        "note": "Cierre definitivo usando el tamaño del equipo como excusa para desestimar la propuesta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Tenemos un target en España de menos de 100 empresas.",
+        "type": "process_control",
+        "note": "Define su modelo de venta como B2B corporate de nicho."
+      },
+      {
+        "quote": "Nosotros sí que nos nutrimos mucho de información de CRM, y un poco lo que intentamos es, pues ir avanzando los clientes en el funnel de forma proactiva.",
+        "type": "stack_crm",
+        "note": "Confirma que el CRM es central en su operativa y que tienen un proceso de funnel activo."
+      },
+      {
+        "quote": "Somos 3633",
+        "type": "team_structure",
+        "note": "Tamaño del equipo comercial (o empresa) muy pequeño."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3168,
+    "text": "SPEAKER: S1\nHola, Rafael. Sí, Buenas. Soy Tony, fundador de Vocify. Nunca hemos hablado, pero me estoy intentando reunirme con directores o managers de ventas. Ehm. Te llamaba más que nada porque estoy haciendo un proyecto y nada, llevo toda mi vida trabajando en ventas y demás y me encuentro con diferentes problemas y tengo una solución bastante buena para ello. Entonces quería comentarte cómo cómo podríamos recibir feedback de ti, ya que veo que tienes experiencia y demás.\nSPEAKER: S2\nPero cuál es el propósito de la empresa? Es que no es que voy conduciendo y te digo regular, pero dime.\nSPEAKER: S1\nMira más que nada eh, eh, Lo que nosotros nos dedicamos es a cuando hay una visita, una llamada, cualquier tipo de interacción con algún cliente, optimizar el el el tiempo en el que tarda el comercial a rellenar el CRM, actualizarlo, porque muchas veces se olvidan. Hay estos dos tipos de empresas en los que una el comercial nunca utiliza CRM, se lo va pasando, no lo hace. Otra en la que las empresas son demasiado exigentes y los comerciales se tiran todo el día rellenando CRM y perdiendo demasiado tiempo. Entonces lo que hemos hecho es resolver este problema. No sé si a ti también te resuena esto. Estos dos problemas.\nSPEAKER: S2\nNo. A ver, es que tenemos. Nosotros tenemos muy pocos en nuestro público objetivo. Es muy pequeño y lo tenemos muy controlado. Es decir, tenemos un target, un target. En España de menos de 100 empresas. Lo tenemos bastante controlado. Vale. No somos, no somos un B2B masivo, somos un B2B corporate. Y ya te digo ahí yo creo que al ser tan poco el universo de clientes tan pequeño, vamos, lo tenemos bastante controlado.\nSPEAKER: S1\nEntonces vosotros más bien lo que haríais serían más bien meetings, eh? Más bien demos o más reuniones, por así decirlo, más que llamadas de venta.\nSPEAKER: S2\nSí, exacto. Nosotros lo que tenemos una cartera cerrada y. Y nosotros sí que nos nutrimos mucho de información de CRM, eh? Y un poco lo que intentamos es, pues ir avanzando los clientes en el funnel de forma proactiva. Pero ya te digo, es que son tan pocos que no, Yo creo que en este caso no, no aplica.\nSPEAKER: S1\nSí, porque ya te digo, al final no sé si alguna vez habéis contabilizado el tiempo de que estáis vosotros rellenando CRM y demás. Lo digo más que nada porque es un problema que realmente estamos viendo, que es bastante grande las empresas. Estoy hablando de un equipo de diez comerciales, no sé si será el tuyo. De media tardan unas ocho horas diarias rellenando CRM entre los diez comerciales. Entonces, ya sean menos meetings pero de más larga duración, es decir, que se tenga que rellenar de una forma más extensa al CRM siempre hay este problema. Entonces lo que nosotros estamos haciendo ahora es ofrecer este, digamos, servicio para las empresas en los que os ayudamos a calcular este tiempo y os ofrecemos también nuestra solución. Entonces, para, para todo, para todo el ciclo de venta o lo que sea?\nSPEAKER: S2\nNo es que somos 3633 y si no, no, no aplica. Lo siento.\nSPEAKER: S1\nBueno, genial. Rafael, muchas gracias por por la atención.\nSPEAKER: S2\nGracias a ti. Un abrazo.\nSPEAKER: S1\nTe vaya muy bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

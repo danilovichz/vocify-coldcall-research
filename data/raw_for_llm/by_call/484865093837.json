@@ -1,0 +1,99 @@
+{
+  "call_id": "484865093837",
+  "hubspot": {
+    "call_title": "Call with Ignacio Castellano",
+    "contact_id": "747031121114",
+    "firstname": "Ignacio",
+    "lastname": "Castellano",
+    "email": "i.castellano@cabka.com",
+    "jobtitle": "Vice President Sales Customized Solutions & Group Executive Committee Member",
+    "company_name": "Cabka",
+    "industry_raw": "packaging & containers",
+    "domain": "cabka.com",
+    "website": "cabka.com",
+    "company_object_id": "423624262895"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite no ser el decisor técnico y redirige al responsable de CRM, aunque se ofrece a reenviar la información.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto está convaleciente, muestra poco interés inicial pero revela que utilizan HubSpot con un equipo de 15-18 comerciales y delega la decisión técnica a un responsable de CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que además me pilla recién operado, estoy aquí tirado, eh.",
+        "note": "Fricción física/contextual que dificulta la llamada."
+      },
+      {
+        "quote": "No sé qué es esto.",
+        "note": "Falta de reconocimiento de marca/propuesta."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Dudo que me interese.",
+        "function": "kill",
+        "note": "Resistencia inicial sin conocer el valor del producto."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros trabajamos con HubSpot y ahora no sé si son 15 o 18.",
+        "type": "stack_crm",
+        "note": "Confirma el CRM utilizado y el tamaño del equipo comercial."
+      },
+      {
+        "quote": "Esto lo llevan a través de marketing, tendrías que hablar con con el que lleva todo el tema del CRM de HubSpot, que es Micael Rojeras.",
+        "type": "buying_process",
+        "note": "Identifica al decisor técnico/operativo y el proceso de gestión del CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "cabka.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://cabka.com/",
+    "title": "Cabka: specialist in plastic pallets and large containers - Cabka",
+    "meta": "Since 1994, Cabka makes high quality pallets and containers from recycled plastic that makes logistic systems more sustainable and efficient.",
+    "what_they_sell_llm": "Cabka manufactures and sells plastic pallets, large containers, and custom load carriers made from recycled plastic for supply chain and logistics operations.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "specialist in plastic pallets and large containers",
+      "makes high quality pallets and containers from recycled plastic",
+      "We offer reliable, cost-efficient supply-chain and logistics solutions",
+      "Industries that use Cabka products: Retail, Food, Automotive, Chemical, Pharma"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2212,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nBuenos días, ¿hablo con Ignacio?\n\nSPEAKER: S1\nSí, ¿de parte de?\n\nSPEAKER: S2\nSoy Dani, fundador de Vocify, no sé si me ubicas ahora.\n\nSPEAKER: S1\nFundador de...\n\nSPEAKER: S2\nDe Vocify.\n\nSPEAKER: S1\nVocify, no sé qué es esto.\n\nSPEAKER: S2\nVale, no te preocupes, igual te sonaba de LinkedIn o de mail, pero bueno, que que igual no. De todas formas, te digo que te llamo en frío, pero bueno, si me dejas 30 segundos, te lo explico y si no encaja cortamos, ¿te parece?\n\nSPEAKER: S1\nEs que además me pilla recién operado, estoy aquí tirado, eh.\n\nSPEAKER: S2\nAh, vaya.\n\nSPEAKER: S1\nPero es que no no, o sea que dime rápido, a ver si, pero dudo que me interese.\n\nSPEAKER: S2\nVale, mira, te lo explico, te lo explico en un segundo. Yo ahora mismo me estoy reuniendo con directores comerciales, porque tipo cuando hay una visita, una llamada, una demo, pues hay comerciales que o no actualizan el CRM o a veces pierden mucho tiempo actualizándolo manualmente. Entonces, lo que estamos haciendo es que en vez de escribir para rellenar los datos del CRM, a través de notas de voz, eh con nuestra herramienta, pues se actualiza solo, además que manda tareas.\n\nSPEAKER: S1\nHm.\n\nSPEAKER: S2\nEntonces sería eso, porque yo no sé cuántos comerciales tienes tú ahora mismo.\n\nSPEAKER: S1\nNosotros trabajamos con HubSpot y ahora no sé si son 15 o 18. Pero bueno, sí que contamos Estados Unidos más. Eh, esto, pero esto lo llevan a través de marketing, tendrías que hablar con con el que lleva todo el tema del CRM de HubSpot, que es Micael Rojeras.\n\nSPEAKER: S2\nVale, Micael Rojeras.\n\nSPEAKER: S1\nSí, contáctale por LinkedIn o no sé.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nO si me mandas a mí por, me has mandado algo por por algún mensaje por LinkedIn o algo.\n\nSPEAKER: S2\nEh, creo que no, o sea, he sacado tu contacto de LinkedIn, pero no te he mandado ningún mensaje.\n\nSPEAKER: S1\nNo, bueno, pues eh, bueno, busca a Micael Rojeras o si quieres envíame a mí también y yo se lo enviaré a él también.\n\nSPEAKER: S2\nVale, perfecto.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nPues nada, muy amable y y que vaya bien la recuperación.\n\nSPEAKER: S1\nVenga, gracias.\n\nSPEAKER: S2\nHasta luego, buen día.\n\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

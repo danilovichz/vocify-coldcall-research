@@ -1,0 +1,87 @@
+{
+  "call_id": "479339960526",
+  "hubspot": {
+    "call_title": "Call with Raúl Bustos Palomo",
+    "contact_id": "735902991565",
+    "firstname": "Raúl",
+    "lastname": "Bustos Palomo",
+    "email": null,
+    "jobtitle": "Responsable de ventas en ICONO",
+    "company_name": "ICONO",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto valida el valor de la herramienta para su uso personal, pero confirma explícitamente que no tiene capacidad de compra ni influencia en el departamento de sistemas.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM, pero admite que no tiene poder de decisión, es nuevo en la empresa y actualmente gestiona sus notas de forma manual en su teléfono personal."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues ahora mismo no, pero. Bueno, seguro que te conozco. No.",
+        "note": "Fricción inicial de reconocimiento."
+      },
+      {
+        "quote": "Pues mira, me pillas en la puerta de un cliente.",
+        "note": "Fricción de tiempo/contexto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo no tengo ningún poder de decisión ahora mismo. Entonces a mí me lo puedes contar. Pero esto va a caer en saco roto.",
+        "function": "handoff",
+        "note": "El prospecto se autodescarta como decisor para evitar avanzar."
+      },
+      {
+        "quote": "Yo llevo dos meses en la empresa, con lo cual no te puedo dar ni contacto ni nada.",
+        "function": "status_protect",
+        "note": "Uso de su reciente incorporación para evitar dar referencias internas."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo utilizo mi teléfono personal. Yo ahora mismo no tengo que reportar las visitas de la empresa donde estoy.",
+        "type": "process_control",
+        "note": "El prospecto opera fuera del sistema corporativo, usando notas personales."
+      },
+      {
+        "quote": "Yo salgo de un cliente, yo mi teléfono me apunto. En notas está como enanito. Hemos hablado esto y demás.",
+        "type": "process_control",
+        "note": "Describe su flujo de trabajo actual: notas manuales post-visita."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Fricción en el reporte de visitas: utiliza notas personales en el móvil porque no hay un proceso de reporte eficiente o integrado."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4513,
+    "text": "SPEAKER: S1\nRaúl Bustos. Sí. Hola, Raúl.\nSPEAKER: S2\nHola. Sí.\nSPEAKER: S1\nBuenas. Soy Tony, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S2\nPues ahora mismo no, pero. Bueno, seguro que te conozco. No.\nSPEAKER: S1\nNo pasa nada. Mira, es la primera vez que te llamo, pero no sé si ya me habías visto por LinkedIn o o por algún mail o lo que sea. Antes de nada te digo porque esto es una llamada en frío. Entonces lo digo porque sé que no te gusta recibirlas, a mí tampoco hacerlas, pero no si tienes 30 segunditos. Si no encaja, cortamos sin problema.\nSPEAKER: S2\nPues mira, me pillas en la puerta de un cliente. O sea que he quedado ahora a las 11:15 y.\nSPEAKER: S1\nTe tienes dos minutos.\nSPEAKER: S2\nUn momentito. Venga.\nSPEAKER: S1\nPerfecto. Mira, te llamaba porque estoy reuniéndome con diferentes directores comerciales de tu sector porque nos hemos encontrado con un problema bastante común, que es que cuando hay una visita, una llamada, una demo, cualquier tipo de interacción con algún cliente, los comerciales se olvidan de actualizar el CRM o directamente no la utilizan porque les da pereza. No sé si este problema lo tienes tú o si te suena.\nSPEAKER: S2\nMe suena.\nSPEAKER: S1\nSi no, entonces lo que nosotros hemos hemos dicho hacer. Porque nosotros también hemos trabajado como comerciales y hemos visto este problema de cerca. Es que en la era en la que estamos hoy en día. Por qué no? En vez de escribir manualmente, entrando al CRM y perdiendo todo este tiempo y al final mucha fricción para el comercial, por qué no lo hacemos con un audio de WhatsApp o apretando un botón en el ordenador? Hablas 30 segundos del estilo He hablado con Ramón, me ha dicho que tiene X presupuesto. El próximo paso es tal. Quiero enviarle un mail el siguiente sábado. Cualquier cosa que tú quieras actualizar el CRM y todo eso se actualiza solo, completamente solo, eh? Entonces es una. Es una propuesta que estamos haciendo ahora mismo. Estamos en una fase bastante inicial, entonces no sé si debería. Bien, pues agendar una llamada para que te lo explique más en detalle, te lo enseñe y demás. En de diez minutitos.\nSPEAKER: S2\nTe digo para no hacerte perder el tiempo. Sí, me parece guay, pero yo no tengo ningún poder de decisión ahora mismo. Entonces a mí me lo puedes contar. Pero esto va a caer en saco roto. Sabes? Sí.\nSPEAKER: S1\nA ver, ahora mismo lo que más nos interesa también es tener un poquito de feedback. Me parece también una oportunidad.\nSPEAKER: S2\nA mí me parece.\nSPEAKER: S1\nTema.\nSPEAKER: S2\nDe presupuesto.\nSPEAKER: S1\nY demás.\nSPEAKER: S2\nBueno, me parece.\nSPEAKER: S1\nQue para nosotros no va a ser un problema. Sí, sí, perdona.\nSPEAKER: S2\nPorque yo utilizo mi teléfono personal. Yo ahora mismo no tengo que reportar las visitas de la empresa donde estoy. Pero a mí sí me gusta tener un reporte de mi visita, porque cuando vuelvo otra vez sé que he hecho y que pasos he dado y que pasos tengo que dar. Entonces yo lo tengo hecho, o sea, tal cual. Yo salgo de un cliente, yo mi teléfono me apunto. En notas está como enanito. Hemos hablado esto y demás. Está. Sí, claro. Pero claro.\nSPEAKER: S1\nA ti sí que te iría bien. Entiendo, pues poder enviar un audio de WhatsApp en vez de guardártelo en notas y se utiliza en el CRM que lo pueda ver también la empresa y demás.\nSPEAKER: S2\nPor eso digo que a mí me parece guay, pero que yo no tengo ningún poder de decisión Ni nada en absoluto. O sea, ahí ya el Departamento de Sistemas será quien decida esas cosas. Y yo llevo dos meses en la empresa, con lo cual no te puedo dar ni contacto ni nada. No tengo ni idea.\nSPEAKER: S1\nVale, vale, pues bueno, a ver. De que a ti te podría ir bien ya me sirve también Raúl.\nSPEAKER: S2\nClaro, eso que te digo, porque yo lo veo claro. Entonces, claro, queda para mí. Pero si esto mismo se hace para el CRM, pues queda para mí, para el CRM, para dos cosas vale? Vale.\nSPEAKER: S1\nSí, sí, sí, claro. Es que eso es al final lo que estamos haciendo, porque al final, como nosotros también hemos trabajado como comerciales, hemos visto que estos dos tipos de empresas, los que no actualizan nada y me parece 111 cementerio y los que te pasas todo el día rellenando el cementerio del CRM y al final pues pierdes muchísimo tiempo ahí. Pero bueno, de todos modos, encantado de hablar contigo.\nSPEAKER: S2\nNada, igualmente.\nSPEAKER: S1\nY muchas gracias por el feedback y por tu tiempo.\nSPEAKER: S2\nNada, nada. A ti. Un abrazo.\nSPEAKER: S1\nQue tengas un buen día.\nSPEAKER: S2\nIgualmente. Hasta luego. Chao, Raúl."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

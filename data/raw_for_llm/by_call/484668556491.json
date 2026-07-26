@@ -1,0 +1,83 @@
+{
+  "call_id": "484668556491",
+  "hubspot": {
+    "call_title": "Call with Andres Picone",
+    "contact_id": "747028452538",
+    "firstname": "Andres",
+    "lastname": "Picone",
+    "email": "andrespicone@opensignal.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Opensignal",
+    "industry_raw": "telecommunications",
+    "domain": "opensignal.com",
+    "website": "opensignal.com",
+    "company_object_id": "423744766148"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto es un contribuidor individual y no gestiona equipos, eliminando la necesidad del producto.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que no tiene equipo comercial a cargo, por lo que el problema de actualización de CRM que plantea el vendedor no le aplica."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, sí, sí, ¿cómo estás?",
+        "note": "Respuesta de cortesía inicial ante la llamada en frío."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Lamentablemente no tengo ningún equipo a cargo, entonces no tengo ese problema.",
+        "type": "team_structure",
+        "note": "El prospecto aclara su rol individual y la inexistencia de subordinados, lo cual invalida el caso de uso de Vocify."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "opensignal.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://opensignal.com/",
+    "title": "Insights that connect you to success | Opensignal",
+    "meta": "Opensignal is the leading global provider of independent insights into network experience and market performance.",
+    "what_they_sell_llm": "Opensignal provides data analytics and insights into mobile and broadband network performance for operators, regulators, and financial analysts.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "leading global provider of independent insights into network experience and market performance",
+      "Mobile and broadband network operators, regulators and financial analysts around the world, use our solutions",
+      "Our proprietary solutions give mobile"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1523,
+    "text": "SPEAKER: S1\nHola, ¿Andrés?\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nHola, Andrés. Eh, soy Dani, fundador de fundador de Vocify. No sé si no sé si me ubicas ahora mismo.\n\nSPEAKER: S2\nEh, sí, sí, ¿cómo estás?\n\nSPEAKER: S1\nAy, aún no hemos hablado, ¿eh? No sé si me has visto por LinkedIn. Te digo porque te llamo en en frío, ¿eh? No hemos hablado antes, ¿vale? Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundos y si no encaja, cortamos.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale, perfecto, Andrés. Eh, mira, básicamente te llamo porque me estoy reuniendo con directores comerciales del sector, ¿vale? Porque bueno, nosotros también hemos trabajado como como comerciales y nos dimos cuenta de un problema brutalmente común, que es básicamente que después de cada llamada, cada demo, cada interacción con un cliente, los comerciales o no actualizan el CRM o se lo dejan para luego o pierden mucho tiempo en ello. No sé si es el caso con tu equipo y tienes que estar detrás de ellos para para que lo actualicen.\n\nSPEAKER: S2\nLamentablemente no tengo ningún equipo a cargo, entonces no tengo ese problema.\n\nSPEAKER: S1\nAh, claro, que como te vi como es el director, pensaba que ibas equipo, pero no hay nadie que estés ahora molestando, ¿no? Para que lo haga.\n\nSPEAKER: S2\nHola.\n\nSPEAKER: S1\nHola, Andrés, ¿me escuchas?\n\nSPEAKER: S2\nSí, sí.\n\nSPEAKER: S1\nSí. Vale, vale, vale. Ahora no no no hay nadie a cargo, básicamente.\n\nSPEAKER: S2\nPerfecto.\n\nSPEAKER: S1\nVale, okay, entendido."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

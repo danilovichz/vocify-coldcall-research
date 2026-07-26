@@ -1,0 +1,94 @@
+{
+  "call_id": "484665019620",
+  "hubspot": {
+    "call_title": "Call with Nuria Castellano Rioja",
+    "contact_id": "747153770682",
+    "firstname": "Nuria",
+    "lastname": "Castellano Rioja",
+    "email": "nuria.castellano@zumex.com",
+    "jobtitle": "Head of Sales Emea&apac",
+    "company_name": "Zumex Group",
+    "industry_raw": "machinery",
+    "domain": "zumex.com",
+    "website": "zumex.com",
+    "company_object_id": "423767257334"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha cerrado la comunicación de forma tajante, indicando explícitamente que no es un lead cualificado y que no desea recibir más contacto.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra una actitud defensiva desde el inicio, cuestionando la procedencia de sus datos y rechazando la propuesta comercial bajo el argumento de que no tienen el problema de reporting en su CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién es?",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "¿cómo tienes mi teléfono, perdona?",
+        "note": "Fricción por privacidad y origen de datos."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no requerimos de esta solución, ¿vale? Un servicio, no tenemos ese problema y ni ni tampoco esa prioridad de resolución",
+        "function": "kill",
+        "note": "Rechazo estándar sin aportar detalles sobre su proceso actual o stack tecnológico."
+      },
+      {
+        "quote": "tenemos un buen reporting, con lo cual no no nos haría falta de momento este servicio",
+        "function": "status_protect",
+        "note": "Afirmación genérica para cerrar la conversación sin evidencia operativa."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "zumex.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://zumex.com/",
+    "title": "Zumex Group | Máquinas de zumo | Exprimidoras y licuadoras profesionales",
+    "meta": "Empresa líder mundial en ✅ máquinas de zumo, exprimidoras y licuadoras ✅ para profesionales de la hostelería, restauración o retail. Tecnología y diseño.",
+    "what_they_sell_llm": "Zumex fabrica y comercializa máquinas exprimidoras, licuadoras y soluciones industriales para el procesamiento de frutas.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Empresa líder mundial en máquinas de zumo, exprimidoras y licuadoras para profesionales",
+      "Soluciones multifruta Industrial",
+      "Canal Food Retail",
+      "Canal Food service",
+      "Canal Industrial"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2637,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, Nuria.\n\nSPEAKER: S1\n¿Quién es?\n\nSPEAKER: S2\nSoy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S1\n¿Fundador de qué, perdona?\n\nSPEAKER: S2\nDe Vocify. La próxima vez he visto por LinkedIn o por algún mail que te había mandado.\n\nSPEAKER: S1\nEh, pues eh no sé, ahora mismo no te ubico, pero ¿cómo tienes mi teléfono, perdona?\n\nSPEAKER: S2\nEh, bueno, pues me lo ha mandado mi equipo de marketing, entiendo que lo habrá sacado de LinkedIn o de Apollo, no me interesa ahí.\n\nSPEAKER: S1\nYa, pues es que no, o sea, no he dado autorización para que me llaméis y me enviéis publicidad y y si no te lo Pero no es una llamada comercial, ¿eh?\n\nSPEAKER: S1\nVale, ¿y cuál es la llamada entonces, el propósito?\n\nSPEAKER: S2\nPues mira, eh bueno, es lo que te iba a decir ahora, que si tienes 30 segunditos para que te explique.\n\nSPEAKER: S1\nMmm, sí, dime.\n\nSPEAKER: S2\n¿Sí? Vale, mira, pues te llamaba más que nada porque eh últimamente me estoy reuniendo con diferentes directores comerciales de tu sector. Bueno, nosotros también hemos trabajado ahí eh como comerciales, eh como directores y demás y y nos hemos encontrado con un problema bastante común que que nos aparece en todas las empresas en las que hemos estado trabajando. Y es que cuando hay una una visita, una reunión, una llamada, al final, cualquier tipo de de interacción con algún cliente, eh o los comerciales se olvidan de rellenar el CRM, lo dejan para luego o pierden muchísimo tiempo en ello. No sé si esto es un problema, Nuria, que tú hayas podido ver en tu empresa.\n\nSPEAKER: S1\nAh, a ver, eh bueno, esto esto creo que sí que es una llamada comercial, ¿vale? Lo primero. Eh, si no te he respondido es porque he visto tu correo, ¿eh? O sea, tu mensaje, perdona. Es porque ahora mismo no no requerimos de esta solución, ¿vale? Un servicio, no tenemos ese problema y ni ni tampoco esa prioridad de resolución, con lo cual, nada, te agradezco la llamada, pero eh no de momento no me sigas escribiendo porque no vas a tener un buen lead, ¿vale? Cualificado en mi caso eh para para material una para materializar una venta a corto plazo, ¿vale?\n\nSPEAKER: S2\nBueno, pero Nuria, yo yo te digo en serio que esto es eh es más que nada para tener tu feedback, Nuria, para ver si Sí, sí, sí, te lo agradezco, te lo agradezco, te lo agradezco, pero eh ya te digo, de momento no tenemos ese problema detectado en la empresa, tenemos un buen reporting, eh con lo cual no no nos haría falta de momento este servicio, ¿okay?\n\nSPEAKER: S2\nVale, Nuria, perfecto, pues muchas gracias.\n\nSPEAKER: S1\nVale, muchas gracias, hasta luego.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

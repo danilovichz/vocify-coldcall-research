@@ -1,0 +1,101 @@
+{
+  "call_id": "483938583766",
+  "hubspot": {
+    "call_title": "Call with Noel Jimenez Molina",
+    "contact_id": "747153548495",
+    "firstname": "Noel",
+    "lastname": "Jimenez Molina",
+    "email": "noel.molina@indiba.com",
+    "jobtitle": "CSO",
+    "company_name": "INDIBA",
+    "industry_raw": "medical devices",
+    "domain": "indiba.com",
+    "website": "indiba.com",
+    "company_object_id": "423810739388"
+  },
+  "sector": {
+    "sector_hs": "healthcare_pharma",
+    "sector_web": "healthcare_pharma",
+    "sector_final": "healthcare_pharma",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite no ser el usuario directo ni el decisor técnico, pero ofrece una vía de entrada facilitando el contacto con el responsable de digital.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no gestiona directamente a los comerciales, sino que tiene una estructura jerárquica con 7 jefes de venta. Reconoce que el uso del CRM es heterogéneo pero delega la evaluación técnica a un responsable de corporate digital en Dubái."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "no, ahora mismo no. Discúlpame.",
+        "note": "Fricción inicial de no reconocer al interlocutor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "envíame alguna información y yo se la pasaré a las personas adecuadas",
+        "function": "handoff",
+        "note": "Típica táctica de derivar la responsabilidad a un tercero para finalizar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Yo tengo siete jefes de venta y los comerciales están colgando de los jefes de venta y los jefes de venta están colgando de mí.",
+        "type": "team_structure",
+        "note": "Estructura jerárquica clara: 7 jefes de venta, equipos mixtos (empleados, agentes, distribuidores)."
+      },
+      {
+        "quote": "tenemos redes conectadas con HubSpot de diferentes índoles",
+        "type": "stack_crm",
+        "note": "Confirmación de uso de HubSpot con ecosistema complejo."
+      },
+      {
+        "quote": "tengo un responsable de toda la parte corporate digital, en la que se incluye el CRM... está haciendo el chatbot de inteligencia artificial",
+        "type": "process_control",
+        "note": "Identificación del decisor técnico/operativo y contexto de proyectos actuales de IA."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Heterogeneidad en la actualización del CRM: algunos comerciales van rápido y otros lento, dependiendo de su rol (empleado vs agente vs distribuidor)."
+    ]
+  },
+  "web_enrich": {
+    "domain": "indiba.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://indiba.com/",
+    "title": "INDIBA: Global leader in Aesthetics, Beauty, Rehabilitation, Sports, Intimate Health, Pharma, and Animal Health solutions",
+    "meta": "Explore INDIBA's innovative health solutions in Aesthetics, Beauty, Rehab, and more. Trusted globally with 40 years of research. Contact us for demos and consultations.",
+    "what_they_sell_llm": "INDIBA sells medical and aesthetic equipment, laser devices, and pharmaceutical products for rehabilitation, beauty, and animal health.",
+    "sector_web_llm": "healthcare_pharma",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Global leader in Aesthetics, Beauty, Rehabilitation, Sports, Intimate Health, Pharma, and Animal Health solutions",
+      "Contact us for demos and consultations",
+      "Find a Center"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 5322,
+    "text": "SPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Noel.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Noel. Eh, soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nMmm, no, ahora mismo no. Discúlpame.\n\nSPEAKER: S2\nNo, no hay problema, es normal. Eh, nada, mira, Noel, eh, te digo de entrada que te estoy llamando en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero bueno, si no te encaja en 30 segundos, eh, cortamos, sin problema.\n\nSPEAKER: S1\nDime.\n\nSPEAKER: S2\nDime, dime.\n\nSPEAKER: S1\nAh, vale, perfecto.\n\nSPEAKER: S2\nEh, básicamente, Noel, mira, te te llamo porque eh me estoy reuniendo con directores comerciales, ¿vale? Eh, como se llevas el equipo en en Indiva y, bueno, sé que también ahora estoy buscando comerciales y demás. Bueno, que nosotros también eh como fundadores lo hemos sido. Eh, nos encontramos con un problema brutalmente común, que es básicamente que después de cada reunión con cliente, eh el comercial, pues eh si está en el coche o alguna visita, el tema del CRM o no lo actualizan o lo dejan para luego. Y claro, como lo he visto que vosotros eh pues hacéis muchas de muchas de de estas ventas y utilizáis HubSpot, eh quería preguntar si si eso resuena contigo, que tienes que estar detrás del equipo para eso.\n\nSPEAKER: S1\nPues, mmm, la verdad es que, mmm, la verdad es que no. Y además, yo no llevo al equipo directamente. Ah. Yo tengo, yo tengo siete jefes de venta y los comerciales están colgando de los jefes de venta y los jefes de venta están colgando de mí. Entonces, yo no no estoy en eh en el ángulo correcto para para para poderte responder a si los comerciales actualizan o no inmediatamente. Eh, me consta que, como en todos los jardines, hay de todo. Me consta de que algunos van muy rápido y de que otros eh van más despacio. También también tenemos redes conectadas con HubSpot de diferentes índoles, es decir, lo mismo tenemos empleados que tenemos Sí. agentes que tenemos distribuidores, con lo cual, los tres ritmos tampoco son los mismos. Pero en cualquier caso, eh tengo tengo gente de por medio, o sea, yo no no sé no sé decirte ahora mismo eh si esto es un gran problema o no. A mí me llega un informe a final de mes con todo y el informe está bien, pero claro, no sé si si ellos actualizan cada 3 minutos o cada 24 horas, la verdad. Claro. Claro.\n\nSPEAKER: S2\nClaro, total. Al final es eso no no es un problema tuyo, sino que está una capa más por por debajo, básicamente.\n\nSPEAKER: S1\nEh, sí. Bueno, sigue siendo problema mío, pero es algo que tienen que custodiar y vigilar los jefes de venta que son pues en el caso de España por unidad de negocio y en el caso de internacional son por territorios. Total. Así que eh me pillas un poco lejos de de de ese día a día. Vale.\n\nSPEAKER: S2\nDe ese día a día, no, total, total. Eh, es que más que nada te lo te lo preguntaba, Noel, y bueno, tú me tú me podrás decir entonces si tiene sentido o no directamente, eh porque claro, si no es un dolor tuyo, pues al final pues no tiene mucha relevancia el la verdad lo contigo, pero básicamente nosotros lo lo que pensamos es eh, oye, si el equipo tiene que estar manualmente eh rellenando el CRM, el HubSpot en este caso, al final es eh pues tiempo que se pierde. Entonces nosotros pensamos, oye, eh ahora que estamos con el mundo de la IA, si sacamos eh una herramienta que los comerciales con una nota de voz eh o en el navegador o enviando una nota de WhatsApp, hablan por 30 segundos al estilo, he hablado con Noel, tiene este presupuesto y quiere trabajar eh en este momento y el próximo paso es tal, y directamente eso se convierte todo en campo rellenados, acciones, correos, eh todo dentro de HubSpot. Básicamente somos como un adaptador en ese sentido.\n\nSPEAKER: S1\nMmm. Bueno, hagamos una cosa. Sí. Hagamos una cosa. Mmm, envíame alguna información Vale. y yo se la pasaré a las personas eh adecuadas en este caso, que no soy yo, pero tengo un un eh responsable de toda la parte corporate digital, en la que se incluye el CRM, con lo cual no lo tengo aquí, está en Dubái, pero pero pero es la persona que nos coordina un poco determinadas cosas digitales y además, pues también es la persona que esté que está ahora mismo pues haciendo el chatbot de inteligencia artificial y está haciendo varias cosas con con con la IA, con lo cual, pásame algo que yo le pueda pasar a él como preámbulo para posiblemente que os conectéis. Esto sí que se lo puedo ofrecer.\n\nSPEAKER: S2\nVale, sería fenomenal, sería fenomenal que me podrías hacer esa intro y de ahí pues ya pues ya desarrollo más. Yo veo que qué calidad hay. Fenomenal, pues eh Noel, eh Vale. Pero por lo menos te doy una vía, te doy una vía que es mándame un correo Sí, no, ya te entiendo, ya te entiendo. con un poco qué hacéis y quién sois y yo esto lo puedo derivar y si le encaja, pues ya os os os abrimos os abrimos la posibilidad de hablar. Por supuesto.\n\nSPEAKER: S2\nPor supuesto, por supuesto. No, no, no. De acuerdo. ¿A qué correo te lo te lo puedo pasar, Noel? Disculpa.\n\nSPEAKER: S1\nNoel.jimenez con J Okay. @indiva.com.\n\nSPEAKER: S2\nIndiva.com, de acuerdo, perfecto. Vale, pues te lo paso, te lo paso por aquí entonces. Mil gracias, Noel, por la verdad esto. Vale. Venga, perfecto, gracias. Chao.\n\nSPEAKER: S1\nEn contacto, saludos, chao, chao, que vaya bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

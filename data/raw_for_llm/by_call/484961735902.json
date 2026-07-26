@@ -1,0 +1,87 @@
+{
+  "call_id": "484961735902",
+  "hubspot": {
+    "call_title": "Call with Maria Monras",
+    "contact_id": "747144710367",
+    "firstname": "Maria",
+    "lastname": "Monras",
+    "email": "maria.monras@hanbai.io",
+    "jobtitle": "Head of Sales Solutions",
+    "company_name": "Hanbai",
+    "industry_raw": "management consulting",
+    "domain": "hanbai.io",
+    "website": "hanbai.io",
+    "company_object_id": "423750218987"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "unclear",
+    "posture_reason": "La llamada se interrumpió antes de que la prospecto pudiera reaccionar al valor de la propuesta o revelar su situación actual.",
+    "confidence_deep": "low",
+    "prospect_summary_llm": "La prospecto muestra frustración por la mala calidad de la llamada y la conexión, limitándose a dar permiso para el pitch sin aportar información sobre su operativa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Accent tu fatal, eh.",
+        "note": "Fricción técnica inmediata sobre la calidad de la llamada."
+      },
+      {
+        "quote": "T'estic perdent un altre cop.",
+        "note": "Interrupción por problemas de conexión que impiden el flujo de la conversación."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Sí, explica, que digues què necessites.",
+        "function": "status_protect",
+        "note": "Acepta escuchar por cortesía o curiosidad mínima, pero no muestra interés activo ni compromiso."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "hanbai.io",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://hanbai.io/",
+    "title": "Talent selection and commercial acceleration | Hanbai",
+    "meta": "Hanbai, a sales accelerator that drives business growth through the selection of commercial talent and Sales & RevOps Boost strategies.",
+    "what_they_sell_llm": "Hanbai ofrece servicios de selección de talento comercial y consultoría en estrategias de Sales & RevOps para empresas B2B.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Talent selection and commercial acceleration",
+      "Sales & RevOps Boost strategies",
+      "B2B sales systems for scaling companies"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1398,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola.\nSPEAKER: S1\nHola, María.\nSPEAKER: S2\nDime.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nSoy Toni, fundador de Vocify.\nSPEAKER: S1\nNo te he oído.\nSPEAKER: S2\nHola.\nSPEAKER: S1\nSoy Toni, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S2\nAccent tu fatal, eh.\nSPEAKER: S1\nOh. Un moment.\nSPEAKER: S1\nAh, ¿em sents ara millor, María?\nSPEAKER: S2\nSí.\nSPEAKER: S1\n¿Sí?\nSPEAKER: S2\nSí.\nSPEAKER: S1\nMira, t'havia que, bueno, et truco amb fred. T'ho dic d'entrada perquè sé que no t'agrada rebre aquestes trucades. A mi tampoc m'agrada molt fer-les, però bueno, quan comences algo, a vegades és el que toca. No sé si tens 30 segons per parlar i si no, tallem.\nSPEAKER: S2\nSí, explica, que digues què necessites.\nSPEAKER: S1\nSí. Ah, bueno, mira, María, més que res et trucava perquè, eh, bueno, fa fa poc que m'estic reunint amb diferents head of sales, eh, directors comercials i demés, perquè, bueno, eh, jo també he sigut director, he sigut comercial, eh, i m'he trobat en totes les empreses en les que he treballat un un problema que és bastant evident, eh, i que, bueno, que sembla bastant comú. I és que els comercials quan tenen una visita, tenen una reunió, qualsevol interacció amb algun client, ehm, o s'obliden de omplir el CRM o no ho omplen perquè els hi fa mandra. T'estic perdent un altre cop.\nSPEAKER: S1\nOh.\nSPEAKER: S1\n¿Ara em sents?\nSPEAKER: S2\nHola.\nSPEAKER: S1\nHola."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "call_id": "478595021007",
+  "hubspot": {
+    "call_title": "Call with Bernardo GARCIA C.",
+    "contact_id": "735902679243",
+    "firstname": "Bernardo",
+    "lastname": "GARCIA C.",
+    "email": null,
+    "jobtitle": "Head of Sales South Europe",
+    "company_name": "Axial Structural Solutions",
+    "industry_raw": "Solar Electric Power Generation",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha validado el stack tecnológico y ha agendado una reunión específica para profundizar en la solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra interés inicial tras entender la propuesta de valor, confirma el uso de HubSpot y coordina una reunión para la próxima semana tras gestionar su disponibilidad por festivos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te ubicas, Tony. Perdona.",
+        "note": "Fricción inicial por no reconocer al interlocutor."
+      },
+      {
+        "quote": "Esta semana estamos en falla y tengo dos días festivos y voy a estar casi.",
+        "note": "Justificación de agenda por festivos locales."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "El CRM. Bueno, depende. Hay cosas que sí y otras que no.",
+        "function": "status_protect",
+        "note": "Respuesta vaga para evitar admitir problemas de adopción de CRM."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros sí usamos HubSpot",
+        "type": "stack_crm",
+        "note": "Confirmación del stack tecnológico actual."
+      },
+      {
+        "quote": "Por entender, ahí está vinculado con un CRM al cual tendrás que tener acceso... ¿Cómo llevas el dato del CRM con... con la API?",
+        "type": "process_control",
+        "note": "El prospecto evalúa la viabilidad técnica y seguridad de la integración."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se realiza la integración técnica con HubSpot?",
+      "¿Cómo se gestiona la seguridad y el acceso a los datos del CRM?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4691,
+    "text": "SPEAKER: S1\nAló?\nSPEAKER: S2\nHola, Bernardo. Sí. Quién me habla? Buenas. Soy Tony, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S3\nSí. Uy, qué.\nSPEAKER: S4\nBueno. Tu hijo, Tony. Oh, perdona. Eh, Hola. Pero no te ubicas, Tony. Perdona.\nSPEAKER: S2\nAh, no hay problema. Mira. Antes de nada, te quería comentar que te llamo en frío. Lo digo porque sé que no te gusta recibir esas llamadas. A mí tampoco hacerlas. No sé si tienes 30 segundos. Si no te encaja. Vamos.\nSPEAKER: S4\nVenga. Te doy 30 segundos. Coméntame.\nSPEAKER: S2\nGenial. Muchas gracias. Estoy reuniéndome con directores de ventas comerciales en jefes de venta. Porque, mira, yo también he trabajado en ventas. Sé más o menos cómo va el asunto. Me di cuenta de un problema bastante claro, que es que muchos comerciales, ya sea por pereza o porque se olvidan, no suelen actualizar el CRM. No sé si te suena.\nSPEAKER: S4\nEl CRM. Bueno, depende. Hay cosas que sí y otras que no.\nSPEAKER: S2\nHay según qué personas, según qué momentos no?\nSPEAKER: S4\nSí, claro. Bueno.\nSPEAKER: S2\nAparte también del tiempo que se invierte muchas veces en actualizar el CRM y hacer todas estas faenas de admin, que al final un ventas no debería estar haciendo. Entonces lo que nosotros pensamos es en la era que estamos hoy en día. Por qué no en vez de tener que ir escribiendo campo por campo, ir escribiendo en el CRM manualmente todas las notas y cada vez que tengas una interacción con un cliente. Hay que actualizarlo manualmente porque no podemos hacerlo con un mensaje de voz que utilizando simplemente 30 segundos grabas un audio y lo envías a un chat de WhatsApp o aprietas un botón en el ordenador y automáticamente se te actualiza CRM solo sin tener ni que entrar en el CRM. Entonces hemos creado este producto. No sé qué te parece.\nSPEAKER: S4\nQue no lo entiendo. Ah, sí? Cómo? Pues.\nSPEAKER: S2\nPues mira, es muy sencillo, eh? Simplemente, en vez de tener que tú actualizar el CRM manualmente como se hace normalmente, simplemente te pones. Te pones a grabar un audio, ya sea apretando un botón en el en el ordenador que tenemos unos ajustes para que aparezca así o enviando un mensaje de audio por WhatsApp diciendo Oye, mira, acabo de hablar con X persona tiene X presupuesto, El próximo paso está. Le quiero hacer una llamada de seguimiento tal día. Entonces nosotros con este mensaje de voz lo actualizamos completamente en el CRM y el el comercial ni siquiera tiene que entrar al CRM, hacerlo. Optimizas tiempo y bajas la fricción en que el comercial tenga que meterse en el CRM y hacer todo eso. Lo que nos hemos dado cuenta con este documento.\nSPEAKER: S4\nEs que.\nSPEAKER: S2\nSi me perdona.\nSPEAKER: S4\nPor entender, ahí está vinculado con un CRM al cual tendrás que tener acceso.\nSPEAKER: S2\nEh, No, nosotros no, nosotros en en nuestro en nuestro backend no tendríamos acceso a tu CRM. Obviamente todos tus datos están cifrados. No sé si va por ahí la pregunta Cómo?\nSPEAKER: S4\nCómo llevas. Si, pero cómo llevas el dato del CRM con.\nSPEAKER: S2\nCon con la API? Haciendo una llamada API.\nSPEAKER: S4\nUna API al CRM, el CCA?\nSPEAKER: S2\nSí, sí, sí.\nSPEAKER: S3\nSí.\nSPEAKER: S2\nVosotros que me estáis utilizando.\nSPEAKER: S4\nNosotros sí usamos HubSpot HubSpot.\nSPEAKER: S2\nPerfecto. Esto es con el que más tenemos. Hemos trabajado. Entonces mira, para que te pueda explicar mejor te lo enseño y demás. No sé si te iría bien agendar una reunión de 15, 20 minutitos. Te lo explico. Te ayudo a que.\nSPEAKER: S4\nEsta semana, eh? Esta semana estamos en falla y tengo dos días festivos y voy a estar casi.\nSPEAKER: S2\nVale, perfecto. Entonces para la semana que viene diría Bien.\nSPEAKER: S4\nSemana próxima estoy en Madrid, martes, miércoles, jueves tendría que ser o el lunes o el viernes un ratillo.\nSPEAKER: S2\nPerfecto, Lo dejamos para el lunes, si quieres. Sobre qué?\nSPEAKER: S4\nHacemos algo? Hacemos algo? Hacemos algo El jueves por la mañana. Este jueves Casi lo miro. Si no me acuerdo. Eso fue.\nSPEAKER: S2\nPerfecto. Sobre qué hora te iría?\nSPEAKER: S4\nBien. Espera un segundo. Digo, ahora.\nSPEAKER: S5\nDame un segundo. Eh.\nSPEAKER: S2\nPerfecto.\nSPEAKER: S6\nEl jueves.\nSPEAKER: S2\nA.\nSPEAKER: S5\nLas 12.\nSPEAKER: S2\nA las 11.\nSPEAKER: S5\n12.\nSPEAKER: S2\n12, 12. Perfecto. Me puedes decir en el mail que te iría bien que te mandara el link?\nSPEAKER: S4\nVe.\nSPEAKER: S2\nVe.\nSPEAKER: S5\nGarcía.\nSPEAKER: S2\nClaro. Ya.\nSPEAKER: S5\nArroba. Arroba axial a x y a l.\nSPEAKER: S2\nPerfecto.\nSPEAKER: S5\nEstructural. Pero si la E del inicio estructural somos en inglés.\nSPEAKER: S2\nPerfecto. Te lo manda ahí. De acuerdo.\nSPEAKER: S5\nVenga.\nSPEAKER: S2\nMuchas gracias, Bernardo. A ti. Hasta luego. Nos vemos el jueves.\nSPEAKER: S5\nHasta."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

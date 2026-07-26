@@ -1,0 +1,81 @@
+{
+  "call_id": "494459548863",
+  "hubspot": {
+    "call_title": "Call with Ignacio Martinez Gonzalez",
+    "contact_id": "747156234467",
+    "firstname": "Ignacio",
+    "lastname": "Martinez Gonzalez",
+    "email": "imartinez@optimus.es",
+    "jobtitle": "Sales Director EMEA & India in Optimus Sound & Communication",
+    "company_name": "OPTIMUS AUTOMOCION SL",
+    "industry_raw": "electrical/electronic manufacturing",
+    "domain": "optimus.es",
+    "website": "optimus.es",
+    "company_object_id": "423814326470"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha pospuesto la conversación por falta de tiempo inmediato, sin entrar en detalles sobre su operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no muestra interés ni rechazo, simplemente gestiona la interrupción de la llamada por falta de tiempo y acepta reagendar para el martes."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor."
+      },
+      {
+        "quote": "La verdad, me pillas justo a punto de entrar en una videollamada. Si no te importa en otro momento.",
+        "note": "Fricción operativa estándar: el prospecto está ocupado y corta la llamada."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "optimus.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "http://optimus.es/",
+    "title": "Megafonía y alarma por voz",
+    "meta": "Fabricación y distribución de equipos y sistemas de intercomunicación, megafonía y alarma por voz con certificación EN 54",
+    "what_they_sell_llm": "Diseñan, fabrican y distribuyen equipos y sistemas de megafonía, alarma por voz e intercomunicación.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Fabricación y distribución de equipos y sistemas de intercomunicación, megafonía y alarma por voz",
+      "Desde el asesoramiento inicial y el diseño del sistema, hasta el acompañamiento en la instalación y el mantenimiento",
+      "especialistas en sistemas que se adaptan a las necesidades de los sectores de transporte, industria, túneles, sanidad, comercial"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1388,
+    "text": "SPEAKER: S1\nBuenos días.\nSPEAKER: S2\nHola, Ignacio.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Ignacio. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, vale. Nada, es es normal. Primero de todo, Ignacio, te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, igual que yo tampoco soy muy fan de hacerlas, lo que no sé si tienes 30 segundos y si no, pues cortamos.\nSPEAKER: S1\nLa verdad, me pillas justo a punto de entrar en una videollamada. Si no te importa en otro momento.\nSPEAKER: S2\nSí, claro, por supuesto. No sé si igual el lunes, martes, que o el viernes o el viernes, que es el liados, eh, me vendría un poco mejor.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nMartes, quizás.\nSPEAKER: S1\nMartes. Vale, pues martes algo así de las 11:00, 12:00, ¿te puedo pegar un toque?\nSPEAKER: S2\nSí.\nSPEAKER: S1\nPerfecto. Me lo he anotado. Pues hablamos el martes entonces. Muchas gracias, Ignacio.\nSPEAKER: S2\nSí, ¿y de qué es la empresa?\nSPEAKER: S1\nEh, Vocify. Somos eh básicamente una herramienta para, bueno, para comerciales y nada, eh para entender un poquito tu feedback y escucharte un poco tu tu opinión, básicamente. Como director comercial, es es por eso.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nOkay.\nSPEAKER: S2\nPerfecto. Pues hablamos eh martes entonces.\nSPEAKER: S1\nMuchísimas gracias. Un saludo.\nSPEAKER: S2\nUn saludo. Qué bien, ya. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

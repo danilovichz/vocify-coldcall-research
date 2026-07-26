@@ -1,0 +1,69 @@
+{
+  "call_id": "482236547265",
+  "hubspot": {
+    "call_title": "Call with Admir Chacon",
+    "contact_id": "747115632887",
+    "firstname": "Admir",
+    "lastname": "Chacon",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "Grupo Lew Brand",
+    "industry_raw": "restaurants",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "travel_leisure",
+    "sector_web": null,
+    "sector_final": "travel_leisure",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto niega el problema y corta la comunicación alegando falta de tiempo sin mostrar interés en profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra confusión inicial sobre el origen de la llamada y rechaza la existencia del problema planteado, finalizando la interacción por falta de tiempo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Pero, ¿de qué me llamas? ¿Trastero o algo?",
+        "note": "Confusión inicial típica de una llamada en frío no esperada."
+      },
+      {
+        "quote": "Mira, perdona, pero estoy estoy muy ocupado ahorita, porfa, ¿vale? Si quieres, otro momento me llamas.",
+        "note": "Fricción operativa estándar para terminar la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no me suena.",
+        "function": "kill",
+        "note": "Respuesta corta para invalidar el problema sin dar detalles sobre su gestión actual de CRM."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1361,
+    "text": "SPEAKER: S1\n¿Admir?\nSPEAKER: S2\nDígame.\nSPEAKER: S1\nBuenas, Admir.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nBuenas, Admir. Soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S2\n¿Fundador de?\nSPEAKER: S1\nDe Vocify.\nSPEAKER: S2\nPero, ¿de qué me llamas? ¿Trastero o algo?\nSPEAKER: S1\nNo, no, no, no. Te llamo, eh, te llamo porque, bueno, antes de nada te quería decir que esto es una llamada en frío, la primera vez que hablamos. Lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos para que te explique y si no encaja, cortamos.\nSPEAKER: S2\nVale, pero, ¿de qué se trata?\nSPEAKER: S1\nMira, Admir, eh, últimamente me estoy reuniendo con diferentes directores comerciales, porque es que nos estamos, eh, encontrando con un problema bastante común entre todos vosotros, y es que, eh, cuando hay una visita, una llamada o al final cualquier interacción con algún cliente, eh, o los comerciales se olvidan de actualizar el CRM o directamente no lo hacen porque les da pereza. No sé si este caso te suena.\nSPEAKER: S2\nNo, no me suena.\nSPEAKER: S1\n¿No te suena?\nSPEAKER: S2\nNo.\nSPEAKER: S1\nMira, perdona, pero estoy estoy muy ocupado ahorita, porfa, ¿vale? Si quieres, otro momento me llamas.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nPerfecto. Lo siento. Muchas gracias por tu tiempo.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

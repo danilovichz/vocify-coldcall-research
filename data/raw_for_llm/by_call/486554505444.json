@@ -1,0 +1,75 @@
+{
+  "call_id": "486554505444",
+  "hubspot": {
+    "call_title": "Call with Konstantinos Gazarian",
+    "contact_id": "735876991181",
+    "firstname": "Konstantinos",
+    "lastname": "Gazarian",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "Voxel, an Amadeus company",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite explícitamente que no es la persona adecuada para gestionar la implementación de herramientas de CRM.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto desconoce la herramienta, confirma que gestionan sus sistemas internamente y finalmente declina la llamada indicando que no es la persona responsable de la toma de decisiones."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De dónde? ¿De de dónde?",
+        "note": "El prospecto no reconoce la marca ni el origen del contacto."
+      },
+      {
+        "quote": "No sé qué es.",
+        "note": "Falta de contexto sobre la propuesta de valor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "desgraciadamente no estoy interesado, yo formo parte de la empresa donde todos los sistemas ya hm los gestionamos internamente.",
+        "function": "kill",
+        "note": "Respuesta estándar de rechazo sin detallar qué sistema usan o por qué su proceso interno es suficiente."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo formo parte de la empresa donde todos los sistemas ya hm los gestionamos internamente.",
+        "type": "process_control",
+        "note": "Indica que tienen un proceso de gestión de sistemas centralizado/interno, aunque es vago."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2115,
+    "text": "SPEAKER: S1\nSí, hola.\nSPEAKER: S2\nHola, buenas.\nSPEAKER: S1\nSí, buenas tardes.\nSPEAKER: S2\nBuenas. ¿Hablo con con Constantinos?\nSPEAKER: S1\nVale.\nSPEAKER: S2\nEh, soy David, fundador de Vocify. No sé si ahora me ubicas igual de LinkedIn o de mail.\nSPEAKER: S1\n¿De dónde? ¿De de dónde?\nSPEAKER: S2\nDe Vocify.\nSPEAKER: S1\nDe Vocify. No sé qué es.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nBueno, mira, o sea, antes que nada, Constantinos, decirte que te estoy llamando en frío, pero bueno, te lo digo de entrada porque sé que no te gustará recibir este tipo de llamadas, igual que no me gusta hacerlas.\nSPEAKER: S2\nVale, sí, sí, pues por eso me llamas por ahí, por eso, como no sé qué es, que representa, no sé de qué va, por eso.\nSPEAKER: S1\nClaro, o sea, te lo decía porque igual sí que habías visto por LinkedIn o por mail, pero bueno.\nSPEAKER: S2\nNo, no, no. Vale, pues, ¿de qué va?\nSPEAKER: S1\nSí, mira, eh ahora mismo yo estoy reuniéndome con directores comerciales del sector, porque nos hemos encontrado con un problema que es muy común, que cuando hay una visita, una llamada, una demo, hay comerciales que se olvidan de actualizar el CRM, directamente no lo actualizan o o pierden.\nSPEAKER: S2\nVale, mira, ¿cómo te llamas, perdona?\nSPEAKER: S1\nYo, David.\nSPEAKER: S2\nDavid, mira, primero de todo, bueno, entiendo, yo también trabajo en como eh director de ventas, o sea, que entiendo perfectamente eh tu trabajo, eh y segundo, decirte que desgraciadamente no estoy interesado, yo formo parte de la empresa donde todos los sistemas ya hm los gestionamos internamente.\nSPEAKER: S1\nAh, ¿lo hacéis internamente? Bueno, perfecto. O sea, nosotros lo que hacemos es implementar una herramienta en el CRM que es que a través de notas de voz, Sí, pero eso ya tienes, o sea, no tienes que encontrarme, tienes que buscar, como me buscaste a mí, al a la persona adecuada que ni sé quién es, o sea.\nSPEAKER: S2\nAh, vale, vale, vale. O sea, que tú no llevas estos temas, ¿no?\nSPEAKER: S1\nNo, no.\nSPEAKER: S2\nVale, vale, pues nada, entonces disculpa.\nSPEAKER: S1\nNo pasa nada. Que vaya bien.\nSPEAKER: S2\nVale. Muchas gracias, igualmente."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

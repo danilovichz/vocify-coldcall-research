@@ -1,0 +1,69 @@
+{
+  "call_id": "491318226166",
+  "hubspot": {
+    "call_title": "Call with Sergi Playà",
+    "contact_id": "735839884497",
+    "firstname": "Sergi",
+    "lastname": "Playà",
+    "email": null,
+    "jobtitle": "Head of Sales Iberia",
+    "company_name": "Amenitiz",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto actúa como gatekeeper y no permite el acceso al decisor, bloqueando la conversación comercial.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto (S1) actúa como un filtro de recepción o asistente, indicando que la persona buscada no está disponible tras una breve espera."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Hola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.",
+        "note": "Protocolo estándar de recepción/filtro de llamadas."
+      },
+      {
+        "quote": "Lo siento, pero esta persona no está disponible.",
+        "note": "Fricción operativa de acceso al decisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres, puede",
+        "function": "handoff",
+        "note": "Intento de desviar la llamada hacia un canal asíncrono o dejar un mensaje."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 344,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nBuenas, Sergi, soy David de Vocify, que ya te llamé hace unos días y estabas ocupado.\nSPEAKER: S1\nGracias, David de Vocify. No cuelgues, por favor.\nSPEAKER: S1\nLo siento, pero esta persona no está disponible. Si quieres, puede"
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

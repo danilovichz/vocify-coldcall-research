@@ -1,0 +1,82 @@
+{
+  "call_id": "481664767164",
+  "hubspot": {
+    "call_title": "Call with Antonio Leon Garcia",
+    "contact_id": "747152330962",
+    "firstname": "Antonio",
+    "lastname": "Leon Garcia",
+    "email": "antoniol@fossa.systems",
+    "jobtitle": "Head of Sales",
+    "company_name": "FOSSA Systems",
+    "industry_raw": "telecommunications",
+    "domain": "fossa.systems",
+    "website": "fossa.systems",
+    "company_object_id": "423626086610"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha mostrado disposición a hablar en otro horario, pero no ha revelado ninguna información sobre su operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor y solicita posponer la llamada debido a una reunión inminente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, pues no, si te soy sincero.",
+        "note": "El prospecto no reconoce al vendedor ni la marca."
+      },
+      {
+        "quote": "En este momento, sinceramente no, porque voy a entrar en una reunión ahora y media, si te parece llámame si puedes a partir de las 4:00 hasta tarde.",
+        "note": "Fricción operativa por falta de tiempo y agenda ocupada."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "fossa.systems",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://fossa.systems/",
+    "title": "Space-Based Solutions & Infrastructure | FOSSA Systemstwitter-whitetwitter-footer",
+    "meta": "Revolutionize connectivity with Satellite IoT solutions. Transform communication, reach new heights. Explore seamless connectivity's future.",
+    "what_they_sell_llm": "FOSSA Systems provides satellite IoT solutions, satellite infrastructure, and ground station technology for global asset monitoring.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Space and Communications Technologies for commercial and national security applications",
+      "Satellite IoT solutions",
+      "Satellite Infrastructure",
+      "executed successful case studies with corporates and SMEs"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 895,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Antonio.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nBuenas, Antonio, soy Tony, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nEh, pues no, si te soy sincero.\nSPEAKER: S2\nNo, bueno, no pasa nada, es por si me habías visto por LinkedIn o por algún mail que te haya mandado. Antes de nada te quería avisar que, bueno, esto es una llamada en frío. Te lo digo porque sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero no sé si tienes 30 segunditos, Antonio, y si no tenemos que cortamos.\nSPEAKER: S1\nEn este momento, sinceramente no, porque voy a entrar en una reunión ahora y media, si te parece llámame si puedes a partir de las 4:00 hasta tarde.\nSPEAKER: S2\nGenial, Antonio, pues me lo apunto aquí, si no, pues mañana te llamo, ¿vale?\nSPEAKER: S1\nDe acuerdo, venga.\nSPEAKER: S2\nGenial, Antonio, muchas gracias, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

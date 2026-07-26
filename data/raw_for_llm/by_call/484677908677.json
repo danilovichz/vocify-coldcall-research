@@ -1,0 +1,83 @@
+{
+  "call_id": "484677908677",
+  "hubspot": {
+    "call_title": "Call with test test",
+    "contact_id": "755172251846",
+    "firstname": "test",
+    "lastname": "test",
+    "email": "test@test.com",
+    "jobtitle": null,
+    "company_name": null,
+    "industry_raw": null,
+    "domain": "test.com",
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "unclear",
+    "posture_reason": "El prospecto no ha verbalizado ninguna opinión, interés o rechazo, manteniendo un silencio operativo total.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto se limita a escuchar y asentir sin emitir ninguna palabra ni proporcionar información sobre su operativa."
+  },
+  "layered_quotes": {
+    "channel_noise": [],
+    "smoke": [
+      {
+        "quote": "Escuchando atentamente.",
+        "function": "status_protect",
+        "note": "El prospecto evita interactuar o comprometerse, manteniendo una postura pasiva para finalizar la llamada sin dar información."
+      },
+      {
+        "quote": "Asintiendo.",
+        "function": "status_protect",
+        "note": "Acción no verbal utilizada para cerrar la interacción sin validar el interés ni la propuesta."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "test.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "http://www.test.com/",
+    "title": "Test.com — Premium Domain For Sale | Atom",
+    "meta": "Test.com is a verified premium domain available for purchase. Buy now or pay in installments. Free transaction support, no extra fees.",
+    "what_they_sell_llm": "They operate a marketplace for buying and selling premium domain names and provide AI-powered naming services.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Premium Domain Marketplace",
+      "Explore 400,000+ expert-curated, brandable domains",
+      "AI-powered naming contest"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 676,
+    "text": "SPEAKER: S1\nHola, buenas.\nSPEAKER: S2\nHola.\nSPEAKER: S1\nHola. Eh, mira, he visto que estáis con Covy trabajando ahora mismo y creo que sois unos 300 empleados, si no me equivoco. ¿Es correcto?\nSPEAKER: S2\nEscuchando atentamente.\nSPEAKER: S1\nDe acuerdo. Eh, sería ideal que os pudiéramos hacer a 5 euros por empleado. ¿Os parece bien?\nSPEAKER: S2\nEscuchando atentamente.\nSPEAKER: S1\nDe acuerdo. Y si os parece, hablamos el día 20, ¿de acuerdo? Podríamos cuadrar un hueco sobre esa fecha, ¿vale? Me apunto para enviaros un correo el día 20, 20 de abril, ¿okay?\nSPEAKER: S2\nAsintiendo.\nSPEAKER: S1\nDe acuerdo, pues estamos en contacto. Queda genial. Un saludo.\nSPEAKER: S1\nAdiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "call_id": "479555558645",
+  "hubspot": {
+    "call_title": "Call with Alberto Lozano",
+    "contact_id": "735876810939",
+    "firstname": "Alberto",
+    "lastname": "Lozano",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "ACTIVE BUSINESS AND TECHNOLOGY",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto admite el dolor pero utiliza la falta de tiempo y la solicitud de email para posponer la venta hasta después de un periodo vacacional.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de gestión de CRM con su equipo comercial, pero pospone la conversación debido a su agenda hasta después de Semana Santa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, ahora mismo no.",
+        "note": "Fricción inicial al no reconocer al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "pásame un correo, porfa.",
+        "function": "delay",
+        "note": "Típica táctica de evasión para terminar la llamada sin comprometerse a una reunión."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Bueno, como todos los directores comerciales, hay que estar encima de la gente.",
+        "type": "pain",
+        "note": "Confirma que el problema de actualización de CRM y supervisión de equipo es real y actual."
+      },
+      {
+        "quote": "Hasta después de Semana Santa. Imposible.",
+        "type": "buying_process",
+        "note": "Establece una restricción temporal clara para cualquier interacción comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Necesidad de supervisar constantemente al equipo comercial para que mantengan el CRM actualizado."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2894,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nMi nombre es. También quiero hablar con Alberto.\nSPEAKER: S1\nGracias. Alberto. No cuelgues, por favor. Dígame.\nSPEAKER: S2\nHola, Alberto.\nSPEAKER: S3\nSí, soy yo.\nSPEAKER: S2\nHola, Alberto. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nNo, ahora mismo no.\nSPEAKER: S2\nNo. Vale, Es normal. Bueno, primero te llamo en frío. Vale. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy, muy fan de hacerlas. Lo que no sé si tienes 30 segundos.\nSPEAKER: S3\nEh. Bueno, podemos intentarlo.\nSPEAKER: S2\nPodemos intentarlo. Vale, perfecto. Eh, básicamente te llamo Albert. Porque. Alberto. Porque me estoy reuniendo con directores comerciales del sector. Vale. Porque nosotros también hemos trabajado. Y porque descubrimos un problema que parece ser brutalmente común que básicamente, después de cada reunión llamada demo interacción con cliente, los comerciales o no actualizan el CRM o lo dejan para luego o pierden mucho tiempo en ello. No sé si es el caso contigo o tienes que estar detrás de ellos para este tema.\nSPEAKER: S3\nBueno, como todos los directores comerciales, hay que estar encima de la gente.\nSPEAKER: S2\nEso es. Vale.\nSPEAKER: S3\nVale.\nSPEAKER: S2\nPerfecto. Pues justamente nosotros, como partíamos del mismo problema, pensamos Oye, y ahora, con el tiempo, con el tiempo de la IA, que la cosa son muy fáciles de hacer, pensamos. Y si en vez de que esté manualmente, poniendo notas, escribiendo, rellenando campos, pensamos Y si. Pues de cara a la interacción, enviar una nota de WhatsApp o apretar un botón en el ordenador hablan por 30 segundos al estilo he hablado con Alberto, tienen equis presupuesto, están en esta zona y pum! Eso se coge y se actualiza en el CRM. No Básicamente la idea de lo que te quería poner Alberto es colgar un hueco de 20 minutos simplemente para tener tu feedback, escucharte, tener tu opinión y así encajar perfecto, pero sobre todo tener tu perspectiva. No sé si sería mala idea.\nSPEAKER: S3\nEr. Er. Hasta después de Semana Santa. Imposible.\nSPEAKER: S2\nVale, vale, Ok. Vale. Perfecto.\nSPEAKER: S3\nEh, pásame un correo, porfa. Y y y miramos cómo hacerlo. Vale.\nSPEAKER: S2\nVale, perfecto. Vale, pues hacemos si te paso un correo. Y si quieres pongo algo a nivel tentativo de pues de Semana Santa y pues te paso un correo, vamos a ir cruzando y vemos si hay un mejor hueco por ahí.\nSPEAKER: S3\nEntonces vale.\nSPEAKER: S2\nPerfecto. A qué mail te lo te puedo pasar? Alberto Perdona.\nSPEAKER: S3\nAlberto Punto Lozano.\nSPEAKER: S2\nAlberto punto Lozano.\nSPEAKER: S3\nArroba.\nSPEAKER: S2\nArroba.\nSPEAKER: S3\nUni cal.\nSPEAKER: S2\nOk.\nSPEAKER: S3\nPunto tech.\nSPEAKER: S2\nPunto tech. Ok. De acuerdo. Perfecto. Vale, pues te lo paso por correo y hablamos de Semana Santa. Un saludo. Queda bien. Muchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

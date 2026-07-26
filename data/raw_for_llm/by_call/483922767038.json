@@ -1,0 +1,93 @@
+{
+  "call_id": "483922767038",
+  "hubspot": {
+    "call_title": "Call with Juan Morales Ordeig",
+    "contact_id": "747154986175",
+    "firstname": "Juan",
+    "lastname": "Morales Ordeig",
+    "email": "juanmorales@vitaqua.es",
+    "jobtitle": "Sales Director",
+    "company_name": "Vitaqua",
+    "industry_raw": "civil engineering",
+    "domain": "vitaqua.es",
+    "website": "vitaqua.es",
+    "company_object_id": "423691558118"
+  },
+  "sector": {
+    "sector_hs": "other",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ha calificado negativamente el encaje del producto debido a que su operativa de ventas no sufre de la carga administrativa que Vocify resuelve.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su modelo de venta consultiva de ciclo largo y bajo volumen no requiere automatización de CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién?",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la falta de reconocimiento del vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No. No, la verdad es que no no no no nos pasa esto.",
+        "function": "kill",
+        "note": "Negación genérica del problema antes de explicar su operativa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros el tipo de venta que hacemos es una venta consultiva, son proyectos de negociación larga, pero son menos, digamos, o sea, no no no es mucho volumen y y se actualiza el CRM sin problemas.",
+        "type": "process_control",
+        "note": "Define su modelo operativo: venta consultiva, ciclo largo, bajo volumen de interacciones, lo cual justifica la baja fricción administrativa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "vitaqua.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://vitaqua.es/",
+    "title": "VITAQUA Tratamiento y Depuración de Aguas",
+    "meta": "VITAQUA es una empresa española fundada en 1.981. La compañía está en el sector del agua, ofreciendo una amplia gama de productos y servicios relacionados con el tratamiento y la depuración de las aguas.",
+    "what_they_sell_llm": "Vitaqua diseña, fabrica, construye e instala plantas y equipos para el tratamiento, potabilización y depuración de aguas industriales y urbanas.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Somos una empresa fabricante, constructora e instaladora con ingeniería propia de equipamientos",
+      "tratamiento de aguas para procesos industriales",
+      "depuración de aguas residuales urbanas e industriales"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2370,
+    "text": "SPEAKER: S1\nSí, amén.\nSPEAKER: S2\nHola, Juan.\nSPEAKER: S1\n¿Quién?\nSPEAKER: S2\nHola, Juan. Soy Dani, fundador de Vocify. No sé si si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, vale. Nada, no no hay problema. Bueno, primero de todo, eh te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy muy fan de hacerlas. Eh lo que no sé si tienes 30 segundos o si no, en caso, cortamos.\nSPEAKER: S1\nCuéntame.\nSPEAKER: S2\nVale. Eh básicamente eh te llamo, Juan, porque bueno, eh sé que diriges el el equipo en en Vitacua, ¿vale? Y justamente me estoy reuniendo ahora con directores comerciales, eh bueno, más que nada porque nosotros también hemos eh lo hemos sido y porque descubrimos un problema muy común, que es básicamente que después de cada llamada, cada interacción con cliente, eh los comerciales o no actualizan el CRM o lo dejan para luego o pierden mucho tiempo en ello. No sé si si es el caso con tu equipo.\nSPEAKER: S1\nNo. No, no, la verdad es que no no no no no nos pasa esto. O sea, no no recuerdo de de qué es eh vuestra empresa.\nSPEAKER: S2\nSí, eh es de Vocify, eh vale, bueno, somos una una startup y bueno, más que nada te lo preguntaba eh porque nosotros lo que nos eh dedicamos es básicamente al al equipo comercial, ¿vale? En vez de que ellos tengan que estar manualmente rellenando los los CRM, pueden hacerlo a través de voz. Básicamente, eh pues después de cada interacción, pueden pues decir, \"Oye, he hablado con Juan, tiene aquí este presupuesto\" y actualizar el el CRM, enviar correos y todas estas cosas. Entonces, no sé si, claro, no no dudo que tengan que hacer, ¿no? en Vitacua.\nSPEAKER: S1\nNo, no no no es el caso, no. Nosotros el tipo de venta que hacemos es una venta consultiva, son proyectos de negociación larga, pero son menos, digamos, o sea, no no no es mucho volumen y y se actualiza el CRM sin problemas.\nSPEAKER: S2\nClaro, lo he entendido. Sí, me lo imaginaba también, que vuestro ciclo de vida es más largo y demás y claro, las interacciones no son tan tan comunes, tiene todo el sentido del mundo.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nVale, pues nada, Juan, eh mil gracias igualmente por por el feedback y te lo te lo agradezco muchísimo.\nSPEAKER: S1\nNada, estamos en contacto. Un saludo.\nSPEAKER: S2\nEstamos en contacto. Un saludo, que vaya genial.\nSPEAKER: S1\nHasta luego.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "call_id": "481665804535",
+  "hubspot": {
+    "call_title": "Call with Robert Marine Mahr",
+    "contact_id": "747115352268",
+    "firstname": "Robert",
+    "lastname": "Marine Mahr",
+    "email": null,
+    "jobtitle": "Executive Director - Sales & Marketing",
+    "company_name": "Morgan Philips Executive Search",
+    "industry_raw": "staffing & recruiting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está comprometido con una implementación reciente de su propia solución y prefiere esperar a ver cómo evoluciona antes de considerar alternativas.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite que tienen un problema de adopción de CRM a pesar de usar ya una solución de voz interna, pero rechaza la propuesta argumentando que su proceso actual es suficiente y que están en fase de evaluación de su herramienta actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no te ubico, no.",
+        "note": "Fricción inicial de cold call."
+      },
+      {
+        "quote": "Venga va, que me coges un poco mal, pero venga, explícame.",
+        "note": "Fricción por falta de tiempo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "en principio con tal y como lo tenemos nosotros ya ya nos va bien, ya estamos servidos en ese sentido.",
+        "function": "kill",
+        "note": "Cierre social para terminar la llamada sin evaluar la diferencia técnica propuesta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Es uno interno de la compañía internacional.",
+        "type": "stack_crm",
+        "note": "Utilizan un CRM propietario, lo que implica posibles barreras de integración."
+      },
+      {
+        "quote": "esto ya lo hacemos por voz. O otra cosa es que incluso así se olvidan, ¿sabes? Pero lo hacemos ya por voz",
+        "type": "process_control",
+        "note": "El prospecto confirma que el problema de adopción persiste incluso con una solución de voz básica."
+      },
+      {
+        "quote": "esto es relativamente nuevo que lo hemos puesto con con la voz, con lo cual vamos a ver cómo cómo evoluciona",
+        "type": "process_control",
+        "note": "Están en fase de adopción/prueba de su solución actual, lo que bloquea cualquier cambio a corto plazo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Los comerciales olvidan actualizar el CRM a pesar de tener una herramienta de voz implementada."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4192,
+    "text": "SPEAKER: S1\nHola, buenas.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nHablo con... Hola, buenas.\n\nSPEAKER: S2\nBuenas días.\n\nSPEAKER: S1\nBuenas días. Mira, soy David, fundador de Vocify. No sé si me ubicas de LinkedIn o de mail.\n\nSPEAKER: S2\nNo, no te ubico, no.\n\nSPEAKER: S1\nVale, normal, no te preocupes. Mira, bueno, eh lo primero de todo decirte que te estoy llamando en frío, que si me das 30 segundos, eh te lo explico un poco rápido por lo que te llamo y si no te cortamos, ¿te parece?\n\nSPEAKER: S2\nVenga va, que me coges un poco mal, pero venga, explícame.\n\nSPEAKER: S1\nVale, te lo explico rápido. Mira, eh ahora mismo estoy reuniéndome con directores comerciales de tu sector, porque nos estamos encontrando un problema que es muy común, que es que cuando hay una visita, una llamada, una demo, los comerciales se olvidan de actualizar el CRM o a veces directamente no lo actualizan porque les da pereza o porque se olvidan, no sé si te suena esto.\n\nSPEAKER: S2\nHm.\n\nSPEAKER: S1\nSí, sí, puede pasar, sí. Dime, dime.\n\nSPEAKER: S2\nTe puede pasar, vale, sí.\n\nSPEAKER: S1\nEh, pues lo que estamos haciendo nosotros es que en vez de tener que escribir y apuntar los datos manualmente, el comercial manda un audio de WhatsApp o abre un botón en el ordenador, habla 30 segundos diciendo, por ejemplo, he hablado con Luis, tiene X presupuesto, el próximo paso es...\n\nSPEAKER: S2\nEn nuestro, en nuestro CRM, disculpa, eh, esto ya lo hacemos por voz. O otra cosa es que incluso así se olvidan, ¿sabes? Pero lo hacemos ya por voz, pero eso no quiere decir, o sea, es más práctico que el picar la tecla, pero aún así, el que no tiene el hábito de volver de una visita o de alguna alguna acción que se hace y tal, lo olvida igualmente, no porque sea más sencillo.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nO sea, vosotros ofrecéis la la solución de voz, ¿no? Es decir, para grabar por vídeo de WhatsApp, perdón, por audio de WhatsApp.\n\nSPEAKER: S1\nNo, no, no.\n\nSPEAKER: S2\nEl intro.\n\nSPEAKER: S1\nO sea, tú tú, perdona que te pregunte, ¿qué CRM, qué CRM usáis?\n\nSPEAKER: S2\nEs uno interno de la compañía internacional.\n\nSPEAKER: S1\nUn CRM interno de la compañía.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nVale, sí.\n\nSPEAKER: S2\nMuy bien.\n\nSPEAKER: S1\nEh, pues mira, eh nosotros eh lo que hacemos es que, o sea, aparte de que sea por voz, o sea, se implementa, o sea, básicamente lo que hacemos es que después de cada reunión, el CRM, o sea, se actualiza, o sea, el comercial habla durante 30 segundos y se actualiza solo, ¿sabes? Y sin errores y la verdad que siempre que después de cualquier...\n\nSPEAKER: S2\nHm.\n\nSPEAKER: S1\nPero por eso, perdona que te interrumpa, eh, pero por eso te digo, eso ya lo tenemos, o sea, en nuestro CRM ya tenemos el el apartado donde eh no, el comercial, el consultor es igual, eh deja un mensaje de voz relatando cómo ha ido la entrevista, la reunión, lo que sea, y en 30 segundos, en 10 o en 2 minutos, lo que lo que lo largo que sea la información.\n\nSPEAKER: S1\nSí, pero o sea, la diferencia con el nuestro es que no es que sea grabar la llamada y decir cómo va la llamada, es que rellena los campos, ¿sabes? Envía los mail, crea las tareas, etcétera. Eso es lo que hace el nuestro. Que es igual que es diferente a lo que tú tienes según lo que me has dicho, ¿sabes? O sea, nosotros rellena el mismo el CRM, ¿sabes? Y así no hay ningún problema.\n\nSPEAKER: S2\nBueno, pero de bueno, no sé, yo es que sabes qué pasa, que no ahora no le veo, no le veo la utilidad para tal como estamos, porque ya te digo, que aunque rellene los campos de vez en cuando es que se haga, eh esto es relativamente nuevo que lo hemos puesto con con la voz, con lo cual vamos a ver cómo cómo evoluciona y aunque no rellenes campos, las las instrucciones son claras y cortas y concisas, salvo que le pegue el rollo, ¿no? Pero pero en principio con tal y como lo tenemos nosotros ya ya ya nos va bien, ya estamos servidos en ese sentido. Perdona, eh, que te te lo diga así tan claro, tan tan claro y conciso, pero así es.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, nada, no no hay problema.\n\nSPEAKER: S1\nTe agradezco, te agradezco tu llamada.\n\nSPEAKER: S2\nVale, muy amable, hasta luego.\n\nSPEAKER: S1\nGracias a ti, hasta luego, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

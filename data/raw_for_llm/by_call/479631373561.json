@@ -1,0 +1,80 @@
+{
+  "call_id": "479631373561",
+  "hubspot": {
+    "call_title": "Call with Isabel Lobón Longueira",
+    "contact_id": "735876671734",
+    "firstname": "Isabel",
+    "lastname": "Lobón Longueira",
+    "email": null,
+    "jobtitle": "Sales manager",
+    "company_name": "Domus RS",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "La prospecto se posiciona claramente como alguien sin capacidad de decisión y redirige al vendedor hacia la central y los coordinadores.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto niega tener problemas de actualización de CRM y deriva la decisión a la central de su empresa, mencionando que la coordinación entre marketing y coordinadores es clave."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a si conoce al vendedor."
+      },
+      {
+        "quote": "Eh, sí, puedo hablar, dime.",
+        "note": "Aceptación de la llamada tras el permiso inicial."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no, generalmente estamos al día, la verdad.",
+        "function": "status_protect",
+        "note": "Respuesta defensiva estándar para evitar profundizar en el dolor operativo."
+      },
+      {
+        "quote": "Eh, no, tendrías que hablarlo con central, con la central de Metroba. Conmigo no.",
+        "function": "handoff",
+        "note": "Desvío de autoridad para finalizar la interacción."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "se coordinan entre marketing y y y los coordinadores",
+        "type": "process_control",
+        "note": "Aporta contexto sobre cómo se gestiona la información y quiénes son los stakeholders involucrados en el proceso."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2644,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, ¿Isabel?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Isabel. Eh, soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, vale, es normal. Eh, nada, primero de todo te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Eh, lo que no sé si tienes 30 segundos y si no encaja, cortamos.\nSPEAKER: S1\nEh, sí, puedo hablar, dime.\nSPEAKER: S2\nVale, perfecto. Eh, básicamente te llamo, Isabel, porque me estoy reuniendo con directores comerciales, ¿vale? Sobre todo de del sector. Eh, y básicamente, eh, más que nada porque nosotros también hemos trabajado, ¿vale? Como comerciales, eh, y porque nos encontramos con un problema que es brutalmente común, que básicamente después de cada interacción con cliente, reunión, llamada, eh, o los comerciales o no actualizan el CRM, o dejan para luego, o pierden mucho tiempo en ello. No sé si si es el caso con tu equipo.\nSPEAKER: S1\nNo, no, generalmente estamos al día, la verdad.\nSPEAKER: S2\nAl día, vale. ¿Y conoces más o menos de cuánto tiempo pierde cada comercial después de cada llamada, eso de entrar, rellenar los valores, enviar el correo de seguimiento, todo este tema?\nSPEAKER: S1\nMmm, no sabría decirte. Eh, quizás, mmm.\nSPEAKER: S2\n¿Un minuto y medio por día?\nSPEAKER: S1\n¿Un minuto y medio? Bueno, okay, está bien.\nSPEAKER: S2\nEh, porque básicamente nosotros lo que pensamos es, oye, ¿cómo lo podemos reducir este minuto y medio a hacerlo en 15 segundos? Porque básicamente lo que pensamos es, oye, ya que estamos en tiempo del mundo de la IA, pensamos, y si en vez de estar manualmente apretando botones y enviando correos, pensamos, oye, ¿y si con una nota de voz que el comercial coge, envía al WhatsApp o apretando un botón del ordenador, se coge, habló al estilo, he hablado con Isabel, tiene este presupuesto, está en esta zona y pam, se coge y se actualiza el el CRM? Entonces, no sé si esto tendría sentido verlo verlo contigo, más que nada para tener tu tu perspectiva.\nSPEAKER: S1\nEh, no, tendrías que hablarlo con central, con la central de Metroba.\nSPEAKER: S2\nAh.\nSPEAKER: S1\nConmigo no.\nSPEAKER: S2\nOkay. Vale, okay. Y imagino, oye, esto es el comercial y tiene más sentido hablarlo allí, ¿verdad?\nSPEAKER: S1\nEso es. Tiene mucho más sentido. Sí, porque además eh se coordinan entre marketing y y y los coordinadores, entonces va va a ser más fácil que tengas una respuesta más ágil, ¿vale?\nSPEAKER: S2\nVale, perfecto. Pues hablo con ellos entonces. Muchas gracias.\nSPEAKER: S1\nGenial, gracias.\nSPEAKER: S2\nQue vaya bien, que tengas buen día. Hasta luego. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

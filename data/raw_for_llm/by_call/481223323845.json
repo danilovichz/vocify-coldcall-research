@@ -1,0 +1,91 @@
+{
+  "call_id": "481223323845",
+  "hubspot": {
+    "call_title": "Call with Gabriel Ocio Ferrández",
+    "contact_id": "735876810938",
+    "firstname": "Gabriel",
+    "lastname": "Ocio Ferrández",
+    "email": null,
+    "jobtitle": "Sales Manager MES/MOM/APS Solutions",
+    "company_name": "Zucchetti Spain, Soluciones TI",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está satisfecho con su proceso actual y el uso de un ERP propietario dificulta la adopción de herramientas externas.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "Gabriel explica que su empresa utiliza un ERP propio con CRM integrado que requiere registro manual tras las llamadas. Confirma que existe una cultura de reporte estricta liderada por la directora comercial, Eva Miras."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, de de qué, perdona, de no te digo bien",
+        "note": "El prospecto no reconoce la marca ni el motivo de la llamada inicialmente."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "esa parte que haría Dylan la tendríamos cubierta",
+        "function": "status_protect",
+        "note": "El prospecto intenta cerrar la conversación afirmando que su sistema actual ya cubre la necesidad, aunque luego admite que no tiene inteligencia de extracción de datos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros tenemos un RP propio porque desarrollamos RP, y el CRM lo utilizamos en el en el propio, bueno, en nuestro propio RP",
+        "type": "stack_crm",
+        "note": "El prospecto utiliza un software propietario, lo que implica una barrera técnica para integraciones externas."
+      },
+      {
+        "quote": "cuando tú, por ejemplo, estás en el CRM y vas a llamar a un interlocutor, pues tú haces la llamada y cuando cuelgas, te salta un pop-up y te dice, ¿Quieres registrar la llamada?",
+        "type": "process_control",
+        "note": "Describe el flujo de trabajo actual: registro manual mediante pop-up tras la llamada."
+      },
+      {
+        "quote": "Eva Miras, que es la directora comercial",
+        "type": "team_structure",
+        "note": "Identifica al decisor real y su rol."
+      },
+      {
+        "quote": "sí que hay una cultura internamente... de cumplir la entrada del CRM y darle seguimiento y sí que nosotros hacemos un seguimiento semanal",
+        "type": "process_control",
+        "note": "Confirma que la higiene del CRM es una prioridad operativa y un KPI de gestión."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se extraen los datos de las llamadas para el seguimiento semanal?",
+      "¿Qué nivel de fricción genera el registro manual en el ERP propio para el equipo comercial?"
+    ],
+    "business_pain_evidence": [
+      "El prospecto admite que su sistema actual no tiene inteligencia para extraer pasos siguientes o datos clave de la conversación, limitándose a un registro manual de texto."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 6740,
+    "text": "SPEAKER: S1\nDime.\n\nSPEAKER: S2\nHola, Gabriel.\n\nSPEAKER: S1\nSí, soy yo. Muy buenas.\n\nSPEAKER: S2\nHola, Gabriel, muy buenas. Eh, soy Dani, fundador de Bouncify. No sé si si me ubicas ahora mismo.\n\nSPEAKER: S1\nNo, de de qué, perdona, de no te digo bien, de Sí, fundador de de Bouncify. No sé si me ubicas o de LinkedIn o de mail.\n\nSPEAKER: S2\nAh, de de Bouncify, no.\n\nSPEAKER: S1\nNo, vale, nada, es completamente normal.\n\nSPEAKER: S2\nEh, bueno, primero de todo, te te comento, Gabriel, que te llamo en frío, ¿vale? Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas.\n\nSPEAKER: S1\nNo te preocupes.\n\nSPEAKER: S2\n¿Perdón?\n\nSPEAKER: S1\nNo te preocupes. No, que no te preocupes, que no pasa nada. Sí, sí, sí, sí, todo falta.\n\nSPEAKER: S2\nOkay. Eh, entonces, nada, básicamente quería saber si tenías 30 segundillos y oye, si no encaja, pues cortamos, sin problema alguno.\n\nSPEAKER: S1\nNo, no te preocupes. Sí, sí, sí, sí, dime, dime, por supuesto, te escucho.\n\nSPEAKER: S2\nVale, eh, básicamente te llamo, llamo a Gabriel porque estoy hablando con eh directores comerciales del sector, ¿vale? Más que nada porque bueno, nosotros también hemos sido comerciales y y porque nos encontramos con un problema brutalmente común, que es básicamente que después de cada demo, cada llamada con clientes, cada interacción, o los comerciales o no actualiza el CRM, o solo dejan para luego, o directamente eh pierden tiempo, mucho tiempo en ello. No sé si si es el caso con tu equipo.\n\nSPEAKER: S1\nBueno, a ver, eh yo realmente soy responsable comercial de una de una unidad de negocio dentro de lo que es Zuqueti. Entonces, la dirección comercial no la llevo yo como tal, ¿vale? Es una, digamos, yo tengo un responsable por encima mío, ¿vale? Eh, que es quien lleva esa, quien lidera el departamento comercial del grupo Zuqueti en España.\n\nSPEAKER: S2\nMmm, mhm, ajá. O sea, o sea, que igual es tu interlocutor ideal, es decir, que eh ahí igual eh quizás eh eso, eh interlocuciones más con la dirección comercial del del grupo, ¿vale? Eh, Claro.\n\nSPEAKER: S1\nQue yo te puedo decir, o sea, eh para que tengas la información, eh al final, bueno, es Eva Miras, que es la directora comercial.\n\nSPEAKER: S2\nOkay, sería hablar con Eva. Y bueno, directamente, para saber si tiene sentido o molestar a a a Eva o no.\n\nSPEAKER: S1\nSí, sí, también. Sí, sí, te ha ido, no es un problema, dime.\n\nSPEAKER: S2\nEh, sí, pues si tienes tiempo de estar a Eva, es que nosotros, mira, no sé cómo lo tenéis, lo tenéis en en Zuqueti, pero bueno, básicamente lo que pensamos es, al trabajar con empresas IT, nosotros es eh pensamos, oye, después de cada demo, cada llamada, eh pensamos, ¿y si envío una nota de WhatsApp eh, o sea, perdón, un audio de WhatsApp a un contacto o aprieto un botón en el Google Chrome, hablo por 30 segundos al estilo, he hablado con Gabriel, tiene X presupuesto, próximo paso es tal, y directamente se coge y se actualiza el CRM que que utilicéis, ya sea HubSpot, Salesforce o el nativo que que tengáis. No sé si esto tendría sentido o lo tenéis ya muy cogido por la mano.\n\nSPEAKER: S1\nA ver, nosotros tenemos un RP propio porque desarrollamos RP, ¿vale? Y el CRM lo utilizamos en el en el propio, bueno, en nuestro propio RP. Entonces, eh en ese sentido, eh también tenemos aplicaciones de de ese tipo. Es decir, que al final eh se se reporta, sí, sobre una aplicación web o etcétera y y se reporta directamente sobre la misma actividad.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\nIncluso, bueno, cuando haces una llamada o lo que fuera, te salta un aviso de si quieres reportar la llamada directamente, etcétera.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\nEntonces, esa parte que haría Dylan la tendríamos cubierta.\n\nSPEAKER: S2\nMmm.\n\nSPEAKER: S1\nO sea, Vale, después de Vale, no creo, o sea, no te digo por hacerte perder el tiempo, o sea, decir que en ese sentido esa parte la tenemos cubierta porque lo tenemos, o sea, tenemos de CRM, o sea, el ERP que tiene un CRM a un montón de clientes eh aquí en España.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\nY y entonces, pues bueno, ya hemos solucionado a nivel funcional eso.\n\nSPEAKER: S2\nMmm, vale, okay, okay, vale, de acuerdo. O sea, después de cada interacción, básicamente, automáticamente se se actualiza.\n\nSPEAKER: S1\nSí, o sea, te da, cuando tú, por ejemplo, estás en el CRM y vas a llamar a un interlocutor, pues tú haces la llamada y cuando cuelgas, te salta un pop-up y te dice, ¿Quieres registrar la llamada? Y ahí es el momento, registras lo que has hablado o lo que fuera y ya está.\n\nSPEAKER: S2\nSí. Y y, por ejemplo, los los campos al estilo, las properties que tengáis dentro del ERP, por ejemplo, no sé, presupuesto, contacto, email, zona, próximos pasos o el correo a enviar. Básicamente nosotros como es lo que estamos intentando es como llevarlo al siguiente nivel, básicamente, no simplemente la grabación de la llamada, sino pues todos los como action items o todas las acciones que uno haría de esta forma, básicamente eso.\n\nSPEAKER: S1\nYa, ya, ya. No, sí, no, no, no, tú esa parte esa parte no. O sea, nosotros simplemente es guardas, registras la actividad y ya está.\n\nSPEAKER: S2\nMhm.\n\nSPEAKER: S1\nPero no no no, digamos, no hay una inteligencia, etcétera, que te está diciendo en función de lo que tú le digas cuáles son los siguientes pasos o lo que sea.\n\nSPEAKER: S2\nClaro.\n\nSPEAKER: S1\nSimplemente es eso, una vez que haces la llamada, te deja registrar la actividad y punto.\n\nSPEAKER: S2\nClaro, okay. Y imagino que Eva ha estado un poco encima en ese sentido de tenías que rellenar estos campos, tal, o no es un problema tan grande en en Zuqueti esto. O sea, básicamente no no es que hay que tener una higiene brutal de todos los campos actualizados en todo momento.\n\nSPEAKER: S1\nSí, a ver, eh Eva es es una es una tía, o sea, desde la dirección nos marca, evidentemente, tener el CRM actualizado y y al final sí que hay una cultura internamente eh de todos los, digamos, todas las eh unidades de negocio de de cumplir la entrada del CRM y darle seguimiento y sí que nosotros hacemos un seguimiento semanal, es decir, de oportunidad que estamos haciendo, qué situaciones están, eh etcétera. Entonces, sí que hay un seguimiento en corto sobre sobre lo la actividad que se estaba reportando en el CRM, porque al final es la la información que compartimos todos.\n\nSPEAKER: S2\nMhm, vale, okay, okay, entendido. Vale, vale, vale. Ostras, pues tiene sentido. Vale, pues Gabriel, nada, mil gracias, te agradezco muchísimo la agilidad, el feedback y todo y nada, estamos en contacto por por cualquier cosita, ¿vale? Vale, todo genial.\n\nSPEAKER: S1\nDe acuerdo, muchas gracias, que tengas buen día.\n\nSPEAKER: S2\nVale, buen viernes. Encantado, hasta luego.\n\nSPEAKER: S1\nChao, chao, que vaya bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

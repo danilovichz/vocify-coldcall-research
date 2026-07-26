@@ -1,0 +1,81 @@
+{
+  "call_id": "484666124521",
+  "hubspot": {
+    "call_title": "Call with Diego Franco Abuapara",
+    "contact_id": "747115687109",
+    "firstname": "Diego",
+    "lastname": "Franco Abuapara",
+    "email": null,
+    "jobtitle": "Head of Corporate Sales",
+    "company_name": "Vaughan Systems",
+    "industry_raw": "government administration",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "other",
+    "sector_web": null,
+    "sector_final": "other",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto niega activamente la existencia de cualquier dolor operativo y utiliza tácticas de evasión para finalizar la interacción.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva y evasiva, negando sistemáticamente tener problemas con la gestión del CRM a pesar de confirmar el uso de HubSpot."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no, no, no, no. Que, cuéntame.",
+        "note": "Falta de reconocimiento del interlocutor al inicio de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "O sea, envíalo si quieres por por correo, etcétera, y a ver un poco más con detalle",
+        "function": "delay",
+        "note": "Típica táctica de evasión para terminar la llamada sin comprometerse."
+      },
+      {
+        "quote": "No, no, no, no es algo que que suceda, que lo tengamos.",
+        "function": "status_protect",
+        "note": "Negación genérica del problema sin aportar contexto operativo."
+      },
+      {
+        "quote": "No, no, la parte de gestión del CRM no no no es algo, me refiero, que que sea un que no No es algo que tengas que ir detrás de los comerciales ni nada por el estilo.",
+        "function": "status_protect",
+        "note": "Afirmación defensiva para cerrar la línea de indagación del vendedor."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "HubSpot.",
+        "type": "stack_crm",
+        "note": "Único dato operativo real proporcionado durante la llamada."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3761,
+    "text": "SPEAKER: S1\ntenemos que hablar, hermano.\n\nSPEAKER: S2\nEh, hola.\n\nSPEAKER: S1\nHola, Diego.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nBuenas, Diego, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S2\nEh, no, no, no, no. Que, cuéntame.\n\nSPEAKER: S1\nNo pasa nada, la próxima vez visto por LinkedIn o por algún mail que te haya mandado. Eh, bueno, Diego, antes de nada, eh, te quería decir que esto es una llamada en frío. Te lo digo porque sé que no te gusta recibir este tipo de llamadas. A mí tampoco me gusta mucho hacerlas, pero bueno, cuando empiezas algo tuyo, a veces toca hacerlo. Entonces, no sé si tienes 30 segunditos, Diego, si no, en qué te cortamos sin problema.\n\nSPEAKER: S2\nEste, sí, bueno, de de qué dime, perdón, si no.\n\nSPEAKER: S1\nMira, te llamaba porque eh últimamente eh me estoy reuniendo con algunos directores eh Head of Sales de de tu sector, porque bueno, nosotros también hemos trabajado en el sector, eh hemos sido comerciales, hemos sido directores, eh y nos hemos encontrado con un problema que parece bastante común en todas las empresas y es que los comerciales cuando tienen alguna interacción con algún cliente, ya sea una llamada, una reunión, un meeting, una demo, tienen cualquier tipo de interacción, o se olvidan de rellenar el CRM, o no lo hacen por pereza, o lo dejan para luego, o si lo hacen, pues pierden mucho tiempo en ello. No sé si este es un problema, Diego, que tú hayas podido ver en tu empresa.\n\nSPEAKER: S2\nEh, a ver, pero más o menos de de de qué trata la la la oferta o si no el servicio, no.\n\nSPEAKER: S1\nDiego, simplemente, la verdad es que estamos empezando ahora con un proyecto, ahora te lo explicaré también, pero también quería ver si si tú esto es un problema que tú también podrías tener. Eh, ya te digo, también es más que nada para tener tu feedback, ¿eh? No no es que quiera venderte nada.\n\nSPEAKER: S2\nO sea, envíalo si quieres por por correo, etcétera, y a ver un poco más con detalle, ahí lo lo lo reviso, a ver si sale o al final que no.\n\nSPEAKER: S1\nPero pero ya ya te digo, simplemente saber si tú tienes este problema eh y si después pues eh lo que hemos hecho, pues igual podrías verlo como una posible solución, pero que te lo explico súper rápido.\n\nSPEAKER: S2\nNo, no, no, no, no es algo que que suceda, que lo tengamos.\n\nSPEAKER: S1\nNo no no no lo ves en tu empresa, ¿sí? Perdona.\n\nSPEAKER: S2\nNo, no, no, no.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nNo, no, la parte de gestión del CRM no no no es algo, me refiero, que que sea un que no No es algo que tengas que ir detrás de los comerciales ni nada por el estilo.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\nNo, no, no.\n\nSPEAKER: S1\nVale, entonces, eh disculpa la pregunta, Diego, ¿qué CRM estáis utilizando ahora mismo?\n\nSPEAKER: S2\nEh, HubSpot.\n\nSPEAKER: S1\nPerfecto, perfecto, porque nosotros estamos trabajando ahora mismo también con HubSpot eh y es uno de los que con los mejores nos asociamos. Básicamente, Diego, eh lo que lo que nosotros hemos visto es que hay dos tipos de empresas, las que no rellenan el CRM, por lo tanto, pues tienen el pipeline totalmente ciego, y las que cuando las que sí que lo hacen, pero pierden muchísimo tiempo en ello. Es decir, los comerciales después de cada llamada o cada interacción, pues igual se tiran 5 o 10 minutos rellenando el CRM de una forma manual. ¿No? No sé si esto pues igual sí que lo has podido ver en tu empresa.\n\nSPEAKER: S2\nMmm, no, no, no, no, como te digo, el tema de de de de actualizar o completar no es algo que que que sea un problema.\n\nSPEAKER: S1\nNo ves como un problema esto en tu empresa, Diego?\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\nPerfecto, pues pues no te molesto más.\n\nSPEAKER: S2\nVale, okay.\n\nSPEAKER: S1\nPerfecto, muchas gracias.\n\nSPEAKER: S2\nGracias, pero.\n\nSPEAKER: S1\nMuchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "call_id": "482237641949",
+  "hubspot": {
+    "call_title": "Call with Diana Sanchez-Beato Nozal",
+    "contact_id": "747035335913",
+    "firstname": "Diana",
+    "lastname": "Sanchez-Beato Nozal",
+    "email": "diana.sanchez-beatonozal@now-health.com",
+    "jobtitle": "Head of Sales Europe & General Manager - Spain",
+    "company_name": "Now Health",
+    "industry_raw": "insurance",
+    "domain": "now-health.com",
+    "website": "now-health.com",
+    "company_object_id": "423651815610"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "unknown",
+    "sector_final": "financial_insurance",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto reconoce el dolor operativo pero utiliza el contexto de vacaciones para posponer la evaluación.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto confirma que su equipo comercial es desorganizado con el CRM, pero corta la llamada alegando que está de vacaciones y pide retomar el contacto la próxima semana."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De parte de quién?",
+        "note": "Fricción inicial de seguridad."
+      },
+      {
+        "quote": "No, no te ubico.",
+        "note": "Fricción de reconocimiento."
+      },
+      {
+        "quote": "mira, es que me llamas de vacaciones, ¿sabes? Y no, que ahora mismo.",
+        "note": "Fricción de disponibilidad temporal."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres, me llamas la semana que viene y me cuentas lo que hacéis, ¿vale?",
+        "function": "delay",
+        "note": "Pospone la conversación sin compromiso real, usando la excusa de las vacaciones."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "la verdad es que los comerciales siempre son muy desorganizados",
+        "type": "pain",
+        "note": "Confirma el problema de adopción de CRM y falta de disciplina en el equipo comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Desorganización del equipo comercial en la gestión y actualización del CRM."
+    ]
+  },
+  "web_enrich": {
+    "domain": "now-health.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://now-health.com/",
+    "title": "International Health Insurance in 200 Territories Worldwide - Now Health",
+    "meta": null,
+    "what_they_sell_llm": null,
+    "sector_web_llm": "unknown",
+    "sales_motion_guess_llm": null,
+    "b2b_or_b2c_llm": null,
+    "confidence": "low",
+    "cannot_determine": true,
+    "evidence_from_page": null
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1794,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, ¿Diana?\nSPEAKER: S1\n¿De parte de quién?\nSPEAKER: S2\nEh, Diana, de parte de Dani, eh, fundador de Vocify. No, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, no te ubico.\nSPEAKER: S2\nNo, vale. Eh, bueno, primero todo, te llamo en frío, Diana, ¿vale? Te llamo en referencia a Now Health, ¿vale? Bueno, he estado haciendo un poco de investigación, más que nada porque me estoy reuniendo con directores comerciales. Eh, y claro, he visto en Now Health que casi no teníais equipo en España, si no me equivoco, de comercial.\nSPEAKER: S1\nEs decir, no, no, es que la mayoría está en Dubái, ¿verdad?\nSPEAKER: S2\nNo, bueno, en España tenemos todo el equipo comercial de Europa, pero ¿por qué lo preguntas?\nSPEAKER: S1\nSí, mira, más que nada te lo comentaba porque, bueno, me estoy reuniendo con directores comerciales, bueno, lo que más nos interesa es feedback ahora mismo. Eh, más que nada porque nos dimos cuenta de un problema brutalmente común, que es básicamente eh que después de cada interacción con clientes, cada demo, cada reunión, eh los comerciales, bueno, porque yo también lo he sido, eh no rellenan el CRM o lo dejan para luego.\nSPEAKER: S2\nNo sé si es el caso con tu equipo, tienes que estar detrás de ellos, peleándote con ellos con ese tema.\nSPEAKER: S1\nPues mira, la verdad es que los comerciales siempre son muy desorganizados, como buenos que son. Pero de todas formas, mira, es que me llamas de vacaciones, ¿sabes? Y no, que ahora mismo.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nTotal. Si quieres, me llamas la semana que viene y me cuentas lo que hacéis, ¿vale?\nSPEAKER: S2\nVale, perfecto. Sí, pues hacemos así, ¿vale? Que vaya genial, disfruta. Chao, chao, hasta luego.\nSPEAKER: S1\nMuchas gracias. Hasta luego. Igualmente, chao.\nSPEAKER: S2\nChao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

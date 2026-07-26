@@ -1,0 +1,84 @@
+{
+  "call_id": "485460060362",
+  "hubspot": {
+    "call_title": "Call with Rodrigo Caruso",
+    "contact_id": "747142964451",
+    "firstname": "Rodrigo",
+    "lastname": "Caruso",
+    "email": "rodrigo@eave.es",
+    "jobtitle": "Head of Solar Sales",
+    "company_name": "EAVE",
+    "industry_raw": "renewables & environment",
+    "domain": "eave.es",
+    "website": "eave.es",
+    "company_object_id": "423669759193"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto opera bajo un modelo inbound/self-service sin equipo comercial, eliminando cualquier necesidad para un CRM por voz.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto aclara que es el CEO de Santropy, no la persona buscada, y descarta el interés al explicar que su modelo de negocio es inbound y self-service sin equipo comercial."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no. ¿Tú llamaste hace poco que te pasó lo mismo?",
+        "note": "El prospecto identifica una confusión en la base de datos del vendedor."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "nosotros ahora mismo somos muy poquitos y el todo lo que hacemos es inbound y y self service, no no tenemos equipo comercial",
+        "type": "team_structure",
+        "note": "El prospecto define claramente su modelo operativo y la ausencia de equipo comercial, lo cual es un fit_break directo para Vocify."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "eave.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://eave.es/",
+    "title": "Instalación Placas Solares | Paneles Tenerife (Canarias)",
+    "meta": "Instaladores de Paneles Solares en Viviendas y Empresas y Puntos de recarga para vehículos eléctricos. Gestionamos tus subvenciones ✔️¡Consúltanos!",
+    "what_they_sell_llm": "Instalación de paneles solares fotovoltaicos y puntos de recarga para vehículos eléctricos.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Instalación Placas Solares",
+      "Instaladores de Paneles Solares en Viviendas y Empresas",
+      "Puntos de recarga para vehículos eléctricos",
+      "Gestionamos tus subvenciones"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1815,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nHola, ¿Rodrigo?\n\nSPEAKER: S1\nEh, hola, buenas, soy Pablo de Santropy.\n\nSPEAKER: S2\nAh, Pablo de Santropy. Vale, no no no es de Rodrigo de EAB, no tiene nada que ver, ¿no?\n\nSPEAKER: S1\nNo, no. ¿Tú llamaste hace poco que te pasó lo mismo?\n\nSPEAKER: S2\nOstras, pues puede puede ser y tengo que actualizarlo entonces, ¿eh? Rodrigo, discúlpame.\n\nSPEAKER: S1\nSí, porque digo, o en algún sitio está mi número como si fuera el número de Rodrigo de EAB, lo cual sería muy raro, o o eres la misma persona y no lo actualizaste en ese momento.\n\nSPEAKER: S2\nOstras. Vale, pues pues lo reviso, lo reviso, Rodrigo, para para que no vuelva a pasar, ¿vale? Si era yo o alguien de mi equipo, ¿vale? No no eres director comercial por casualidad, ¿no?\n\nSPEAKER: S1\nBueno, soy CEO, sí, CEO, director comercial, todas las gorras que me quieras poner.\n\nSPEAKER: S2\nOstras, pues bien. Eh, más que nada porque, bueno, yo llamo en frío a Rodrigo, vale.\n\nSPEAKER: S1\nYa ya aprovechas, ¿no? No no vamos a a desaprovechar. Venga.\n\nSPEAKER: S2\nEso es, ya que te tengo aquí. Eh, bueno, primero de todo, eh te quería preguntar, ¿vosotros eh tenéis equipo comercial, imagino? Claro, si llevas el equipo. Imagino que utilizáis No, no, no, no, ahí ya nos descalificamos. No, nosotros ahora mismo somos muy poquitos y el todo lo que hacemos es inbound y y self service, no no tenemos equipo comercial, ¿vale?\n\nSPEAKER: S1\nOkay, entendido, entendido, entendido, entendido. Pues entonces ya no podré el pitch. Ahí ya, me ha hecho tanta gracia. Vale, pues.\n\nSPEAKER: S2\nPues listo, pero con Rodrigo. Con Rodrigo sí que has acertado. Él sí que tiene equipo comercial y seguro que está encantado de escucharte.\n\nSPEAKER: S1\nOstras, pues vale, perfecto. Venga, genial. Muchísimas gracias, que tengas genial, mucho éxito."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

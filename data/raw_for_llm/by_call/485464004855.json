@@ -1,0 +1,82 @@
+{
+  "call_id": "485464004855",
+  "hubspot": {
+    "call_title": "Call with Ruth Iglesias",
+    "contact_id": "747157996742",
+    "firstname": "Ruth",
+    "lastname": "Iglesias",
+    "email": "riglesias@staronerocket.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Star1Rocket Group",
+    "industry_raw": "investment management",
+    "domain": "staronerocket.com",
+    "website": "staronerocket.com",
+    "company_object_id": "423723579588"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "real_estate",
+    "sector_final": "financial_insurance",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha declarado que no está en activo, por lo que no existe posibilidad de venta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que ya no está trabajando actualmente y finaliza la llamada de forma cortés."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Mmm, no, la verdad que no.",
+        "note": "Fricción inicial al no reconocer al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo es que ya no estoy en trabajando ahora mismo.",
+        "function": "kill",
+        "note": "Declaración de cese de actividad profesional para cerrar la conversación de forma definitiva."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "staronerocket.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://www.staronerocket.com/",
+    "title": "Star1Rocket",
+    "meta": "Diseñamos y gestionamos inversiones inmobiliarias con un método propio enfocado en rentabilidad, control del riesgo y visión a largo plazo.",
+    "what_they_sell_llm": "Diseño y gestión de inversiones inmobiliarias con un método propio enfocado en rentabilidad y control de riesgo.",
+    "sector_web_llm": "real_estate",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Diseñamos y gestionamos inversiones inmobiliarias",
+      "método propio enfocado en rentabilidad, control del riesgo y visión a largo plazo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1333,
+    "text": "SPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nHola, Ruth.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Ruth. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nMmm, no, la verdad que no.\nSPEAKER: S2\nVale, nada, es es normal. Bueno, primero de todo, Ruth, te llamo completamente en frío, ¿vale? Te lo digo de entrada porque sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas, ¿vale? Lo que no sé si tienes 30 segundos y si no encaja, cortamos.\nSPEAKER: S1\nEh, dime, dime, ¿de qué se trata?\nSPEAKER: S2\nVale, perfecto. Eh, básicamente, Ruth, eh me estoy riendo con directores y directoras comerciales del sector, ¿vale? Bueno, más que nada porque nosotros también eh lo lo hemos sido. Y, claro, nos dimos cuenta de un problema muy común eh que es básicamente que después de cada reunión con un cliente, cada interacción, cada llamada, el equipo eh o no actualiza el CRM o se lo deja para luego, en muchos casos, y ahí pues los los datos se suelen perder. No sé si es el caso con tu equipo, Ruth.\nSPEAKER: S1\nPues mira, yo es que ya no estoy en trabajando ahora mismo. Entonces, eh sí. Eh, hablamos eh eh hablamos en otra ocasión, ¿vale?\nSPEAKER: S2\nOstras, de acuerdo. Me lo noto, muchísimas gracias, Ruth, disculpa, ¿eh?\nSPEAKER: S1\nNada, a ti, hasta luego.\nSPEAKER: S2\nHasta luego, que vaya bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

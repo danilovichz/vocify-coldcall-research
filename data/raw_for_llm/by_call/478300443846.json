@@ -1,0 +1,80 @@
+{
+  "call_id": "478300443846",
+  "hubspot": {
+    "call_title": "Call with Luis Díez de Vega",
+    "contact_id": "735845436623",
+    "firstname": "Luis",
+    "lastname": "Díez de Vega",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "CTI Soluciones",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto se autodescarta explícitamente como decisor y redirige al Director General debido a cambios organizativos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada por falta de interés y deriva la responsabilidad de decisión al Director General, mencionando una transición en su rol actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, ni idea. No.",
+        "note": "Fricción inicial por no reconocer al emisor."
+      },
+      {
+        "quote": "No, no voy a contar nada personal.",
+        "note": "Resistencia defensiva ante la llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo no soy la persona. Seguramente que vas a tener que hablar con él.",
+        "function": "handoff",
+        "note": "Uso de la figura del tercero para evitar la conversación."
+      },
+      {
+        "quote": "Yo, claro, yo no tomo ya decisiones que tengan que ver con pues yo que sé, adquisiciones de cosas, plataformas y tal",
+        "function": "status_protect",
+        "note": "Argumento genérico para desvincularse de la compra sin aportar detalles operativos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "estamos teniendo muchos cambios y yo no... de dentro de poco no voy a tener ese rol, voy a tener otro",
+        "type": "team_structure",
+        "note": "El prospecto confirma una reestructuración interna y un cambio de rol inminente."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1699,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Luis. Sí, soy yo. Hola, Luis. Soy Dani, fundador de Vocify. No sé si me ubica ahora mismo. No, ni idea. No. Vale, sin problema. Es normal. Bueno, Luis, primero, esto es llamada en frío. Vale. Sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundillos. Oye, si no te gusta, cortamos. Eh? Sin compromiso? No, pero escucha. Pero no, es que no. No nos conocemos. No sé qué es. Ah, sí? Es sobre temas personales. No, no voy a contar nada personal. No, no, no, no, no. Para nada. Para nada. Vale. Y si es sobre tema empresarial? Yo no soy la persona. Seguramente que vas a tener que hablar con él. Porque yo, digamos, no tomo. Estamos teniendo muchos cambios y yo no. Yo, claro, yo no tomo desde que ha entrado y yo no tomo ya decisiones que tengan que ver con pues yo que sé, adquisiciones de cosas, plataformas y tal, ahí tienes que hablar. Pues yo que sé, con el director general, con David Plaza y él bueno, pues él verá si si le interesa o no le interesa. Ah vale, bueno, o sea más.\nSPEAKER: S3\nLa idea, o sea 100% Gracias por, por, por, por la información. Yo estaba más llamando a a Luis como director comercial, porque básicamente lo que hemos hecho como directores comerciales y más en este.\nSPEAKER: S2\nClaro, y es lo que te digo, que esa esa figura, yo de dentro de poco no voy a tener ese rol, voy a tener otro y y yo por eso te digo el que es el actual director general es el que va a asumir toda esa parte.\nSPEAKER: S3\nVale, vale, fenomenal, perfecto. Vale, pues hablando con David, muchísimas gracias E igualmente Luis.\nSPEAKER: S2\nDice que adiós.\nSPEAKER: S3\nQue vaya bien. Un saludo. Buenas tardes. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

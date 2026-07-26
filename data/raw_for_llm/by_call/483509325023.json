@@ -1,0 +1,115 @@
+{
+  "call_id": "483509325023",
+  "hubspot": {
+    "call_title": "Call with Arnold Kleijn",
+    "contact_id": "747158182127",
+    "firstname": "Arnold",
+    "lastname": "Kleijn",
+    "email": "akleijn@hrs-he.com",
+    "jobtitle": "Global Sales Director",
+    "company_name": "HRS Heat Exchangers",
+    "industry_raw": "machinery",
+    "domain": "hrs-he.com",
+    "website": "hrs-he.com",
+    "company_object_id": "423730802907"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está interesado pero ha bloqueado la reunión hasta validar el precio y la viabilidad presupuestaria con su sede en Inglaterra.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de adopción del CRM, pero confía en su disciplina actual. Muestra interés inicial pero delega la decisión presupuestaria a su sede en Inglaterra, solicitando información previa para evaluar viabilidad."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ahora mismo no caigo, pero coméntame tu cosa.",
+        "note": "Fricción inicial por no reconocer al vendedor."
+      },
+      {
+        "quote": "Te lo voy a deletrear porque mi nombre es Giri",
+        "note": "Logística de intercambio de contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "ese problema lo tuvimos en el pasado, pero bueno, también yo como director comercial, yo yo he puesto una una disciplina para estas cosas",
+        "function": "status_protect",
+        "note": "Defensa de su gestión actual para minimizar la necesidad de la herramienta."
+      },
+      {
+        "quote": "si me puedes enviar alguna información, realmente cómo funciona, cuáles son los costes, porque si no tenemos presupuesto para este año, no no tiene necesidad de hablar.",
+        "function": "delay",
+        "note": "Típica táctica de 'mándame info' para evitar la reunión inmediata y filtrar por precio."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "en nuestro caso usamos HubSpot.",
+        "type": "stack_crm",
+        "note": "Confirmación del stack tecnológico."
+      },
+      {
+        "quote": "eso ya no lo decido yo, eso ya tiene que decidir más arriba, en este en nuestro caso son son la gente de Inglaterra, de la de la sede de la empresa que lo decide.",
+        "type": "buying_process",
+        "note": "Identificación clara de que el poder de decisión reside en la sede central (Inglaterra)."
+      },
+      {
+        "quote": "En el caso de interés positivo, esto se podría hacer en inglés, porque tendré compañeros también de de Inglaterra que estarían interesados.",
+        "type": "team_structure",
+        "note": "Confirma que la evaluación involucrará a stakeholders internacionales."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo funciona la integración con HubSpot?",
+      "¿Cuál es el modelo de precios (suscripción por usuario)?",
+      "¿La herramienta soporta el idioma inglés para los compañeros de la sede?"
+    ],
+    "business_pain_evidence": [
+      "Reconocimiento de que la actualización del CRM es vital para predicciones de ventas y que, aunque han mejorado, sigue costando esfuerzo mantener la disciplina del equipo."
+    ]
+  },
+  "web_enrich": {
+    "domain": "hrs-he.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://hrs-he.com/",
+    "title": "Heat Transfer Systems & Solutions",
+    "meta": "HRS Heat Exchangers specialise in the design & manufacture of industrial thermal technology, providing heat transfer systems to industries worldwide.",
+    "what_they_sell_llm": "HRS Heat Exchangers designs and manufactures industrial thermal technology and heat transfer systems for various sectors.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "HRS Heat Exchangers specialise in the design & manufacture of industrial thermal technology",
+      "providing heat transfer systems to industries worldwide",
+      "PRODUCTS Heat Exchangers",
+      "APPLICATIONS Environmental Food & Beverages Pharmaceutical Industrial"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 6249,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nHola, buenas. ¿Hablo con Arno?\n\nSPEAKER: S1\nHola. Sí, soy yo.\n\nSPEAKER: S2\nHola, encantado. Soy David, fundador de Vocify. No sé si te suena.\n\nSPEAKER: S1\nHola, dime.\n\nSPEAKER: S2\nSí, que soy David, fundador de Vocify.\n\nSPEAKER: S1\nSí, ¿en qué te puedo ayudar?\n\nSPEAKER: S2\nPues mira, bueno, antes que nada, decirte que te estoy llamando en frío, que a mí no me gusta hacer estas llamadas, pero bueno, si me das 30 segundos.\n\nSPEAKER: S1\nSí, sí, te escucho.\n\nSPEAKER: S2\nVale. Pues mira, no sé si me ubicas de LinkedIn de LinkedIn o de mail, pero\n\nSPEAKER: S1\nAhora mismo no caigo, pero coméntame tu cosa.\n\nSPEAKER: S2\nSí, pues mira, eh, yo ahora mismo me estoy reuniendo con directores comerciales como tú, porque hemos encontrado un problema que es muy común, que es que cuando hay una visita, una llamada, una demo, pues a veces los comerciales se olvidan de actualizar el CRM o directamente, pues no les no lo actualizan porque les da pereza o o cualquier problema, que hay datos que se pierden o se tarda mucho tiempo, no sé si te suena.\n\nSPEAKER: S1\nHombre, trabajamos con un CRM, pero ese problema lo tuvimos en el pasado, pero bueno, también yo como director comercial, yo yo he puesto una una disciplina para estas cosas y no te digo yo que tenemos una perfección completa, pero es mucho mejor que antes, eso sí lo puedo decir.\n\nSPEAKER: S2\nClaro, o sea, pero a base de disciplina y estar pendiente de los comerciales y no sé, ¿no?\n\nSPEAKER: S1\nSí, explicarles que es importante, porque el CRM nuestro, bueno, es una de las mayores herramientas para hacer predicciones del futuro de cómo vamos a vender y si no está actualizado, pues mal vamos. Y eso cuesta porque pues no todo el mundo lo ve igual de importante, pero al final la gente lo acaban entendiendo.\n\nSPEAKER: S2\nSí, sí, sí, claro, hay que hacérselo entender porque si no, o sea, es que es súper importante, la verdad. Pues mira, nosotros lo que estamos implementando ahora, que es un método nuevo, es que en vez de escribir para tener que rellenar el CRM, o sea, lo que hemos hecho es una inteligencia artificial, que el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador, hablando 30 segundos, por ejemplo, es, he hablado con Daniel, tiene 3.000 € de presupuesto, el próximo paso es quedar con él el viernes, no estoy inventando. Y el CRM se actualiza solo, solo con un audio, porque la inteligencia ¿Con cualquier CRM?\n\nSPEAKER: S1\n¿Cómo?\n\nSPEAKER: S2\nEso funciona con cualquier CRM.\n\nSPEAKER: S1\nCon cualquier CRM, o sea, Salesforce o en este en nuestro caso usamos HubSpot.\n\nSPEAKER: S2\nClaro, sí, sí.\n\nSPEAKER: S1\nTe suena seguramente, ¿ah?\n\nSPEAKER: S2\nSí, sí, sí.\n\nSPEAKER: S1\nBueno, yo no sabía que existían ya estas cosas.\n\nSPEAKER: S2\nClaro. Entonces, sí, nosotros implementa con cualquier CRM y si también tiene que mandar una tarea tipo de, porque hay CRM que yo que sé, tiene una tarea de mandar un email, por ejemplo, también lo hace.\n\nSPEAKER: S1\nAh, ajá.\n\nSPEAKER: S2\nEntonces, está empezando a implementar en Estados Unidos y nosotros pues ahora lo estamos implementando en España y es una herramienta que funciona muy bien, que aparte de que no se pierden los datos, porque las personas que lo utilizan, pues como que ya se le mete más en la cabeza de que en cuanto acabo esta llamada, esta visita o lo que sea, es mandar un audio que no cuesta nada y ya lo haces solo automáticamente. Entonces, los comerciales sin problema, funciona muy bien.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nPorque porque o sea, no se confunde la inteligencia artificial al rellenar los datos.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nEh, porque tú si lo explicas bien con voz, hombre, si se lo dices bien, claro, si lo explicas bien con voz, lo actualiza solo, es súper rápido y y soluciona muchos problemas a a empresas como la tuya.\n\nSPEAKER: S1\nDe acuerdo. Pues si quieres enviarme información, eh, estoy interesado en en leerlo.\n\nSPEAKER: S2\nClaro, pues mira, lo que podemos hacer si si quieres es cuadrar una videollamada de unos 15 minutos para que lo veas bien. Y si te cuadra y oye, si te podemos ayudar de verdad, pues pues sin problema.\n\nSPEAKER: S1\nPues antes de todo esto, me gustaría saber realmente a qué me enfrento, porque supongo que son suscripciones eh que aumentan con el nivel o la cantidad de usuarios que tengamos, por saber si tenemos presupuesto para esto o no. Eso ya no lo decido yo, eso ya tiene que decidir más arriba, en este en nuestro caso son son la gente de Inglaterra, de la de la sede de la empresa que lo decide. Entonces, si me puedes enviar alguna información, realmente cómo funciona, cuáles son los costes, porque si no tenemos presupuesto para este año, no no tiene necesidad de hablar. Entonces, me gustaría que me mandases esto primero y en el caso que positivo, pues yo me pondré en contacto contigo y podemos concertar esa esa esa charla o esa demostración, como quieres llamarlo. ¿Te parece bien?\n\nSPEAKER: S2\nVale, me parece bien, me parece bien. Pues te lo mando ahora si me dices un email.\n\nSPEAKER: S1\nSí. Eh, ¿puedes tomar nota?\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nTe lo voy a deletrear porque mi nombre es Giri, eh, ya sabrás mi nombre que no es español. Eh, A de la mañana.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nK de kilo.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nL de Luxemburgo, E de Eduardo, I de Italia, J de Jaén, N de Navarra, @ Sí. H de Huelva, R de Roma, S de Santander, guion medio, H de Huelva otra vez, E de Eduardo .com.\n\nSPEAKER: S2\nPerfecto.\n\nSPEAKER: S1\nRepito, ¿vale? A K L E I J N @ H R S guion medio H E .com.\n\nSPEAKER: S2\nVale, perfecto.\n\nSPEAKER: S1\nOkay.\n\nSPEAKER: S2\nVale, pues cuando vamos, yo te mando ahora eso lo que serían los costes. Sí. Y y en caso de que tal, pues sí que nos gusta hacer una videollamada, pues para que lo veas bien y y todo, ¿vale?\n\nSPEAKER: S1\nVale. En el caso de interés positivo, esto se podría hacer en inglés, porque tendré compañeros también de de Inglaterra que estarían interesados.\n\nSPEAKER: S2\nClaro, claro, o sea, sin problema, sin problema, esto funciona en, vamos, en español y en inglés sin problema.\n\nSPEAKER: S1\nOkay, perfecto.\n\nSPEAKER: S2\nVale, pues que tengas muy buen día, muy amable.\n\nSPEAKER: S1\nMuchas gracias por tu llamada. Hasta luego, adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

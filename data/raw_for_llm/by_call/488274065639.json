@@ -1,0 +1,82 @@
+{
+  "call_id": "488274065639",
+  "hubspot": {
+    "call_title": "Call with Martina Petrova",
+    "contact_id": "747097673926",
+    "firstname": "Martina",
+    "lastname": "Petrova",
+    "email": "mpetrova@intel471.com",
+    "jobtitle": "Vice President of Sales Operations",
+    "company_name": "Intel471",
+    "industry_raw": "security & investigations",
+    "domain": "intel471.com",
+    "website": "intel471.com",
+    "company_object_id": "423748379843"
+  },
+  "sector": {
+    "sector_hs": "other",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto ha solicitado explícitamente posponer la llamada media hora por motivos logísticos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra confusión inicial sobre la procedencia de la llamada y solicita posponerla debido a que se encuentra conduciendo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Qué? Perdón, perdón, ¿de dónde llamas?",
+        "note": "Fricción inicial por no reconocer la llamada ni la empresa."
+      },
+      {
+        "quote": "Vale, mira, ahora mismo estoy conduciendo y no te oigo muy bien. ¿Puedes llamar un momento más tarde?",
+        "note": "Interrupción operativa por contexto externo (conducción)."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "intel471.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://intel471.com/",
+    "title": "Cyber Threat Intelligence | Fight Cyber Threats | Intel 471",
+    "meta": "Get the edge on cybercrime with Intel 471's advanced security solutions. Fight cyber threats with cyber threat intelligence.",
+    "what_they_sell_llm": "Intel 471 provides a SaaS-based cyber threat intelligence platform that delivers actionable insights into threat actors, tools, and underground marketplaces.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Cyber Threat Intelligence provider",
+      "SaaS-based, CTI platform",
+      "Empower your business with cyber intelligence-driven solutions",
+      "support customers to anticipate and counter emerging threats"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1075,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nBuenas tardes, ¿hablo con Martina?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola Martina, soy David, fundador de Vocify. Y bueno, te llamo en frío, te lo digo de entrada, que sé que no te gustará recibir estas llamadas y a mí tampoco hacerlas. Pero si me das 30 segundos te explico rápido, ¿te parece?\nSPEAKER: S1\n¿Qué? Perdón, perdón, ¿de dónde llamas?\nSPEAKER: S2\nAh, sí. Soy el fundador de Vocify. Igual te suena de LinkedIn o de mail.\nSPEAKER: S1\n¿Y de qué se trata?\nSPEAKER: S2\nMira, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que cuando hay una visita, una llamada, una demo, pues hay hay comerciales que no actualizan el CRM o directamente pierden mucho tiempo. No sé si esto te pasa a ti.\nSPEAKER: S1\nVale, mira, ahora mismo estoy conduciendo y no te oigo muy bien. ¿Puedes llamar un momento más tarde?\nSPEAKER: S2\nVale, ¿a qué hora te viene bien?\nSPEAKER: S1\nBueno, en media horita más o menos.\nSPEAKER: S2\nVale, perfecto, perfecto. Pues nada, hasta luego.\nSPEAKER: S1\nGracias. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

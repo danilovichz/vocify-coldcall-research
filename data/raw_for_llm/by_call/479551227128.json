@@ -1,0 +1,74 @@
+{
+  "call_id": "479551227128",
+  "hubspot": {
+    "call_title": "Call with Nicole Pierro",
+    "contact_id": "735902873824",
+    "firstname": "Nicole",
+    "lastname": "Pierro",
+    "email": null,
+    "jobtitle": "Sales Director Europe",
+    "company_name": "Icnea",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha cerrado la comunicación de forma abrupta sin mostrar interés ni apertura a explorar el proceso actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra una actitud defensiva desde el inicio, cuestionando el origen de la llamada y finalizando la conversación rápidamente alegando falta de tiempo y negando la existencia del problema operativo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "De dónde llamas?",
+        "note": "Cuestionamiento estándar sobre la procedencia de la llamada en frío."
+      },
+      {
+        "quote": "Es que esto del trabajo. Lo siento. Er. No puedo.",
+        "note": "Fricción típica de interrupción en horario laboral."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No es un problema.",
+        "function": "kill",
+        "note": "Negación genérica del problema sin aportar contexto sobre cómo gestionan actualmente la entrada de datos en el CRM."
+      },
+      {
+        "quote": "No, no tenemos este problema, pero muchas gracias. Tengo que dejarte.",
+        "function": "polite_exit",
+        "note": "Cierre social para finalizar la llamada sin entrar en detalles operativos."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1552,
+    "text": "SPEAKER: S1\nQué tienen ahora? Hola.\nSPEAKER: S2\nHola, Nicole. Hola. Hola. Sí. Hola, Nicole. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nPerdona. De dónde llamas?\nSPEAKER: S2\nEh, Dani. Fundador de Vocify. No. No sé si me ubicas de LinkedIn o de email.\nSPEAKER: S4\nEs que. Perdón. No te escucho muy lejos. Repíteme. Perdón.\nSPEAKER: S2\nEspera. Ahora Un poquito mejor. Igual.\nSPEAKER: S3\nSí.\nSPEAKER: S2\nLigeramente mejor. Vale. Eh? Nada. Nicole. Soy Dani, fundador de Vocify. No hemos hablado antes. Vale. Te llamo completamente en frío. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundos ahora.\nSPEAKER: S4\nEs que esto del trabajo. Lo siento. Er. No puedo.\nSPEAKER: S2\nEs referente a línea. Te llamo por eso. Justamente. Referente ígnea, digamos.\nSPEAKER: S4\nSí, pero para qué es?\nSPEAKER: S2\nJustamente te lo iba a comentar. Por eso preguntaba si tenías 30 segundos. Sí, básicamente porque me estoy reuniendo con directores comerciales del sector. Simplemente porque nosotros también hemos trabajado como comerciales. Sabemos todo, todo lo que está pasando ahí y porque encontramos un problema muy común que básicamente al llevar equipo o los comerciales o no rellenar el CRM, o lo dejan para luego simplemente porque o da pereza o no hay tiempo. No sé si es que.\nSPEAKER: S3\nNo es un problema.\nSPEAKER: S4\nGracias. No, no tenemos este problema, pero muchas gracias. Tengo que dejarte. Gracias. Adiós.\nSPEAKER: S3\nVale.\nSPEAKER: S2\nNicole, Muchísimas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

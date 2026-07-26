@@ -1,0 +1,75 @@
+{
+  "call_id": "490013148358",
+  "hubspot": {
+    "call_title": "Call with Laura Jiménez Callejo · Account  Executive B2B SaaS",
+    "contact_id": "735849710809",
+    "firstname": "Laura",
+    "lastname": "Jiménez Callejo · Account  Executive B2B SaaS",
+    "email": null,
+    "jobtitle": "Head of sales Iberia",
+    "company_name": "CTAIMA",
+    "industry_raw": "Software Development",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto está en medio de una implementación de CRM y tiene prisa, lo que bloquea cualquier evaluación actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto rechaza la llamada alegando que es su teléfono personal, que no gestiona esa área y que actualmente están en proceso de implantación de Salesforce."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que justo este es mi teléfono personal y justo entro en una llamada en una reunión ahora.",
+        "note": "Fricción por canal incorrecto y falta de tiempo inmediata."
+      },
+      {
+        "quote": "Pero para qué, es que este es mi teléfono personal, por eso digo, que no sé.",
+        "note": "Cuestionamiento sobre la procedencia del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, pero es que esto no lo llevo yo en mi empresa",
+        "function": "status_protect",
+        "note": "Afirmación de falta de responsabilidad para cerrar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "además estamos implantando Salesforce ahora.",
+        "type": "stack_crm",
+        "note": "Evidencia operativa clara: están en proceso de migración o implementación de Salesforce."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1435,
+    "text": "SPEAKER: S1\nSí, buenas tardes.\nSPEAKER: S2\nHola, muy buenas. Eh, ¿hablo con Laura?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Laura, encantado. Soy David, fundador de Vocify. Y bueno, eh, bueno, he visto que me habías llamado ahora, pero yo sinceramente te estaba llamando en frío, que te lo digo de entrada, porque tampoco soy muy fan de hacer estas llamadas y supongo que tú tampoco de recibirlas, pero si me dejas 30 segundos, te explico y Pues es que justo este es mi teléfono personal y justo entro en una llamada en una reunión ahora.\nSPEAKER: S2\nAh, vale, y te, perdona entonces, si te parece mejor que te llame por la tarde o mañana si te viene mejor.\nSPEAKER: S1\nPero para qué, es que este es mi teléfono personal, por eso digo, que no sé.\nSPEAKER: S2\nYa, es que, mira, en la empresa otro chico se dedica a conseguir los contactos, no te sabría decir cómo lo ha conseguido, pero te llamo por O sea, mira, te llamaba porque tenemos una herramienta que a través de notas de voz, el CRM se actualiza solo y estamos trabajando con empresas internacionalmente, también a nivel nacional.\nSPEAKER: S1\nYa, no, pero es que esto no lo llevo yo en mi empresa, porque además estamos implantando Salesforce ahora.\nSPEAKER: S2\nVale, sí, nosotros trabajamos.\nSPEAKER: S1\nVale, y te, perdona, es que te tengo que dejar que son las 2 y me están esperando ya en la en la reunión. Perdona, ¿eh?\nSPEAKER: S2\nVale.\nSPEAKER: S1\nGracias, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

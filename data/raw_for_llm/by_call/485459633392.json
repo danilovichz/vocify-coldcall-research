@@ -1,0 +1,90 @@
+{
+  "call_id": "485459633392",
+  "hubspot": {
+    "call_title": "Call with Santiago Ruiz",
+    "contact_id": "735897839842",
+    "firstname": "Santiago",
+    "lastname": "Ruiz",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "Grupo Quiter",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto tiene un volumen bajo de operaciones y un proceso de transcripción manual que ya satisface sus necesidades, eliminando el valor de la automatización de Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su proceso de venta es largo, con pocas operaciones activas (30-40) y que ya utilizan una solución propia de notas de voz transcritas por agentes para gestionar su CRM a medida."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no.",
+        "note": "Respuesta inicial a si conocía al vendedor."
+      },
+      {
+        "quote": "No, no, pero no.",
+        "note": "Rechazo a haber visto al vendedor en LinkedIn."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Eh, la verdad es que no.",
+        "function": "status_protect",
+        "note": "Respuesta automática inicial negando el problema de CRM antes de explicar su proceso real."
+      },
+      {
+        "quote": "No hay mucho que rascar, la verdad.",
+        "function": "polite_exit",
+        "note": "Cierre social para finalizar la llamada sin dejar puerta abierta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros es un equipo pequeño... no es una venta de consumo ni ni una venta rápida... su cartera de clientes no es muy grande.",
+        "type": "team_structure",
+        "note": "Define el tamaño y la naturaleza de su ciclo de venta."
+      },
+      {
+        "quote": "somos desarrolladores de software, no utilizamos ni un estándar, de hecho, nuestro propio CRM... grabamos en voz, nos pasan las cosas, directos... con un agente lo transcribimos.",
+        "type": "stack_crm",
+        "note": "Detalla su stack tecnológico: CRM propio y proceso manual de transcripción por agentes."
+      },
+      {
+        "quote": "tenemos 30, 40 operaciones así más o menos abiertas... prácticamente mentalmente las tengo controladas todas.",
+        "type": "process_control",
+        "note": "Volumen de negocio bajo que justifica su falta de necesidad de automatización avanzada."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 6855,
+    "text": "SPEAKER: S1\nHola, Santiago.\n\nSPEAKER: S2\nDígame.\n\nSPEAKER: S1\nHola, Santiago.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nBuenas, Santiago, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S2\nPues no.\n\nSPEAKER: S1\n¿No? Bueno, no pasa nada, era por si me habías visto por LinkedIn.\n\nSPEAKER: S2\nNo, no, pero no.\n\nSPEAKER: S1\nEra por si me habías visto por LinkedIn o por algún que me que te haya mandado. Santiago, no pasa nada, es totalmente normal. Eh, mira, Santiago, antes de nada, te lo digo de entrada, esto es una llamada en frío. Te lo digo porque sé que no te gusta recibir este tipo de llamadas. Yo tampoco soy muy fan de hacerlas, pero bueno, cuando empiezas algo, al principio a veces es lo que toca, ¿no? Entonces, no sé si tienes, Santiago, 30 segundos, si no encaja cortamos.\n\nSPEAKER: S2\nNo, dime, dime.\n\nSPEAKER: S1\nMira, pues más que nada te llamaba, Santiago, porque en las últimas semanas me estoy reuniendo con diferentes directores comerciales eh de tu sector, porque bueno, nosotros también hemos sido comerciales, hemos sido directores, eh y nos hemos encontrado con un problema que parece brutalmente común en todas las empresas y es que los comerciales a la hora de actualizar el CRM, ¿no? Cuando tienen una eh reunión con un cliente, una llamada, una visita, cualquier tipo de interacción al final, o se olvidan de actualizar el CRM o lo dejan para luego o lo dejan para más tarde o tal, pierden muchísimo tiempo en ello al final también. Entonces, no sé si esto es un problema que tú hayas podido ver en tu empresa, Santiago.\n\nSPEAKER: S2\nEh, la verdad es que no.\n\nSPEAKER: S1\n¿No?\n\nSPEAKER: S2\nNo.\n\nSPEAKER: S1\nOstras, vale, entonces, entiendo que tenéis este proceso de relleno de.\n\nSPEAKER: S2\nSí, nosotros tenemos muy medido, además, nosotros es un equipo pequeño, eh, la verdad es que no es muy larga, no es una venta de consumo ni ni una venta rápida, con lo cual es Sí. eh, su cartera de clientes no es muy grande.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nPor eso decimos, está súper controladito, ¿vale?\n\nSPEAKER: S1\nVale, entonces, en cuanto al relleno de de CRM, todo el mundo lo lleva al día, entiendo y y no hay problemas que tengas que estar persiguiendo a los comerciales ni nada.\n\nSPEAKER: S2\nNo, nada, nada.\n\nSPEAKER: S1\nEntonces, y y no sé si Nosotros tenemos un CRM, somos desarrolladores de software, no utilizamos ni un estándar, de hecho, nuestro propio CRM, muy medido a nuestra necesidad, ¿no? O sea, grabamos en voz, nos pasan las cosas, directos, o sea, que ellos luego graban y tienen que hacer una nota, son notas de voz que se transcriben.\n\nSPEAKER: S1\nOstras, ¿hacéis ya con notas de voz que se transcribe? Porque básicamente eso es lo que no hacemos nosotros.\n\nSPEAKER: S2\nSí. Sí, o sea, nosotros es que eso dentro de nuestro software que desarrollamos, en alguna de las áreas, eh, bueno, de dos años para acá, o sea, mucho ya lo hacemos así, es decir, sí.\n\nSPEAKER: S1\nPorque nosotros lo que estamos haciendo ahora es eh básicamente para facilitarle la tarea a los comerciales, eh lo que permitimos es que en vez de que tengan que estar actualizando el CRM manualmente, pues que puedan hacerlo pues enviar una nota de voz a un contacto de WhatsApp o apretando un botón en el ordenador y grabando un audio al estilo, acabo de hablar con Santiago, tiene este presupuesto, está en esta zona. Entonces, todo esto se actualiza, pues actualizando los diferentes campos que tú quieras actualizar, si quieren tareas. Entonces, ¿es esto lo que tenéis vosotros?\n\nSPEAKER: S2\nBueno, no sé si está eh hecho para eso, o sea, nosotros lo que hacemos es salimos de una visita o tenemos hacemos una llamada, para nosotros es casi todo presencial, en diferentes países y demás, y entonces lo que hacemos es directamente le decimos ahí, oye, pues mira, la visita ha ido así, he quedado a comer con este, ¿vale? Eh luego adjuntaré el intercambio de correos que me haga con él y ya está, y eso se queda grabado como una nota de voz y con un agente lo lo transcribimos.\n\nSPEAKER: S1\nVale. Ostras, pues está está muy bien también eso, sí.\n\nSPEAKER: S2\nY y lo dejamos en notas y ya está, o sea, que son las notas. O sea, en vez de de actualizarse.\n\nSPEAKER: S1\nSí, en este caso en vez de actualizarse los campos, lo que sería sería pues grabar una nota, ¿no?\n\nSPEAKER: S2\nSí, porque es que ya te digo, o sea, nosotros ni trabajamos con un estado ni con estado de, oye, esto está caliente, frío, ni con temperatura, ni, o sea, es que son cosas súper tal, simplemente lo que hacemos es, oye, si hacemos presentación de producto, oye, pues hemos hecho una presentación en tal fecha, eh hemos sacado esos comentarios, o quieren hacer estos cambios, entonces, pues prácticamente todo texto, con lo cual, el grabar una nota, eso te lo facilita y ya está, y luego, oye, he quedado con él, nunca hay un quedado con él, ¿vale? Simplemente, oye, eh sigue haciendo tu trabajo de prospección, tal, y luego una vez que lo tengo, pues ya lo lo pongo en la fecha, le voy a ver tal día.\n\nSPEAKER: S1\nSí. Y igual no te interesaría que tus comerciales pues pudieran actualizar también igual más información. A ti como a ti como director igual no te iría bien pues tener un poquito más detallado o no, ¿no crees?\n\nSPEAKER: S2\nNo, es que no lo no lo necesito. Date cuenta que tampoco tenemos eh yo diría, o sea, si llega Es venta larga, ¿no, también?\n\nSPEAKER: S2\nEs venta muy larga, o sea, es que hay ventas de eh mínimo seis, ocho meses y el otro dos años, tres años, o sea que.\n\nSPEAKER: S1\nEs que aquí también eh Santiago es donde más nos hemos dado cuenta que ayudamos. Nosotros de hecho hicimos el producto para ventas de prospección en los que están llamando igual a 50 personas diferentes al día. Ahí es donde creamos nosotros este producto, pero nos hemos dado cuenta que ayudamos mucho también en el proceso de venta larga. Es decir, eh cuando estás hablando muchas veces con un, sí.\n\nSPEAKER: S2\nQue tenemos 30, 40 operaciones así más o menos abiertas, en el mejor de los casos, o sea, es que te quiero decir que no.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nQue no tenemos infinidad, que prácticamente mentalmente las tengo controladas todas. ¿Sabes? O sea, que no, porque luego luego lo que es eh ya una vez que es cliente, somos grandes, o sea, tenemos muchos clientes. Pero pero ya una vez que es eso, ya es logística y directamente se envía y automáticamente se eh se les envía una oferta, o sea, que no intervienen ni departamentos comerciales.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, vale, vale.\n\nSPEAKER: S1\nPues perfecto.\n\nSPEAKER: S2\nPerfecto, Santiago.\n\nSPEAKER: S1\nPerfecto, pues muchas gracias por tu tiempo. Entiendo que aquí no no no tenemos mucho que ayudaros, lo tenéis muy bien montado.\n\nSPEAKER: S2\nNo hay mucho que rascar, la verdad.\n\nSPEAKER: S1\nMuchas gracias, Santiago. Muchas gracias por tu tiempo.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

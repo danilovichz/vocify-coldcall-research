@@ -1,0 +1,95 @@
+{
+  "call_id": "478591621340",
+  "hubspot": {
+    "call_title": "Call with Frédéric Cantaert",
+    "contact_id": "735897965793",
+    "firstname": "Frédéric",
+    "lastname": "Cantaert",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "Sumauto",
+    "industry_raw": "Technology, Information and Media",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado la reunión y ha compartido detalles operativos específicos sobre su stack y sus procesos de limpieza de datos.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de actualización de CRM como común, detalla su stack (Salesforce) y su proceso de limpieza de datos mediante un departamento dedicado, aceptando finalmente una reunión tras corregir su email."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, No, ahora no.",
+        "note": "Fricción inicial al no reconocer al vendedor."
+      },
+      {
+        "quote": "Ya te digo, cuando miro mi agenda, es que estoy fuera ahora y hasta las 04:30 no vuelvo a la oficina.",
+        "note": "Fricción logística por estar fuera de la oficina."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bueno, eso es un problema común en todas las empresas.",
+        "function": "status_protect",
+        "note": "Reconocimiento genérico del problema sin comprometerse a que sea su dolor actual."
+      },
+      {
+        "quote": "Además, no quiero decir que llegas justo demasiado tarde, pero creo que han dicho a una empresa especializada en Salesforce que es con el que trabajamos.",
+        "function": "delay",
+        "note": "Intento de desviar la venta mencionando que ya tienen un proveedor externo para Salesforce."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros tenemos un CRM que ya tiene más de 20 años... trabajamos con Salesforce.",
+        "type": "stack_crm",
+        "note": "Confirma el uso de Salesforce y la antigüedad de su infraestructura."
+      },
+      {
+        "quote": "tengo un departamento únicamente que cada X tiempo pues verifica todo lo que es el tema de las bases de datos.",
+        "type": "team_structure",
+        "note": "Detalla cómo gestionan la calidad de datos actualmente (proceso manual con equipo dedicado)."
+      },
+      {
+        "quote": "como están comprando y vendiendo continuamente concesionarios, pues eso es lo que se actualiza.",
+        "type": "process_control",
+        "note": "Explica la complejidad operativa de su sector (automoción) y la alta rotación de datos."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo se integra la solución con Salesforce?",
+      "¿Cómo maneja la herramienta la alta rotación de datos y cambios de responsables en concesionarios?"
+    ],
+    "business_pain_evidence": [
+      "Dificultad para mantener los datos actualizados debido a la alta rotación de personal y cambios constantes en los concesionarios del grupo."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 5416,
+    "text": "SPEAKER: S1\nSí. Hola, Frederick. Me escuchas? Mejor ahora? Sí. Ahora? Sí. Un poquito mejor. Vale. Vale. Perfecto. Fredrick, soy Danny, el fundador de Vocify. No sé si se lo había escuchado antes. No sé si. Si me ubicas de LinkedIn o de mail.\nSPEAKER: S2\nEh, No, ahora no.\nSPEAKER: S1\nAhora no vale nada. No te preocupes, es normal. Bueno, primero de todo. Te llamo totalmente en frío. Vale. Sé que no te gusta recibir estas llamadas. Igual que yo Tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja, pues oye, cortamos. Sin problema.\nSPEAKER: S3\nVale. Dime. Sí.\nSPEAKER: S1\nVale, perfecto. Básicamente, te llamo Frederick, porque ahora estoy reuniendo en contenedores comerciales. Sobre todo sector automoción, concesionarios. Sé que vosotros trabajáis con ellos. Y básicamente, nosotros nos dimos cuenta de un problema. Vale que los comerciales normalmente o no, actualizan el CRM directamente o siempre se deja para más luego, o porque da pereza o porque no hay tiempo. Entonces no sé si es un problema que a ti te es común o te suena de algo. Al tener equipo de ventas.\nSPEAKER: S2\nBueno, eso es un problema común en todas las empresas.\nSPEAKER: S1\nVale, Ok, perfecto. Entonces, básicamente, nosotros lo que pensamos, Frederick, es básicamente. Oye, si en vez de estar ahí ordenando las notas manualmente, poniendo el HubSpot ahí y los valores, etc, etc, pensamos. Y si con un mensaje de voz, una nota de WhatsApp o apretar el botón del ordenador. El comercial habla durante 30 segundos al estilo acabo de hablar con Frederick, tiene X presupuesto, etc etc etc y directamente se coge y se actualiza el CRM. Entonces básicamente lo que te quería decir Frederick no es ni venderte nada. Yo encantado de que trabajemos, pero sobre todo sería la idea de cuadrar un hueco de 20 o 30 minutos cuando te venga bien sobre todo. Pues oye, para escucharte tener tu feedback, si hay encaje por lo que sea, perfecto. Pero sobre todo puedes tener tú tu opinión como objeto. Sails. No sé si es mala idea.\nSPEAKER: S2\nO si quieres yo te puedo dar 30 minutos, pero te cuento cosas. Nosotros tenemos un CRM que ya tiene más de 20 años. Vale, pues en teoría, tenemos a todo el mundo. Lo que vale unas veces no está bien puesto el tema de ER como se dice los grupos, porque como están comprando y vendiendo continuamente concesionarios, pues eso es lo que se actualiza. O las personas que responsables que como si cambian de trabajo como de camisa, pues algunas veces es un poquito complicado eh? Hacerles el seguimiento. Ese primer tema vale, estamos muy detrás porque tengo un departamento únicamente que cada X tiempo pues verifica todo lo que es el tema de las bases de datos. Llama los clientes, los prospectos, las dosis, el gerente.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nEn fin, dentro de lo que decimos que está mal está bastante bien y sobre todo después que por un tema de presupuestos y de tiempo, si no está en nuestro backoffice, está. Además, no quiero decir que llegas justo demasiado tarde, pero creo que han dicho a una empresa especializada en Salesforce que es con el que trabajamos.\nSPEAKER: S1\nVale, perfecto.\nSPEAKER: S3\nComo lo.\nSPEAKER: S2\nTenemos.\nSPEAKER: S3\nY eso? Sí. Pues.\nSPEAKER: S1\nPues justamente.\nSPEAKER: S3\nSí. Sí.\nSPEAKER: S1\nJustamente nosotros estamos haciéndolo con Salesforce y con HubSpot ahora. Y básicamente. O sea, es eso la idea de todo el curro manual de estar ahí rellenando el formulario. O sea, los tracks, los fields y todo. Básicamente, todas las llamadas o interacciones. Lo que te he comentado. Hablas durante 30 segundos con un botón.\nSPEAKER: S3\nSí.\nSPEAKER: S1\nSi dices todo esto. Frederick, Pam, pam, pam, pam, pam. Y se actualiza. O sea, básicamente es esa la idea. Pero me oyen? Lo que me has comentado? Entonces. No sé si te parecería mala idea, Frederick. Eso. Cuadrar 20 o 30 minutos cuando estés más libre y tengas ese tiempo. Le echamos un vistazo y vemos si. Oye, si acabamos trabajando juntos, yo por mí encantado. Pero sobre todo. Pues oye, tener tú tu opinión. No sé cuanto te iría mejor.\nSPEAKER: S3\nPues, er. Er.\nSPEAKER: S2\nTienes mi correo?\nSPEAKER: S3\nEr.\nSPEAKER: S1\nTengo uno. Vale. Que me lo sacó. Me la pasó el equipo de marketing. No sé si es el correcto que tengo desde el de Frederick arroba su auto punto com. No sé si eso es correcto.\nSPEAKER: S2\nNo, eso no existe. Dale mi apellido. Canta.\nSPEAKER: S1\nOkay. Perfecto.\nSPEAKER: S2\nPunto. Canta er arroba. Supuesto. Punto com.\nSPEAKER: S1\nPues vale.\nSPEAKER: S2\nDígame un email. Dime tus ventanas. Yo te digo.\nSPEAKER: S1\nVale. Vale. Perfecto. Vale. Sí. Perfecto. Te lo paso, Excelencia. Sí, señora. Videollamada de Google Meet rapidita. Sí, sí, sí, sería así. Vale. Ok. Vale. Perfecto.\nSPEAKER: S2\nYa te digo, cuando miro mi agenda, es que estoy fuera ahora y hasta las 04:30 no vuelvo a la oficina.\nSPEAKER: S1\nVale. Sí, si quieres. Hacemos así para hacer todo más fácil. Ya he terminado con el correo de aquí para allá. Si quieres, lo que te hago es. Te paso una propuesta igual para mañana. Vale. Y tú ya Cuando estés con el calendario, o me la aceptas o me la mueves, me respondes. Si el correo dice Oye Dani, me vale ese hueco que te propongo Si lo hacemos así.\nSPEAKER: S2\nPerfecto. De acuerdo.\nSPEAKER: S1\nPrimero te lo paso al correo y eso vemos en la mañana y luego damos. Fenomenal. Hacemos así, Frederick.\nSPEAKER: S2\nHasta luego.\nSPEAKER: S1\nHasta luego. Queda bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

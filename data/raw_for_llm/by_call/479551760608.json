@@ -1,0 +1,90 @@
+{
+  "call_id": "479551760608",
+  "hubspot": {
+    "call_title": "Call with Levan Kilasoniya",
+    "contact_id": "735902461137",
+    "firstname": "Levan",
+    "lastname": "Kilasoniya",
+    "email": null,
+    "jobtitle": "Export Sales Manager",
+    "company_name": "Kinetico Spain",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto valida la utilidad técnica y el valor para su día a día, pero rechaza explícitamente la autoridad de compra y delega el contacto en terceros.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es un comercial de exportación que reconoce la utilidad de la automatización por voz, pero se posiciona como usuario final sin capacidad de decisión, derivando la gestión a un superior o RRHH."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Sinceramente, me. Me. Me pillaste en un mal momento, sabes? Porque tengo unos minutos para arreglar.",
+        "note": "Fricción operativa por carga de trabajo inmediata."
+      },
+      {
+        "quote": "Mira, mira, mira. Me puedes mandar tu email si quieres a este número de teléfono de WhatsApp, pero más no te puedo seguir hablando porque es que tengo faena, vale?",
+        "note": "Cierre de llamada por urgencia operativa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo no, no soy el maker. Vale. O sea que yo no. No tomo decisiones de ninguna parte",
+        "function": "handoff",
+        "note": "El prospecto se desvincula de la responsabilidad de compra para evitar el compromiso."
+      },
+      {
+        "quote": "Porque hables con recursos humanos sobre ese tema.",
+        "function": "handoff",
+        "note": "Intento de desviar la venta hacia un departamento que probablemente no sea el decisor técnico/comercial."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Yo uso el Gemini en el yemení.",
+        "type": "stack_crm",
+        "note": "El prospecto ya está experimentando con herramientas de IA para voz/texto en su flujo de trabajo."
+      },
+      {
+        "quote": "si estás en una etapa primera de creación de la cartera de clientes. Mmm. Entonces una cosa y segunda cuando ya pasas de cantidad a calidad",
+        "type": "process_control",
+        "note": "El prospecto entiende su proceso comercial como una transición de prospección masiva a gestión de calidad."
+      }
+    ],
+    "eval_questions": [
+      "¿Hay manera de hacer para que esto realmente funciona sin errores?",
+      "¿Cómo se gestiona la revisión del trabajo realizado por la IA antes de volcar al CRM?"
+    ],
+    "business_pain_evidence": [
+      "Necesidad de reducir la carga administrativa manual en el CRM para enfocarse en la calidad de la exportación."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 7518,
+    "text": "SPEAKER: S1\nVerdad? Sí, soy yo. Buenas. Soy Tony, fundador de Vocify. No sé si me ubicas. Eh.\nSPEAKER: S2\nTony. Verdad?\nSPEAKER: S1\nSí. Tony.\nSPEAKER: S2\nTony. De qué empresa? Perdón, Es que aquí hay un poquito de ruido de Vocify. Vale.\nSPEAKER: S1\nMira, antes de nada, es la primera vez que hablamos. Eh, Por llamada. Sé que no te gusta recibir estas llamadas que en las que no has concretado nada. A mí tampoco me gusta hacerlas, pero no sé si tienes 30 segunditos para que te explique un poquito.\nSPEAKER: S2\nSí Sobre qué se trata.\nSPEAKER: S1\nMira, imagínate tú reuniéndome con directores comerciales de tu sector, porque nos estamos encontrando con un problema bastante común, ya que nosotros también hemos trabajado como comerciales, hemos sido directores también. Y es que más que nada que después de una visita, una llamada, una demo o cualquier interacción con algún cliente, los comerciales o se olvidan de actualizar el CRM o directamente no lo hacen por pereza, o si lo hacen, pues pierden muchísimo tiempo en ello. No sé si esto es un problema que te suena a ti también.\nSPEAKER: S2\nSinceramente, me. Me. Me pillaste en un mal momento, sabes? Porque tengo unos minutos para arreglar. Justo estoy en el CRM y en el medio del email. Vale, Vale.\nSPEAKER: S1\nEntonces. Qué? Preferirías que te llamara en otro momento?\nSPEAKER: S2\nMe puedes llamar en otro momento? Si, yo. Yo sinceramente opino que mucho depende de. De varios aspectos, no? Uno depende del CRM en sí, sí o cómo es. Y el segundo y segundo de de del objetivo no? O sea, cuál es? Porque tú. Tú puedes tener, por ejemplo. Mmm eh, 1111 una sistema japonesa de un coche, por ejemplo. No? Donde tienes que prestar atención a los detalles y etcétera etcétera No olvides tener una una metódica de marketing, por ejemplo, donde el objetivo y el resultado es más importante que burocracia y. O sea. Lo que pasa es que que más grande empresa le es, más creíble, más le conviene la burocracia para para estar en unos procesos donde tienen que alimentarse efectivamente. Vale, entonces ahí es, ahí.\nSPEAKER: S1\nEs donde nosotros.\nSPEAKER: S2\nA veces mi cosa privada, digamos, no se como punto de vista y ya está.\nSPEAKER: S1\nExacto, Es que ahí es donde justamente donde más estamos ayudando a las empresas, justamente en el punto en el que tú me estás comentando, porque lo que hacemos es básicamente un done. Hemos visto que está este problema. Nosotros lo que hacemos no es para nada sustituir al CRM, sino que nos complementaría completamente al CRM que vosotros estéis utilizando y básicamente en vez de que tú comercial o que tú mismo tengas que entrar al CRM que tengas, aunque sea muy fácil y rellenarlo manualmente. Pues lo que hacemos es que enviando un mensaje de WhatsApp, una nota de voz o apretando un botón en tu ordenador, hablas 30 segundos. Del estilo Acabo de hablar con Lehman. Tiene X presupuesto. Los próximos pasos son tal. Quiero enviarle un mail en la semana que viene y quiero agendar una reunión para tal día. Y todo esto se hace automáticamente solo y se actualiza en tu CRM. Entonces entiendo que tú estás mirando para Make Things Done. Estás bastante en esto, como me has comentado. Entonces creo que te iría bien tener una llamadita de diez minutos 15 conmigo. Te lo explico bien. Te te enseño el producto si no te encaja.\nSPEAKER: S2\nCómo podría ayudarte en ese tema? En este caso, porque yo no, no soy el maker. Vale. O sea que yo no. No tomo decisiones de ninguna parte, digamos, excepto de mi. Mis tareas personales, digamos, del trabajo. Sí. Sí. Yo no creo que soy la persona adecuada con quien deberías de hablar. No quiero que te hagas perder el tiempo. Sabes?\nSPEAKER: S1\nPorque tú eres director comercial. Eres comercial. Eh.\nSPEAKER: S2\nEh, eh, eh. Comercial de Export. Entonces yo me dedico a contactar a los clientes de. De exportación. Entonces yo no tomo decisiones. Yo creo que tienes que hablar con alguna otra persona.\nSPEAKER: S1\nClaro. Y a ti? A ti? Para. Para tener tu feedback. Qué le van a. A ti? Como. Como el comercial de exportaciones. Eh? Y que llevas toda esta parte? No, que entiendo que estás hablando con clientes y demás tuberías. Deberías sentido a que en vez de que tener que entrar tu manualmente al CRM, pudieras actualizar tu CRM hablándole a al ordenador o enviando un mensaje de voz por WhatsApp, le verías como rentabilidad? Ah, eso lo verías.\nSPEAKER: S2\nBien que nos vamos, nos nos estamos yendo hacia ahí. Yo uso el Gemini en el yemení.\nSPEAKER: S1\nEfectivamente.\nSPEAKER: S2\nTe está hablando por la voz. No, otra cosa. No sé si si hay manera de hacer para que esto realmente funciona. Sin, sin, sin errores. No.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNosotros no, sino revisar luego el trabajo que está haciendo. Eh? El Ayuntamiento. Entonces. Sí, sí, sí, exacto.\nSPEAKER: S1\nEh, Nosotros lo lo lo que hemos conseguido, Lo que hemos hecho es hacerlo muy sencillo. Tenemos un 98% de de accuracy. Es decir, lo hace prácticamente al 98%. Todo correcto. Y siempre dejamos un paso para que en este caso tú puedas revisarlo antes de que se actualice el CRM y decir mira este campo, lo quiero mover, este campo, quiero actualizar este campo, le quiero añadir alguna cosa, no? Entonces, si tú le ves sentido a esto le van, qué te parecería?\nSPEAKER: S2\nPues yo yo veo sentido siempre y cuando según en qué etapa estás. Porque si estás en una etapa primera de creación de la cartera de clientes. Mmm. Entonces una cosa y segunda cuando ya pasas de cantidad a calidad, no? O sea, mira.\nSPEAKER: S1\nNosotros estamos en una fase.\nSPEAKER: S2\nMuy muy, muy amplio. El tema es que. Pero sinceramente me pillas en un buen momento que que tengo, que tengo que acabar el tema porque o es día corto de trabajo, entonces no me No, no me da para más. Si quieres hablamos la semana que viene. No sé si te puedo aportar algo, pero yo te digo, insisto otra vez que yo no tomo decisiones.\nSPEAKER: S1\nOh, no, no te preocupes por eso.\nSPEAKER: S2\nPorque hables con recursos humanos sobre ese tema.\nSPEAKER: S1\nSi quieres le van como tú también eres la persona que que estaría utilizando nuestro producto. En el caso de que tu empresa lo incorporara ya te podría mandar un mail con una tentativa de reunión. Tú se lo compartes a la persona con la que tú crees que podría yo hablar también Vale y Y nos ponemos los dos, Los tres, tú, la persona en la que no te.\nSPEAKER: S2\nNo, no te. No te puedo prometer si quieres ponerte en contacto con esta persona. Yo lo. Yo compartiré este contacto con la persona que pensé que te podría atender. Y si esta persona decide, te contactará más. No te puedo prometer. Vale.\nSPEAKER: S1\nNo me puedo levantar. A mí esto me parece perfecto. Al final también esto es lo que a ti te va a hacer la vida más fácil en cuanto al trabajo. Entonces yo realmente creo que te podemos ayudar bastante a ti como como comercial y a tu empresa obviamente también le interesa. Entonces si me puedes dejar tu mail, hacemos una reunión de diez minutitos, te lo enseño. Ves que funciona bien?\nSPEAKER: S2\nMira, mira, mira. Me puedes mandar tu email si quieres a este número de teléfono de WhatsApp, pero más no te puedo seguir hablando porque es que tengo faena, vale?\nSPEAKER: S1\nPerfecto. Te mando mi mail ahora. Vale, y y si. Y si puedes hacerme el favor de.\nSPEAKER: S2\nQue vienes y la semana que viene te intento echar una mano. Vale.\nSPEAKER: S1\nPerfecto. Que tengas un buen fin de semana y acabéis de pasar bien el viernes.\nSPEAKER: S2\nIgualmente. Igual. Chao.\nSPEAKER: S1\nChao. Muchas gracias, León."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

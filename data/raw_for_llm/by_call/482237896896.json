@@ -1,0 +1,93 @@
+{
+  "call_id": "482237896896",
+  "hubspot": {
+    "call_title": "Call with Elif Cetin",
+    "contact_id": "747113013450",
+    "firstname": "Elif",
+    "lastname": "Cetin",
+    "email": "e.cetin@btsa.com",
+    "jobtitle": "Sales Director",
+    "company_name": "BTSA",
+    "industry_raw": "research",
+    "domain": "btsa.com",
+    "website": "btsa.com",
+    "company_object_id": "423767257335"
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": "healthcare_pharma",
+    "sector_final": "education_training",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto está de baja médica prolongada y ha solicitado explícitamente no ser contactado en su móvil personal.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que es su móvil personal, que se encuentra de baja médica desde octubre y solicita contacto vía LinkedIn para finales de año."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Perdón? ¿Tony quién, perdón?",
+        "note": "Falta de reconocimiento inicial del emisor."
+      },
+      {
+        "quote": "Eh, no sé, no sé qué es. ¿Fundador de qué, perdón?",
+        "note": "Desconocimiento total de la marca y el propósito de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Te agradecería, por favor, no me llames por mi móvil personal. No estoy trabajando, estoy de baja.",
+        "function": "kill",
+        "note": "Cierre de la llamada basado en la indisponibilidad actual y privacidad."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Yo me encuentro de en baja médica desde octubre. Vale, eh no voy a estar trabajando actualmente ya varios meses.",
+        "type": "fit_break",
+        "note": "El prospecto no está operativo, lo que invalida cualquier posibilidad de venta a corto plazo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "btsa.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://btsa.com/",
+    "title": "▷ BTSA - Fabricantes de Antioxidantes naturales y Vitamina E natural",
+    "meta": "Fabricante Europeo de Antioxidantes Naturales y Vitamina E Natural para la industria de alimentación, cosmética, farmacéutica y nutrición animal.",
+    "what_they_sell_llm": "BTSA fabrica y comercializa antioxidantes naturales, vitamina E y otros ingredientes activos para las industrias de alimentación, cosmética, farmacéutica y nutrición animal.",
+    "sector_web_llm": "healthcare_pharma",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Fabricante Europeo de Antioxidantes Naturales y Vitamina E Natural para la industria de alimentación, cosmética, farmacéutica y nutrición animal.",
+      "Sistemas antioxidantes personalizados para una mayor vida útil",
+      "Ingredientes naturales premium para una mejor nutrición"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1436,
+    "text": "SPEAKER: S1\n¿Eres malo?\nSPEAKER: S2\nSí, dígame.\nSPEAKER: S1\nHola, Elif.\nSPEAKER: S2\nSí, soy yo.\nSPEAKER: S1\nBuenas, Elif. Soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S2\n¿Perdón? ¿Tony quién, perdón?\nSPEAKER: S1\nTony, fundador de Vocify.\nSPEAKER: S2\nEh, no sé, no sé qué es. ¿Fundador de qué, perdón?\nSPEAKER: S1\nEh, de Vocify. Bueno, no no te preocupes, si no me ubicas es totalmente normal. Eh, te lo preguntaba por si me habías visto por LinkedIn o por algún mail. Pero bueno, antes de nada te quería decir, Elif, que esta es una llamada en frío. Lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas. Eh, Tony, mira, para empezar, eso eso es mi móvil personal. Te agradecería, por favor, no me llames por mi móvil personal. No estoy trabajando, estoy de baja. Eh, entiendo que es algo relacionado con el trabajo. Vale, perfecto. Como dice LinkedIn, ¿vale? Eh, si quieres escríbeme por LinkedIn, pero ese es mi teléfono personal, por favor. Agradecería que si no me escribas por ahí. Yo me encuentro de en baja médica desde octubre. Vale, eh no voy a estar trabajando actualmente ya varios meses. Vale, pues Vale, entonces si quieres eh darme un toque por LinkedIn eh más o menos finales del año. Vale, como como diciembre o algo así, ¿vale? Vale, ya está. Perfecto, un un mucho ánimo con la recuperación, Elif. Gracias, gracias. Hasta luego. Vale, muchas gracias también. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

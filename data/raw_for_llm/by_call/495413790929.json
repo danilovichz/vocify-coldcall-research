@@ -1,0 +1,89 @@
+{
+  "call_id": "495413790929",
+  "hubspot": {
+    "call_title": "Call with Nuria Castellano Rioja",
+    "contact_id": "747153770682",
+    "firstname": "Nuria",
+    "lastname": "Castellano Rioja",
+    "email": "nuria.castellano@zumex.com",
+    "jobtitle": "Head of Sales Emea&apac",
+    "company_name": "Zumex Group",
+    "industry_raw": "machinery",
+    "domain": "zumex.com",
+    "website": "zumex.com",
+    "company_object_id": "423767257334"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha cerrado la comunicación de forma abrupta sin intención de evaluar la propuesta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra una actitud defensiva desde el inicio, desconoce la marca y rechaza la propuesta alegando que no tiene el problema planteado sin dar detalles."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién es?",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "No, no sé. No me ubico ahora mismo.",
+        "note": "Falta de reconocimiento de la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no estoy interesada, no tengo ese problema.",
+        "function": "kill",
+        "note": "Respuesta estándar para finalizar la llamada sin entrar en detalles operativos."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "zumex.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://zumex.com/",
+    "title": "Zumex Group | Máquinas de zumo | Exprimidoras y licuadoras profesionales",
+    "meta": "Empresa líder mundial en ✅ máquinas de zumo, exprimidoras y licuadoras ✅ para profesionales de la hostelería, restauración o retail. Tecnología y diseño.",
+    "what_they_sell_llm": "Zumex fabrica y comercializa máquinas exprimidoras, licuadoras y soluciones industriales para el procesamiento de frutas.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Empresa líder mundial en máquinas de zumo, exprimidoras y licuadoras para profesionales",
+      "Soluciones multifruta Industrial",
+      "Canal Food Retail",
+      "Canal Food service",
+      "Canal Industrial"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1203,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Nuria.\nSPEAKER: S1\n¿Quién es?\nSPEAKER: S2\nNuria, es Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nFundador de qué, perdón?\nSPEAKER: S2\nDe Vocify.\nSPEAKER: S1\nDe Vocify? No, no sé. No me ubico ahora mismo.\nSPEAKER: S2\nDe Vocify. Vale, nada, es es normal. Eh, primero de todo, Nuria, te llamo en frío, vale, sé que no eres muy fan de recibir estas llamadas, igual que yo tampoco de hacerlas. Lo que no sé si tienes 30 segundos y si no, pues ya acordamos.\nSPEAKER: S1\nEh, 30 segundos, sí. Dime.\nSPEAKER: S2\nPerfecto. Pues, eh, mira, Nuria, me estoy viendo con directores y directoras comerciales del sector, ¿vale? Sobre todo, pues, manufacturación. Eh, más que nada porque, bueno, nosotros también venimos de de ahí y nos dimos cuenta de un problema muy común y, bueno, justamente por eso te llamo, eh, porque nos dimos cuenta de que los, eh, el equipo comercial o no rellena el CRM o se lo deja para luego o pierde mucho tiempo en el CRM.\nSPEAKER: S1\nEh, ya, es que no no no estoy interesada, no tengo ese problema. Vale, gracias.\nSPEAKER: S2\n¿Por qué piensas que es un problema de CRM o por eso? ¿O por qué?\nSPEAKER: S1\nGracias, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

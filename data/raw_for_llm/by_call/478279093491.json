@@ -1,0 +1,59 @@
+{
+  "call_id": "478279093491",
+  "hubspot": {
+    "call_title": "Call with Sergi Playà",
+    "contact_id": "735839884497",
+    "firstname": "Sergi",
+    "lastname": "Playà",
+    "email": null,
+    "jobtitle": "Head of Sales Iberia",
+    "company_name": "Amenitiz",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "unclear",
+    "posture_reason": "La llamada fue interceptada por un sistema automatizado, por lo que no hay interacción humana ni postura de compra.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es un sistema automatizado (IVR) que solicita grabar el motivo de la llamada para verificar disponibilidad."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Hola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.",
+        "note": "Fricción de entrada: el prospecto es un sistema de filtrado de llamadas (gatekeeper automatizado)."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 486,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nHola Sergi. Te estaba llamando simplemente para tener tu feedback sobre una sobre un chat que hemos lanzado para optimizar el trabajo con HubSpot. Básicamente para comerciales. Pueden actualizar el CRM a través de de voz en vez de rellenando manualmente. Y básicamente pues con vuestros meetings también. Todo para el.\nSPEAKER: S1\nGracias Sergi. No cuelgues por favor."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

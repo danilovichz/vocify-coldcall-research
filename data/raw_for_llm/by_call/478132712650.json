@@ -1,0 +1,79 @@
+{
+  "call_id": "478132712650",
+  "hubspot": {
+    "call_title": "Call with Jose Luis Martín",
+    "contact_id": "735832850662",
+    "firstname": "Jose Luis",
+    "lastname": "Martín",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "Alhambra IT",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto utiliza el argumento de 'ya tenemos algo que funciona' para finalizar la llamada de forma abrupta sin interés en explorar el problema.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su CRM actual es ligero y que su operativa no requiere carga manual de datos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Dime quién eres.",
+        "note": "Fricción inicial por llamada en frío no identificada."
+      },
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si lo ubica."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "nosotros tenemos una plataforma de CRM implantada la compañía y esto, esto está todo, todo perfectamente funcionando",
+        "function": "kill",
+        "note": "Afirmación genérica para cerrar la conversación sin entrar en detalles técnicos."
+      },
+      {
+        "quote": "Es que tal y como lo tengo yo preparado, la verdad que es muy ligero. O sea, no, no tienen que meter casi información.",
+        "function": "status_protect",
+        "note": "Defensa del status quo sin explicar el proceso real de captura de datos."
+      },
+      {
+        "quote": "No, es que no, no trabajamos así, sabes? En En mi compañía no funcionamos así.",
+        "function": "kill",
+        "note": "Cierre de conversación basado en una supuesta metodología interna no especificada."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1950,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, José Luis. Disculpa que estaba en una llamada. Te he llamado hace un ratito y me has devuelto la llamada hace poco.\nSPEAKER: S1\nDime quién eres.\nSPEAKER: S2\nEh, mira, soy Toni, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, no. No pasa nada. Ningún problema. Ehm. Te llamaba. Más que nada porque estoy reuniéndome con directores comerciales con experiencia en en el sector. Eh? Porque. Porque estamos desarrollando un producto, eh. El cual consiste en que estamos ayudando a los directores comerciales como tú a tener el CRM más actualizado, ya que sus comerciales no pierden tanto tiempo rellenando campos y demás. Eh? Básicamente por el momento. O sea, lo que lo que llamamos es una llamada de ventas en sí. De acuerdo, es más que nada recibir tu feedback y que si oyes podemos trabajar. Genial, eh? Pero que más que nada quiero saber qué te parece el proyecto. Más que nada porque.\nSPEAKER: S1\nEh, a ver, es que nosotros tenemos una plataforma de CRM implantada la compañía y esto, esto está todo, todo perfectamente funcionando, sabes? No me hace falta nada en ese aspecto ahora mismo no?\nSPEAKER: S2\nSí. O sea, si nosotros trabajamos, eh, nos incorporamos al CRM, digamos, simplemente hacemos que tu CRM se actualice más rápido. Por tus por tus comerciales. De acuerdo.\nSPEAKER: S1\nEs que tal y como lo tengo yo preparado, la verdad que es muy ligero. O sea, no, no tienen que meter casi información. O sea, no, no me no me hace falta nada en ese aspecto, sabes?\nSPEAKER: S2\nY más o menos tenéis calculado cuánto, cuánto tardaría cada cada comercial en rellenar el el el CRM al final de una llamada de venta o cualquier interacción con el cliente?\nSPEAKER: S1\nNo, es que no, no, no trabajamos así, sabes? En En mi compañía no funcionamos así. Por eso. No, no me hace falta nada. Sabes?\nSPEAKER: S2\nDe acuerdo.\nSPEAKER: S1\nPerfecto. Oye, muchas gracias. Venga. Muchas gracias. Gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

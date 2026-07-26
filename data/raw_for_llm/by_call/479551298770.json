@@ -1,0 +1,63 @@
+{
+  "call_id": "479551298770",
+  "hubspot": {
+    "call_title": "Call with Jose Díez Ayestarán",
+    "contact_id": "735902364860",
+    "firstname": "Jose",
+    "lastname": "Díez Ayestarán",
+    "email": null,
+    "jobtitle": "Sales manager",
+    "company_name": "ARBENTIA",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El acceso al decisor ha sido bloqueado por un sistema automatizado sin posibilidad de interacción humana.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es un sistema automatizado (IVR) que filtra la llamada y rechaza la conexión con el decisor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Hola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.",
+        "note": "Filtro de entrada estándar de un sistema de atención telefónica."
+      },
+      {
+        "quote": "Lo siento, pero esta persona no está disponible.",
+        "note": "Fricción operativa de acceso al decisor."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 395,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nHola, mi nombre es Dani y quiero hablar con Jose.\nSPEAKER: S3\nUn día laboral? No hoy, bro.\nSPEAKER: S1\nGracias. No cuelgues, por favor. Lo siento, pero esta persona no está disponible. Si quieres puedes dejarle otro mensaje después de la señal.\nSPEAKER: S2\nNo, no, no, gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

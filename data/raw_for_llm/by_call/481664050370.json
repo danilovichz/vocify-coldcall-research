@@ -1,0 +1,94 @@
+{
+  "call_id": "481664050370",
+  "hubspot": {
+    "call_title": "Call with James Kinnersly",
+    "contact_id": "747142964457",
+    "firstname": "James",
+    "lastname": "Kinnersly",
+    "email": "james@airdna.co",
+    "jobtitle": "Sales Director",
+    "company_name": "AirDNA",
+    "industry_raw": "information services",
+    "domain": "airdna.co",
+    "website": "airdna.co",
+    "company_object_id": "423748399329"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto se autodescarta explícitamente como decisor y redirige al vendedor hacia el perfil que gestiona equipos comerciales.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no es la persona adecuada para la decisión y deriva la responsabilidad hacia Marta Wilson, quien gestiona un equipo mayor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no.",
+        "note": "Fricción inicial de no reconocer al interlocutor."
+      },
+      {
+        "quote": "quizás no soy la persona correcta, pero dime rápido, sí.",
+        "note": "Aceptación de la llamada bajo la premisa de falta de autoridad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no soy la persona como que te he mencionado, yo creo que la persona correcta será, si buscas por LinkedIn, será, será Marta Wilson",
+        "function": "handoff",
+        "note": "Uso de la técnica de derivación para finalizar la llamada sin entrar en la propuesta de valor."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "ella maneja un equipo como más grande así",
+        "type": "team_structure",
+        "note": "El prospecto identifica que la gestión de equipos comerciales de mayor tamaño es el target relevante para la herramienta."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "airdna.co",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://airdna.co/",
+    "title": "AirDNA | Short-Term Rental Data Analytics | Vrbo & Airbnb Data",
+    "meta": "AirDNA tracks 10M+ Airbnb and Vrbo rentals across 120K markets. The original STR data platform since 2015, trusted by 1.3M+ users. Start exploring free.",
+    "what_they_sell_llm": "AirDNA provides a SaaS platform offering data analytics and market insights for short-term rental properties.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Short-Term Rental Data Analytics",
+      "The original STR data platform since 2015",
+      "Enterprise Solutions",
+      "Start for Free"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1423,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, muy buenas.\nSPEAKER: S1\nDígame.\nSPEAKER: S2\nHablo con James, soy David, que soy fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo, no.\nSPEAKER: S2\nEh, bueno, es normal, no te preocupes. Mira, antes que nada, eh, te llamo en frío, eh, que no soy muy fan de hacer estas llamadas, pero bueno.\nSPEAKER: S1\nSí, sí, sí, sí, tranqui, tranqui, quizás no soy la persona correcta, pero dime rápido, sí.\nSPEAKER: S2\nAh, vale, mira, eh, bueno, yo te llamo porque estoy reuniéndome con directores comerciales del sector, de tu sector, eh, porque nos estamos encontrando un problema que parece bastante común, que es cuando hay una visita, una llamada, una demo, pues muchos comerciales se olvidan de actualizar el CRM y nosotros lo que hemos implementado es un método que haciéndolo de forma, vamos, con una nota de voz, en 10 segundos pues se actualiza el CRM solo, ¿sabes? En vez de tener que hacerlo manual.\nSPEAKER: S1\nSí, sí.\nSPEAKER: S2\nSí, sí.\nSPEAKER: S1\nEh, no soy la persona como que te he mencionado, yo creo que la persona correcta será, si buscas por LinkedIn, será, será Marta Wilson y y ahí puedes conectar con ella, me parece, porque ella maneja un equipo como más grande así, así que quizás conviene.\nSPEAKER: S2\nVale, pues, pues llamo a Marta, ¿vale?\nSPEAKER: S1\nOkay, perfecto, pues nada.\nSPEAKER: S2\nVale, venga, buena tarde, hasta luego.\nSPEAKER: S1\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

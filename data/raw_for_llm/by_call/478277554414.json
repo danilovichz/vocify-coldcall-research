@@ -1,0 +1,65 @@
+{
+  "call_id": "478277554414",
+  "hubspot": {
+    "call_title": "Call with Diego López López",
+    "contact_id": "735836832963",
+    "firstname": "Diego",
+    "lastname": "López López",
+    "email": null,
+    "jobtitle": "Technical Sales Manager",
+    "company_name": "IMENERGY Power Plants S.L",
+    "industry_raw": "Renewable Energy Power Generation",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya no trabaja en la empresa objetivo, por lo que no hay posibilidad de venta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto informa que ya no trabaja en la empresa donde el vendedor lo contactó, por lo que la conversación termina inmediatamente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "yo he salido Jiménez y justo la semana pasada.",
+        "type": "fit_break",
+        "note": "El prospecto confirma que ya no ocupa el cargo ni pertenece a la empresa objetivo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1852,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Diego.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Diego. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo vale nada. No, no hay problema. Bueno, primero de todo esto se llama En frío. Vale, entonces. Sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja, pues cortamos.\nSPEAKER: S1\nSin problema.\nSPEAKER: S2\nSin problema. Vale, Perfecto. Pues nada, yo estaba investigando aquí un poquito. Vale. Y nada. Como sé que estás llevando? Pues el equipo de ventas vale. Y justamente yo me estoy reuniendo ahora con directores comerciales de pues a final de renovables del sector solar y básicamente porque hemos creado una solución que ahora tú me dices si es el caso vuestro o no, pero básicamente para que los comerciales al acabar una tasación, una visita, una llamada o lo que sea, en vez de que tengan que manualmente rellenar el CRM, pues que lo hagan con con un sistema de IA con voz básicamente que hablan con un contacto de WhatsApp para que se actualice el el CRM. Entonces no sé si tú me dices Diego, tienes equipo comercial que llevas tú? Utilizáis CRM? Es vuestro caso, no?\nSPEAKER: S1\nTe cuento, yo he salido Jiménez y justo la semana pasada. Vale.\nSPEAKER: S2\nAh! Ostras! Okay, No.\nSPEAKER: S1\nLo tengo todavía. No lo tengo todavía al día por ahí. Lo sé, Lo tengo que actualizar, pero. Pero. Bueno.\nSPEAKER: S2\nEntonces. Sí.\nSPEAKER: S1\nSí, justo, eh, Ya, ya no me pilla.\nSPEAKER: S2\nAjá, claro. Ahora buscar otras oportunidades. No me imagino también romperlas. Vale, vale, vale, vale. Pues oye, Igualmente. Mil gracias por tu atención. Te agradezco mucho, eh? Y nada, oye mucho, mucho ánimo ahora con los nuevos retos.\nSPEAKER: S1\nIgualmente.\nSPEAKER: S2\nSuerte que va muy bien Diego. Un saludo. Chao, chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "call_id": "485269554398",
+  "hubspot": {
+    "call_title": "Call with Pablo de la Rosa Tudela",
+    "contact_id": "735897839844",
+    "firstname": "Pablo",
+    "lastname": "de la Rosa Tudela",
+    "email": null,
+    "jobtitle": "Business Development & Sales Manager B2B",
+    "company_name": "Quantica Renovables",
+    "industry_raw": "Renewable Energy Semiconductor Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "meeting_booked",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una reunión de 10 minutos para ver el producto tras validar que el problema de la carga de datos es real.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra escepticismo inicial sobre el origen de la llamada, pero valida rápidamente el problema de la carga manual de datos en el CRM y acepta una reunión de demostración."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De qué, perdón? Que no te escuché bien.",
+        "note": "Fricción inicial por no reconocer al interlocutor."
+      },
+      {
+        "quote": "Bueno, lo que no sé es de dónde sacaste mi número.",
+        "note": "Cuestionamiento sobre la procedencia de los datos de contacto."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "Sí, bueno, yo yo también lo llevo viendo años. Sí, ¿no? Es un problema, hombre, claro. Eh, Claro. eh clásico modus operandi de los comerciales.",
+        "type": "pain",
+        "note": "Confirma que el problema de la carga manual de datos es un dolor persistente y reconocido en su operativa."
+      },
+      {
+        "quote": "Vale, bueno, sí, entiendo que obviamente con IA, con que te escuchen y rellenen, a día de hoy es posible hacer eso, está claro.",
+        "type": "eval_question",
+        "note": "Valida la viabilidad técnica de la solución propuesta (IA/transcripción)."
+      }
+    ],
+    "eval_questions": [
+      "¿Se transcribe?",
+      "¿Es vuestro producto?"
+    ],
+    "business_pain_evidence": [
+      "Comerciales que olvidan rellenar el CRM o lo hacen por pereza/falta de tiempo."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4579,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nBuenas, Pablo.\n\nSPEAKER: S1\nBuenas.\n\nSPEAKER: S2\nPablo, soy Tony, fundador de Vocify, no sé si me ubicas.\n\nSPEAKER: S1\n¿De qué, perdón? Que no te escuché bien.\n\nSPEAKER: S2\nFundador de Vocify. Soy Tony. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nNo te ubico.\n\nSPEAKER: S2\nNo, bueno, no pasa nada, era por si me habías visto por LinkedIn o por algún mail que te haya mandado, Pablo. Eh, antes de nada, Pablo, te digo que esta es una llamada en frío, es decir, es la primera vez que te llamo. Te lo digo de entrada, Pablo, porque sé que no te gusta recibir este tipo de llamadas. Yo tampoco soy muy fan de hacerlas, pero Pablo, no sé si tienes 30 segunditos, si no en caso abordamos.\n\nSPEAKER: S1\nBueno, lo que no sé es de dónde sacaste mi número.\n\nSPEAKER: S2\nPues mira, esto me lo manda mi departamento de marketing. Normalmente lo sacan o de Apollo o de LinkedIn.\n\nSPEAKER: S1\nBueno, ¿y qué me quieres contar?\n\nSPEAKER: S2\nPues mira, te lo explico súper rápido, ¿vale, Pablo? Eh, más que nada te llamaba ahora porque eh desde hace un par de semanas me estoy reuniendo con diferentes directores comerciales eh o o managers y demás, porque bueno, nosotros también hemos sido directores, hemos sido eh comerciales, hemos estado en bastantes empresas y nos hemos encontrado con un problema que parece bastante común y es que los comerciales a la hora de rellenar el CRM, eh ya sea cuando tengan una cuando tienen una reunión, cuando tienen una llamada, cuando tienen una demo, cualquier tipo de interacción con algún cliente, o se olvidan de rellenar el CRM o no lo hacen por pereza o lo dejan para luego o pierden mucho tiempo en ello. Entonces, Pablo, no sé si este es un problema que tú hayas podido ver en tu empresa.\n\nSPEAKER: S1\nSí, bueno, yo yo también lo llevo viendo años. Sí, ¿no? Es un problema, hombre, claro. Eh, Claro. eh clásico modus operandi de los comerciales.\n\nSPEAKER: S2\nClaro. Eh, exactamente. Entonces, lo que nosotros hemos dicho es, mira, en los tiempos que estamos hoy en día, con esta tecnología que se puede hacer todo con tecnología y demás, ¿por qué los comerciales tienen que seguir rellenando el CRM de una forma manual, teniendo que entrar en la aplicación, eh rellenar los campos y demás, cuando pueden enviando un mensaje de voz a un chat de WhatsApp o apretando una tecla en el ordenador y hablando 30 segundos al estilo, acabo de hablar con Pablo, eh tiene este presupuesto, está en esta zona, eh le quiere llamar el martes que viene eh a las 4 de la tarde y todo esto se actualiza automáticamente en tu CRM y el comercial no tiene ni que entrar al CRM.\n\nSPEAKER: S1\nSe se se transcribe, ¿no?\n\nSPEAKER: S2\nSe transcribe. No solamente se transcribe, sino que se actualiza en tu CRM, se rellenan todos los campos y tu CRM queda totalmente actualizado.\n\nSPEAKER: S1\nVale, bueno, sí, entiendo que obviamente con IA, con que te escuchen y rellenen, a día de hoy es posible hacer eso, está claro. Es vuestro producto, ¿no?\n\nSPEAKER: S2\nEfectivamente, Pablo. Entonces, no sé si te interesaría que te lo pudiera enseñar un poquito mejor en una reunión de igual 10 minutitos, te enseño tu eh tu producto, vemos si se podría. Sí, sí, sí. Sí, sí, sí, sí. Sí, sí, sí.\n\nSPEAKER: S2\nPerfecto, Pablo, pues ¿cuándo te iría bien tener una reunioncita de 10 minutitos?\n\nSPEAKER: S1\nY este viernes, este viernes a lo mejor por la mañana.\n\nSPEAKER: S2\n¿El viernes? Sobre las 11 te va bien, 10?\n\nSPEAKER: S1\nDame un segundo que mire.\n\nSPEAKER: S2\nPerfecto.\n\nSPEAKER: S1\nSí, a las 11.\n\nSPEAKER: S2\nA las 11, perfecto. Viernes a las 11.\n\nSPEAKER: S1\nPerfecto. Sí.\n\nSPEAKER: S2\n¿A qué mail te debería incrementar, que te mandara la que te mandara la invitación?\n\nSPEAKER: S1\nMándamelo por LinkedIn si quieres, el link de la call.\n\nSPEAKER: S2\n¿Te lo te lo mando por mail, di? Para para hacerte el mail, necesito como como mínimo.\n\nSPEAKER: S1\nSí. Si tienes mi teléfono, tendrás mi mail, supongo.\n\nSPEAKER: S2\nEl mail no, el mail lo acabo de revisar y no no lo tengo aquí. No me lo han pasado, normalmente me pasan el normalmente el el el número porque simplemente llamamos, no hacemos Vale.\n\nSPEAKER: S1\n¿A qué mail te iría? Ah, vale. Vale. Mándamelo al mail eh, mis dos apellidos, delarosa.tudela@gmail.com.\n\nSPEAKER: S2\nDisculpa, se ha cortado. ¿De la Rosa?\n\nSPEAKER: S1\nVale, delarosa.tudela@gmail.com.\n\nSPEAKER: S2\nArro.\n\nSPEAKER: S1\nDe la Rosa Tudela.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nPerfecto, pues te lo mando ahí, ¿de acuerdo?\n\nSPEAKER: S2\nVenga, okay. Muchas gracias, Pablo.\n\nSPEAKER: S1\nGracias, hasta ahora.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

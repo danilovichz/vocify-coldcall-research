@@ -1,0 +1,108 @@
+{
+  "call_id": "482256357613",
+  "hubspot": {
+    "call_title": "Call with Jofre Bejar Mas",
+    "contact_id": "747153548492",
+    "firstname": "Jofre",
+    "lastname": "Bejar Mas",
+    "email": "jbejar@advantagecg.com",
+    "jobtitle": "Director of Strategic Sales",
+    "company_name": "Advantage",
+    "industry_raw": "telecommunications",
+    "domain": "advantagecg.com",
+    "website": "advantagecg.com",
+    "company_object_id": "423801691327"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto admite explícitamente que no tiene poder de decisión y deriva la responsabilidad a su jefe, aunque se ofrece a mencionarlo internamente.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es un comercial individual que gestiona su propia administración sin fricción, indicando que no es el tomador de decisiones y que la empresa es internacional con estructura de expats."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, la verdad.",
+        "note": "No reconoce al vendedor ni la marca."
+      },
+      {
+        "quote": "30 segunditos, sí, a ver.",
+        "note": "Acepta la llamada bajo presión de tiempo limitada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "mis compañeros se cachondean de mí porque dicen que soy el único comercial al que le gustan las tareas administrativas",
+        "function": "status_protect",
+        "note": "Justificación personal para evitar el cambio de proceso."
+      },
+      {
+        "quote": "no es un producto para mí",
+        "function": "kill",
+        "note": "Cierre social sin profundizar en el flujo de trabajo real."
+      },
+      {
+        "quote": "no es un producto que yo pueda tampoco escoger porque la empresa no es la mía",
+        "function": "handoff",
+        "note": "Escudo de autoridad para finalizar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo soy el comercial a cargo, no no tengo aún equipo que se encargue de las actualizaciones de CRM",
+        "type": "team_structure",
+        "note": "Confirma que es un contribuidor individual sin equipo a cargo."
+      },
+      {
+        "quote": "es una empresa internacional, son todos expats",
+        "type": "other",
+        "note": "Contexto operativo relevante: empresa multinacional con cultura de expats."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "advantagecg.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://advantagecg.com/",
+    "title": "Enterprise Connectivity Managed Services Provider (MSP) | Advantage",
+    "meta": "Discover comprehensive connectivity services and enterprise solutions for seamless, secure, and efficient business communications worldwide from Advantage.",
+    "what_they_sell_llm": "Advantage provides managed services for enterprise connectivity, including networking, voice, cloud, cybersecurity, and a SaaS platform for technology lifecycle management.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Enterprise Connectivity Managed Services Provider (MSP)",
+      "strategic communications consultant for unparalleled voice, data, networking, cloud, cybersecurity, and mobility solutions",
+      "Our unified Command Center℠ SaaS platform delivers comprehensive situational awareness"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4249,
+    "text": "SPEAKER: S1\nDime.\n\nSPEAKER: S2\nHola, buenas tardes. ¿Hablo con Jofre?\n\nSPEAKER: S1\nSí, ¿quién habla?\n\nSPEAKER: S2\nHola, eh, buenas. Mira, soy David, fundador de Vocify, no sé si me ubicas ahora mismo. De LinkedIn, de ahí.\n\nSPEAKER: S1\nNo, la verdad.\n\nSPEAKER: S2\nNo, vale, a ver, o sea, es normal, eh, que y antes que nada decirte que te estoy llamando en frío, que no sé si tienes 30 segundos y también perdón la hora que son las 8 ya.\n\nSPEAKER: S1\nEh, 30 segunditos, sí, a ver. En 30 segundos te lo digo, así.\n\nSPEAKER: S2\nMira, eh, yo ahora mismo estoy reuniéndome con directores comerciales de tu sector y es que, tipo, cuando hay una visita, una llamada, una demo, hay muchos comerciales, pues que se olvidan de actualizar el CRM o que tardan mucho tiempo o que ponen algún dato mal. Entonces, como es un problema muy común, pues nosotros en en Vocify hemos puesto una solución que es a través de una nota de voz. O sea, tú mandas, o sea, a través de un audio, eh, dices los datos que quieres, por ejemplo, o sea, me lo invento. Eh, he hablado con Dani, tiene X presupuesto, el próximo paso es hablar con él el viernes, pues solamente con el audio, el CRM se actualiza solo.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nY y claro, tú supongo que tienes comerciales y que no sé si si habrás tenido este problema.\n\nSPEAKER: S1\nBueno, yo soy el comercial a cargo, no no tengo aún equipo que se encargue de las actualizaciones de CRM. Sí. Y y la verdad es que mis compañeros se cachondean de mí porque dicen que soy el único comercial al que le gustan las tareas administrativas, con lo que esa parte la tengo bien bien resuelta. Eh, pero ya entiendo lo que me lo que me explicas, eh, suena interesante, pero no es un producto para mí.\n\nSPEAKER: S2\nNo, a ver, mira, yo también te digo, yo yo, a ver, obviamente yo lo utilizo porque, vamos, es mi, vamos, lo que he creado yo y yo también antes era, o sea, llamaba en frío a mucha gente y tal y es que haciéndolo a mano, te lo digo, que hemos hecho un estudio y cada comercial, incluso tú, se pierden como unas 5 horas eh a la semana, solamente llenando datos en el CRM, que es Bueno, claro, yo es que temas de cold calling no hago, o sea, llamadas en frío no hago, eh, pero sí, gestión de cliente existente, eso sí.\n\nSPEAKER: S2\nClaro, pero cualquier cosa de ventas siempre tienes que apuntarlo en un CRM. Entonces, es un tiempo perdido y a través de una nota de voz, porque encima, o sea, nosotros lo que hacemos es que lo hemos puesto para que, yo que sé, si tienes que mandar un email en tu CRM o o tu CRM también tiene tareas, pues también las hace, ¿sabes? Que es una inteligencia artificial. Y entonces, a mí, por ejemplo, yo al principio también, o sea, tú lo piensas y dices, bueno, es casi mejor a mano para que no se me escapen datos, pero como es una inteligencia artificial, tú se lo explicas todo bien y de forma inteligente, pues lo va implementando bien como si fuera a mano. Y no es lo mismo eh mandar un audio de 30 segundos que ya te lo hace solo y es un, o sea, es tiempo que puedes invertir a otra cosa que estar todo el rato a mano, aunque te guste, que a mí también me gustaba, ¿sabes? Bueno, es que me gustara, pero que parece más seguro. Pero luego al final cuando lo utilizas, o sea, notas mucho la diferencia.\n\nSPEAKER: S1\nEntiendo.\n\nSPEAKER: S2\nSí, ya te digo, a ver, es que no es un producto que yo pueda tampoco escoger porque la empresa no es la mía y y como te digo, creo que no soy muy muy tu target, pero bueno, suena suena un producto interesante, lo que es solo que no para mí. Entonces, nada, hasta aquí puedo leer.\n\nSPEAKER: S2\nVale, bueno, no te preocupes. Y de todas formas, o sea, que me has dicho que no estoy en la empresa, si quieres, podría contactar con con el director comercial de tu empresa y se lo comento, que igual, oye, sí que le puede llegar a interesar.\n\nSPEAKER: S1\nLo miro con lo miro con mi jefe y te digo alguna cosilla, ¿vale? Porque además es una empresa internacional, son todos expats. Se lo comento a mi a mi jefe, a ver qué saco y si hace falta te devuelvo una llamada a este número.\n\nSPEAKER: S2\nVale, perfecto. Pues nada, Jofre, un placer y disculpa también la hora, que ya es un poco tarde.\n\nSPEAKER: S1\nNo pasa nada, venga, gracias. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

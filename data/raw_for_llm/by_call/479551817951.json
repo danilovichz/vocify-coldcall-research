@@ -1,0 +1,65 @@
+{
+  "call_id": "479551817951",
+  "hubspot": {
+    "call_title": "Call with Valentina Fierro",
+    "contact_id": "735812426958",
+    "firstname": "Valentina",
+    "lastname": "Fierro",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "ShBarcelona | Inmobiliaria",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": null,
+    "crm_shallow_extract": null,
+    "sentiment_shallow_extract": null,
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma inmediata sin mostrar interés en la propuesta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada de forma inmediata tras la introducción, sin dar espacio a la propuesta de valor."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, ni idea.",
+        "note": "El prospecto indica que no conoce al vendedor ni a la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Lo siento. Lo siento. Lo siento. Gracias.",
+        "function": "kill",
+        "note": "Rechazo cortés pero definitivo para finalizar la interacción sin entrar en detalles."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 732,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nBuenas, soy Toni. Quiero hablar con Valentina Fierro.\nSPEAKER: S1\nGracias. No cuelgues, por favor. Diga?\nSPEAKER: S2\nHola, Valentina. Sí. Buenas. Valentina. Soy Toni, fundador de Vocify. No sé si me ubicas.\nSPEAKER: S3\nNo, ni idea.\nSPEAKER: S2\nAh, vale. Bueno. No, no pasa nada. Es totalmente normal. Antes de nada, te quería decir que te llamo en frío. Es decir, es la primera vez que hablamos. Te lo digo entrada, porque si no te gusta recibir estas llamadas, a mí tampoco hacerlas. Pero no sé si tienes 30 segunditos. Y si no encaja?\nSPEAKER: S3\nLo siento. Lo siento. Lo siento. Gracias.\nSPEAKER: S2\nNo, no, no."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": false,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

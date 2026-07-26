@@ -1,0 +1,85 @@
+{
+  "call_id": "485268191470",
+  "hubspot": {
+    "call_title": "Call with Luis Navero",
+    "contact_id": "735833349324",
+    "firstname": "Luis",
+    "lastname": "Navero",
+    "email": null,
+    "jobtitle": "Sales Manager B2B",
+    "company_name": "Quantica Renovables",
+    "industry_raw": "Renewable Energy Semiconductor Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El modelo de negocio del prospecto (canal indirecto) y su estructura operativa (back office dedicado) hacen que la propuesta de valor de Vocify sea irrelevante para su flujo de trabajo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto explica que su modelo de negocio es B2B a través de partners, por lo que no tienen contacto directo con el cliente final. La gestión de datos en HubSpot la realiza un equipo de back office de 4-5 personas, eliminando la necesidad de que el equipo comercial registre información."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ahora mismo no te ubico, no.",
+        "note": "Fricción inicial de llamada en frío."
+      },
+      {
+        "quote": "No, es que me ha extrañado que viniendo de Cuántica que no me hayáis llamado al teléfono del trabajo.",
+        "note": "Cuestionamiento sobre la procedencia del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Ah, no, nosotros trabajamos con HubSpot y la verdad que nos lo pone muy fácil.",
+        "function": "status_protect",
+        "note": "Respuesta estándar para evitar profundizar en el problema de carga de datos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "el equipo de desarrollo de negocio no trabaja con cliente final, trabajamos todo a través de partners",
+        "type": "process_control",
+        "note": "Define su modelo de negocio indirecto."
+      },
+      {
+        "quote": "quien se encarga de... gestionar toda esa información es el equipo de back office, que es bastante, son cuatro o cinco personas",
+        "type": "team_structure",
+        "note": "Detalla quién realiza la carga de datos y el tamaño del equipo administrativo."
+      },
+      {
+        "quote": "nosotros trabajamos con HubSpot",
+        "type": "stack_crm",
+        "note": "Confirma el CRM utilizado."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 6058,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nHola, Luis.\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nHola, Luis. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nAhora mismo no te ubico, no.\n\nSPEAKER: S2\nNo, vale, nada, eh, completamente normal. Bueno, primero de todo, avisarte, Luis, que te llamo en frío, ¿vale? No hemos hablado nunca, sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, ¿vale? Lo que no sé si tienes 30 segundillos y si no encaja cortamos.\n\nSPEAKER: S1\nEh, pero qué para un tema profesional o laboral o personal?\n\nSPEAKER: S2\nEs es referente a Cuántica, referente a Cuántica.\n\nSPEAKER: S1\nAh, referente a Cuántica, vale, vale.\n\nSPEAKER: S2\nSí, sí, sí.\n\nSPEAKER: S1\nVale, vale. Vale, vale.\n\nSPEAKER: S2\nY cómo y cómo es que y cómo es que has tenido, cómo tienes mi teléfono?\n\nSPEAKER: S2\nPues mira, me lo ha pasado mi equipo de marketing, ¿vale? Y suele venir o de LinkedIn o eh de Apollo, ¿vale? Una de estas dos. Son emails de marketing.\n\nSPEAKER: S1\nAh, vale, vale, vale. Vale, vale. No, es que me ha extrañado que viniendo de Cuántica que no me hayáis llamado al teléfono del trabajo.\n\nSPEAKER: S2\nAy, discúlpame, es que es el teléfono que me ha pasado y ya sabes.\n\nSPEAKER: S1\nNo, no te preocupes, no te preocupes. Pues pues pues cuéntame, cuéntame qué qué necesitas, a ver si te puedo ayudar.\n\nSPEAKER: S2\nSí, te te te cuento volando, eh, Luis. Mira, eh, básicamente me estoy reuniendo con directores comerciales del sector, pues energética, renovables y demás, ¿vale? Eh, bueno, más que nada porque nosotros también hemos trabajado como como comerciales y nos dimos cuenta de un problema muy común, ¿vale? Que es básicamente que después de cada, pues tasación, cada visita, cada reunión con con clientes, eh, yo como comercial al menos, bueno, o con los que he trabajado, el equipo o no rellenaba el CRM o se dejaba para luego o perdía mucho tiempo en eso. No sé si eso te te pasa con el con tu equipo, Luis.\n\nSPEAKER: S1\nAh, no, nosotros trabajamos con HubSpot y la verdad que nos lo pone muy fácil.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nOkay.\n\nSPEAKER: S2\nY aquí justamente nos encontramos el segundo problema porque, bueno, más que nada porque nosotros trabajamos con HubSpot, ¿eh? Literalmente. Eh, básicamente lo lo que lo que hacemos es que en vez de que cada comercial esté a mano, pues rellenando lo que pasa en HubSpot, nosotros lo que hacemos es eh a través de un contacto de WhatsApp enviando un audio o si no, eh pues apretando un botón en el ordenador, habla por 30 segundos al estilo, he hablado con Luis, tiene este presupuesto, próximo paso es tal y esto directamente pam, se coge y se pasa al HubSpot. O sea, básicamente somos como un sensor de de voz a HubSpot. Básicamente hacemos así.\n\nSPEAKER: S1\nYa. A ver, yo te explico, eh Cuántica, el equipo de el equipo de desarrollo de negocio no trabaja con cliente final, trabajamos todo a través de partners, ¿vale? Mhm, okay. Eh y quien se encarga de, porque tenemos una infraestructura muy grande y quien se encarga un poco de, por así decirlo, gestionar toda esa información es el equipo de back office, ¿vale? O sea, nosotros no nos metemos en ese tema, ¿vale? Está tenemos muy bien departamentado todo y y bueno, primero, nosotros hacemos captación directa, ¿vale? Por lo tanto, te vamos a alianza, la alianza, como quien dice, son las que realmente llevan el control, al final nosotros lo que le servimos de nuestro producto y y a nivel interno quien quien gestiona la el registro es el equipo de back office, que es bastante, son cuatro o cinco personas, que son los que al al al fin y al cabo hacen esto que me estás diciendo tú, ellos lo hacen por nosotros.\n\nSPEAKER: S2\nAh, vale, claro.\n\nSPEAKER: S1\nVale, entonces seguramente no tengamos una estructura, Cuántica no es una empresa que va al cliente final, ¿vale?\n\nSPEAKER: S2\nMmm, vale.\n\nSPEAKER: S1\nEntonces, todo este proceso para nosotros no nos aporta mucho valor porque ya lo hace el el equipo de back office por nosotros, ¿vale?\n\nSPEAKER: S2\nMmm, claro, entendido, entendido, claro, como comerciales les dais unos unos datos y pam, back office se encarga de todo, básicamente.\n\nSPEAKER: S1\nClaro, somos, al final Cuántica en muchos de los proyectos actúa como empresa tecnológica y empresa financiera, eh y nuestra forma de llegar a los clientes final a través de terceros, con perfiles técnicos o energéticos, que son los que están cercanos al cliente final, encuentran la oportunidad, nosotros le ofrecemos nuestro producto y y y bueno, yo al final el equipo de desarrollo de negocio estamos como algo intermedio, ¿sabes? Al final somos como el que va al banco y te atienden en el banco, eh pero que ya está enfocado el producto, las necesidades y demás, ¿vale? Y luego ya tenemos nuestro departamento de back office que es el que hace todo el registro de todas las operaciones, ¿vale? Para que nosotros no perdamos mucho tiempo en ese en ese aspecto, ¿vale?\n\nSPEAKER: S2\nMmm, mmm, claro, claro, claro, entendido, entendido, se encarga de más.\n\nSPEAKER: S1\nAsí que ahí en ese aspecto no te puedo ayudar yo mucho más.\n\nSPEAKER: S2\nVale, pues pues igualmente te agradezco muchísimo el el feedback, Luis, te lo agradezco muchísimo, gracias por por tu tiempo.\n\nSPEAKER: S1\nNada, a ti, sí suele pasar, ¿sabes? Si a mí me llegan muchas peticiones de LinkedIn de captación de leads y demás y yo muchas veces, algunos contesto, a otros no le contesto ya porque es muy repetitivo, pero es que nosotros no trabajamos con leads, es que los leads llegan a nosotros a través de terceros, ¿vale? Exacto, claro. Claro, claro, ya. Entonces es por la por el formato que tiene Cuántica que se sale un poco de lo habitual que hay ahora mismo en el mercado, ¿vale?\n\nSPEAKER: S2\nSí, no, total, total, total, tiene todo el sentido del mundo. Pues Luis, muchísimas gracias, no no te quito más tiempo, te agradezco muchísimo y nada, cualquier cosa ya ya sabes, estamos en contacto.\n\nSPEAKER: S1\nMuy bien, venga, un abrazo, hasta luego, chao, chao.\n\nSPEAKER: S2\nHasta luego, muchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

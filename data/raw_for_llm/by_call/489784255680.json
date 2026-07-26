@@ -1,0 +1,94 @@
+{
+  "call_id": "489784255680",
+  "hubspot": {
+    "call_title": "Call with Felix Vitores",
+    "contact_id": "747116697792",
+    "firstname": "Felix",
+    "lastname": "Vitores",
+    "email": "felix.vitores@t2omedia.com",
+    "jobtitle": "Sales Director",
+    "company_name": "T2O Media",
+    "industry_raw": "marketing & advertising",
+    "domain": "t2omedia.com",
+    "website": "t2omedia.com",
+    "company_object_id": "423801691339"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto identifica que su modelo de negocio (baja frecuencia de reuniones) no sufre el problema de 'pereza' o falta de actualización que Vocify resuelve.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su modelo de ventas consultivo y de bajo volumen de reuniones no genera fricción en la actualización de HubSpot."
+  },
+  "layered_quotes": {
+    "channel_noise": [],
+    "smoke": [
+      {
+        "quote": "No, no, no, no te quiero hacer perder el tiempo porque yo creo que ahora mismo no no estamos en el en el momento de de, o sea, no no no es un pain ahora ese el nuestro",
+        "function": "kill",
+        "note": "Cierre directo sin dar espacio a profundizar, etiquetado como falta de dolor."
+      },
+      {
+        "quote": "De todas formas me guardo tu contacto",
+        "function": "polite_exit",
+        "note": "Cierre de cortesía para finalizar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "vamos con con HubSpot bastante bien",
+        "type": "stack_crm",
+        "note": "Confirma el uso de HubSpot como CRM principal."
+      },
+      {
+        "quote": "no hay 10 reuniones diarias ni ni ni muchísimo menos... el modelo de ventas es un modelo más consultivo y de de de gran account",
+        "type": "process_control",
+        "note": "Define su operativa: bajo volumen de reuniones, ciclo consultivo, enfoque en grandes cuentas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "t2omedia.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://www.t2omedia.com/",
+    "title": "t2ó I Connect. Convert. Grow. - Marketing Digital, Estrategia y Ventas",
+    "meta": "Aceleramos tu negocio a través del marketing digital y la tecnología - Más de 15 años ejecutando soluciones integradas de Marketing Digital a nivel global",
+    "what_they_sell_llm": "Ofrecen servicios de marketing digital, estrategia y soluciones tecnológicas basadas en inteligencia artificial para acelerar negocios.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Aceleramos tu negocio a través del marketing digital y la tecnología",
+      "soluciones integradas de Marketing Digital a nivel global",
+      "Proyecto tecnológico de Inteligencia artificial aplicado al Marketing Digital"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2446,
+    "text": "SPEAKER: S1\nHola, buenos días. ¿Hablo con Félix?\n\nSPEAKER: S2\nSí, sí, soy yo.\n\nSPEAKER: S1\nBuenas. Mira, soy David, fundador de Vocify, que te llamé el otro día, pero me dijiste que estabas en una reunión.\n\nSPEAKER: S2\nSí, sí, sí.\n\nSPEAKER: S1\nSí, pues mira, si quieres te explico ahora.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nMira, eh, bueno, yo ahora estoy reuniéndome con directores comerciales porque en Vocify nos hemos encontrado con un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza. No sé si si esto te suena.\n\nSPEAKER: S2\nBueno, no. La verdad que que vamos con con HubSpot bastante bien y después tenemos nuestras reuniones eh semanales y nuestros eh normalmente no tenemos ese problema. No tenemos tantas reuniones porque son clientes que son, o sea, no es eh no hay 10 reuniones diarias ni ni ni muchísimo menos. O sea, tú imagínate que que nuestro objetivo es tener tus reuniones semanales y entonces no es no hay un volumen tan grande como para como para que se olvide lo que se hace. Bueno, pues es como son como son clientes, en el fondo el el el modelo el modelo de ventas es un modelo más consultivo y de de de gran account, pues poco a poco, o sea, se van dejando pues las distintas interacciones sobre el cliente, pues en las anotaciones en HubSpot, o sea, que no tenemos esos problemas.\n\nSPEAKER: S1\nVale, perfecto, o sea, que utilizáis HubSpot. Es que mira, eh nosotros, bueno, trabajamos con varios CRMs, tanto, bueno, con HubSpot, Salesforce y demás. Y nosotros lo que estamos haciendo, que también es más automático, suele ser más preciso, que es que en vez de tener que escribir, o sea, en vez de rellenar el CRM manualmente después de la estas reuniones que tenéis, el comercial manda a través de un audio de WhatsApp, apretando un botón en el ordenador, hablando 30 segundos, o sea, por notas de voz, eh y el CRM se actualiza.\n\nSPEAKER: S2\nNo, no, no, no te quiero hacer perder el tiempo porque yo creo que ahora mismo no no estamos en el en el momento de de, o sea, no no no es un pain ahora ese el nuestro, ¿vale? No, te lo agradezco mucho, ¿vale?\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nEh, de todas formas me guardo tu contacto, ¿vale?\n\nSPEAKER: S1\nVale, perfecto.\n\nSPEAKER: S2\nMuy bien, venga, muchas gracias.\n\nSPEAKER: S1\nHasta luego, buen día.\n\nSPEAKER: S2\nHasta luego, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

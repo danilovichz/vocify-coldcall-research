@@ -1,0 +1,63 @@
+{
+  "call_id": "479481126075",
+  "hubspot": {
+    "call_title": "Call with Diego López López",
+    "contact_id": "735836832963",
+    "firstname": "Diego",
+    "lastname": "López López",
+    "email": null,
+    "jobtitle": "Technical Sales Manager",
+    "company_name": "IMENERGY Power Plants S.L",
+    "industry_raw": "Renewable Energy Power Generation",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha mostrado disposición a hablar pero ha solicitado explícitamente posponer la llamada por falta de tiempo en el momento actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor, admite que es una llamada en frío y pospone la conversación para dentro de una hora y media."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh. No, la verdad es que no. Perdóname.",
+        "note": "El prospecto no reconoce al vendedor ni la empresa."
+      },
+      {
+        "quote": "Y ya has hablado con gente. Vamos a hablar en un ratito. En una hora y media. Una cosa así.",
+        "note": "El prospecto está ocupado y solicita posponer la llamada."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 952,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Íñigo.\nSPEAKER: S3\nHola? Sí, soy yo.\nSPEAKER: S2\nHola, Iñigo. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nEh. No, la verdad es que no. Perdóname.\nSPEAKER: S2\nNo, hombre. Ningún problema. Eh, Básicamente llamo porque hablé con Diego. Vale. Hace unas semanas que Diego estaba en el equipo. Bueno, sé que ya no está. Eh. Y bueno, era básicamente porque estaba hablando con él. Y también porque me estoy aburriendo ahora con directores comerciales del sector. Vale. Sí. Eh, simplemente. Bueno, primero esto. Una llamada en frío. Vale. Hablé con Diego y todo bien. Pero a ti te llamo en frío. No hemos hablado nunca antes. No sé si ahora tienes 30 segundos por eso.\nSPEAKER: S3\nY ya has hablado con gente. Vamos a hablar en un ratito. En una hora y media. Una cosa así.\nSPEAKER: S2\nPor supuesto. Por supuesto. Te voy a contar. Gracias. Hasta ahora. Gracias. Chau. Chau.\nSPEAKER: S4\nChau, Chau."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "call_id": "479628266745",
+  "hubspot": {
+    "call_title": "Call with Juan Luis Lillo Pérez",
+    "contact_id": "735876991177",
+    "firstname": "Juan Luis",
+    "lastname": "Lillo Pérez",
+    "email": null,
+    "jobtitle": "Jefe de ventas",
+    "company_name": "Toyota Medimotors Premium",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto tiene una solución externalizada y nativa, lo que bloquea cualquier necesidad de una herramienta de voz adicional.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra rechazo inicial por desconocimiento, pero revela que ya tienen una solución integrada en su CRM y una empresa externa dedicada a la gestión de datos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eres quien. Perdona.",
+        "note": "Fricción inicial por no reconocer al interlocutor."
+      },
+      {
+        "quote": "No sé ni yo qué es, pero. Bueno, dime.",
+        "note": "Fricción por desconocimiento de la marca."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bueno, nosotros no tenemos ese problema.",
+        "function": "kill",
+        "note": "Afirmación genérica para cerrar la conversación sin profundizar en la eficiencia real."
+      },
+      {
+        "quote": "No necesito tampoco ninguna solución.",
+        "function": "kill",
+        "note": "Cierre definitivo de la puerta de venta."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Tenemos una herramienta de la marca. Sí, sí, vale. La propia herramienta de la marca en el CRM y una y una empresa contratada para este servicio.",
+        "type": "process_control",
+        "note": "El prospecto detalla que su proceso de actualización de CRM está externalizado y automatizado mediante herramientas nativas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1985,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nBuenas, Juan. Sí, buenas. Juan. Soy Tony. Te llamo. Eh. Eh. Soy fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nEres quien. Perdona.\nSPEAKER: S2\nSoy fundador de Vocify. Soy Tony.\nSPEAKER: S3\nNo sé ni yo qué es, pero. Bueno, dime. Ah.\nSPEAKER: S2\nBueno, no es un problema. Totalmente normal. Te lo preguntaba porque me habías visto en LinkedIn o por algún mail. Eh, Vale, no es un problema. Te lo digo porque también es la primera vez que te llamo. Te lo digo porque sé que no te gusta recibir llamadas. A mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos.\nSPEAKER: S3\nDepende. Dime para qué es y 30 segundos. Te puedo atender bien.\nSPEAKER: S2\nPerfecto. Pues mira, te llamaba porque últimamente me estoy reuniendo con diferentes directores comerciales en tu sector porque hemos encontrado que hay un problema bastante común en todas las empresas. Básicamente porque nosotros también hemos trabajado como comerciales, como directores. Y es que después de una visita, una llamada o una demo, o cualquier interacción con algún cliente, los comerciales o se olvidan de actualizar el CRM no lo actualizan por pereza o simplemente si lo hacen pues pierden muchísimo tiempo en ello. No sé si te suena este problema.\nSPEAKER: S3\nBueno, nosotros no tenemos ese problema. Tenemos una herramienta de la marca. Sí, sí, vale. La propia herramienta de la marca en el CRM y una y una empresa contratada para este servicio.\nSPEAKER: S2\nVale. Perfecto. Entonces. No sé si eso significa para ti que no podemos trabajar. Pero para mí, como mínimo, significa que vosotros, como mínimo, ya estáis apostando por esta tecnología que va a ser también un poquito más fácil de entender. Nuestro, nuestro producto. Y lo que hacemos es bastante parecido.\nSPEAKER: S3\nPero como te he comentado, no tenemos ese problema ahora mismo, por lo cual no necesito tampoco ninguna solución.\nSPEAKER: S2\nPerfecto, Juan.\nSPEAKER: S3\nVenga. Gracias, sargento."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

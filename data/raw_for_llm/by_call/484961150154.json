@@ -1,0 +1,95 @@
+{
+  "call_id": "484961150154",
+  "hubspot": {
+    "call_title": "Call with Eneko De Irala",
+    "contact_id": "747122668738",
+    "firstname": "Eneko",
+    "lastname": "De Irala",
+    "email": "edeirala@nomadsolar.energy",
+    "jobtitle": "VP of Sales",
+    "company_name": "Nomad Solar",
+    "industry_raw": "environmental services",
+    "domain": "nomadsolar.energy",
+    "website": "nomadsolar.energy",
+    "company_object_id": "423651814642"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está en proceso de onboarding en una nueva empresa y prioriza su reunión actual sobre la prospección.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto confirma que el problema de la carga de datos en el CRM es común en su equipo, pero corta la llamada rápidamente debido a una reunión inminente y solicita el envío de información por email."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Eh, no.",
+        "note": "No reconoce al vendedor ni la empresa."
+      },
+      {
+        "quote": "Sí, dime rápido, porque estoy a punto de empezar una reunión.",
+        "note": "Fricción temporal por agenda inmediata."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "¿Te puedo pedir un favor? Me envías un email y eh y luego y luego hablamos.",
+        "function": "delay",
+        "note": "Típica táctica de evasión para terminar la llamada sin comprometerse a una reunión real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí, eso eso son cosas que suelen pasar.",
+        "type": "pain",
+        "note": "Valida que el problema de la carga de CRM existe en su entorno actual."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento de que los comerciales no actualizan el CRM o pierden tiempo en ello."
+    ]
+  },
+  "web_enrich": {
+    "domain": "nomadsolar.energy",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://nomadsolar.energy/",
+    "title": "Nomad Solar Energy | Generadores Solares Móviles Off-Grid",
+    "meta": "Energía solar autónoma, robusta y sostenible para minería, construcción, defensa y más. Nomad Energy Box: potencia fotovoltaica plug & play donde la red no llega.",
+    "what_they_sell_llm": "Generadores solares móviles y soluciones de energía autónoma off-grid para sectores industriales y críticos.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Generadores Solares Móviles Off-Grid",
+      "potencia fotovoltaica plug & play donde la red no llega",
+      "socio de autonomía energética móvil que permite a organizaciones industriales y operaciones críticas disponer de energía limpia"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1751,
+    "text": "SPEAKER: S1\nDiga.\n\nSPEAKER: S2\nHola, ¿Eneko?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Eneko. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nEh, no.\n\nSPEAKER: S2\n¿No? Vale. Eh, nada, no no es problema. Bueno, primero de todo, eh te llamo en frío, ¿vale? Eneko, no hemos hablado nunca. Eh, no sé si, no me gusta, no soy muy fan de hacer estas llamadas, igual que tú tampoco recibirlas. No sé si tienes 30 segundos y si no encaja, cortamos.\n\nSPEAKER: S1\nSí, dime rápido, porque estoy a punto de empezar una reunión.\n\nSPEAKER: S2\nVale, vale, vale, perfecto. Bueno, primero de todo, eh enhorabuena, ¿vale? Por por aterrizar en Oesia. Oesia, ¿vale? Enhorabuena por por ahí. Y bueno, yo te llamo referente a Novat, pero bueno, básicamente te te llamo, Eneko, porque me estoy reuniendo con directores comerciales del sector, ¿vale? Más que nada porque nosotros hemos trabajado ahí y porque nos dimos cuenta de un problema muy común, eh que básicamente los comerciales o no rian el CRM o pierden mucho tiempo en ello o solo lo dejan para luego. No sé si si esto te ha pasado en tu equipo, eh en Novat o te ha pasado ahora en Oesia.\n\nSPEAKER: S1\nSí, eso eso es son cosas que suelen pasar. ¿Te puedo pedir un favor? Me envías un email y eh y eh y luego y luego hablamos.\n\nSPEAKER: S2\nVale. Sí, sí, sí, mejor. Te paso el email, que ahora imagino que estarás liado con el onboarding y todo. El primer mes.\n\nSPEAKER: S1\nNo, no, sí, está. Sí, y hablamos en una, hablamos más adelante y entonces es eiran@oesia.com.\n\nSPEAKER: S2\nVale, okay. Perfecto. Vale, perfecto. Okay, pues te lo Muy bien.\n\nSPEAKER: S1\nTe lo paso por ahí. Muchas gracias, Eneko. Muchísimas gracias.\n\nSPEAKER: S2\nVale, gracias. Hasta luego.\n\nSPEAKER: S1\nUn placer. Hablamos."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "call_id": "479628620993",
+  "hubspot": {
+    "call_title": "Call with Ceferino Agüeros",
+    "contact_id": "735902929096",
+    "firstname": "Ceferino",
+    "lastname": "Agüeros",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "INTEGRACIÓN TECNOLÓGICA EMPRESARIAL, S.L.",
+    "industry_raw": "Information Technology and Services",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha aceptado hablar más tarde, pero no ha mostrado interés ni ha revelado información operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto atiende la llamada al vuelo mientras está en una reunión y acuerda posponer la conversación para las 14:00."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, estaba en una reunión ahora y te he cogido. He cogido el teléfono. Al vuelo?",
+        "note": "El prospecto está ocupado en una reunión y contesta por inercia."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 903,
+    "text": "SPEAKER: S1\nHola. Graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nDani. Quiero hablar con Ceferino.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S2\nHola. Hola, Ceferino. Sí. Hola. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Perdón. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nAh, Um. No, estaba en una reunión ahora y te he cogido. He cogido el teléfono. Al vuelo?\nSPEAKER: S2\nExacto. Tampoco te quiero cortar. Te va bien que te pego un toque. Cuando? Cuando acabes. Igual por la una hora y media antes de comer.\nSPEAKER: S3\nEs que tengo una reunión de una hora y media más tarde.\nSPEAKER: S2\nLas dos a las dos. Te va mejor que te pego un toque.\nSPEAKER: S3\nVale, perfecto.\nSPEAKER: S2\nVale, perfecto. Hablamos de las dos entonces. Hasta ahora queda bien. Hasta ahora.\nSPEAKER: S3\nAdiós. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

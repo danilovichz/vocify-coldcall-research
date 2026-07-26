@@ -1,0 +1,90 @@
+{
+  "call_id": "481664224478",
+  "hubspot": {
+    "call_title": "Call with Joanna Zielinska",
+    "contact_id": "747035335911",
+    "firstname": "Joanna",
+    "lastname": "Zielinska",
+    "email": "asia.zielinska@alpegagroup.com",
+    "jobtitle": "Sales Director PL & EE",
+    "company_name": "Alpega",
+    "industry_raw": "logistics & supply chain",
+    "domain": "alpegagroup.com",
+    "website": "alpegagroup.com",
+    "company_object_id": "423814326468"
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "auto_mobility",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "La prospecto ha rechazado explícitamente la comunicación y solicitado la eliminación de sus datos, cerrando cualquier posibilidad de venta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto se muestra hostil ante la llamada en frío, cuestionando agresivamente la procedencia de sus datos personales y exigiendo la eliminación de los mismos sin permitir la presentación del producto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta negativa inicial al no reconocer al vendedor."
+      },
+      {
+        "quote": "¿De dónde tienes mi teléfono?",
+        "note": "Fricción estándar por llamada en frío no solicitada."
+      },
+      {
+        "quote": "Eso es imposible, imposible. Eso es imposible, imposible.",
+        "note": "Fricción extrema sobre la privacidad y el origen de los datos."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no, no quiero y quiero que borres mis datos de vuestra base de datos, ¿vale?",
+        "function": "kill",
+        "note": "Cierre total de la comunicación basado en la molestia por la prospección, no en una evaluación del producto."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "alpegagroup.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://alpegagroup.com/",
+    "title": "Alpega Group | Transportation and Logistics Software Platform",
+    "meta": "Transform your supply chain with Alpega’s transportation and logistics software. The digital transport platform used by shippers, carriers and Logistics Providers.",
+    "what_they_sell_llm": "Alpega ofrece una plataforma de software digital para la gestión de transporte y logística dirigida a cargadores, transportistas y proveedores logísticos.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Transportation and Logistics Software Platform",
+      "The digital transport platform used by shippers, carriers and Logistics Providers"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1192,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nBuenos días, ¿hablo con Joana?\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Joana, mira, soy David, fundador de Vocify.\nNo sé si me ubicas ahora mismo de mail o de LinkedIn.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, vale, no te preocupes, es normal.\nEh, bueno, antes que nada decirte que te llamo en frío, eh, que te lo digo de entrada, no sé, porque es que sinceramente tampoco soy muy fan de hacer estas llamadas, pero bueno, si me das 30 segundos, Pero, ¿de dónde tienes mi teléfono?\nSPEAKER: S2\nPues yo te he encontrado a ti por LinkedIn, porque es que, mira,\nSPEAKER: S1\nPero es imposible que tengas mi teléfono.\n¿De dónde lo tienes?\nSPEAKER: S2\nNosotros, o sea, lo hemos, lo hemos encontrado por Apollo o por LinkedIn, sinceramente, porque yo tengo un equipo encargado de encontrar los contactos.\nSPEAKER: S1\nEso es imposible, imposible.\nEso es imposible, imposible.\nSPEAKER: S2\nImposible.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nBueno, y ¿quieres que, quieres que te explique un poco para lo que era la llamada?\nSPEAKER: S1\nNo, no, no quiero y quiero que borres mis datos de vuestra base de datos, ¿vale?\nSPEAKER: S2\nExactamente.\nSPEAKER: S1\nGracias.\nSPEAKER: S2\nVenga, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "call_id": "482235226317",
+  "hubspot": {
+    "call_title": "Call with Vicente Güemez Siguero",
+    "contact_id": "735833349325",
+    "firstname": "Vicente",
+    "lastname": "Güemez Siguero",
+    "email": null,
+    "jobtitle": "Director Comercial Volkswagen Turismos  Grupo F.Tomé",
+    "company_name": "F. Tomé S.A.",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto muestra una actitud de rechazo total a la prospección en frío y no está dispuesto a evaluar ninguna alternativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva y de rechazo desde el inicio, negándose a escuchar la propuesta y cerrando la conversación alegando tener sus procesos controlados."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no sé, no te ubico.",
+        "note": "Fricción inicial por llamada en frío."
+      },
+      {
+        "quote": "Pero ¿para qué es? Es que no sé dónde me llamas ni ni qué.",
+        "note": "Resistencia a la interrupción sin contexto previo."
+      },
+      {
+        "quote": "Eh, pues no. No los tengo.",
+        "note": "Negativa a conceder tiempo de atención."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Sí, pero bueno, no no quiero hablar de esto ahora, ¿vale?",
+        "function": "delay",
+        "note": "Evita entrar en materia sin justificación operativa."
+      },
+      {
+        "quote": "No, no, es que no me interesa.",
+        "function": "kill",
+        "note": "Cierre social sin argumentación."
+      },
+      {
+        "quote": "No, no me interesa, de veras.",
+        "function": "polite_exit",
+        "note": "Cierre definitivo de la interacción."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros tenemos nuestros procesos controlados por otros medios y otras formas",
+        "type": "process_control",
+        "note": "Menciona que ya tienen un sistema establecido, aunque no especifica herramientas ni metodología."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2141,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nHola, Vicente.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Vicente. Soy Dani, fundador de Vocify, no sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nPerdona, no te No te No, no sé, no te ubico.\n\nSPEAKER: S2\nNo, vale, nada, no hay problema. Bueno, primero de todo, eh te aviso que te estoy llamando en frío, sé que no te gusta mucho recibir estas llamadas, yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundillos y si no encaja, pues cortamos.\n\nSPEAKER: S1\nPero ¿para qué es? Es que no sé dónde me llamas ni ni qué.\n\nSPEAKER: S2\nPor eso, por eso te lo consultaba, si tenías 30 segundos.\n\nSPEAKER: S1\nEh, pues no. No los tengo.\n\nSPEAKER: S2\n¿No? Vale, ¿cuándo sería mejor momento entonces?\n\nSPEAKER: S1\nNo, no, si no me dices quién sois y qué es lo que quieres, nada.\n\nSPEAKER: S2\nEs es por eso que te lo preguntaba y que te lo voy a explicar ahora.\n\nSPEAKER: S1\nNo, pero dime, a ver, pero es que no sé qué quieres.\n\nSPEAKER: S2\nVale, te lo explico, entonces te explico. Eh, básicamente soy Dani, fundador de Vocify y te llamo, eh Vicente, porque me estoy reuniendo con directores comerciales, ¿vale? Sector automovilístico, que sé que eres director comercial en F Tomé. Eh, más que nada porque bueno, nosotros también hemos trabajado y y nos dimos cuenta de un problema muy común, que es básicamente que después de cada interacción con cliente y cada visita, eh los comerciales o no actualiza el CRM o se lo dejan para luego. No sé si es un problema que que te pasa con tu equipo.\n\nSPEAKER: S1\nSí, pero bueno, no no quiero hablar de esto ahora, ¿vale?\n\nSPEAKER: S2\nVale. ¿Cuándo sería mejor hablarlo?\n\nSPEAKER: S1\nNo, no, no, es que no me interesa.\n\nSPEAKER: S2\nEh, ¿qué es lo que no te interesa exactamente? Porque creo que no no te he explicado.\n\nSPEAKER: S1\nNo, porque tengo, vamos, nosotros tenemos nuestros procesos controlados por otros medios y otras formas, ¿vale?\n\nSPEAKER: S2\nVale, perfecto, pues yo no he dicho de que quiera cambiar tus procesos ni nada, Vicente. No lo he comentado.\n\nSPEAKER: S1\nNo, no, no me interesa, de veras. ¿Vale?\n\nSPEAKER: S2\nVale, vale, perfecto. Hablamos. Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

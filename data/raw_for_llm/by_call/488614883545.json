@@ -1,0 +1,96 @@
+{
+  "call_id": "488614883545",
+  "hubspot": {
+    "call_title": "Call with Miguel Garcia-San Roman",
+    "contact_id": "747157897412",
+    "firstname": "Miguel",
+    "lastname": "Garcia-San Roman",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "PROEDUCA",
+    "industry_raw": "higher education",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": null,
+    "sector_final": "education_training",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "positive",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha validado el problema, ha compartido su stack y proceso, y ha agendado una reunión específica para evaluar si la solución encaja en su flujo de trabajo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto es un director comercial con un equipo de 4 personas que usa HubSpot. Aunque inicialmente dice que tienen hábitos de CRM, admite que el debrief manual tras reuniones consecutivas es un punto de dolor operativo y busca activamente una solución de IA que automatice el volcado de información en sus plantillas."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "no lo tengo en el radar ahora mismo",
+        "note": "Fricción inicial estándar al no reconocer la marca."
+      },
+      {
+        "quote": "tengo la agenda un poco ya rara esta semana",
+        "note": "Resistencia logística para agendar la reunión inmediata."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "yo tengo a mi cargo cuatro comerciales, tres Hunters y un Farmer",
+        "type": "team_structure",
+        "note": "Define claramente el tamaño y rol del equipo comercial."
+      },
+      {
+        "quote": "HubSpot",
+        "type": "stack_crm",
+        "note": "Identifica el CRM actual."
+      },
+      {
+        "quote": "tenemos una serie de un template... hacemos un copy-paste en la nota de la reunión... lo compartimos en un canal de Teams",
+        "type": "process_control",
+        "note": "Describe el flujo de trabajo actual y la necesidad de visibilidad interdepartamental."
+      },
+      {
+        "quote": "el equipo comercial mío hace end-to-end desde la prospección... hasta el cierre",
+        "type": "process_control",
+        "note": "Explica la carga de trabajo y por qué el tiempo es limitado."
+      },
+      {
+        "quote": "concatenan ellos tres reuniones seguidas y a lo mejor cuando van a hacer el debrief de la primera, ya no lo tienen fresca la información",
+        "type": "pain",
+        "note": "Identifica el problema real: pérdida de datos por latencia en el registro tras reuniones consecutivas."
+      }
+    ],
+    "eval_questions": [
+      "¿Cómo funciona la integración con HubSpot?",
+      "¿La herramienta permite volcar la información directamente en nuestra plantilla de debrief?",
+      "¿La IA es capaz de clasificar la información de forma inteligente o es solo una transcripción?"
+    ],
+    "business_pain_evidence": [
+      "Pérdida de información crítica por falta de frescura en el dato al concatenar reuniones.",
+      "Ineficiencia operativa al dedicar tiempo manual a copiar y pegar debriefs en plantillas y canales de Teams."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 7910,
+    "text": "SPEAKER: S1\nDígame.\n\nSPEAKER: S2\nBuenos días, ¿hablo con Miguel?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nMiguel, soy David, fundador de Vocify. Y bueno, te llamo.\n\nSPEAKER: S1\nHola, David.\n\nSPEAKER: S2\nEncantado. Te llamo en frío, eh, te lo digo de entrada que supongo que no te gustará recibir estas llamadas.\n\nSPEAKER: S1\nVale, no te preocupes, nada, eh, tengo, déjame ver la agenda.\n\nSPEAKER: S2\nVale. Pues mira, te explico rápido. Eh, bueno, no sé si me ubicaste, de todas formas Vocify te suena de LinkedIn o de mail.\n\nSPEAKER: S1\nEh, a ver, repíteme el nombre, por favor.\n\nSPEAKER: S2\nVocify.\n\nSPEAKER: S1\nVocify, vale. Eh, no, no lo tengo en el radar ahora mismo.\n\nSPEAKER: S2\nVale, pues mira, te explico. Yo ahora estoy reuniéndome con directores comerciales del sector porque nos hemos encontrado con un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza y pierden mucho tiempo. No sé si esto te pasa a ti, te suena.\n\nSPEAKER: S1\nMhm. Eh, sí, o sea, sí, sé que es un problema que está ahí en el mercado. Yo, nosotros somos un equipo pequeñito, yo tengo a mi cargo cuatro comerciales, Sí. eh, tres Hunters y un Farmer y y la verdad es que sí que vamos llevando al día el CRM. Ahí sí que hemos cogido rutinas y hábitos y bueno, pues es verdad que es un trabajo manual. Eso sí que es es cierto, es un trabajo manual de de reporting.\n\nSPEAKER: S2\nClaro. Perfecto. Pues mira, o sea, me me parece genial lo que me dices, porque nosotros lo que estamos haciendo es que en vez de tener que hacerlo manual, en vez de escribir, el comercial puede con nuestra herramienta, manda un audio de WhatsApp o aprieta un botón en el ordenador hablando 30 segundos, o sea, por notas de voz que me lo invento, tú dices, he hablado con Miguel, el presupuesto es 3.000 €, el próximo paso es quedar con él el viernes. Y el CRM se actualiza solo y manda tareas además.\n\nSPEAKER: S1\nMhm, vale. La nota de voz, eh, ¿qué se envía por un teléfono móvil, eh, alguna aplicación vuestra o es vía WhatsApp, me has comentado, a un número de CRM? ¿Cómo cómo funcionaría?\n\nSPEAKER: S2\nSí, pues mira, tenemos diferentes métodos, o sea, nosotros lo tú lo puedes implementar en Salesforce o en HubSpot o que o en un CRM interno que tengas, porque ya no sé qué CRM usáis.\n\nSPEAKER: S1\nHubSpot.\n\nSPEAKER: S2\nHubSpot, pues mira, la puedes implementar con HubSpot o también tenemos la herramienta de hacerlo con con WhatsApp también. O sea, lo lo implementamos de diferentes formas. Pero de todas formas, o sea, yo creo que a ver si, aunque tengas cuatro comerciales, yo creo que sí que Mhm. oye, podría ser interesante, o sea, no ya que lo que lo llegues a utilizar, sino que que te lo pueda enseñar bien en una llamada para una videollamada para que lo veas, que nada, que serían 10, 15 minutos y y también tú tuvieras feedback. Mhm. Vale.\n\nSPEAKER: S1\nSí, pues a mí, yo ahí David, sí, por un poco buscar el encaje juntos, ¿vale? Yo, o sea, mi pain realmente, como te comento, no es la subida de datos al CRM, o sea, es verdad que tenemos los hábitos y rutinas y el equipo comercial la verdad es que es bastante diligente ahí lo hace, pero sí que es verdad que últimamente venimos hablando, ¿no?, que para hacer el debrief de cada una de las reuniones comerciales que tenemos, hay que dedicarle un cierto ratillo. Tenemos una serie de un template, ¿no?, donde decimos, oye, pues ahí el debrief lo solemos volcar ahí en los campos que tenemos y hacemos un copy-paste en la en la nota de la reunión, ¿no? Y además luego lo compartimos en un canal de Teams, un poco para dar visibilidad al resto del equipo, a marketing, etcétera, todo todo ese debrief de la reunión. Eh, que reuniones el equipo comercial suele tener entre 5 y 10 a la semana, entonces bueno, es un volumen eh manejable para siempre sacar un ratillo eh para haceros debrief. La verdad es que el equipo comercial mío hace end-to-end desde la prospección, desde el sourcing, prospección hasta el cierre, entonces es verdad que que no le sobra tiempo, ¿no? Y lo que venimos hablando es que a veces concatenamos ahí, concatenan ellos, eh yo que sé, tres reuniones seguidas y a lo mejor cuando van a hacer el debrief de la primera, ya no lo tienen fresca la información y algún dato se olvida, eh al final como es un negocio pues muy parecido de una empresa a otra, pues al final se pueden incluso solapar cosas. Y sí que teníamos en mente, decimos, jo, vamos a investigar un poco a ver si podemos eh integrar algo en la reunión, o sea, sin que se meta una agente en la reunión, que eso siempre es molesto para el interlocutor, pensamos, pero a lo mejor eh que de alguna forma eh integrar algo en la reunión para que nos escuche o coja las notas o la transcripción y que luego en nuestra plantilla nos vuelque el debrief, o sea, es como con la a través de la IA, decimos, oye, nuestro mundo ideal sería eh con todo lo que la esta este agente, ¿no?, eh pues se se mete en la reunión y y escucha, eh vuelque todo el contenido en nuestra plantilla de debrief y luego el comercial únicamente pues tenga que hacer una revisión para ver que no haya ninguna alucinación de la IA. Entonces, eso es un poco el pain y la solución que tenemos en mente, ¿no? Pero es verdad que estamos abiertos a ver una opción como la que propones de de a lo mejor hacer un dictado, ¿no?, eh y que que ese dictado pues ver cómo se puede volcar a nuestras notas de reunión.\n\nSPEAKER: S2\nPerfecto, sí, sí. Vale, pues, o sea, yo lo que lo que me estás diciendo me parece perfecto, porque o sea, con nuestra herramienta eh no, o sea, no haría falta lo que tú dices, la herramienta de IA, sino que el comercial, teniéndolo fresco después de la reunión, ya como que lo automatizaría y diría, o sea, y a través de la nota de voz ya lo explicaría a la IA toda la información necesaria para que se, o sea, que se tenga que poner en el CRM. Sí. Y luego la IA pues ya como que lo clasifica bien y es es es inteligente, ¿ sabes? No es que sea Mhm. aunque sea una mera transcripción, ¿no? Eh, digamos que Vale, perfecto. Pues sí, sí, me me me encaja la solución, o sea, sí me gustaría verla para ver si es algo que Vale. Vale, pues, o sea, si esta semana tienes 15 minutos, no sé, el viernes o el jueves, Mhm. y hacemos una videollamada para que, oye, si te llega a encajar, pues perfecto. Sí, yo sé que tú como fundador el el viernes 1 de mayo ocurras, pero yo no ocurro. Vale. Este viernes, eh, pero vamos a ver, es que tengo la agenda un poco ya rara esta semana. No, no te importa que nos vayamos a la semana que viene.\n\nSPEAKER: S1\nNo, sin problema.\n\nSPEAKER: S2\nVale, eh, sí, por por por fecha te atención bien con con foco, porque esta semana es un poco locura. Eh, mira, eh, los lunes suelen ser malos, días de reporting y tal, pero el martes por la tarde, en cualquier momento, tengo la tarde libre, cuando quieras, cuando prefieras, a partir de las 3.\n\nSPEAKER: S1\nVale. Vale, ¿te parece bien el martes a las 5 de la tarde?\n\nSPEAKER: S2\nVenga, martes a las 5. Venga, perfecto. Martes a las 5, sí que es agendamos en media horita. Vale. Vale, lo veo bien y si acabamos antes, acabamos antes. Pues, ¿tienes mi correo? ¿Tienes por ahí un correo que te aparezca en algún sitio? Te lo digo. Es Miguel, Miguel. Sí. Miguel. Punto. Sí. García San Román. Sí. @unir.net.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nUnir, ¿no? Unir.net, ¿no? Unir, sí, eh, universidad, o sea, U N I R. Sí. .net.\n\nSPEAKER: S1\nPerfecto. Y nada, si ves que te rebota el correo que sea, pues escríbeme un WhatsApp, tienes aquí mi número personal. Perfecto. Así que estoy disponible por aquí, ¿vale? Yo estoy atento a la convocatoria, próximo martes a las 5 y y vemos esto.\n\nSPEAKER: S2\nPerfecto, vale, pues muy amable y y que tengas un buen día.\n\nSPEAKER: S1\nVale. Venga, muchas gracias a ti. Hasta luego. Hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

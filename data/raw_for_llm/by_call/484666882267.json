@@ -1,0 +1,63 @@
+{
+  "call_id": "484666882267",
+  "hubspot": {
+    "call_title": "Call with Alvaro Fuertes Sanz",
+    "contact_id": "747028452539",
+    "firstname": "Alvaro",
+    "lastname": "Fuertes Sanz",
+    "email": null,
+    "jobtitle": "Head of Sales B2B",
+    "company_name": "Ukio",
+    "industry_raw": "real estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha mostrado una actitud receptiva a retomar la llamada más tarde, pero no ha compartido ninguna información operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto no reconoce al vendedor y solicita posponer la llamada debido a que se encuentra ocupado en ese momento."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Uf, no, ahora mismo no.",
+        "note": "El prospecto no reconoce al vendedor ni el contexto de la llamada."
+      },
+      {
+        "quote": "Hostia, es que me pillas fatal ahora mismo, de verdad. Eh eh me me puedes llamar en un rato?",
+        "note": "Fricción operativa típica de una llamada en frío donde el prospecto no tiene disponibilidad inmediata."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1133,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nHola, buenas. Soy David. Eh, preguntaba por Álvaro para tener una llamada de 30 segundos. Soy el fundador de Vocify.\n\nSPEAKER: S1\nGracias, David. No cuelgues, por favor.\n\nSPEAKER: S2\nSí, diga.\n\nSPEAKER: S1\nBuenas, hablo con Álvaro.\n\nSPEAKER: S2\nSí.\n\nSPEAKER: S1\nBuenas, encantado. Soy David, fundador de Vocify. No sé si me ubicas ahora de LinkedIn o de mail.\n\nSPEAKER: S2\nUf, no, ahora mismo no.\n\nSPEAKER: S1\nYa, no te preocupes, es normal. Bueno, y antes que nada te te digo que te estoy llamando en frío porque, mira, no me gusta hacer estas llamadas y seguro que a ti tampoco te gusta recibirlas. Mhm. Pero si me das 30 segundos, te explico y si no, cortamos, ¿te parece?\n\nSPEAKER: S2\nHostia, es que me pillas fatal ahora mismo, de verdad. Eh eh me me puedes llamar en un rato?\n\nSPEAKER: S1\nEh, ¿a cuánto? ¿Por la tarde te parece?\n\nSPEAKER: S2\nSí, por la tarde mejor.\n\nSPEAKER: S1\nVale, sin problema y disculpa, ¿eh?\n\nSPEAKER: S2\nDe acuerdo.\n\nSPEAKER: S1\nNada, nada, a ti. Hasta luego.\n\nSPEAKER: S2\nVale, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

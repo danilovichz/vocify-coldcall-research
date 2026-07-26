@@ -1,0 +1,81 @@
+{
+  "call_id": "490344271056",
+  "hubspot": {
+    "call_title": "Call with Ada Fernández",
+    "contact_id": "735868386490",
+    "firstname": "Ada",
+    "lastname": "Fernández",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "Hikvision Iberia",
+    "industry_raw": "Security and Investigations",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El modelo de negocio de la prospecto es de bajo volumen y no registra actividad comercial, por lo que no existe necesidad operativa para la herramienta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que no registran actividad comercial en su CRM, el cual utilizan solo para gestión de proyectos, y justifica su falta de interés por tener un volumen bajo de clientes y un CRM a medida."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Me ha dicho que es una igual de LinkedIn o de mail, ¿puede ser?",
+        "note": "Fricción inicial sobre el origen del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no, visitas y llamadas y eso no, nos volveríamos locos.",
+        "function": "status_protect",
+        "note": "Justificación vaga para evitar el registro de actividad."
+      },
+      {
+        "quote": "tenemos un CRM eh que lo tenemos hecho a medida.",
+        "function": "kill",
+        "note": "Uso de 'CRM a medida' como barrera estándar para cerrar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros no registramos nada de eso. Sí, pero solamente para proyectos y cosas así.",
+        "type": "process_control",
+        "note": "Evidencia clara de que el CRM no se usa para el ciclo de ventas."
+      },
+      {
+        "quote": "Tenemos unos clientes muy concisos, muy pocas cuentas y es todo muy muy muy pequeño",
+        "type": "fit_break",
+        "note": "Define el tamaño de la operación y el volumen de cuentas, lo que invalida el caso de uso de Vocify."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2425,
+    "text": "SPEAKER: S1\nHola, graba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\n\nSPEAKER: S2\nBuenas tardes, Ada. Soy David, fundador de Vocify.\n\nSPEAKER: S1\nGracias, David. No cuelgues, por favor.\n\nSPEAKER: S2\n¿Sí?\n\nSPEAKER: S1\nHola, buenas tardes. ¿Hablo con Ada?\n\nSPEAKER: S2\nHola, sí, soy yo.\n\nSPEAKER: S1\nAda, encantado. Soy David, fundador de Vocify. Y...\n\nSPEAKER: S2\n¿De?\n\nSPEAKER: S1\nDe Vocify.\n\nSPEAKER: S2\nMe ha dicho que es una igual de LinkedIn o de mail, ¿puede ser?\n\nSPEAKER: S1\nNo lo sé.\n\nSPEAKER: S2\nVale, no, no te preocupes, es normal, eh. A ver, antes que nada decirte que te estoy llamando en frío, que igual no te gusta recibir este tipo de llamadas, pero si me dejas 30 segundos te explico rápido y si no te encaja cortamos, ¿te parece?\n\nSPEAKER: S1\nDime, vale.\n\nSPEAKER: S2\nPues mira, Ada, yo ahora estoy reuniéndome con directores comerciales porque nos hemos encontrado un problema que es bastante común, que cuando hay una visita, una llamada o una demo, hay muchos comerciales que no actualizan el CRM o a veces se les olvida y tardan mucho tiempo. No sé si esto te suena.\n\nSPEAKER: S1\nCon visita y con, ¿cómo me has dicho? Cuando hacen visitas y demos y cosas así.\n\nSPEAKER: S2\nSí, o después de una llamada comercial. No sé cómo lo hacéis vosotros.\n\nSPEAKER: S1\nUy, no, nosotros no registramos nada de eso.\n\nSPEAKER: S2\n¿Ah, no utilizáis CRM?\n\nSPEAKER: S1\nSí, pero solamente para proyectos y cosas así.\n\nSPEAKER: S2\nAh, vale, vale.\n\nSPEAKER: S1\nNo, no, visitas y llamadas y eso no, nos volveríamos locos.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\nBueno, pero mira, de todas formas si utilizáis CRM, o sea, está perfecto, porque desde cuento, yo lo que lo que estamos haciendo nosotros en Vocify es que en vez de tener que escribir a través de notas de voz con nuestra herramienta, pues el CRM se actualiza solo y manda tareas. O sea, por ejemplo, tú dices, eh, a ver, es que no sé, o sea, vosotros Ya, ya, ya, ya, ya, ya, ya. Vale, no, no, pero es que no, no, nosotros es que todo esto ya lo tenemos con tenemos un CRM eh que lo tenemos hecho a medida. Y es que no, no, no, no. Vale, no. Tampoco metemos demasiada información como para necesitar esto. No. Tenemos unos clientes muy concisos, muy pocas cuentas y es todo muy muy muy pequeño, digamos.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nVale, Ada, sin problema. Que vaya bien.\n\nSPEAKER: S1\nGracias. Chao, chao, gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

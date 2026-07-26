@@ -1,0 +1,95 @@
+{
+  "call_id": "496813562076",
+  "hubspot": {
+    "call_title": "Call with Juan Sanchez",
+    "contact_id": "747152425175",
+    "firstname": "Juan",
+    "lastname": "Sanchez",
+    "email": "juansanchez@hidroconta.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Hidroconta",
+    "industry_raw": "mechanical or industrial engineering",
+    "domain": "hidroconta.com",
+    "website": "hidroconta.com",
+    "company_object_id": "423730802906"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto no muestra interés en el problema, pero actúa como facilitador para conectar con la persona que tiene la autoridad operativa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto declina la conversación sobre el problema de CRM y deriva inmediatamente la gestión a una responsable específica (María Ruano), proporcionando sus datos de contacto y horario."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor o la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Podrías. Pero te puedo indicar un contacto que es María Ruano, la persona que lleva todo el tema de CRM y de control comercial en Hidroconta.",
+        "function": "handoff",
+        "note": "El prospecto evita validar el problema (pain) delegando la responsabilidad en otra persona para cerrar la llamada rápidamente."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "María Ruano, la persona que lleva todo el tema de CRM y de control comercial en Hidroconta.",
+        "type": "team_structure",
+        "note": "Identifica a la persona responsable del stack tecnológico y control comercial."
+      },
+      {
+        "quote": "Ella está en horario matutino, de 8 a 12.",
+        "type": "process_control",
+        "note": "Aporta información operativa sobre la disponibilidad de la persona clave."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "hidroconta.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://hidroconta.com/",
+    "title": "Fabricante de contadores y válvulas para control del agua",
+    "meta": "Hidroconta. Sistemas avanzados de Medición de Riego, Sensores y Válvulas para el agua.",
+    "what_they_sell_llm": "Hidroconta desarrolla, fabrica y distribuye equipos, sensores, contadores y válvulas para el control y digitalización de redes hidráulicas de riego y abastecimiento urbano.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Fabricante de contadores y válvulas para control del agua",
+      "Desarrollamos, fabricamos y distribuyemos equipos para el control de redes hidráulicas",
+      "Realizamos proyectos hidráulicos para mejorar el rendimiento de tus instalaciones",
+      "Diseño y fabricación de dispositivos de medida"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2116,
+    "text": "SPEAKER: S1\nHola, Juan.\nSPEAKER: S2\nDígame.\nSPEAKER: S1\nDígame.\nSPEAKER: S2\nBuenas, Juan, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\n¿No? Bueno, no pasa nada, era por si me habías visto por LinkedIn o por algún mail que te haya mandado, Juan. Mira, eh, antes de nada te quería avisar que esto es una llamada en frío. Lo digo porque sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero no sé si tienes 30 segunditos, Juan, si no encaja cortamos.\nSPEAKER: S1\nNo, no, yo no tengo ningún inconveniente, dime.\nSPEAKER: S2\nVale, perfecto. Mira, Juan, te llamaba más que nada porque en las últimas dos, tres semanas, eh, estoy reuniéndome con diferentes directores comerciales, jefes de ventas y diferentes managers de del sector comercial, porque bueno, nosotros también hemos trabajado en el sector, hemos sido comerciales, hemos sido directores, y en todas las empresas hemos visto un problema que creemos que se repite bastante y es que los comerciales a la hora de rellenar el CRM, ya sea por pereza, porque se olvidan, porque lo dejan para luego, pues no lo acaban de hacer bien, no les acaba de rellenar correctamente, pero no sé si este es un problema que tú hayas podido ver también en tu empresa, Juan.\nSPEAKER: S1\nPodrías. Pero te puedo indicar un contacto que es María Ruano, la persona que lleva todo el tema de CRM y de control comercial en Hidroconta. ¿Te puedo dar su contacto?\nSPEAKER: S2\nSí, tanto. Y tanto, por favor.\nSPEAKER: S1\nMira, eh, un momento. María Ruano. Ruano. María Ruano tiene el siguiente correo, maria@ o sea, mariaruano@hidroconta.com.\nSPEAKER: S2\n@, ¿perdón?\nSPEAKER: S1\nhidroconta.com. Y tiene el siguiente móvil, 673.\nSPEAKER: S2\nUn segundo.\nSPEAKER: S1\nEl 673 95 95 55 14.\nSPEAKER: S2\nElla está en horario matutino, de 8 a 12.\nSPEAKER: S1\n673 95 55 14.\nSPEAKER: S2\nExactamente.\nSPEAKER: S1\nPerfecto. Es la persona que te puede echar una mano en este sentido.\nSPEAKER: S2\nGenial, pues, pues muchas gracias, Juan.\nSPEAKER: S1\nA ti. Un saludo.\nSPEAKER: S2\nQue vaya muy bien, chao.\nSPEAKER: S1\nNo, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

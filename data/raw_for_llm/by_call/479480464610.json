@@ -1,0 +1,63 @@
+{
+  "call_id": "479480464610",
+  "hubspot": {
+    "call_title": "Call with FRANCISCO R. DE LOS RÍOS ONIEVA",
+    "contact_id": "735897839840",
+    "firstname": "FRANCISCO R.",
+    "lastname": "DE LOS RÍOS ONIEVA",
+    "email": null,
+    "jobtitle": "Director de Ventas en aProperties - Grupo aFinance-",
+    "company_name": "aProperties",
+    "industry_raw": "Real Estate",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": null,
+    "sector_final": "real_estate",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha pospuesto la llamada por una urgencia operativa, pero ha aceptado explícitamente el contacto posterior.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto interrumpe la llamada debido a una firma en curso y solicita ser contactado en 45 minutos."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No. Fundador de. Perdona, que te he escuchado un poco lejano.",
+        "note": "Fricción técnica inicial y falta de reconocimiento del emisor."
+      },
+      {
+        "quote": "Bueno, me llaman mejor en 45 minutos. Es que estaba justo en una firma.",
+        "note": "Interrupción operativa por evento externo (firma) que impide la conversación en ese momento."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1241,
+    "text": "SPEAKER: S1\nGraba tu nombre y el motivo de la llamada y comprobaré si esta persona está disponible.\nSPEAKER: S2\nHola, mi nombre es Dani. Te llamo Francisco para ver si podemos trabajar juntos.\nSPEAKER: S1\nGracias. No cuelgues, por favor.\nSPEAKER: S3\nSí, dígame.\nSPEAKER: S2\nHola, Francisco.\nSPEAKER: S3\nSí.\nSPEAKER: S2\nHola, Francisco. Soy Dani, fundador de Vocify. No sé si me ubicas. Ahora mismo.\nSPEAKER: S3\nNo. Fundador de. Perdona, que te he escuchado un poco lejano. Se escuchaba. Perdona.\nSPEAKER: S2\nEspera, No pasa nada. Ahora un poquito mejor. Puede ser.\nSPEAKER: S3\nSí.\nSPEAKER: S2\nUn poco mejor. Vale, perfecto. Eh, soy Dani, fundador Vocify. No sé si me ubicas. No sé si de LinkedIn o de mail de algún lado. No, no hemos hablado antes. Vale, no hay ningún problema. Bueno, primero te llamo en frío. Vale. Sé que no eres muy fan de estas llamadas. Igual que yo tampoco hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja? Pues cortamos sin compromiso.\nSPEAKER: S3\nBueno, me llaman mejor en 45 minutos. Es que estaba justo en una firma. Vale.\nSPEAKER: S2\nSí, por supuesto. Que vaya bien esta firma, hombre. Firma y te llamo en 45 minutos.\nSPEAKER: S3\nVenga. Gracias.\nSPEAKER: S2\nVenga. Hasta ahora. Chao. Chao, Francisco."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

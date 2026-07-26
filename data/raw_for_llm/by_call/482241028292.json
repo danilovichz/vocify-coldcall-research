@@ -1,0 +1,88 @@
+{
+  "call_id": "482241028292",
+  "hubspot": {
+    "call_title": "Call with Anna Perez",
+    "contact_id": "747120944377",
+    "firstname": "Anna",
+    "lastname": "Perez",
+    "email": "anna@wearecloudworks.com",
+    "jobtitle": "Head of Sales",
+    "company_name": "Cloudworks",
+    "industry_raw": "real estate",
+    "domain": "wearecloudworks.com",
+    "website": "wearecloudworks.com",
+    "company_object_id": "423801691333"
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": "real_estate",
+    "sector_final": "real_estate",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto está fuera de oficina y ha solicitado explícitamente retomar el contacto tras el periodo vacacional.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que es su número personal, está de vacaciones y no tiene acceso a herramientas de trabajo, solicitando posponer el contacto para después de Semana Santa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "yo no sé muy bien de dónde has sacado mi teléfono, pero este es mi número personal",
+        "note": "Fricción por intrusión en canal personal."
+      },
+      {
+        "quote": "yo estoy de vacaciones en la montaña y ahora mismo me pillas un poco fuera de de de de sitio",
+        "note": "Fricción por contexto temporal (vacaciones)."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "tampoco te puedo ayudar mucho yo con esto ahora porque no, bueno, no no estoy operativa ni con el ordenador ni nada.",
+        "function": "delay",
+        "note": "Usa la falta de acceso a herramientas como excusa para no profundizar, aunque es una limitación real por vacaciones."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "wearecloudworks.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://wearecloudworks.com/",
+    "title": "Espacios de coworking en Barcelona y Madrid | Cloudworks",
+    "meta": "Descubre nuestros espacios de coworking y oficinas privadas en Barcelona y Madrid. Espacios con una ubicación céntrica, oficinas amplias y luz natural.",
+    "what_they_sell_llm": "Ofrecen espacios de coworking, oficinas privadas y salas de reuniones en alquiler en Barcelona y Madrid.",
+    "sector_web_llm": "real_estate",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Espacios de coworking y oficinas privadas en Barcelona y Madrid",
+      "Oficinas flexibles para empresas",
+      "Reserva online",
+      "Desde €290/mes"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1564,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, muy buenas.\nSPEAKER: S1\nHola.\nSPEAKER: S2\nSí, soy yo.\nSPEAKER: S1\nHola, encantado. Soy David, soy fundador de Vocify. No sé si ahora te suena de LinkedIn o de mail.\nSPEAKER: S2\nNo, no me suena.\nSPEAKER: S1\nVale, no no te preocupes, es normal. Eh, bueno, eh Ana, antes que nada decirte que te estoy llamando en frío, eh, que solo te, o sea, te lo explico en 30 segundos si tienes tiempo, ¿te parece bien?\nSPEAKER: S2\nVale, sí, a ver.\nSPEAKER: S1\nPues mira, ahora mismo eh yo me estoy reuniendo con directores comerciales, eh porque nos estamos encontrando un problema que es un que es bastante común y es que cuando hay una visita, una llamada, una demo, pues algunos comerciales eh se olvidan de actualizar el CRM o muchas veces pues no lo actualizan porque les da pereza.\nSPEAKER: S2\nVale, pero escucha una cosa, es que yo no sé muy bien de dónde has sacado mi teléfono, pero este es mi número personal, yo estoy de vacaciones en la montaña y ahora mismo me pillas un poco fuera de de de de sitio, ¿sabes? O sea, tampoco te puedo ayudar mucho yo con esto ahora porque no, bueno, no no estoy operativa ni con el ordenador ni nada.\nSPEAKER: S1\nNo sé si sería posible a lo mejor hablar en en una semana, pasado Semana Santa, si me quieres enviar un mail o por LinkedIn, como decías, eh y todo mejor así, yo creo.\nSPEAKER: S2\nAna, discúlpame, si quieres eso ya cuando pase Semana Santa te vuelvo a llamar ya cuando estés más tranquila, que no te quiero Vale.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nOkay, perfecto, gracias. Hasta luego. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

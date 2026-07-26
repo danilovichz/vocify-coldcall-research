@@ -1,0 +1,94 @@
+{
+  "call_id": "484865350854",
+  "hubspot": {
+    "call_title": "Call with Alejandro Aguilera Poncelas",
+    "contact_id": "747116773566",
+    "firstname": "Alejandro",
+    "lastname": "Aguilera Poncelas",
+    "email": "aaguilera@broadvoice.com",
+    "jobtitle": "Sales Engineer Director",
+    "company_name": "Broadvoice",
+    "industry_raw": "telecommunications",
+    "domain": "broadvoice.com",
+    "website": "broadvoice.com",
+    "company_object_id": "423651814649"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto ha identificado claramente que no tiene capacidad de decisión y que la estructura corporativa es externa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que su rol es preventa y no comercial, y que la estructura de la empresa es americana, lo que dificulta la toma de decisiones local."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Venga, dime.",
+        "note": "Aceptación inicial de la llamada tras el permiso de 30 segundos."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "si quieres, escríbeme por LinkedIn y te digo con quién podrías hablar",
+        "function": "handoff",
+        "note": "Típica salida cortés para terminar la llamada sin comprometerse a nada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo no estoy mucho en la parte comercial, yo estoy más en la parte de preventa.",
+        "type": "team_structure",
+        "note": "El prospecto aclara su rol funcional dentro de la organización."
+      },
+      {
+        "quote": "esta compañía es americana, todo está fuera, es bastante más complicado ver el decisor concreto",
+        "type": "buying_process",
+        "note": "Evidencia operativa sobre la centralización de decisiones en una empresa multinacional."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "broadvoice.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://broadvoice.com/",
+    "title": "Broadvoice | AI-Powered Contact Center & Business CommunicationsDashboard Preview – Embed",
+    "meta": "Broadvoice delivers AI-powered CX for contact centers and business communications, so mid-market teams can resolve issues faster and simplify operations.",
+    "what_they_sell_llm": "Broadvoice provides AI-powered contact center software, unified communications, and cloud-based business telephony solutions.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Broadvoice delivers AI-powered CX for contact centers and business communications",
+      "Unified Communications Cloud PBX",
+      "Book a Demo"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1553,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, buenas, Alejandro. Soy Dani de Vocify.\nSPEAKER: S1\nHola, ¿qué tal?\nSPEAKER: S2\nTodo bien, todo bien. ¿Y tú qué tal? Todo bien.\nSPEAKER: S1\nMuy bien, muy bien.\nSPEAKER: S2\nMe alegro. Pues mira, te llamaba por porque, bueno, no sé si ya habían hablado contigo antes los chicos de Vocify.\nSPEAKER: S1\nNo, no, no.\nSPEAKER: S2\nAh, vale. Pues mira, te explico muy rápido. Bueno, entonces decirte que te estoy llamando en frío. Si me dejas 30 segundos te te explico rápido.\nSPEAKER: S1\nVenga, dime.\nSPEAKER: S2\nPues mira, eh ahora mismo yo me estoy reuniendo con directores comerciales porque cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o muchas veces no lo actualizan porque les da pereza o pierden mucho tiempo rellenándolo manualmente. No sé si te suena esto.\nSPEAKER: S1\nSí, bueno, lo que pasa es que yo no estoy mucho en la parte comercial, yo estoy más en la parte de preventa.\nSPEAKER: S2\nAh, vale, vale, vale. Y entonces, o sea, tú no podrías o sea, como ser el que elige qué herramientas se usan con los CRMs, ¿no? Imagino.\nSPEAKER: S1\nUf, no. Eh, dentro de esta compañía no, porque al final esta compañía es americana, todo está fuera, es bastante más complicado ver el decisor concreto, pero si quieres, escríbeme por LinkedIn y te digo con quién podrías hablar para ver si desde ahí podrías podrías ver algo.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, perfecto, pues quedamos en eso.\nSPEAKER: S1\nOkay, muchas gracias.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

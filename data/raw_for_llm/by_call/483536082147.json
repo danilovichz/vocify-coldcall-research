@@ -1,0 +1,97 @@
+{
+  "call_id": "483536082147",
+  "hubspot": {
+    "call_title": "Call with Enrique Basterrica Navarro",
+    "contact_id": "747159100627",
+    "firstname": "Enrique",
+    "lastname": "Basterrica Navarro",
+    "email": "ebasterrica@lagunmt.com",
+    "jobtitle": "Sales Director",
+    "company_name": "Lagun Machine Tools",
+    "industry_raw": "machinery",
+    "domain": "lagunmt.com",
+    "website": "lagunmt.com",
+    "company_object_id": "423656949978"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "manufacturing_industrial",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ha confirmado que está jubilado, por lo que no existe posibilidad de negocio.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que no conoce al vendedor y finaliza la llamada aclarando que está jubilado."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Perdona?",
+        "note": "Falta de reconocimiento inicial del interlocutor."
+      },
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a la pregunta de si conoce al vendedor o la empresa."
+      },
+      {
+        "quote": "No, no, pero no sé de, ¿a qué te refieres? No sé qué, qué es lo que quieres.",
+        "note": "Fricción típica de llamada en frío al no entender el propósito de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "en este momento no, me pillas en mal momento",
+        "function": "delay",
+        "note": "Excusa estándar para terminar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "además ya estoy jubilado",
+        "type": "fit_break",
+        "note": "El prospecto ya no está en activo, lo que invalida cualquier posibilidad de venta."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "lagunmt.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://lagunmt.com/",
+    "title": "Lagun Machine Tools",
+    "meta": "Experiencia y fiabilidad en tecnología de fresado. Somos referentes en diseño y fabricación de fresadoras de bancada fija",
+    "what_they_sell_llm": "Diseñan y fabrican fresadoras de bancada fija y cabezales para el sector industrial.",
+    "sector_web_llm": "manufacturing_industrial",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Somos referentes en diseño y fabricación de fresadoras de bancada fija",
+      "¿Quieres equipar tu empresa con fresadoras robustas, fiables y de calidad?",
+      "Líderes en la fabricación de fresadoras de bancada fija"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1367,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\n¿Buenas, Enrique?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nBuenas, soy Tony, fundador de Vocify, no sé si me ubicas.\nSPEAKER: S1\n¿Perdona?\nSPEAKER: S2\nSoy Tony, eh fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\n¿No? Bueno, no pasa nada, es totalmente normal. Era por si me habías visto por LinkedIn o por algún mail que te haya mandado.\nSPEAKER: S2\nEnrique, no sé si te pillo en un buen momento ahora, pero esto es una llamada en frío. Te lo digo de entrada porque si no te, sé que no te gusta recibir estas llamadas. A mí tampoco me gusta hacerlas.\nSPEAKER: S1\nNo, no, pero no sé de, ¿a qué te refieres? No sé qué, qué es lo que quieres.\nSPEAKER: S2\nMira, te lo explico muy rápido, ¿vale? Eh, te llamaba porque últimamente me estoy reuniendo con diferentes directores comerciales de tu sector, eh, porque bueno, nosotros también hemos sido comerciales, hemos sido directores y nos hemos encontrado con un problema bastante común.\nSPEAKER: S1\nSí, no, lo que pasa es que en este momento no, me pillas en mal momento y además ya estoy jubilado. O sea, no.\nSPEAKER: S2\nAh, ya.\nSPEAKER: S1\nO sea que.\nSPEAKER: S2\nVale, vale, pues ya lo siento.\nSPEAKER: S1\nPues disfruta, disfruta de la jubilación, Enrique.\nSPEAKER: S2\nVale, venga, gracias.\nSPEAKER: S1\nVale, hasta luego.\nSPEAKER: S2\nVenga, hasta luego, muchas gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

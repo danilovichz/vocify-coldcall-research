@@ -1,0 +1,80 @@
+{
+  "call_id": "491672633576",
+  "hubspot": {
+    "call_title": "Call with Sonia Larrosa",
+    "contact_id": "735876991180",
+    "firstname": "Sonia",
+    "lastname": "Larrosa",
+    "email": null,
+    "jobtitle": "International Sales Manager",
+    "company_name": "Interempresas",
+    "industry_raw": "Technology, Information and Media",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "La prospecto admite explícitamente no ser la decisora y facilita el contacto directo con el gerente (Marc Estévez).",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que no es la persona decisora para temas de CRM, redirige la comunicación hacia el departamento de ventas o el gerente y menciona que ya están explorando automatizaciones de CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Mmm, la empresa, perdona, ¿me puedes repetir?",
+        "note": "Falta de reconocimiento de la marca."
+      },
+      {
+        "quote": "Entonces, ¿tú me has enviado un mail?",
+        "note": "Verificación de origen del contacto."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no soy la persona indicada con la que tienes que hablar estos temas.",
+        "function": "handoff",
+        "note": "Desvío de responsabilidad hacia otros perfiles."
+      },
+      {
+        "quote": "nosotros ya estamos en conversaciones con automatizaciones, eh, más en base a lo que tú me estás explicando, de CRM y yo no me quiero meter ahí",
+        "function": "status_protect",
+        "note": "Uso de un proceso en curso para evitar profundizar en la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros ya estamos en conversaciones con automatizaciones, eh, más en base a lo que tú me estás explicando, de CRM",
+        "type": "process_control",
+        "note": "Confirma que la empresa tiene un proyecto activo de automatización de CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3309,
+    "text": "SPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con Sonia?\n\nSPEAKER: S1\nSí, hola, ¿qué tal?\n\nSPEAKER: S2\nHola, ¿qué tal? Mira, Sonia, soy David, fundador de Vocify. No sé si igual me ubicas ahora de LinkedIn o de mail.\n\nSPEAKER: S1\nMmm, la empresa, perdona, ¿me puedes repetir?\n\nSPEAKER: S2\nSí, eh, Vocify.\n\nSPEAKER: S1\nVale, ahora mismo no me suena, pero dime, dime.\n\nSPEAKER: S2\nSí, nada, no te preocupes, Sonia. Mira, yo ahora te llamo porque estoy reuniéndome con directores comerciales porque he encontrado un problema que, bueno, que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente a veces no lo actualizan porque les da pereza y pierden mucho tiempo. No sé si esto te suena.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nMira, pues nosotros lo que hemos hecho para solucionar este problema es que en vez de tener que rellenarlo manualmente, el comercial a través de una nota de voz, eh, manda un audio, por ejemplo, dice, \"He hablado con Sonia, el próximo paso es quedar con ella el viernes, el presupuesto son 3.000 €\", que ahí me lo estoy inventando, y el CRM se actualiza solo y manda tareas.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nEntonces, tú ahora mismo, ¿cuántos comerciales tienes a tu cargo?\n\nSPEAKER: S1\nBueno, yo en realidad, mmm, no debe, o sea, no soy la persona indicada con la que tienes que hablar estos temas. Mhm. Entonces, ¿tú me has enviado un mail?\n\nSPEAKER: S2\nPues puede que mi compañero te, te lo haya mandado, que por eso te, te lo había preguntado.\n\nSPEAKER: S1\nDime, dime el mail, porque entonces yo lo reenvío.\n\nSPEAKER: S2\nVale, eh, bueno, si quieres te mando otro ahora, porque es que no estoy seguro. Ah, pues sí, mándame a otro, sí. Vale, vale, perfecto.\n\nSPEAKER: S1\nClaro, porque, porque sí que es verdad que, que nosotros ya estamos en conversaciones con automatizaciones, eh, más en base a lo que tú me estás explicando, de CRM y yo no me quiero meter ahí, ¿sabes? Porque yo soy la directora que lleva el tema de internacional, pero no, no decido exactamente cositas de estas, ¿sabes? Entonces prefiero no meter la pata.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nEntonces, te, si me envías el mail o lo envías a sales, en vez de enviármelo a mí, envíalo a sales@interempresas.net, que soy yo la que lo recepciono.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nY entonces yo se lo reenvío, que ahora mismo, mmm, dudo quién es la persona indicada, pero tengo tres en la cabeza. ¿Vale?\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nsales@interempresas.net, ¿no?\n\nSPEAKER: S1\nEso es.\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nO si no, ah, si no, mira, puedes enviarlo tú directamente a al gerente. Te doy el mail, que es Marc Estévez, es M Estévez.\n\nSPEAKER: S2\n¿Estévez con V?\n\nSPEAKER: S1\nM de Marc. Mhm. Estévez con B baja, sí, con V.\n\nSPEAKER: S2\nSí, vale.\n\nSPEAKER: S1\n@interempresas.net y se lo envías directamente y ya está. Entonces, si él está interesado te contestará y si no, pues te dirá que no.\n\nSPEAKER: S2\nVale. Bueno, y le digo que, le digo que he hablado contigo y que es la información de, de la herramienta del CRM, ¿vale?\n\nSPEAKER: S1\nVale, perfecto.\n\nSPEAKER: S2\nVale, bueno, pues nada, muy amable y que tengas buen día.\n\nSPEAKER: S1\nMuy bien, que vaya muy bien, gracias, hasta luego.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

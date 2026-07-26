@@ -1,0 +1,113 @@
+{
+  "call_id": "484665579715",
+  "hubspot": {
+    "call_title": "Call with Andres Zamora Morcillo",
+    "contact_id": "747116773569",
+    "firstname": "Andres",
+    "lastname": "Zamora Morcillo",
+    "email": "azamora@secuoyastudios.com",
+    "jobtitle": "Director Global Pre-Sales & Distribution",
+    "company_name": "Secuoya Studios",
+    "industry_raw": "media production",
+    "domain": "secuoyastudios.com",
+    "website": "secuoyastudios.com",
+    "company_object_id": "423748379846"
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": "other",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto reconoce el problema pero no siente urgencia debido a su modelo de negocio, prefiriendo posponer cualquier interacción a través de material informativo.",
+    "confidence_deep": "medium",
+    "prospect_summary_llm": "El prospecto muestra interés inicial pero se escuda en la naturaleza de su negocio (pocos clientes, relación personal) para desestimar la urgencia, terminando la llamada con una petición de información por email para evitar el compromiso de una reunión."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Cómo? ¿Perdón?",
+        "note": "Fricción inicial por no reconocer al interlocutor."
+      },
+      {
+        "quote": "si no sé cómo has conseguido mi email",
+        "note": "Cuestionamiento sobre la fuente de datos, típico de cold call."
+      },
+      {
+        "quote": "Complicada, me voy a París.",
+        "note": "Excusas de agenda para evitar cerrar la reunión en el momento."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "tenemos clientes como muy establecidos y muy pocos, entonces los controlamos todos bastante con una relación muy personal.",
+        "function": "status_protect",
+        "note": "Justificación para mantener el status quo y evitar la adopción de tecnología."
+      },
+      {
+        "quote": "si quieres contáctame por por LinkedIn y me lo me lo comentas ahí",
+        "function": "delay",
+        "note": "Intento de mover la conversación a un canal asíncrono para no comprometerse."
+      },
+      {
+        "quote": "envíame un poquito de información para que yo me lo pueda leer y y lo vemos",
+        "function": "delay",
+        "note": "Táctica clásica de 'send me info' para cerrar la llamada sin intención real de evaluar."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "el sector en el que trabajo yo tenemos clientes como muy establecidos y muy pocos",
+        "type": "process_control",
+        "note": "Define su modelo de negocio: baja transaccionalidad, alta personalización."
+      },
+      {
+        "quote": "tenemos este este esta necesidad.",
+        "type": "pain",
+        "note": "Reconocimiento explícito de que el problema de gestión de información existe en su operativa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento de que, a pesar de tener pocos clientes, existe la necesidad de gestionar mejor la información de las interacciones."
+    ]
+  },
+  "web_enrich": {
+    "domain": "secuoyastudios.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://secuoyastudios.com/",
+    "title": "Productora Audiovisual | Secuoya Studios",
+    "meta": "Secuoya Studios es la productora audiovisual de Secuoya Content Group. Ficción, Cine, Entretenimiento liderando proyectos nacionales e internacionales.",
+    "what_they_sell_llm": "Secuoya Studios produce contenidos audiovisuales de ficción, cine y entretenimiento para proyectos nacionales e internacionales.",
+    "sector_web_llm": "other",
+    "sales_motion_guess_llm": "unknown",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Productora Audiovisual",
+      "Ficción, Cine, Entretenimiento liderando proyectos nacionales e internacionales"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 5717,
+    "text": "SPEAKER: S1\nSí, dígame.\n\nSPEAKER: S2\nBuenas, Andrés.\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nBuenas, Andrés, soy Tony, fundador de Voiceify, no sé si me ubicas.\n\nSPEAKER: S1\n¿Cómo? ¿Perdón?\n\nSPEAKER: S2\nSoy Tony, fundador de Voiceify, no sé si me ubicas.\n\nSPEAKER: S1\nNo.\n\nSPEAKER: S2\n¿No? No pasa nada, la próxima vez he visto por LinkedIn o por algún mail que te haya mandado, Andrés. Eh, antes de nada te quería decir que esta es una llamada en frío. Te lo digo de entrada porque sé que no te gusta recibir este tipo de llamadas. Yo tampoco soy muy fan de hacerlas, pero cuando empiezas algo, al final, al principio es lo que toca. Entonces, no sé si tienes, Andrés, 30 segunditos, si no encaja, cortamos.\n\nSPEAKER: S1\nSí, pero es que no sé ni qué me vas a a vender.\n\nSPEAKER: S2\nTe lo cuento muy muy rápido y si no encaja, cortamos, ¿vale?\n\nSPEAKER: S1\nVale.\n\nSPEAKER: S2\nMira, eh, te llamaba, Andrés, porque últimamente me estoy reuniendo con diferentes eh directores comerciales de tu sector, porque bueno, eh nosotros también hemos sido directores, hemos sido también comerciales, eh y nos hemos encontrado en todas las empresas un problema que parece bastante común.\n\nSPEAKER: S1\nUn momento, vamos a hacerlo mejor en 45 segundos y me repites tu nombre, por favor.\n\nSPEAKER: S2\nMi nombre es Tony Mora.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nTony Mora de Voiceify.\n\nSPEAKER: S1\nSí, okay.\n\nSPEAKER: S2\n¿Vale? Eh, y te llamaba porque bueno, me estoy reuniendo con diferentes directores comerciales por lo que te he comentado antes, de que nosotros también hemos trabajado en el sector, hemos sido comerciales, hemos sido directores y en todas las empresas que hemos trabajado, nos hemos encontrado con un problema que se repite y es que eh los comerciales al final de cada interacción con algún cliente, ya sea una llamada, una reunión, un meeting, una demo, cualquier tipo de interacción, ¿no? O se olvidan de rellenar el CRM o no lo hacen por pereza o si lo hacen, pues pierden mucho tiempo en ellos y al final el director pues tiene que estar muy encima de ellos para que lo hagan. No sé si este es un problema, Andrés, que tú hayas podido ver en tu empresa.\n\nSPEAKER: S1\nBueno, sí, más o menos. Dime, más o menos. Entonces, entonces, lo que nosotros hemos dicho es que los en los tiempos que nosotros estamos hoy en día, ¿no? De la tecnología, de que todo se puede hacer, ¿no? ¿Por qué los comerciales tienen que estar eh rellenando el CRM automáticamente, manualmente, cuando podrían pues igual eh enviar un audio de WhatsApp hablando 30 segundos o apretando un botón en el ordenador eh y diciendo, \"Mira, acabo de hablar con Andrés, eh tiene este presupuesto, está en esta zona, quiero llamarlo otra vez eh la semana que viene a las 3.\" Todo esto, una vez acabas, envías el audio por WhatsApp o aprietas el botón en el ordenador, acabas de hablar, todo esto se actualiza automáticamente en el CRM, se te rellenan todos los campos, se te crean las tareas, se te eh envían los mails eh de una forma automática, el comercial ya no tendría ni que entrar al CRM.\n\nSPEAKER: S1\nEh, no, muchas veces, es que el sector en el que trabajo yo tenemos eh clientes como muy establecidos y muy pocos, entonces los controlamos todos bastante con una relación muy personal. Vale. Tenemos este este esta necesidad.\n\nSPEAKER: S2\nEntonces, entiendo que también son ventas un poquito más largas, ¿igual?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nSí, es que también eh esto en teoría sirve también para el proceso de venta. Eh durante todo el proceso de venta, pues entiendo que también tendréis cambios en las circunstancias del cliente, el presupuesto, eh al final por pocos comerciales que hay eh clientes que tengas, al final hay unas 5, 10 interacciones diarias de media, entiendo, corrígeme si no es así, con clientes, ¿no? Por cada por cada comercial. Y todo eso, si esté haciendo ahora mismo o no, iría bien que se actualizara eh en cuanto a mayor cantidad en el CRM, para poder poder tener una buena pipeline de de lo que se está haciendo. Entonces, básicamente lo que hacemos no es añadir ni un CRM ni añadir eh más pasos, es básicamente hacerle la tarea más sencilla al comercial para que, oye, solamente solamente tienes que enviar un un un audio de voz aquí y se te actualiza todo, entonces pues puedes aumentar incluso las cosas que actualizas en el CRM, ¿no?\n\nSPEAKER: S1\nMhm. Eh, okay. Eh, mira, si quieres eh contáctame por por LinkedIn y me lo me lo comentas ahí a través de mensajes de LinkedIn y y lo y lo vemos, ¿vale?\n\nSPEAKER: S2\n¿No no preferirías mejor igual, porque no sé si te acaba de has acabado de entender muy bien el producto eh o si no te lo he explicado yo muy bien, que hiciéramos igual eh te mande una tentativa por mail de una reunión de nada, 10 minutitos, te hago una pequeña demo, vemos cómo podría encajar en tu caso y y vemos qué tal?\n\nSPEAKER: S1\nEh, si si no sé cómo has conseguido mi email, pero si tienes mi email, me lo envías por mail y si no, por LinkedIn y yo lo y lo veo.\n\nSPEAKER: S2\nPerfecto. Tengo aquí el mail de azamora@ o el número de tu empresa. ¿Es eso lo correcto?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\n¿Sí?\n\nSPEAKER: S1\nSí, sí.\n\nSPEAKER: S2\nPerfecto, pues te mando ahí una tentativa de de reunión, ¿de acuerdo? Eh, me me la mueves si no te va bien o lo que sea, porque tú la esta semana o la, bueno, la semana que viene, ¿cómo la tendrías?\n\nSPEAKER: S1\nComplicada, me voy a París.\n\nSPEAKER: S2\nTe vas a París la semana que viene.\n\nSPEAKER: S1\nMhm.\n\nSPEAKER: S2\nEh, entonces para la siguiente.\n\nSPEAKER: S1\nEh, envíame, envíame un poquito de información para que yo me lo pueda leer y y y lo vemos, ¿vale?\n\nSPEAKER: S2\nPerfecto, perfecto, Andrés. Muchas gracias.\n\nSPEAKER: S1\nVenga, chao.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

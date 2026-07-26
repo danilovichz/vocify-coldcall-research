@@ -1,0 +1,59 @@
+{
+  "call_id": "497102283977",
+  "hubspot": {
+    "call_title": "Call with Miguel Garcia-San Roman",
+    "contact_id": "747157897412",
+    "firstname": "Miguel",
+    "lastname": "Garcia-San Roman",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "PROEDUCA",
+    "industry_raw": "higher education",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": null,
+    "sector_final": "education_training",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha mostrado disposición a hablar al proponer activamente un día específico (miércoles) para la llamada.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce al vendedor de una interacción previa pero declina la llamada actual por falta de tiempo, proponiendo una fecha alternativa para retomar el contacto."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "La verdad es que me, me, me pillas mal, eh, y tengo la tarde bastante ocupada",
+        "note": "Fricción operativa por falta de disponibilidad inmediata."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1084,
+    "text": "SPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, Miguel.\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\nBuenas, Miguel, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nEh, sí, hablamos hace un tiempo. Te recuerdo, Tony. ¿Qué tal? ¿Cómo estás?\n\nSPEAKER: S2\nPues muy bien, muy bien, muy bien. La verdad es que te llamaba, eh, esto es una llamada en frío, no, la, no es la primera vez que hablamos, pero al final te llamamos en frío. Entonces, yo sé que estas llamadas que no te gusta mucho recibirlas, yo tampoco soy muy fan de hacerlas, pero bueno. Más que nada, no sé si tienes 30 segunditos, Miguel. Si no, caso.\n\nSPEAKER: S1\nLa verdad es que me, me, me pillas mal, eh, y tengo la tarde bastante ocupada, no sé si podemos hablar otro día.\n\nSPEAKER: S2\nPerfecto, no, lo que sí, no te quiero molestar, Miguel.\n\nSPEAKER: S1\nPues, eh, el miércoles, por ejemplo, el miércoles en cualquier momento, yo el miércoles estoy más tranquilo.\n\nSPEAKER: S2\nGenial, Miguel, pues me lo apunto para el miércoles.\n\nSPEAKER: S1\nVenga, gracias. Hasta luego.\n\nSPEAKER: S2\nMuchas gracias, chao. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

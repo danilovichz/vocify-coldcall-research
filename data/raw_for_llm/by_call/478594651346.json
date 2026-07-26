@@ -1,0 +1,78 @@
+{
+  "call_id": "478594651346",
+  "hubspot": {
+    "call_title": "Call with Gino C.",
+    "contact_id": "735897839841",
+    "firstname": "Gino",
+    "lastname": "C.",
+    "email": null,
+    "jobtitle": "SALES MANAGER",
+    "company_name": "INDUSTRIAS DOLZ S.A.",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto está ocupado y ha declinado la conversación inmediata, delegando la responsabilidad a un momento posterior sin mostrar interés real en la propuesta.",
+    "confidence_deep": "low",
+    "prospect_summary_llm": "El prospecto se encuentra en una reunión, muestra resistencia inicial a la llamada en frío y delega la responsabilidad de la decisión, solicitando una llamada posterior."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "raw": "Reunido en Teams"
+      },
+      {
+        "raw": "Llamada en frío"
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo no soy la persona adecuada para para este tipo de este tipo de llamadas",
+        "function": "handoff",
+        "note": "El prospecto intenta desviar la conversación alegando falta de autoridad o competencia."
+      },
+      {
+        "quote": "vuelve a ponerme a llamar en dos horas",
+        "function": "delay",
+        "note": "Táctica de postergación para finalizar la llamada actual."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "yo no soy la persona adecuada",
+        "type": "team_structure",
+        "note": "Indica que el prospecto podría no ser el tomador de decisiones o el usuario final del proceso comercial."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 933,
+    "text": "SPEAKER: S1\nNo. Bueno, Sí. Hola, Gino. Sí, soy yo. Buenas. Soy Tony, fundador de Vocify. No sé si me ubicas. No. Mira, no hay ningún problema. Antes de nada, te quería decir que te. Que te llamo en frío. Lo digo porque sé que no te gusta recibir estas llamadas. A mí tampoco hacerlas. Pero no sé si me das 30 segunditos. Y si no cortamos, es que estoy.\nSPEAKER: S2\nReunido en Teams. Eh? Vamos a hablar un poco más tarde.\nSPEAKER: S1\nY tanto. Te llamo Vocify.\nSPEAKER: S2\nY de qué?\nSPEAKER: S1\nMira, te llamo en. En referencia a Industrias Dolls. Eh? Básicamente, estamos ayudando a a equipos comerciales a mejorar su flujo de trabajo. Si quieres, te comento rápido.\nSPEAKER: S2\nVale. No. De igual forma, yo no soy la persona adecuada para para este tipo de este tipo de llamadas. Si quieres, vuelve a ponerme a llamar en dos horas, por favor. Perfecto.\nSPEAKER: S1\nPerfecto. Muchas gracias.\nSPEAKER: S2\nHasta luego.\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

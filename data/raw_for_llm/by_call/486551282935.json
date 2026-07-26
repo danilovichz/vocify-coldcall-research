@@ -1,0 +1,99 @@
+{
+  "call_id": "486551282935",
+  "hubspot": {
+    "call_title": "Call with Dariangela Moreno",
+    "contact_id": "747156391152",
+    "firstname": "Dariangela",
+    "lastname": "Moreno",
+    "email": "dariangela.moreno@whatsup.es",
+    "jobtitle": "Sales Director",
+    "company_name": "What's Up!",
+    "industry_raw": "professional training & coaching",
+    "domain": "whatsup.es",
+    "website": "whatsup.es",
+    "company_object_id": "423656949969"
+  },
+  "sector": {
+    "sector_hs": "education_training",
+    "sector_web": "education_training",
+    "sector_final": "education_training",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto se posiciona como alguien sin capacidad de decisión y redirige al vendedor a una oficina central.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la utilidad de la herramienta alegando que no tiene ese problema y deriva la responsabilidad de decisión a una central externa."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Quién le llama?",
+        "note": "Fricción inicial de identificación."
+      },
+      {
+        "quote": "Que estoy trabajando.",
+        "note": "Fricción por interrupción en horario laboral."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Eh, no. No me pasa.",
+        "function": "status_protect",
+        "note": "Negación genérica del problema sin explicar su flujo de trabajo actual."
+      },
+      {
+        "quote": "esto lo tendría que llevar la central, ¿eh? No, o sea, que yo poco te puedo ayudar con eso.",
+        "function": "handoff",
+        "note": "Excusarse en la falta de autoridad para evitar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Sí.",
+        "type": "stack_crm",
+        "note": "Confirma el uso de un CRM, aunque no especifica cuál."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "whatsup.es",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://whatsup.es/",
+    "title": "Academias de inglés: Método 100% Living English – What´s Up!",
+    "meta": "¿Buscas academias de inglés dinámicas y flexibles? En What´s Up! aprendes con clases sin límite y método 100% Living English. ¡Pruébalo!",
+    "what_they_sell_llm": "Ofrecen cursos de inglés presenciales y online para particulares y empresas mediante un método propio orientado a la conversación.",
+    "sector_web_llm": "education_training",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Academias de inglés: Método 100% Living English",
+      "Curso de Inglés para Empresas",
+      "Cursos de inglés extraescolares para chic@s de 12 a 17 años",
+      "Líder en enseñanza de inglés de forma presencial y online en España"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2047,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, buenas tardes. ¿Hablo con Dani Ángela?\nSPEAKER: S1\n¿Quién le llama?\nSPEAKER: S2\nEh, soy Dani, fundador de Vocify.\nSPEAKER: S1\n¿De qué?\nSPEAKER: S2\nDe Vocify. Bueno, y antes que nada decirte que te estoy llamando en frío, no sé, o sea, te la digo de entrada porque supongo que no te gustará recibir estas llamadas.\nSPEAKER: S1\nEh, ¿en qué te puedo ayudar? Que estoy trabajando.\nSPEAKER: S2\nVale, mira, si en 30 segundos te lo explico. O sea, yo ahora mismo estoy reuniéndome con directores comerciales porque nos hemos encontrado con un problema que parece bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza. No sé si esto te suena y te pasa.\nSPEAKER: S1\nEh, no. No me pasa.\nSPEAKER: S2\nY, pero ¿utilizáis CRM vosotros?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nVale. Es que nosotros, o sea, lo que hemos hecho para ahorrar tiempo y y bueno, y también que se rellenen todos los datos bien, es una inteligencia artificial que a través de notas de voz, cuando acabas una visita, pues los datos se rellenan automáticamente. O sea, mira, por ejemplo, te pongo un ejemplo. Eh, tú dices, \"He hablado con Daniel, tiene 3000 € de presupuesto, el próximo paso es quedar con él el viernes\" y el CRM se actualiza solo y manda tareas además.\nSPEAKER: S1\nClaro. No, de todas formas, eh, esto lo tendría que llevar la central, ¿eh? No, o sea, que yo poco te puedo ayudar con eso.\nSPEAKER: S2\nAh, vale. Vale.\nSPEAKER: S1\nVale. Entonces, eh, no.\nSPEAKER: S2\nVale. Lo siento.\nSPEAKER: S1\n¿Y cómo podría contactar con la central?\nSPEAKER: S2\nY lo que te sugiero es que llames a las oficinas de la, o sea, las oficinas centrales, eh, y cuentes esto si quieres. A ver, dame un segundito, te doy el el contacto.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nDame un segundito. Vale, mira, puedes llamar al siguiente teléfono: 931 Sí. 992 Sí. 012.\nSPEAKER: S1\nVale, perfecto. Pues vale, muy amable.\nSPEAKER: S2\nNada, no te preocupes. A ti."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

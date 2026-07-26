@@ -1,0 +1,94 @@
+{
+  "call_id": "484668595414",
+  "hubspot": {
+    "call_title": "Call with Ignacio Capurro",
+    "contact_id": "747078127865",
+    "firstname": "Ignacio",
+    "lastname": "Capurro",
+    "email": "ignacio.capurro@powy.energy",
+    "jobtitle": "Country Sales Director",
+    "company_name": "Powy",
+    "industry_raw": "utilities",
+    "domain": "powy.energy",
+    "website": "powy.energy",
+    "company_object_id": "423748415677"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "auto_mobility",
+    "sector_final": "energy_renewables",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ha confirmado que ya no trabaja en la empresa objetivo y esta ha cesado operaciones en su mercado.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que ya no trabaja en la empresa mencionada (Paui) debido a que cerraron operaciones en España, por lo que no tiene capacidad de decisión ni interés actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿quién habla?",
+        "note": "Fricción inicial de identificación."
+      },
+      {
+        "quote": "estoy buscando ahora en Google, ¿qué es el del generador de voces con AI o qué?",
+        "note": "Desconocimiento inicial de la propuesta de valor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "me es interesante lo que decís, pero por el momento no no lo voy a usar",
+        "function": "polite_exit",
+        "note": "Cierre amable basado en su situación laboral actual."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "me fui de Paui, en este momento estoy sin trabajo, Paui cerró en España",
+        "type": "fit_break",
+        "note": "El prospecto ya no pertenece a la empresa objetivo, invalidando el lead."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "powy.energy",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://powy.energy/",
+    "title": "Colonnine di ricarica per Auto elettriche - Powy Energy",
+    "meta": "Scopri le colonnine di ricarica per auto elettriche di Powy: soluzioni innovative, tecnologia avanzata e assistenza 24/7. Scegli la mobilità sostenibile!",
+    "what_they_sell_llm": "Instalación y gestión de estaciones de carga para vehículos eléctricos mediante una red de puntos de recarga rápida y ultra-rápida.",
+    "sector_web_llm": "auto_mobility",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Colonnine di ricarica per Auto elettriche",
+      "Soluzioni strategiche per la ricarica di veicoli elettrici",
+      "Sei un'azienda o un ente con una location strategica? Diventa un partner",
+      "Per la tua auto elettrica, scegli la rete di ricarica Powy"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2273,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, buenas. ¿Hablo con Ignacio?\n\nSPEAKER: S1\nSí, ¿quién habla?\n\nSPEAKER: S2\nIgnacio, mira, soy David, fundador de Vocify.\n\nSPEAKER: S1\nSí, bueno.\n\nSPEAKER: S2\nTe te digo de entrada que te estoy llamando en frío, porque sé que no te gusta recibir estas llamadas, igual que a mí no me gusta hacerlas, pero si me dejas 30 segundos, te explico y si no cortamos, ¿te parece?\n\nSPEAKER: S1\nVale, tranqui.\n\nSPEAKER: S2\nVale, perfecto. Pues mira, ahora mismo, bueno, no sé si, o sea, soy de Vocify, no sé si me ubicaste de LinkedIn de LinkedIn o de mail, también te digo. Igual sí que te sonaba ya Vocify.\n\nSPEAKER: S1\nPero Vocify qué, o sea, estoy buscando ahora en Google, ¿qué es el del generador de voces con AI o qué?\n\nSPEAKER: S2\nSí, sí, sí, o sea, mira, te explico cómo, o sea, lo que hacemos nosotros. O sea, nosotros, tipo, cuando hay una visita, una llamada, una demo, pues muchas veces los comerciales se olvidan de actualizar el CRM o a veces no lo actualizan y nosotros lo que hemos hecho es que con, o sea, en vez de escribir, el comercial manda un audio, vamos, manda una nota de voz diciendo, por ejemplo, he quedado con Dani, el presupuesto son 3.000 €, el próximo paso es quedar con él el viernes. Y el CRM se actualiza solo, y además que manda tareas si si lo necesitas, rellena todos los campos y es eso básicamente lo que hacemos.\n\nSPEAKER: S1\nClaro, sí, sí, sí, interesante, pero me imagino por dónde viene el tiro para venderme para Paui, que no estoy ahora supuestamente, pero me fui de Paui, en este momento estoy sin trabajo, Paui cerró en España, eh, así que, o sea, me es interesante lo que decís, pero por el momento no no lo voy a usar porque la empresa no existe más en España eh operando, está solo en Italia.\n\nSPEAKER: S2\nSolo en Italia, pero bueno, también, o sea, da igual el idioma, que también trabajamos con en otros idiomas y en otros países.\n\nSPEAKER: S1\nEh, sí, pero o sea, no no, o sea, lamentablemente por cómo se dio todo, no puedo no puedo recomendarte yo para Italia, tendría que ir por tu lado.\n\nSPEAKER: S2\nOkay, vale, pues nada, sin problema.\n\nSPEAKER: S1\nBueno, igual gracias por la llamada, interesante.\n\nSPEAKER: S2\nAh, muy amable, que tengas buen día.\n\nSPEAKER: S1\nHasta luego.\n\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

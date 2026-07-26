@@ -1,0 +1,85 @@
+{
+  "call_id": "479481442540",
+  "hubspot": {
+    "call_title": "Call with Luis Ordaz Soriano",
+    "contact_id": "735874386147",
+    "firstname": "Luis",
+    "lastname": "Ordaz Soriano",
+    "email": null,
+    "jobtitle": "AREA SALES MANAGER",
+    "company_name": "SILENCE l Urban Ecomobility",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto utiliza la jerarquía y la dependencia del departamento de marketing como barrera para evitar la reunión, aunque reconoce el proceso actual.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que utilizan HubSpot con procesos de reporte obligatorios y seguimiento estricto, pero declina la reunión inmediata indicando que requiere autorización de sus superiores y del equipo de marketing para evaluar cualquier herramienta nueva."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que te oigo muy mal.",
+        "note": "Problema técnico de audio durante la llamada."
+      },
+      {
+        "quote": "Es que no sé de qué. De. De. De qué va?",
+        "note": "Fricción inicial por desconocimiento del motivo de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo no puedo hacer esta prueba si no es con permiso de la empresa.",
+        "function": "delay",
+        "note": "Escudo jerárquico para evitar el compromiso de la reunión."
+      },
+      {
+        "quote": "Si le interesa pues se lo comentó y te llamo.",
+        "function": "handoff",
+        "note": "Delegación de la decisión a terceros para cerrar la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros trabajamos con HubSpot, OK y y estamos obligados a reportar. Er, de la visita. Vale. Y tenemos ahí lo usamos. Esto de CRM además es obligatorio y hay seguimiento.",
+        "type": "stack_crm",
+        "note": "Confirma el uso de HubSpot y un proceso de reporte obligatorio ya establecido."
+      },
+      {
+        "quote": "Se lo comentaré y le digo Oye, mira. Y esto? Si, con la gente de de marketing que lleva el tema de HubSpot.",
+        "type": "buying_process",
+        "note": "Identifica que el equipo de marketing es el responsable de la gestión de HubSpot y la toma de decisiones sobre herramientas relacionadas."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 4098,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Luis.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Luis. Soy Danny, fumador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nEres quien. Perdona.\nSPEAKER: S2\nDanny, fundador de Vocify. No sé si me ubicas de LinkedIn.\nSPEAKER: S1\nDanny D. Es que te oigo muy mal.\nSPEAKER: S2\nDe Vocify. Espera, Déjame un segundito. Me escuchas Un poco mejor ahora? Puede ser.\nSPEAKER: S1\nUn poquillo.\nSPEAKER: S2\nUn poquillo. Si se me corta o algo, me dices. Eh? Vale, vale, Ok, Perfecto. Eh, eh, Luis. Eh, eh. Soy Dani, fundador de Vocify. Eh. Bueno, primero te llamo en frío. Vale. No hemos hablado antes. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes ahora 30 segundos.\nSPEAKER: S1\nSí, pero. Bueno, dime. Es que no sé de qué. De. De. De qué va? Cuéntame.\nSPEAKER: S2\nTe cuento. Te cuento. Eh? Básicamente te llamo Luis, porque me estoy reuniendo con directores comerciales. Vale, yo te llevo siguiendo la pista de hace tiempo por LinkedIn. Sé que estás en Silence Y básicamente nos estamos reuniendo por un problema que es brutalmente común. Básicamente, que después de cada interacción con clientes, cada visita, cada cada interacción comercial, los comerciales o no actualizan el CRM o se olvidan volver con para más tarde. Entonces, no sé si es tu caso al llevar tu equipo en silencio.\nSPEAKER: S1\nNo, a ver, nosotros trabajamos con HubSpot, OK y y estamos obligados a reportar. Er, de la visita. Vale. Y tenemos ahí lo usamos. Esto de CRM además es obligatorio y hay seguimiento. Entonces cada una se te puede pasar. Pero. Pero es raro que de un día para otro no no tengas llamada de no has actualizado HubSpot.\nSPEAKER: S2\nAjá, vale, ok, perfecto. Pues justamente te llamaba porque estamos literalmente trabajando con fast food y literalmente lo que pensamos es está bien, o sea, hacerlo. Pero aquí es donde está el segundo problema que se pierde cinco o diez minutos de entrar ahí. Poner las notas a los valores. Y dijimos Oye, y si hacemos la cosa más fácil? Si cogemos y enviamos un audio de WhatsApp a un contacto o apretamos un botón en el Google Chrome, hablo por 30 segundos al estilo He hablado con Luis, tiene equis presupuesto, está esta zona del concesionario y pum! Se coge y se actualiza directamente en HubSpot. Entonces, básicamente la idea. Luis, lo que estamos pensando es ahora estamos en fase inicial, sobre todo conseguir feedback y te quería proponer. No sé si es mala idea cuadrar 20 minutos, sobre todo tener tu feedback que escucharte. Evidentemente, hacer un ejercicio de ver si realmente podría haber ahorro de tiempo o no con este método y.\nSPEAKER: S1\nYo no puedo hacer esta prueba si no es con permiso de la empresa.\nSPEAKER: S2\nSí. O sea, el tema de de la prueba y demás. Nosotros no estamos, o sea ahora buscando clientes, sino más de escuchar feedback. O sea, nosotros podemos hacer hasta con pilotos gratuitos y todo lo que quieras.\nSPEAKER: S1\nAh, ya, pero luego, luego tú llamarás a mí. Oye, mira que hemos hecho la prueba con Luis y está muy contento. Yo yo solo tengo que preguntar.\nSPEAKER: S2\nOk. Entendido. Y habría cabida de, no sé. De reunirnos, escuchar y si en el caso que te lo consultaré.\nSPEAKER: S1\nY si me autorizan hacer la prueba, te llamo y te lo digo.\nSPEAKER: S2\nVale. Ok.\nSPEAKER: S1\nCon el jefe. Se lo comentaré y le digo Oye, mira. Y esto? Si, con la gente de de marketing que lleva el tema de HubSpot.\nSPEAKER: S2\nMhm.\nSPEAKER: S1\nY si le interesa pues se lo comentó y te llamo.\nSPEAKER: S2\nVale, Ok, perfecto. Y así. Entonces, entendiendo que sería mejor que nos reunamos después. Vale, perfecto. Y hablamos. Perfecto, fenomenal. Pues hacemos así y te dejo por correo algo de contexto mejor. Y si.\nSPEAKER: S1\nQuieres.\nSPEAKER: S2\nQue yo presentes. Sí. Vale, vale. Vale, perfecto. Ay, qué mal te lo puede pasar, Luis.\nSPEAKER: S1\nBueno, puedes mandar algo por el LinkedIn o mándamelo a l l Ordaz. Punto Soriano arroba hotmail punto com.\nSPEAKER: S2\nPerfecto. Fenomenal. Te lo paso por ahí entonces. Luis. Mil gracias. Vale. Un saludo. Chao. Chao. Hola."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

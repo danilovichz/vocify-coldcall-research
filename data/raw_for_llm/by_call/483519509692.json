@@ -1,0 +1,88 @@
+{
+  "call_id": "483519509692",
+  "hubspot": {
+    "call_title": "Call with Juan Lopez Gallego",
+    "contact_id": "747115352275",
+    "firstname": "Juan",
+    "lastname": "Lopez Gallego",
+    "email": "juan@power-h2.com",
+    "jobtitle": "Director of Sales & Operations",
+    "company_name": "Power to Hydrogen",
+    "industry_raw": "oil & energy",
+    "domain": "power-h2.com",
+    "website": "power-h2.com",
+    "company_object_id": "423748355295"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma tajante sin dar espacio a la cualificación ni mostrar interés en el problema planteado.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud de rechazo inmediato, negando interés en la propuesta sin permitir que el vendedor explique la solución."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿Fundador de qué?",
+        "note": "Fricción inicial por no reconocer la marca o el contexto de la llamada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "no me parece interesante, no, de verdad, pero gracias.",
+        "function": "kill",
+        "note": "Rechazo genérico sin justificación operativa."
+      },
+      {
+        "quote": "no tengo el tiempo, venga, pero gracias, eh.",
+        "function": "delay",
+        "note": "Excusa estándar para finalizar la llamada rápidamente."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "power-h2.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://power-h2.com/",
+    "title": "Power to Hydrogen (P2H2): Hydrogen Electrolysis Solutions",
+    "meta": "Power to Hydrogen creates scalable hybrid electrolyser systems to drive the global transition to hydrogen for energy, industrial & grid applications.",
+    "what_they_sell_llm": "Scalable hybrid electrolyser systems for hydrogen production used in energy, industrial, and grid applications.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2b",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "creates scalable hybrid electrolyser systems",
+      "industry needs hydrogen for industrial applications, energy storage, and grid reliability",
+      "working closely with government and industry leaders to develop and implement our technology at scale"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1188,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, muy buenas. ¿Hablo con Juan?\nSPEAKER: S1\nSí, dígame.\nSPEAKER: S2\nHola, mira, soy David, fundador de Vocify. No sé si te suena igual de email o de LinkedIn.\nSPEAKER: S1\n¿Fundador de qué?\nSPEAKER: S2\nDe Vocify.\nSPEAKER: S1\nPues no.\nSPEAKER: S2\nYa, no te preocupes que es normal, que igual, oye, te ha llegado y no lo has visto. Pero mira, bueno, antes que nada decirte que te estoy llamando en frío, que no me gusta hacer estas llamadas, la verdad, pero bueno, si me das 30 segundos te comento rápido, ¿te parece?\nSPEAKER: S1\nSí.\nSPEAKER: S2\nMira, ahora mismo yo estoy reuniéndome con directores comerciales porque nos hemos encontrado con un problema que es bastante común, que cuando hay una visita, una llamada, una demo, pues hay comerciales que se olvidan de actualizar el CRM, a veces no lo actualizan o pierden mucho tiempo, no sé si Perdóname, pero esto no va a ser más de 30 segundos y no, no me parece interesante, no, de verdad, pero gracias.\nSPEAKER: S2\nPero mira, disculpa, que es que no sabes, o sea, nosotros No, no, no quiero, es que no puedo, es que no tengo, no tengo el tiempo, venga, pero gracias, eh.\nSPEAKER: S2\nVale, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

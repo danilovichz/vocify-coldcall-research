@@ -1,0 +1,80 @@
+{
+  "call_id": "479505539309",
+  "hubspot": {
+    "call_title": "Call with Luis A. Santiago",
+    "contact_id": "735868385526",
+    "firstname": "Luis A.",
+    "lastname": "Santiago",
+    "email": null,
+    "jobtitle": "Manager & Sales Director",
+    "company_name": "Syspro Automation",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ha identificado correctamente que su volumen de actividad comercial no justifica la inversión en una herramienta de automatización de CRM.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto indica que su equipo es disciplinado con el CRM y que su modelo de negocio no requiere un alto volumen de reuniones, por lo que no percibe utilidad en la herramienta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Perdóname si no te escuche bien.",
+        "note": "Problemas técnicos de audio al inicio de la llamada."
+      },
+      {
+        "quote": "Ahora dime rápido de qué se trata y porque es que me pillas en medio de una revisión de un documento y estaba concentrado en eso ahora mismo.",
+        "note": "Fricción por interrupción en momento de trabajo enfocado."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No. Generalmente son bastante disciplinados con eso.",
+        "function": "status_protect",
+        "note": "Respuesta defensiva para evitar profundizar en el problema de gestión de CRM."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros no tenemos una cantidad de de de visitas, de de reuniones, etcétera Tan relevante una cantidad tan grande como para que esta herramienta pues nos pueda ser, eh Bueno, pues de una utilidad",
+        "type": "fit_break",
+        "note": "El prospecto define su modelo de negocio como de bajo volumen de reuniones, lo que invalida el caso de uso principal de Vocify."
+      },
+      {
+        "quote": "No controlo el tiempo que dedican a eso, la verdad.",
+        "type": "process_control",
+        "note": "Evidencia de falta de supervisión operativa sobre la carga administrativa del CRM."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3658,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Luis.\nSPEAKER: S1\nHola. Sí. Hola, Luis. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S3\nSoy fundador. Perdóname si no te escuche bien.\nSPEAKER: S1\nEspera. Ahora un poquito mejor. Puede ser.\nSPEAKER: S3\nSí. A ver. Vale. Ahora. Ahora. Sí. No. Sí. Hola? Sí. Sí.\nSPEAKER: S1\nAhora. Sí. Vale. Perfecto. Nada. Eh, Luis. Soy el informador de Vocify. Te llamo completamente en frío. Vale. No hemos hablado antes. Sé que no te gusta recibir estas llamadas. Yo tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundos.\nSPEAKER: S3\nAhora dime rápido de qué se trata y porque es que me pillas en medio de una revisión de un documento y estaba concentrado en eso ahora mismo.\nSPEAKER: S1\nTampoco quieres concentrarte? Vale, pues lo digo volando 20 segundos. Básicamente, Luis, te llamo porque estoy reuniéndome con directores comerciales del sector. Vale. Siguiendo la pista de hace tiempo. Y nada. Nosotros, claro, como hemos sido los comerciales, nos entregamos con un problema que es muy común, que básicamente al acabar cada llamada, reunión o lo que sea con cualquier cliente, básicamente el CRM o no se actualiza o se pierde mucho tiempo en ello o se deja para luego. No sé si es el caso con tu equipo, tienes que estar detrás de ellos.\nSPEAKER: S3\nNo. Generalmente son bastante disciplinados con eso.\nSPEAKER: S1\nVale, y aquí el segundo problema que encontramos, que es básicamente que cada comercial pierde mucho tiempo. En realidad, el CRM después de cada de cada interacción, no sé si es el caso.\nSPEAKER: S3\nNo controlo el tiempo que dedican a eso, la verdad.\nSPEAKER: S1\nVale, ok, perfecto. Mejor incluso, porque básicamente lo que nosotros pensamos es en vez de lo que suele ser normal, que es una media de cinco diez minutos después de cada elección, ir al CRM, actualizarlo. Nosotros pensamos Oye, y si con una nota de voz hablando 30 segundos por WhatsApp por una extensión de Chrome, el comercial habla, dice he hablado con Luis, tiene presupuesto, etc, etc etc y pam directamente se coge y se actualiza el CRM y además pues se hacen las acciones como enviar correos y todas estas cosas. Entonces no sé si sería mala idea tuya. O sea, la idea mía sería básicamente Luis, agendar un hueco de 20 minutos, tener tu feedback, sobre todo escucharte. Si acabamos trabajando juntos, perfecto, pero sobre todo tener tu opinión y ver si es algo que tendría relevancia.\nSPEAKER: S3\nPues mira, a ver, muy sinceramente nosotros no tenemos una cantidad de de de visitas, de de reuniones, etcétera Tan relevante una cantidad tan grande como para que esta herramienta pues nos pueda ser, eh Bueno, pues de una utilidad que yo que yo vea a priori no? O sea. Es decir, si piensa que nosotros no vendemos productos, no estamos constantemente teniendo reuniones, etcétera por el volumen de reuniones, el volumen de visitas, etcétera es pequeño, entonces no dedicamos tanto tiempo tampoco a por eso digo que no lo controlo porque no dedicamos realmente tanto tiempo a a luego hacer este tipo de reportes, etcétera, etcétera. Entonces, pues bueno, yo creo que como la nuestra esto no sería claro.\nSPEAKER: S1\nEste sector más Haití suele ser por reuniones y más puntuales, más trabajo de call management, no tanto como campo de batalla, básicamente no.\nSPEAKER: S3\nExacto. Sí.\nSPEAKER: S1\nEso es, eso es. Vale, vale, pues igualmente te agradezco muchísimo el feedback. Y nada, gracias por por tu opinión básicamente. Y sobre darme un poco más de visibilidad, te agradezco muchísimo.\nSPEAKER: S3\nNada, Un saludo. Buen día.\nSPEAKER: S1\nUn saludo. Muy buen día, Luis. Hasta luego. Chao, chao, Chao, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

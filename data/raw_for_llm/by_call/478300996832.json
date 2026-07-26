@@ -1,0 +1,90 @@
+{
+  "call_id": "478300996832",
+  "hubspot": {
+    "call_title": "Call with Manuel Uguet",
+    "contact_id": "736235935931",
+    "firstname": "Manuel",
+    "lastname": "Uguet",
+    "email": "manuel.uguet@logalty.com",
+    "jobtitle": null,
+    "company_name": "Logalty",
+    "industry_raw": null,
+    "domain": "logalty.com",
+    "website": "logalty.com",
+    "company_object_id": "421428243656"
+  },
+  "sector": {
+    "sector_hs": "unknown",
+    "sector_web": "it_saas_consulting",
+    "sector_final": "it_saas_consulting",
+    "sector_method": "web_fill",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ha dejado su puesto y se ha jubilado, por lo que no existe posibilidad de venta.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto informa que ya no trabaja en la empresa mencionada debido a su jubilación reciente y se ofrece a facilitar el contacto con su reemplazo."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te. No te ubico. No te ubico. Dani.",
+        "note": "Fricción inicial de llamada en frío, no reconoce al emisor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Yo acabo de dejarlo. He dejado Logalty hace 15 días. Vale. Porque me. Me he jubilado.",
+        "function": "status_protect",
+        "note": "Aunque parece una excusa, es una declaración de hecho que invalida el fit actual."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Yo acabo de dejarlo. He dejado Logalty hace 15 días. Vale. Porque me. Me he jubilado.",
+        "type": "fit_break",
+        "note": "El prospecto ya no tiene autoridad ni relación operativa con la empresa objetivo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "logalty.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://logalty.com/",
+    "title": "Un paso por delante en firma electrónica - Logalty",
+    "meta": "Firma, contratación, notificación e identificación electrónica. Anticipamos desafíos tecnológicos con robusted jurídica para que innoves en tus procesos.",
+    "what_they_sell_llm": "Logalty ofrece soluciones de firma electrónica, contratación, notificación e identificación digital con validez jurídica.",
+    "sector_web_llm": "it_saas_consulting",
+    "sales_motion_guess_llm": "mixed",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Firma, contratación, notificación e identificación electrónica",
+      "Logalnet para empresas",
+      "Logalnet para particulares",
+      "Logalnet partners y distribuidores"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 2583,
+    "text": "SPEAKER: S1\nDígame.\nSPEAKER: S2\nHola, Manuel.\nSPEAKER: S1\nDígame. Sí, soy yo.\nSPEAKER: S2\nHola, Manuel. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo te. No te ubico. No te ubico. Dani.\nSPEAKER: S2\nVale, sin problema. Sin problema alguno. Bueno, primero de todo, Manuel, esto es una llamada en frío. Vale, sé que no te gusta recibirlas, igual que a mí tampoco hacerlas, pero es una bien estudiada. Entonces no sé si tienes 30 segundillos o si no te encaja. Cortamos sin problema.\nSPEAKER: S1\nTengo 30 segundos.\nSPEAKER: S2\nSí, 30 segundos. Vale, empieza el reloj, entonces. Vale, Manuel, mira nada más te llamo porque estoy reuniéndome con directores comerciales. Vale. Te llevo oyendo la pista hace tiempo. Sé que estás llevando pues todo el equipo en Logalty y te llamo simplemente para recolectar feedback porque nos dimos. Nos hemos dado cuenta que el mayor problema es comerciales. Es actualizar los CRM, que básicamente se pierde mucho tiempo y hay mucha burocracia ahí atrás y hemos pensado pues oye, qué tal si lo hacemos en vez de que estén rellenando los manualmente, que se haga a través de voz? Entonces, básicamente la idea aquí Manuel, no es venderte nada, sino simplemente saber. No sería mala idea cuadrar un huequito antes y tener tu cita.\nSPEAKER: S1\nAntes de que. Mira, antes de que sigas. Antes de que sigas. Yo acabo de dejarlo. He dejado Logalty hace 15 días. Vale. Porque me. Me he jubilado. Entonces. Pero si quieres, hacemos. Hacemos una gracia. Hacemos una cosa. Yo Ya, ya te digo. No trabajo. Tengo contacto con ellos, pero no trabajo. Entonces por qué no me pones un whatsapp? Y yo lo que hago es que le paso tu número a la persona que me ha reemplazado.\nSPEAKER: S2\nSería fenomenal. Manuel, te lo agradecería muchísimo la verdad y.\nSPEAKER: S1\nHables con él que es un tío muy majo y seguro que te va a atender.\nSPEAKER: S2\nVale, perfecto sería sería brutal, te lo agradecería y ya te digo. O sea, la idea aquí no es venderte nada. Incluso si no nos reunimos tú y yo, también me encantaría porque llevas tienes la experiencia brutal y oye, si algún día tienes un hueco, hoy estás libre y te interesa, pues escucharte también sería algo brutal. O sea, tener tu opinión y demás. Pero te pongo WhatsApp y me pones en contacto y también te lo agradezco. Cualquiera de las dos me sirve Fenomenal, fenomenal.\nSPEAKER: S1\nMuy bien, gracias.\nSPEAKER: S2\nPues nada, te lo dejo y muchísimas gracias a ti. Que tengas buena tarde y buen fin de semana. Manuel, muchas gracias.\nSPEAKER: S1\nUn abrazo. Chao.\nSPEAKER: S2\nUn abrazo. Saludos."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "call_id": "497112473827",
+  "hubspot": {
+    "call_title": "Call with Ignacio Ballve Garcia-Conde",
+    "contact_id": "747115259095",
+    "firstname": "Ignacio",
+    "lastname": "Ballve Garcia-Conde",
+    "email": "ignacio.ballve@prophero.com",
+    "jobtitle": "Head of Global Sales",
+    "company_name": "PropHero",
+    "industry_raw": "real estate",
+    "domain": "prophero.com",
+    "website": "prophero.com",
+    "company_object_id": "423626086616"
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": "real_estate",
+    "sector_final": "real_estate",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "HubSpot",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya tiene una solución implementada (Piper AI) y su modelo de negocio online actual no requiere la movilidad que Vocify resuelve principalmente.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto reconoce el problema de la actualización del CRM, pero declina la oferta argumentando que ya tienen una solución (Piper AI) y que su modelo de negocio es 100% online, lo que reduce la fricción actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No caigo ahora, Tony, tío.",
+        "note": "Fricción inicial de reconocimiento de identidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "bueno, nosotros ahora mismo no estamos interesados",
+        "function": "kill",
+        "note": "Cierre estándar sin justificación operativa profunda en ese momento."
+      },
+      {
+        "quote": "no es algo que tengamos en mente ni ni en el roadmap",
+        "function": "delay",
+        "note": "Uso de terminología corporativa para cerrar la puerta a la conversación."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "nosotros ahora mismo no estamos interesados... nosotros es todo online, o sea, los pisos que vendemos y tal, es todo online. No no no tenemos a gente por la calle a día de hoy",
+        "type": "fit_break",
+        "note": "El prospecto identifica que su modelo de venta es 100% online, lo que disminuye la necesidad de captura de datos en movilidad."
+      },
+      {
+        "quote": "estamos con HubSpot, sí.",
+        "type": "stack_crm",
+        "note": "Confirmación de stack tecnológico."
+      },
+      {
+        "quote": "hacemos Google Meet para videollamada y entonces con Piper AI ahí nos coge las notas y las traslada al CRM.",
+        "type": "process_control",
+        "note": "Detalle operativo: ya utilizan una herramienta de IA (Piper AI) para automatizar el volcado de notas desde videollamadas."
+      },
+      {
+        "quote": "las llamadas telefónicas las hacemos a través de HubSpot.",
+        "type": "process_control",
+        "note": "Detalle operativo sobre el canal de voz."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento de que la actualización del CRM es una lucha constante con los comerciales."
+    ]
+  },
+  "web_enrich": {
+    "domain": "prophero.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://prophero.com/",
+    "title": "PropHero - Hands-Off Real Estate Investment platform in Spain",
+    "meta": "Build your real estate portfolio without the hassle. PropHero selects the best assets and manages the entire operation from start to finish.",
+    "what_they_sell_llm": "PropHero es una plataforma de inversión inmobiliaria que gestiona integralmente la búsqueda, compra, renovación y alquiler de propiedades para inversores.",
+    "sector_web_llm": "real_estate",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Hands-Off Real Estate Investment platform",
+      "PropHero selects the best assets and manages the entire operation from start to finish",
+      "Book a free investment session"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 4925,
+    "text": "SPEAKER: S1\nSí.\nSPEAKER: S2\nHola, Ignacio.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nBuenas, Ignacio. Eh, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo caigo ahora, Tony, tío.\nSPEAKER: S2\nNo. Bueno, no pasa nada, probablemente me hayas visto por LinkedIn o por algún mail que te haya mandado, Ignacio. Eh, mira, antes de nada, te lo digo de entrada, esto es una llamada en frío. Te lo digo de primeras porque sé que no te gusta recibir estas llamadas, yo tampoco soy muy fan de hacerlas, pero Ignacio, no sé si tienes 30 segunditos y en un caso cortamos.\nSPEAKER: S1\nSí, cuéntame.\nSPEAKER: S2\nVale, perfecto. Mira, te llamaba más que nada porque en las últimas dos, tres semanas estoy intentando reunirme con diferentes eh head of sales, jefes de ventas, eh directores comerciales y demás de tu sector, porque bueno, yo también he sido director, he sido comercial y en muchas empresas nos hemos encontrado que hay un problema que parece bastante común y es que los comerciales, ya sea por pereza o porque lo dejan para el fin de semana, porque se olvidan, pero al final nunca acaban de rellenar bien el CRM. Entonces, no sé si esto es un problema que tú te hayas podido encontrar en tu empresa.\nSPEAKER: S1\nSí, sí, siempre cuesta.\nSPEAKER: S2\nSiempre acaba costando, ¿no? Entonces, al ver que es un problema tan común, ¿no? Y también ver que hoy en día, pues con todas las herramientas que tenemos en cuanto a tecnología para hacer el trabajo más fácil a las personas, ¿no? Hemos dicho, ¿por qué los comerciales siguen eh actualizando el CRM de una forma manual cuando lo podrían hacer de una forma pues más automatizada, ¿no? Entonces, lo que nosotros hemos hecho ha sido pues crear una eh herramienta para al final hacerle la vida más fácil a los comerciales, que básicamente es que se puedan grabar las llamadas. Si vosotros tenéis esa oportunidad, pues la transcripción de la llamada se actualiza directamente a tu CRM o si no también por vía VoIP, es decir, tu comercial podría grabar un audio de 30 segundos al estilo, acabo de hablar con Ignacio. Eh, tiene este presupuesto, está en esta zona y quiero llamarla la semana que viene. Y todo esto se te pasaría a tu CRM.\nSPEAKER: S1\nMhm. ¿Cómo eh cómo se llama el eh lo que vendes?\nSPEAKER: S2\nEh, bueno, nuestra empresa se llama Vocify. Es básicamente de voz a Vocify, sí, como Spotify, pero con voz.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nY es para que pasen directamente las notas al CRM, ¿no?\nSPEAKER: S1\nEfectivamente. Eh, al final lo que hacemos es, hay muchas también muchas herramientas, ¿no? Como supongo que tú también estarás utilizando ya, de grabación de meetings, grabaciones de llamadas, eh hay muchas grabaciones que te hacen resúmenes y que están súper bien, pero al final lo que un director quiere es tener el CRM bien rellenado, ¿no? Eh y que el comercial pues tenga esa facilidad, porque al final siempre es está esta lucha constante, ¿no? Con el comercial para que lo acaben de rellenar bien. Luego tú también tienes que ceder mucho en cuanto a qué información quieres que ellos rellenen para que se les sea más fácil, ¿no? Entonces, al final nosotros lo que hacemos es dar facilidades para que el comercial, ¿no? Para bajar la fricción al comercial a la hora de rellenar el CRM.\nSPEAKER: S1\nSí, sí. Vale. Eh, bueno, nosotros ahora mismo no estamos interesados, pero muy interesante esto que proponéis. Eh, porque bueno, yo esto supongo que lo veo también en el sector inmobiliario un poco para todo el mundo que está más fuera de la ofi y tal. Nosotros eh Claro, nosotros es todo online, o sea, los pisos que vendemos y tal, es todo online. No no no tenemos a gente por la calle a día de hoy, igual en un futuro sí. Eh, Efectivamente. De hecho, eh vosotros, el CRM que utilizáis es HubSpot?\nSPEAKER: S1\nSí, estamos con HubSpot, sí.\nSPEAKER: S2\nVale, con HubSpot hacéis las llamadas directamente desde eh HubSpot, entiendo.\nSPEAKER: S1\nNo, bueno, hacemos Google Meet para videollamada y entonces con Piper AI ahí nos coge las notas y las traslada al CRM.\nSPEAKER: S2\nPiper AI, okay.\nSPEAKER: S1\nSí, y luego las llamadas telefónicas las hacemos a través de HubSpot.\nSPEAKER: S2\nVale, y la transcripción de esta llamada que HubSpot, bueno, tiene esta herramienta, ¿no? Para poder grabar la llamada. Eh, esta herramienta lo que hace también es hacerte al final un resumen, ¿no? De de lo que lo que has hablado en la llamada. Entonces, lo que nosotros hacemos también es coger ese resumen de la transcripción y rellenar los campos que tú quieras rellenar con eso.\nSPEAKER: S1\nVale, vale, pero es que ahora mismo no ya te digo, no es no es algo que tengamos en mente ni ni en el roadmap. Eh, pero bueno, muchas gracias por tu llamada, ¿vale?\nSPEAKER: S2\nVale. Perfecto, pues muchas gracias, Ignacio. Estamos en contacto por cualquier cosa, ¿de acuerdo?\nSPEAKER: S1\nGenial, un abrazo. Hasta luego.\nSPEAKER: S2\nGenial, que vaya muy bien, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

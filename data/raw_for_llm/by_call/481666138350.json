@@ -1,0 +1,82 @@
+{
+  "call_id": "481666138350",
+  "hubspot": {
+    "call_title": "Call with Gonzalo Del Rio",
+    "contact_id": "747115687113",
+    "firstname": "Gonzalo",
+    "lastname": "Del Rio",
+    "email": null,
+    "jobtitle": "Director de Desarrollo Empresarial y Ventas",
+    "company_name": "Elmya Instalaciones",
+    "industry_raw": "renewables & environment",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "Salesforce",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "champion_no_authority",
+    "posture_reason": "El prospecto reconoce el valor de la solución pero se posiciona como usuario sin capacidad de decisión, redirigiendo al vendedor a IT.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto admite que el problema de CRM le resuena, pero se desentiende de la decisión técnica delegando en IT y revelando el stack tecnológico actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Pues no te ubico, discúlpame.",
+        "note": "Fricción inicial de cold call."
+      },
+      {
+        "quote": "voy en coche a una comida",
+        "note": "Contexto de falta de tiempo/disponibilidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "mi cometido no es aprobar ese tipo de tecnología",
+        "function": "handoff",
+        "note": "Intento de desviar la responsabilidad hacia IT para cerrar la llamada."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "trabajan con Salesforce, trabajan con Navision",
+        "type": "stack_crm",
+        "note": "Identifica el stack tecnológico actual de la empresa."
+      },
+      {
+        "quote": "somos varias personas en la compañía que nos dedicamos a la parte de, digamos, de contacto con los clientes",
+        "type": "team_structure",
+        "note": "Confirma que hay un equipo comercial activo que interactúa con clientes."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": [
+      "Reconocimiento implícito de ineficiencia en la actualización del CRM: 'Pudiera sonarme, sí'."
+    ]
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 3584,
+    "text": "SPEAKER: S1\nHola, ¿qué tal? Buenas, Gonzalo, soy Tony, fundador de Vocify. No sé si me ubicas ahora mismo.\n\nSPEAKER: S2\nPues no te ubico, discúlpame.\n\nSPEAKER: S1\nNo te preocupes, es totalmente normal. Mira, antes de nada te quería decir, Gonzalo, que te llamo en frío. Te lo digo porque sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segunditos. Si no te encaja, cortamos.\n\nSPEAKER: S2\nBueno, cuéntame de qué va, porque voy en coche a una comida y bueno.\n\nSPEAKER: S1\nPerfecto, Gonzalo, pues mira, te explico súper rápido, ¿de acuerdo? Mira, te llamaba porque últimamente me estoy reuniendo con diferentes directores comerciales de tu sector, porque es que nos estamos encontrando con un problema bastante común. Y es que cuando hay una visita, una llamada, una demo, al final, Gonzalo, cualquier tipo de interacción con algún cliente, a los comerciales o se les olvida actualizar el CRM o directamente no lo hacen por pereza. No sé si este problema te puede resonar, Gonzalo.\n\nSPEAKER: S2\nPudiera, pudiera sonarme, sí. Pudiera sonarte. No sé, no sé el foco, no sé el foco de la llamada cuál es, la verdad.\n\nSPEAKER: S1\nMira, te lo comento. Eh, lo que estamos haciendo, Gonzalo, ahora, en la era en la que estamos de la tecnología, es preguntarnos, ¿por qué un comercial tiene que rellenar el CRM de una forma manual, rellenando uno por uno todos los campos, teniendo que entrar ahí para hacerlo, perdiendo mucho tiempo y al final eficacia? Entonces, lo que hemos dicho, ¿podemos hacer una solución que mandando un audio de WhatsApp o apretando un botón en el ordenador, hablando 30 segundos, Gonzalo, al estilo, he hablado con Gonzalo, tiene este presupuesto, los próximos pasos son estos, quiero agendar una llamada de seguimiento para el jueves que viene y todo esto se actualiza automáticamente al CRM? No sé si esto podría sonarte como alguna solución.\n\nSPEAKER: S2\nEh, maravilloso, pero que no, yo no, digamos, mi cometido no es aprobar ese tipo de tecnología o no, dentro de la compañía. Yo, para eso hay un, ¿no? Para eso hay un equipo de IT, que son los que manejan estos sistemas informáticos y aplicaciones y demás, y son los que van integrando distintas soluciones.\n\nSPEAKER: S1\nClaro. Claro, Gonzalo, pero al final, al final serás tú el que le dará uso a esta herramienta, ¿verdad?\n\nSPEAKER: S2\nBueno, yo, no solo yo, más otras personas. Bueno, claro, todo tu equipo. Creo que somos varias personas en la compañía que nos dedicamos a la parte de, digamos, de contacto con los clientes y tal, ¿vale? Pero que no somos los decisores a la hora de implementar este tipo. Pues nos podrán preguntar si esto puede tener sentido o no, pero no somos los decisores en este en este sentido. Entonces, yo te recomiendo que contactes con la gente de IT, ¿sabes? Que son los que, eh, sí, que son los que han implantado Salesforce, trabajan con Navision, trabajan con otro tipo de de soluciones.\n\nSPEAKER: S1\nClaro, Gonzalo, y y tú cómo lo verías, simplemente, Gonzalo, para tener tu feedback, ¿eh? Hacer una llamada de 10 minutitos en las que en la que te pudiera presentar mejor mi producto, ver si tú crees que en tu equipo podría encajar. Simplemente para tener tu feedback. Ya te digo, no sé si Yo creo que el paso uno primero es IT, ¿sabes? Y a partir de tener ese ese contacto con IT, eh, puede venir todo lo demás, pero creo que es lo primero que deberías hacer.\n\nSPEAKER: S1\nPerfecto, Gonzalo, pues pues haremos eso, ¿de acuerdo?\n\nSPEAKER: S2\nVenga, te agradezco la llamada.\n\nSPEAKER: S1\nMuchas gracias, Gonzalo. Chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

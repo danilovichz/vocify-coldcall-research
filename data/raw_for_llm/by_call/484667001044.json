@@ -1,0 +1,93 @@
+{
+  "call_id": "484667001044",
+  "hubspot": {
+    "call_title": "Call with Judit Cabrera Elizalde",
+    "contact_id": "747116773571",
+    "firstname": "Judit",
+    "lastname": "Cabrera Elizalde",
+    "email": "jcabrera@dogfydiet.com",
+    "jobtitle": "Head of Sales",
+    "company_name": "Dogfy Diet",
+    "industry_raw": "food & beverages",
+    "domain": "dogfydiet.com",
+    "website": "dogfydiet.com",
+    "company_object_id": "423669759183"
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": "other",
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "conflict_keep_hs",
+    "sector_agree": false,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "La prospecto está a la defensiva por el canal de contacto y ha delegado la decisión a una revisión posterior por email sin mostrar interés activo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto muestra molestia por la llamada en su móvil personal y solicita el envío de información por email, revelando que utilizan un CRM in-house."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, m'acaba de trucar un company teu, pot ser?",
+        "note": "Confusión por llamadas previas de la misma empresa."
+      },
+      {
+        "quote": "per favor, per mail, perquè no he donat autorització a que em truqueu i que tinc el meu telèfon personal.",
+        "note": "Queja sobre el canal de contacto y privacidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Envia'm per allà la proposta si vols i, o sigui, una mica el que feu i tal, jo m'ho estudio i si ens quadra i és algo que forma part de les nostres prioritats, jo et contacto per tenir una reunió.",
+        "function": "delay",
+        "note": "Respuesta estándar para finalizar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "tenim un in-house.",
+        "type": "stack_crm",
+        "note": "Confirmación de que no usan herramientas estándar del mercado (HubSpot/Salesforce), lo cual es un reto técnico para la integración de Vocify."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "dogfydiet.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://dogfydiet.com/",
+    "title": "Comida natural cocinada para perros",
+    "meta": "Alimenta a tu perro con la mejor comida casera natural. Ingredientes frescos y saludables para tu mejor amigo solo en Dogfy. ¡Pruébalo ahora!",
+    "what_they_sell_llm": "Comida natural cocinada para perros basada en ingredientes frescos y saludables.",
+    "sector_web_llm": "other",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Comida natural cocinada para perros",
+      "Alimenta a tu perro con la mejor comida casera natural",
+      "Calcular mi precio"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1402,
+    "text": "SPEAKER: S1\nHola, Judith.\nSPEAKER: S2\nSí, sóc jo.\nSPEAKER: S1\nHola, Judith. Sóc en Dani, fundador de Vocify. No sé si m'ubiques ara mateix.\nSPEAKER: S2\nNo, m'acaba de trucar un company teu, pot ser?\nSPEAKER: S1\nEh, pot ser que és el Toni. Pot ser que t'hagi trucat?\nSPEAKER: S2\nNo sé, però l'acabo, al pobre li acabo de dir que, per favor, per mail, perquè no he donat autorització a que em truqueu i que tinc el meu telèfon personal. Llavors, com truqueu dos vegades, és una mica raro.\nSPEAKER: S1\nOi, perdona. Tens algun, disculpa, tens algun corporatiu, igual per el qual et pugui parlar?\nSPEAKER: S2\nSí, sí. És Jota Cabrera.\nSPEAKER: S1\nJota Cabrera.\nSPEAKER: S2\n@\nSPEAKER: S1\n@\nSPEAKER: S2\ndogfy.com\nSPEAKER: S1\ndogfy.com. D'acord.\nSPEAKER: S2\nEnvia'm per allà la proposta si vols i, o sigui, una mica el que feu i tal, jo m'ho estudio i si ens quadra i és algo que forma part de les nostres prioritats, jo et contacto per tenir una reunió.\nSPEAKER: S1\nD'acord. D'acord, vale. Tu tu passo i per igual passar-te una mica més de context, esteu vosaltres amb HubSpot, si no m'equivoco, o amb Salesforce, treballant?\nSPEAKER: S2\nNo, tampoc, ni un ni amb l'altre, tenim un in-house.\nSPEAKER: S1\nAh, teniu un in-house. Val, val, d'acord.\nSPEAKER: S2\nD'acord.\nSPEAKER: S1\nOkay, okay, d'acord. Res, gràcies. Moltes gràcies, que vagi bé.\nSPEAKER: S2\nGràcies a tu. Adéu, adéu.\nSPEAKER: S1\nAdéu, que vagi bé."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

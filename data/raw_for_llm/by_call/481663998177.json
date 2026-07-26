@@ -1,0 +1,104 @@
+{
+  "call_id": "481663998177",
+  "hubspot": {
+    "call_title": "Call with Daniel Munoz Rubio",
+    "contact_id": "747152330961",
+    "firstname": "Daniel",
+    "lastname": "Munoz Rubio",
+    "email": "daniel.munozrubio@allergopharma.com",
+    "jobtitle": "National Sales Director",
+    "company_name": "Allergopharma J. Ganzer KG Pharmazeutische Erzeugnisse",
+    "industry_raw": "pharmaceuticals",
+    "domain": "allergopharma.com",
+    "website": "allergopharma.com",
+    "company_object_id": "423810739390"
+  },
+  "sector": {
+    "sector_hs": "healthcare_pharma",
+    "sector_web": "healthcare_pharma",
+    "sector_final": "healthcare_pharma",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto tiene una resistencia ideológica al cambio tecnológico y utiliza el registro manual como parte de su metodología de gestión de equipo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que prefieren el registro manual para implicar a los comerciales y que su proceso de control es semanal, no diario."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Uf, ¿cómo has dicho? Que no te he escuchado, es que voy en el coche y voy con el manos libres",
+        "note": "Fricción técnica por estar conduciendo."
+      },
+      {
+        "quote": "No, ahora mismo no.",
+        "note": "No reconoce al vendedor ni la empresa."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "nosotros no tenemos ese problema nosotros, eh, porque nosotros no lo hacemos a diario eso, nosotros lo hacemos semanal.",
+        "function": "status_protect",
+        "note": "Intenta desviar el problema alegando una frecuencia distinta sin explicar el volumen de datos."
+      },
+      {
+        "quote": "nosotros no tenemos esa esa demanda, digamos, o sea, no nos hace falta",
+        "function": "kill",
+        "note": "Cierre social sin justificación operativa profunda."
+      },
+      {
+        "quote": "yo soy de los antiguos, entonces, yo soy todavía de los de agenda",
+        "function": "status_protect",
+        "note": "Justificación personal para evitar la adopción tecnológica."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "a mí me gusta mucho que lo hagan manualmente, porque así los implico en en muchas más cosas.",
+        "type": "process_control",
+        "note": "El prospecto tiene una filosofía de gestión donde el registro manual es una herramienta de control y compromiso del equipo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "allergopharma.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://allergopharma.com/",
+    "title": "Allergie Diagnose und Behandlung | Allergopharma",
+    "meta": "Allergopharma ist ein deutsches Unternehmen das sich seit mehr als 50 Jahren auf die Diagnose und die Therapie von Allergien spezialisiert hat.",
+    "what_they_sell_llm": "Productos para el diagnóstico y tratamiento de alergias, incluyendo soluciones para la inmunoterapia específica.",
+    "sector_web_llm": "healthcare_pharma",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Diagnose und die Therapie von Allergien spezialisiert",
+      "Diagnose & Therapie-Produkte",
+      "Service für Fachkreise",
+      "Informationen für Patient:innen und Fachkreise"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 3809,
+    "text": "SPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola, muy buenas, ¿hablo con Daniel?\n\nSPEAKER: S1\nSí.\n\nSPEAKER: S2\nHola Daniel, mira, soy David, fundador de Vocify, no sé si me ubicas ahora mismo de LinkedIn o de mail.\n\nSPEAKER: S1\nUf, ¿cómo has dicho? Que no te he escuchado, es que voy en el coche y voy con el manos libres, dime, que no se escucha bien.\n\nSPEAKER: S2\nMira, te llamo de de Vocify, soy el fundador. No sé, ¿me ubicas ahora mismo o no?\n\nSPEAKER: S1\nNo, ahora mismo no.\n\nSPEAKER: S2\nVale, no te preocupes, mira, bueno, antes que nada decirte que que te llamo en frío, eh, te lo digo de entrada porque no soy muy fan de hacer estas llamadas y supongo que a ti no te gusta recibirlas tampoco, pero si 30 segundos te lo explico rápido.\n\nSPEAKER: S1\nSí, sí, no pasa nada, cuéntame.\n\nSPEAKER: S2\nPerfecto. Pues mira, eh Daniel, ahora mismo estoy reuniéndome con directores comerciales del sector, porque básicamente nos estamos encontrando con un problema que es muy común, que es que cuando hay una visita, una llamada, una demo, muchos comerciales pues a veces se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza, no sé si te suena o si es un problema para ti.\n\nSPEAKER: S1\nSí, bueno, a ver, nosotros no no tenemos ese problema nosotros, eh, porque nosotros no lo hacemos a diario eso, nosotros lo hacemos semanal.\n\nSPEAKER: S2\nMhm, okay.\n\nSPEAKER: S1\nEl control.\n\nSPEAKER: S2\nVale. Vale, a ver, mira, nosotros de todas formas, o sea, lo que estamos haciendo es que en vez de escribir y que se rellene el CRM manualmente, el comercial manda un audio de WhatsApp o aprieta un botón en el ordenador, habla 30 segundos o incluso menos y solo con una nota de voz diciendo, por ejemplo, he hablado con Javier, tiene X presupuesto, el próximo paso es tal, solo con mandar la nota de voz, el CRM ya se actualiza solo, ¿sabes? Porque aparte de que así es mucho más rápido, no se pierde ningún dato y pues es, o sea, la verdad que lo estamos implementando con muchas empresas y funciona bastante bien.\n\nSPEAKER: S1\nBueno, pues la verdad es que nosotros no tenemos esa esa esa demanda, digamos, o sea, no nos hace falta porque realmente en el sector no no no necesitamos, ¿cómo te diría yo? saberlo tan rápido, no tenemos esa inquietud, ¿vale?\n\nSPEAKER: S2\nVale, pero igual es que no me has entendido bien, pero o sea, supongo que tú tú tienes comerciales, ¿no? Que sí que rellenan una base de datos.\n\nSPEAKER: S1\nClaro, claro, sí, lo tienen todo eso, tal, pero es que a mí me gusta mucho que lo hagan manualmente, porque así los implico en en muchas más cosas.\n\nSPEAKER: S2\nYa, a ver, sí, yo te entiendo perfectamente, o sea, pero tú piensa que aunque ellos lo hagan manualmente, así, o sea, no cambia literalmente nada porque en vez de escribir, hablan con los datos que tienen.\n\nSPEAKER: S1\nSí, sí, sí, pero yo es que soy de los, yo soy de los, yo soy de los antiguos, entonces, yo soy todavía de los de agenda, o sea, que imagínate.\n\nSPEAKER: S2\nClaro, bueno, si a eso sí.\n\nSPEAKER: S1\nImagínate, o sea, por eso te digo que en eso no no quiero, además también, además cosas de inteligencia artificial y todo eso y realmente como estamos, mismo en ese en ese tema vamos bien, ¿vale?\n\nSPEAKER: S2\nVale.\n\nSPEAKER: S1\nEstamos cubiertos de sobra.\n\nSPEAKER: S2\nVale. Vale, y y de todas formas, mira, si utilizas un CRM, ¿por qué no por qué no utilizas una agenda mejor? Porque es que si tienes CRM, yo creo que con nuestro método es mucho mejor. Te lo digo por experiencia, eh, que no, ¿sabes?\n\nSPEAKER: S1\nYa, ya, pero tú de verdad, yo te agradezco la llamada, pero pero sinceramente en ese tema vamos bien y no vamos no vamos ahora mismo a hacer ningún cambio, ¿vale?\n\nSPEAKER: S2\nVale. Pues nada, que que tengas buena tarde, ¿vale?\n\nSPEAKER: S1\nVenga, igualmente, muchas gracias, hasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

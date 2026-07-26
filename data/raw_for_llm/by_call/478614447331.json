@@ -1,0 +1,65 @@
+{
+  "call_id": "478614447331",
+  "hubspot": {
+    "call_title": "Call with Carlos Visa",
+    "contact_id": "735868385527",
+    "firstname": "Carlos",
+    "lastname": "Visa",
+    "email": null,
+    "jobtitle": "Director comercial",
+    "company_name": "TRES Grifería",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto cerró la conversación inmediatamente mediante una negación absoluta del problema planteado sin intención de profundizar.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra una actitud defensiva desde el inicio, negando la existencia del problema de actualización de CRM sin ofrecer detalles sobre su operativa actual."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No sé si ahora mismo. Perdona.",
+        "note": "Fricción inicial de interrupción de llamada en frío."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No, no la verdad que no, no, no es nuestro caso.",
+        "function": "kill",
+        "note": "Negación genérica sin aportar contexto sobre cómo gestionan su CRM o si realmente tienen un proceso de actualización eficiente."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1155,
+    "text": "SPEAKER: S1\nYa estoy centrado. Sí, Dígame. Hola, Carlos. Sí. Hola, Carlos. Soy Dani, fundador de Vocify. No sé si ahora mismo. Perdona. Soy Dani, fundador de Vocify. No sé si hicimos ubicados. No, no. Vale, tranquila. Eso es normal. Bueno, primero de todo, te llamo un frío. Vale. Sé que no te gusta recibir estas llamadas. Igual que yo Tampoco soy muy fan de hacerlas. Lo que no sé si tienes 30 segundos. Y si no encaja? Pues cortamos. Um, depende. Depende. Vale. Por eso te tenemos 30 segundos. Sí, sí, sí. Si me dices de qué es exactamente. Vale, perfecto. Eh, Básicamente te llamo Carlos porque me estoy riendo ahora con directores comerciales del sector. Vale. Bueno, yo también he sido comercial. Y porque nos dimos cuenta de un problema que básicamente los comerciales o tardan mucho tiempo en el chat del CRM o directamente no actualizan simplemente por por pereza. Entonces no sé si. Si te suena esto. No, no, la verdad que no, no, no es nuestro caso. No, no no no no, no. Entonces no lo dejamos aquí. Sí. Vale, perfecto. Trabajar con eso. Sí, Sí, Sí, Sí. Vale, perfecto. Vale, vale, Vale. Gracias. Adiós. Adiós. Adiós. Hasta luego. Adiós. Adiós."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

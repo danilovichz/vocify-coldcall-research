@@ -1,0 +1,98 @@
+{
+  "call_id": "482237907187",
+  "hubspot": {
+    "call_title": "Call with Narcis Casteyo",
+    "contact_id": "747115259089",
+    "firstname": "Narcis",
+    "lastname": "Casteyo",
+    "email": "narcis.casteyo@lucasfox.com",
+    "jobtitle": "Sales Director Girona",
+    "company_name": "Lucas Fox",
+    "industry_raw": "real estate",
+    "domain": "lucasfox.com",
+    "website": "lucasfox.com",
+    "company_object_id": "423748355290"
+  },
+  "sector": {
+    "sector_hs": "real_estate",
+    "sector_web": "real_estate",
+    "sector_final": "real_estate",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "gatekeeper_redirect",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto ha cerrado la comunicación de forma definitiva y ha derivado la responsabilidad a un canal genérico (central).",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la llamada de forma directa, indicando que está ocupado y que no es el interlocutor adecuado para temas comerciales, redirigiendo a la central."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Ah, perdona, ara mateix no.",
+        "note": "No reconoce al vendedor ni la marca."
+      },
+      {
+        "quote": "És que no et vull fer perdre el temps perquè ara estic centrat en una cosa que m'té ocupat",
+        "note": "Fricción típica de interrupción en cold call."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "És que no estic disponible per per aquest tipus de trucada.",
+        "function": "kill",
+        "note": "Cierre social para finalizar la interacción sin entrar en detalles."
+      },
+      {
+        "quote": "Per ser efectiu, eh, perquè a mi no serà efectiu, per això prefereixo dir-t'ho clar.",
+        "function": "polite_exit",
+        "note": "Justificación para terminar la llamada sin dar feedback sobre el producto."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Bàsicament, si contactes a la central, lo que soc a Barcelona i a partir d'allà, en funció del que necessitis, et derivaran amb el departament que que correspongui.",
+        "type": "buying_process",
+        "note": "El prospecto confirma que la toma de decisiones comerciales está centralizada y requiere pasar por un filtro corporativo."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "lucasfox.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "http://lucasfox.com/",
+    "title": "Luxury Properties for sale in Spain",
+    "meta": "Luxury properties for sale and rent in Barcelona, Costa Brava, Maresme, Sitges, Valencia, Madrid, Ibiza, Gavà, Andorra and Portugal - Dils Lucas Fox",
+    "what_they_sell_llm": "Lucas Fox es una agencia inmobiliaria especializada en la venta y alquiler de propiedades de lujo en España, Andorra, Portugal y Francia.",
+    "sector_web_llm": "real_estate",
+    "sales_motion_guess_llm": "field_sales",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Luxury Properties for sale in Spain",
+      "we provide our international clients with exceptional real estate",
+      "Buy or rent? Buy Rent"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1714,
+    "text": "SPEAKER: S1\nHola.\n\nSPEAKER: S2\nHola, Narcís.\n\nSPEAKER: S1\nSí, jo mateix.\n\nSPEAKER: S2\nBuenas, Narcís, sóc Toni, fundador de Vocify, no sé si m'ubiques.\n\nSPEAKER: S1\nAh, perdona, ara mateix no.\n\nSPEAKER: S2\nNo, no, però és totalment normal, era per si m'havies vist per LinkedIn o o per algun mail que t'hagi enviat.\n\nSPEAKER: S1\nNo, no, perdona, perquè, bueno, no, ara mateix no, no funciona, altra cosa, no, no.\n\nSPEAKER: S2\nMira, abans de res, Narcís, et volia dir que això és una trucada en fred. Ho dic perquè sé que no t'agrada rebre aquestes trucades, a mi tampoc m'agrada molt fer-les, però no si tens 30 segons, Narcís, si no t'encaixa, eh, tallem.\n\nSPEAKER: S1\nÉs que no et vull fer perdre el temps perquè ara estic centrat en una cosa que m'té ocupat i, vaja, si tu ets un comercial, però per això no no allargar-te perquè puguis utilitzar aquest temps amb amb algun altre.\n\nSPEAKER: S2\nNo, tampoc et vull fer perdre perdre el temps a tu. Quan et vindria millor que et truqui?\n\nSPEAKER: S1\nÉs que no estic disponible per per aquest tipus de trucada.\n\nSPEAKER: S2\nTenim tot centralitzat a Barcelona, a la central, per tant, qualsevol tema comercial t'has de t'has d'enfocar.\n\nSPEAKER: S1\nPer ser efectiu, eh, perquè a mi no serà efectiu, per això prefereixo dir-t'ho clar.\n\nSPEAKER: S2\nD'acord. Bueno, jo t'agraeixo moltíssim, Narcís. Eh, no sé si em podries dir a qui m'hauria de dirigir?\n\nSPEAKER: S1\nBàsicament, si contactes a la central, lo que soc a Barcelona i a partir d'allà, en funció del que necessitis, et derivaran amb el departament que que correspongui.\n\nSPEAKER: S2\nPerfecte, Narcís, doncs moltes gràcies per la informació. Fora això.\n\nSPEAKER: S1\nGràcies.\n\nSPEAKER: S2\nMoltes gràcies, Déu."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

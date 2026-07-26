@@ -1,0 +1,71 @@
+{
+  "call_id": "481228354808",
+  "hubspot": {
+    "call_title": "Call with Romà Codina",
+    "contact_id": "735876937955",
+    "firstname": "Romà",
+    "lastname": "Codina",
+    "email": null,
+    "jobtitle": "International Sales Manager",
+    "company_name": "IMC Toys",
+    "industry_raw": "Manufacturing",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "manufacturing_industrial",
+    "sector_web": null,
+    "sector_final": "manufacturing_industrial",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "none",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto opera en un modelo de distribución con muy pocos contactos, lo que invalida la necesidad de un CRM y, por ende, de Vocify.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que no utiliza CRM debido a su bajo volumen de contactos (distribución, no retail) y deriva la autoridad de decisión a Recursos Humanos o alta dirección."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Puede ser, no me acuerdo.",
+        "note": "Fricción inicial sobre el reconocimiento de la marca o contacto previo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "yo no tengo el poder de decisión de, oye, pues vamos a implementar un CRM",
+        "function": "handoff",
+        "note": "El prospecto se desvincula de la decisión técnica/operativa delegándola en RRHH o dirección."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "actualmente yo no utilizo CRM. Básicamente porque el volumen de de datos con los que nosotros trabajamos en la compañía, no es muy alto.",
+        "type": "fit_break",
+        "note": "Evidencia operativa: el modelo de negocio (distribución) y el bajo volumen de contactos (30-50) hacen que el CRM no sea una herramienta necesaria para ellos."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2921,
+    "text": "SPEAKER: S1\n¿Dónde está? Ah, que sí, perdón.\nSPEAKER: S2\nY la pregunta.\nSPEAKER: S1\nHola, buenas. ¿Hablo con Ramón?\nSPEAKER: S2\nBuenas. Sí, yo mismo.\nSPEAKER: S1\nSí, bueno, encantado. Soy David, fundador de Vocify. Eh, mira, antes que nada decirte que te llamo en frío, que a mí tampoco me gusta hacer estas llamadas, la verdad, pero si quieres te explico un poco para lo que te voy a llamar en 30 segundos, no sé si tienes 30 segundos.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nVale, mira, eh, pues eso, lo que te contaba, soy fundador de Vocify, no sé si me ubicaste LinkedIn o de mail ahora mismo o no te suena.\nSPEAKER: S2\nPuede ser, no me acuerdo.\nSPEAKER: S1\nNo te acuerdas, bueno, no te preocupes, es normal. Mira, eh, pues yo ahora mismo estoy reuniéndome con directores comerciales de tu sector y es que nos estamos encontrando un problema que parece bastante común, que es relacionado con el CRM, ¿sabes? Porque, por ejemplo, cuando hay una visita, una llamada, una demo, pues los comerciales a veces, no sé si te ha pasado, que se olvidan de actualizar el CRM o que tardan más tiempo del que del que deberían y se pierde mucho tiempo y se pierden muchos datos. No sé si te suena eso.\nSPEAKER: S2\nYa. Bueno, sí.\nSPEAKER: S1\nVale, pues mira, nosotros, porque yo también al principio antes de fundar esto, pues era comercial y tal, y nosotros lo que estamos haciendo, eh, pues es que en vez de escribir, el comercial lo que hace, eh, con con nuestro software, es mandar un audio de WhatsApp o apretando un botón con el ordenador, eh, hablando 30 segundos con una nota de voz, pues actualizas, se actualiza el CRM solo, ¿sabes? En vez de tener que mandarlo, eh, o sea, en vez de tener que escribirlo.\nSPEAKER: S2\nYa. Te explico. Mmm. Sinceramente, Sí. mmm, digamos que actualmente yo no utilizo CRM. Eso para empezar.\nSPEAKER: S1\nAh, vale.\nSPEAKER: S2\nBásicamente porque el volumen de de datos con los que nosotros trabajamos en la compañía, Sí. no es muy alto. ¿Vale? Nosotros no trabajamos ni con cliente final ni con retailers que tienen muchos contactos, trabajamos con distribución. Sí. Entonces, al final estamos hablando de, no sé, me lo invento, ¿eh?, pero 30, 40, 50 contactos máximo que pueda tener yo. Y y y por esta razón entiendo que nosotros en la en la compañía no trabajamos con con CRM propiamente dicho, ¿me entiendes? Sí. Aparte, eh, en cualquier caso, ah, yo no tengo el poder de decisión de, oye, pues vamos a implementar un CRM o vamos a hablar de cómo gestionamos los datos, etcétera. Esto lo gestiona más desde, digamos, departamento de Recursos Humanos y casi y casi te diría que Vale. incluso alta dirección y tal.\nSPEAKER: S1\nPues nada, no no te preocupes que, oye, si no no pasa nada, no hay problema, ¿vale?\nSPEAKER: S2\nNo, claro, encantado.\nSPEAKER: S1\nVale. Pues nada, tío, gracias por todo y que tengas buen día, ¿vale?\nSPEAKER: S2\nIgual, ánimo, suerte.\nSPEAKER: S1\nVenga, chao.\nSPEAKER: S2\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

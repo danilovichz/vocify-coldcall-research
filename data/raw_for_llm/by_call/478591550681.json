@@ -1,0 +1,67 @@
+{
+  "call_id": "478591550681",
+  "hubspot": {
+    "call_title": "Call with Frédéric Cantaert",
+    "contact_id": "735897965793",
+    "firstname": "Frédéric",
+    "lastname": "Cantaert",
+    "email": null,
+    "jobtitle": "Sales Director",
+    "company_name": "Sumauto",
+    "industry_raw": "Technology, Information and Media",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "unclear",
+    "posture_reason": "La llamada se interrumpió por problemas técnicos antes de que el prospecto pudiera evaluar la propuesta o mostrar interés.",
+    "confidence_deep": "low",
+    "prospect_summary_llm": "El prospecto muestra confusión inicial, problemas técnicos con el audio y solicita que se vuelva a realizar la llamada."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Quién eres?",
+        "note": "Fricción inicial típica de cold call al no reconocer al emisor."
+      },
+      {
+        "quote": "No te oigo bien.",
+        "note": "Problema técnico de comunicación."
+      },
+      {
+        "quote": "Puedes volver a llamar. A ver si es que te oigo muy mal.",
+        "note": "Fricción operativa para posponer la interacción por mala calidad de audio."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 506,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nHola, Frederick.\nSPEAKER: S1\nQuién eres?\nSPEAKER: S2\nOye. Hola. Hola.\nSPEAKER: S1\nNo te oigo bien.\nSPEAKER: S2\nEspera. Ahora. Ahora. Un poquito mejor.\nSPEAKER: S1\nQuién eres?\nSPEAKER: S2\nAhora? Sí, Frederick. Soy Danny. Fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nFundador de.\nSPEAKER: S2\nThe Vocify.\nSPEAKER: S1\nMuy bien. Puedes volver a llamar. A ver si es que te oigo muy mal.\nSPEAKER: S2\nSí. Espera. Te vuelvo a llamar ahora. Un segundito. Ahora llamo."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

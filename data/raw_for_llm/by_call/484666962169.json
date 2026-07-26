@@ -1,0 +1,93 @@
+{
+  "call_id": "484666962169",
+  "hubspot": {
+    "call_title": "Call with Florencia Buffagni",
+    "contact_id": "747035335914",
+    "firstname": "Florencia",
+    "lastname": "Buffagni",
+    "email": "florencia.buffagni@cleverea.com",
+    "jobtitle": "Head of Sales",
+    "company_name": "Cleverea",
+    "industry_raw": "insurance",
+    "domain": "cleverea.com",
+    "website": "cleverea.com",
+    "company_object_id": "423650215108"
+  },
+  "sector": {
+    "sector_hs": "financial_insurance",
+    "sector_web": "financial_insurance",
+    "sector_final": "financial_insurance",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "La prospecto ha cambiado de rol recientemente y no tiene la autoridad ni el conocimiento operativo para evaluar la solución.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "La prospecto indica que acaba de incorporarse a un nuevo puesto hace una semana y sugiere que no tiene la capacidad de decisión o injerencia necesaria para evaluar la herramienta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "¿De dónde, perdón?",
+        "note": "Fricción inicial por no reconocer la llamada o el origen del contacto."
+      },
+      {
+        "quote": "No, no, no te ubico.",
+        "note": "Confirmación de falta de contexto previo."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "prefiero que inviertas tu tiempo en alguien que sí va a tener mayor injerencia",
+        "function": "handoff",
+        "note": "Aunque es una excusa de autoridad, la justificación de 'nuevo puesto' le da un matiz de realidad operativa."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "lamentablemente entré a un trabajo nuevo hace una semana",
+        "type": "team_structure",
+        "note": "Evidencia clara de cambio de rol y falta de conocimiento actual sobre el stack o procesos de la empresa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "cleverea.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://cleverea.com/",
+    "title": "Tus seguros y contratos del hogar en una sola App | Cleverea ®Cleverea",
+    "meta": "Todos tus contratos del hogar en un mismo sitio. Contrata tus seguros, fibra y móvil  100% online ⭐ Más fácil ⭐ Más barato ⭐ Mejor servicio",
+    "what_they_sell_llm": "Cleverea ofrece una plataforma digital para la contratación y gestión de seguros, servicios de fibra, móvil y energía.",
+    "sector_web_llm": "financial_insurance",
+    "sales_motion_guess_llm": "product_led",
+    "b2b_or_b2c_llm": "b2c",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Tus seguros y contratos del hogar en una sola App",
+      "Contrata tus seguros, fibra y móvil 100% online",
+      "Seguro de coche, moto, hogar, vida, patinete, bicicleta, perros e inquilinos"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 1136,
+    "text": "SPEAKER: S1\nAló.\nSPEAKER: S2\nHola, buenas. ¿Hablo con Florencia?\nSPEAKER: S1\nHola.\nSPEAKER: S2\nSí, sí, hablo con Florencia.\nSPEAKER: S1\nHola, buenas, Florencia. Encantado. Soy David, fundador de Vocify. No sé si ahora mismo me ubicas, igual de LinkedIn o de mail.\nSPEAKER: S2\n¿De dónde, perdón?\nSPEAKER: S1\nDe de Vocify, una empresa que se llama Vocify, pero igual me ubicas de LinkedIn o de mail.\nSPEAKER: S2\nMhm. No, no, no te ubico. Dime.\nSPEAKER: S1\nNo no te preocupes. Mira, te explico en 30 segundos, rápido. Ahora mismo, Florencia, estoy reuniéndome con directores comerciales porque cuando hay una visita, una llamada, una demo, pues hay muchos comerciales que se olvidan de actualizar el CRM o directamente no lo actualizan porque les da pereza o pierden mucho tiempo. No sé si te ocurre esto.\nSPEAKER: S2\nMhm. No, no, lamentablemente entré a un trabajo nuevo hace una semana, entonces no te voy a poder ayudar y prefiero que inviertas tu tiempo en alguien que sí va a tener mayor injerencia en lo que tengas para ofrecer.\nSPEAKER: S1\nVale, perfecto. Pues nada, que te vaya todo bien.\nSPEAKER: S2\nHasta luego.\nSPEAKER: S1\nChao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "call_id": "478266227936",
+  "hubspot": {
+    "call_title": "Call with Jose Manuel Loscos",
+    "contact_id": "735902991566",
+    "firstname": "Jose Manuel",
+    "lastname": "Loscos",
+    "email": null,
+    "jobtitle": "Director Comercial",
+    "company_name": "Mazda Automóviles España",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto ha derivado la conversación a un canal asíncrono (email) para evitar la interacción directa y delegar la decisión.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto (Matías) aclara que no es la persona buscada, cuestiona la procedencia del contacto y finalmente deriva la gestión a un correo electrónico tras revelar el CRM utilizado."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, no, no, no. Soy José Manuel. No es su número.",
+        "note": "El prospecto aclara que el vendedor ha contactado a la persona equivocada."
+      },
+      {
+        "quote": "Pero. Cómo has conseguido mi teléfono y y. Y quién eres?",
+        "note": "Fricción estándar por llamada en frío no solicitada."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Bueno, pues si quieres envíame tus datos y demás y yo una pequeña presentación. Yo lo escalo internamente",
+        "function": "handoff",
+        "note": "Típica táctica de 'gatekeeper' para terminar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Nosotros utilizamos a Next Line Annex Lane.",
+        "type": "stack_crm",
+        "note": "Identificación clara del CRM actual de la empresa."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2486,
+    "text": "SPEAKER: S1\nHola.\nSPEAKER: S2\nBuenas, José Manuel.\nSPEAKER: S1\nEr. No, no, no, no. Soy José Manuel. No es su número. Este.\nSPEAKER: S2\nEr. Ostras. No, no, no. Estoy hablando con José Manuel de Mazda. O sea, es un número de Mazda. Este del director comercial.\nSPEAKER: S1\nSoy. Soy un compañero de. De José Manuel de Mazda. Pero no, este no es su móvil.\nSPEAKER: S2\nEr. De acuerdo. No sé si sabes quien me podría ayudar, porque, em, estoy intentando reunirme con con directores comerciales del del sector, eh. Y no sé si tú me podrías echar una mano, contactar con, con, con su director comercial.\nSPEAKER: S1\nPero. Cómo has conseguido mi teléfono y y. Y quién eres?\nSPEAKER: S2\nEh, mira. Pues yo soy Tony de Vocify. Eh, Hace poco hemos fundado esta startup, Eh? Y básicamente lo que quiero es reunirme. Me estoy reuniendo con bastantes directores comerciales con experiencia en el sector y demás para tener un poquito de feedback, ya que bueno, lo que estamos intentando hacer es ayudar a los equipos de ventas que pierden demasiado tiempo actualizando el CRM después de cada interacción con clientes y demás. De acuerdo. Entonces ahora mismo no llamo para venderte nada, que podemos acabar trabajando y demás. Genial, pero como estamos en una fase bastante inicial, lo que me interesaría más bien es enseñároslo a ver si os podría encajar. Y como estamos en una fase muy inicial, pues el tema de costes y demás no sería ningún problema. De acuerdo.\nSPEAKER: S1\nBueno, pues si quieres envíame tus datos y demás y yo una pequeña presentación. Yo lo escalo internamente, se lo paso a Jose Manuel y ya si está interesado porque te contacte te parece genial?\nSPEAKER: S2\nCuál es tu nombre?\nSPEAKER: S1\nMatías López.\nSPEAKER: S2\nMatías López. Genial, Matías. El correo electrónico en el que te lo puedo mandar.\nSPEAKER: S1\nTe digo es M.\nSPEAKER: S2\nLópez M.\nSPEAKER: S1\nLópez Arroba. Arroba Mazda.\nSPEAKER: S2\nMazda.\nSPEAKER: S1\nE u r.\nSPEAKER: S2\nE u r.\nSPEAKER: S1\nPunto com.\nSPEAKER: S2\nPunto com. Genial. Er. Por curiosidad. Que qué CRM estáis utilizando ahora mismo para rellenar los datos?\nSPEAKER: S1\nEh, Nosotros utilizamos a Next Line Annex Lane.\nSPEAKER: S2\nOkay. Okay. Em, Perfecto. Pues te dejo toda la información por correo. De acuerdo. Eh, Y nada. Estamos en contacto. Cualquier duda, cualquier cosa que que me tengas que preguntar, lo podemos hacer por ahí. Eh? Y nada. Encantado de hablar contigo, José.\nSPEAKER: S1\nGracias.\nSPEAKER: S2\nDiscúlpame, Manuel. Que vaya muy bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

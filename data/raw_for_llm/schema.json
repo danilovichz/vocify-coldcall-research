@@ -1,0 +1,24 @@
+{
+  "pack": "raw_for_llm",
+  "purpose": "Pre-reasoning export. Another model should form its own conclusions from transcripts + structured fields. Do not treat wiki prose as ground truth.",
+  "files": {
+    "by_call/<call_id>.json": "Full record per call including FULL transcript text when available.",
+    "calls_catalog.json": "One slim row per call + quote arrays (no full transcript).",
+    "calls_catalog.csv": "Tabular slim view for spreadsheets.",
+    "quote_bank_*.json": "Flattened quote items with call_id/company/sector/outcome/posture.",
+    "counts_global.json": "Raw counters only.",
+    "counts_by_sector.json": "Raw counters by sector_final.",
+    "web_enrichment.json": "Domain fetch + LLM page classification (subset with domains only).",
+    "firmographics.json": "HubSpot firmographics normalized.",
+    "LABELING_CONTRACT.md": "How LLM tags were produced — trust order.",
+    "PROMPT_FOR_NEXT_MODEL.md": "Suggested analysis brief for a stronger model."
+  },
+  "trust_order": [
+    "1. transcript text (by_call[].transcript.text)",
+    "2. hubspot structured fields",
+    "3. web page title/meta/evidence_from_page (if fetch_ok)",
+    "4. deep tags (smoke/real/posture) — labels, verify against transcript",
+    "5. shallow extract outcome/crm — noisy",
+    "6. wiki/*.md narrative — do NOT treat as primary evidence"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "call_id": "478107538655",
+  "hubspot": {
+    "call_title": "Call with Samy B. Perez",
+    "contact_id": "735902629089",
+    "firstname": "Samy",
+    "lastname": "B. Perez",
+    "email": null,
+    "jobtitle": "Head of Sales - Spain",
+    "company_name": "Prosolia Energy",
+    "industry_raw": "Renewable Energy Power Generation",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": null,
+    "sector_final": "energy_renewables",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "Pipedrive",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto tiene procesos de automatización ya establecidos y prefiere evaluar información de forma asíncrona antes de comprometer tiempo en una reunión.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto utiliza un equipo de marketing para automatizar la carga de datos en Pipedrive, delegando la gestión de leads y rebotes. Muestra interés inicial pero se resiste a una reunión inmediata, prefiriendo evaluar material por email primero."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "De dónde has sacado mi teléfono?",
+        "note": "Fricción estándar sobre la fuente de datos de contacto."
+      },
+      {
+        "quote": "No, no, no, sí, era, era, era curiosidad, porque si no, no digo bien la ensalada de LinkedIn o algo.",
+        "note": "Justificación para suavizar la fricción anterior."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "No sé si tendría cabida en estos momentos.",
+        "function": "delay",
+        "note": "Resistencia genérica sin justificación operativa clara."
+      },
+      {
+        "quote": "No sé si es el mejor momento ahora mismo para que podamos introducirlo.",
+        "function": "delay",
+        "note": "Cliché de posposición."
+      },
+      {
+        "quote": "Bueno, complicado. Complicado por agenda, pero en la demo no me la puedes pasar vía mail.",
+        "function": "handoff",
+        "note": "Intento de desviar la llamada a un canal asíncrono para evitar el compromiso de tiempo."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Tenemos un equipo de marketing que se encarga un poco de toda esta gestión. Y lo tienen todo a través de aplicaciones, automatizaciones.",
+        "type": "team_structure",
+        "note": "El prospecto no pica datos manualmente; marketing gestiona el flujo de entrada."
+      },
+      {
+        "quote": "Qué CRM utilizáis? AI Drive. Pipedrive.",
+        "type": "stack_crm",
+        "note": "Confirmación de stack tecnológico."
+      },
+      {
+        "quote": "El campo, los campos de seguimiento. Eso sí que lo hacemos nosotros. Vale. Ese es nuestro día a día. Pero ya están metidos dentro.",
+        "type": "process_control",
+        "note": "El equipo comercial realiza el seguimiento, pero la carga inicial de datos está automatizada por marketing."
+      },
+      {
+        "quote": "Como sé que nosotros también trabajamos con Genesis.",
+        "type": "stack_crm",
+        "note": "Menciona una herramienta de automatización/gestión que ya utilizan."
+      }
+    ],
+    "eval_questions": [
+      "¿Puedes enviarme la demo por email para que la vea en un hueco?",
+      "¿Qué aplicaciones utilizáis para la automatización?"
+    ],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 7890,
+    "text": "SPEAKER: S1\nPara.\nSPEAKER: S2\nHola. Hola. Eh, Sammy. Sí, soy yo. Perdona que se había colgado antes. Eh, Sammy. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo. Um, no, no comento. Claro. No pasa nada. Bueno, lo primero, esto es. No llama en frío. Vale, Te lo digo porque sé que no te gusta recibirlas. Igual que a mí hacerlas. Lo que no sé si tienes 20 segundos. Y si no te encaja, pues cortamos. Vale. Cuéntame. Vale, Perfecto. Eh, Básicamente llamo porque estoy hablando con directores comerciales, sobre todo del sector renovables. Porque estamos, como acabamos de construir un producto para equipos de ventas que en vez de que pierdan tiempo actualizando el CRM después de cada llamada, reunión o interacción y que lo hagan, pues de una forma mucho más rápida con con voz, entonces no te llamo para venderte nada. Ahora mismo lo que más me interesa es enseñártelo, tener tu feedback, saber un poco cómo lo hacéis y tener tú tu opinión. Entonces imagino que tienes tanto equipo comercial como CRM, verdad? Sí, Correcto. Vale. Qué CRM utilizáis? AI Drive. Pipedrive. Perfecto. Perfecto. Justamente estamos con HubSpot y Pipedrive haciéndolo. Y de comerciales por LinkedIn. He visto también HubSpot. Ah, con HubSpot también. Vale. Fenomenal. Y conoces más o menos así, a bote pronto, Después de cada reunión o cada interacción. Cuánto tiempo pierde el comercial de ir reunir todos los fills, todas las properties, hacer los correos de follow up? Cuánto tiempo se invierte en eso?\nSPEAKER: S3\nNo mucho, porque tenemos un equipo de marketing que se encarga un poco de toda esta gestión. Y lo tienen todo a través de aplicaciones, aplicaciones, automatizaciones.\nSPEAKER: S1\nAjá.\nSPEAKER: S3\nLo tenemos bastante automatizado para controlar sobre todo los rebotes, saber las interacciones de de los clientes, todo.\nSPEAKER: S1\nAjá.\nSPEAKER: S2\nO sea, el tipo. Pasamos un tiempo de interacción y directamente le pasan esa información al equipo de marketing. Y ellos como se encargan de rellenar los campos en el CRM hacia los correos de seguimiento y todo eso?\nSPEAKER: S3\nEl campo, los campos de seguimiento. Eso sí que lo hacemos nosotros. Vale. Ese es nuestro día a día. Pero ya están metidos dentro. Vale.\nSPEAKER: S1\nAjá.\nSPEAKER: S2\nVale.\nSPEAKER: S3\nYa están volcados todos el CRM. Luego el comercial los coge y les hace seguimiento, llamadas tal. Y todo esto ya se registra en país. Pero la subida, tanto la subida como el el volcado de información inicial, todo eso lo hacemos ya con con algunas herramientas que trabajamos desde marketing.\nSPEAKER: S1\nAjá.\nSPEAKER: S2\nVale. Perfecto. Justamente nosotros nos ocupamos, no de la parte de subir los datos y demás, sino al acabar las demos, básicamente. O sea, le de muy sencilla que el comercial pase una nota de voz a un contacto de WhatsApp o literalmente con un botón en el ordenador que diga Oye, acabo de hablar con Samy. Tiene X cantidad para invertir. Está en esta zona y quiere está este tipo de. Pues no sé de instalación y esto directamente se actualiza en el CRM sin que el comercial tenga que estar picando manualmente. Básicamente la idea eso es que te ahorre el tiempo en hacer todo ese picado manual.\nSPEAKER: S1\nHum hum.\nSPEAKER: S3\nVale. A ver, Parece interesante. Er, sí, pero no, no, No sé si tendría cabida en estos momentos. Vale, pero parece. Parece interesante. Al final lo es. Supongo que lo haréis con programación y ya es una aplicación también. Entonces. Miramos de agendar un día o algo y te tengo que preguntar una cosa. Dime de de dónde sea. Sin. Sin. Totalmente. De dónde has sacado mi teléfono?\nSPEAKER: S2\nSi te lo digo, igual es que no estoy contigo porque tú eres honesto conmigo. Lo hemos sacado. Vale? Me lo ha pasado mi equipo de marketing. Y ahora mismo te digo. Lo han sacado o de Apollo o Lusha. Mira, si quieres en el te voy a pasar, Te paso de donde? Hasta el teléfono metido. Vale, que ya te digo, suele ser Apollo o Lusha, que suelen ser páginas con contactos B2B. Vale.\nSPEAKER: S3\nVale.\nSPEAKER: S2\nY te paso por ahí para que lo puedas quitar. Y ya te digo, la idea es.\nSPEAKER: S3\nNo, no, no, sí, era, era, era curiosidad, porque si no, no digo bien la ensalada de LinkedIn o algo. Digo, pero no es. Es extraño, pero bueno, como sé que nosotros también trabajamos con Genesis. Ya está claro.\nSPEAKER: S2\nAh, perfecto. Pues mira, Genesis, justamente también lo queríamos utilizar nosotros ahora.\nSPEAKER: S3\nPara, para. Vale, pues es lo mismo. Vale, es muy parecido a. Sí, eso es perfecto, pues. Y también para que veas que estamos muy al tanto de las aplicaciones estas que trabajamos, lo único que lo que me comentas sí que es verdad que no lo tenemos, pero no sé si es el mejor momento ahora mismo para que podamos introducirlo. Vale.\nSPEAKER: S2\nSi no 100%, ya te digo. O sea, por mí encantado que acabáramos trabajando juntos. Pero la idea principal sobre todo es escucharte. Porque al final, claro, tienes mucho bagaje, muchos años llevando equipos de ventas y es simplemente escuchar, ver tu opinión y ya te digo, o sea, son 20, 30 minutos que la veas, eches un vistazo y nos digas Ostras Dani, esto igual tiene sentido, no por ahora, pero me gusta la idea. Simplemente escucharte. Básicamente está la idea. Vale, entonces la semana que viene no sé si tendrías un lunes por la mañana o martes por la tarde. Qué te encasilla mejor?\nSPEAKER: S3\nBueno, complicado. Complicado por agenda, pero en la demo no me la puedes pasar vía mail. Le pego un vistazo y me llamas y la comentamos. Er.\nSPEAKER: S2\nSí.\nSPEAKER: S3\nLo digo porque me va a ser. Me va a ser más. O sea, lo voy a ver en un hueco que tengo y ya directamente tú y yo hablamos. Oye, pues me parece bien, me parece mal o tengo dudas, sabes?\nSPEAKER: S2\nClaro, si no 100% lo que pasa con estos correos que suelen acabar en lo que yo llamo el agujero negro de los correos. Lo que no entiendo porque.\nSPEAKER: S3\nLo has visto, ya verás que yo te diré si lo he visto.\nSPEAKER: S2\nVale, perfecto. Vale, pues sí, si te parece así te paso el mail con un poco de contexto y oye, por ahí si dices oye Dani, me mola. Pues si cuadramos un hueco y lo vemos, si te encaja, te parece perfecto.\nSPEAKER: S3\nPerfecto. Ok, fenomenal. Ponme si quieres las dos aplicaciones estas también donde.\nSPEAKER: S2\nTambién te.\nSPEAKER: S3\nLo paso.\nSPEAKER: S2\nSí, sí, sí.\nSPEAKER: S3\nTe mando datos y eso. Perfecto para la semana que viene a mitad de semana, Miércoles, jueves. Me llamas y la comentamos.\nSPEAKER: S2\nVale, vale, Fenomenal. Perfecto. Hacemos así. A qué mil ti. Luego te lo pasas a mí. Perdona.\nSPEAKER: S3\nEso no sale. Eso. Claro.\nSPEAKER: S2\nSi lo tenía. Espera, lo tengo por aquí porque ahora he pagado el el HubSpot. O sea, estaba hablando contigo. Que no lo tengo aquí. Espera un segundito.\nSPEAKER: S3\nA ver si tienen el bueno.\nSPEAKER: S2\nA ver si tienes. Bueno, vamos a ver.\nSPEAKER: S3\nPero es por contrastar. Eh?\nSPEAKER: S2\nSí, sí. No, no. Seguro? Eh.\nSPEAKER: S3\nMe gusta. Me gusta ver esto. No, no, no. Me pongo tontorrón con cómo se pone. No te entiendo.\nSPEAKER: S2\nDéjame un segundito que estoy abriendo el el chat porque lo he cerrado. Estaba hablando contigo ya directamente. Y Pi pi.\nSPEAKER: S4\nPi, pi, pi, pi, pi na. Son unos y.\nSPEAKER: S2\nVale. Ah, mira. Correos. No, el. No, no, no hemos importado el. El equipo de marketing no les ha importado simplemente teléfonos porque somos más de ir a al cañón directamente llamar. Vale. Corte inglés.\nSPEAKER: S3\nImportado. Pues es Sami con y griega.\nSPEAKER: S2\nVale, Ok.\nSPEAKER: S3\nPunto Pérez.\nSPEAKER: S2\nPunto.\nSPEAKER: S3\nPérez arroba.\nSPEAKER: S2\nArroba.\nSPEAKER: S3\nRosalia Soria.\nSPEAKER: S2\nPunto com. Vale, perfecto Sammy punto Pérez arroba Prosodia punto com. Fenomenal. Perfecto. Pues lo hacemos así, Sammy. Eso. Estamos en contacto. Y nada. Que tengas un buen buen finde.\nSPEAKER: S3\nIgualmente. Que vaya bien. Chao.\nSPEAKER: S2\nChao. Cuídate."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

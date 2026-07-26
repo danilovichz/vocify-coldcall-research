@@ -1,0 +1,73 @@
+{
+  "call_id": "479631720680",
+  "hubspot": {
+    "call_title": "Call with Rodrigo Hernáez León",
+    "contact_id": "735833349321",
+    "firstname": "Rodrigo",
+    "lastname": "Hernáez León",
+    "email": null,
+    "jobtitle": "Commercial & Sales Manager",
+    "company_name": "Dingus",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "delay",
+    "posture_reason": "El prospecto no ha mostrado interés ni ha revelado información operativa, solo busca finalizar la llamada de forma educada pero firme.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra irritación por recibir una llamada en frío a su móvil personal, interrumpe constantemente y solicita el envío de información por email para finalizar la interacción."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "Es que me pillas fatal ahora, la verdad.",
+        "note": "Fricción típica de interrupción en momento inoportuno."
+      },
+      {
+        "quote": "Es que te he cogido porque no sabía el móvil de quién era",
+        "note": "Justificación de por qué atendió la llamada sin reconocer al emisor."
+      },
+      {
+        "quote": "Es que me estás llamando a un móvil personal además, no sé de dónde lo habrás cogido.",
+        "note": "Queja sobre la fuente de contacto y privacidad."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si me puedes mandar un email, te lo agradecería y lo miramos en otro momento.",
+        "function": "delay",
+        "note": "Táctica estándar para terminar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1754,
+    "text": "SPEAKER: S1\nHola, buenos días.\n\nSPEAKER: S2\nBuenas, ¿Rodrigo?\n\nSPEAKER: S1\nSí, soy yo.\n\nSPEAKER: S2\n¿Qué tal, Rodrigo? Soy Tony de Vocify, no sé si me ubicas ahora mismo.\n\nSPEAKER: S1\nEh, no, no sé.\n\nSPEAKER: S2\nAh, vale, no te preocupes, totalmente normal, era por si me habías visto por LinkedIn o por algún mail. Antes de nada te quería decir de entrada que te llamo en frío. Sé que no te gusta recibir estas llamadas, a mí tampoco me gusta mucho hacerlas, pero no sé si tienes 30 segundos.\n\nSPEAKER: S1\nEs que me pillas, es que me pillas, es que me pillas fatal ahora, la verdad. No sé, es que no sé tampoco quiénes sois, no he mirado nada. Si me puedes mandar un email, te lo agradecería y lo miramos en otro momento.\n\nSPEAKER: S2\nVale, a ver, si si si no te llamo en otro momento, te lo explico en 30 segunditos y si no, pues pues ya.\n\nSPEAKER: S1\nEs que me pillas justo ahora, es que me pillas reunido, es que te he cogido porque no sabía el móvil de quién era, ¿sabes? Y porque me ha parecido, es que me estás llamando, es que me estás llamando, es que me estás llamando a un móvil personal además, no sé de dónde lo habrás cogido. Es que no ni el de empresa, por eso te digo.\n\nSPEAKER: S2\nDiscúlpame, pero si quieres te envío un mail.\n\nSPEAKER: S1\nEnvíame un email, por favor, ¿vale?\n\nSPEAKER: S2\n¿A qué correo te iría bien que te lo mandara?\n\nSPEAKER: S1\n¿Dónde has encontrado la información del teléfono?\n\nSPEAKER: S2\nLa información del teléfono me la ha pasado el departamento de marketing, normalmente lo sacan de Apollo o de LinkedIn.\n\nSPEAKER: S1\nPues que que busquen ahí también el tema del otro, por favor, el email, ¿vale? Que lo tengo ahí publicado. Venga, muchas gracias.\n\nSPEAKER: S2\nPerfecto, Rodrigo, muchas gracias, que vaya bien."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

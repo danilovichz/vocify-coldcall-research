@@ -1,0 +1,70 @@
+{
+  "call_id": "478276494534",
+  "hubspot": {
+    "call_title": "Call with Fernando Romojaro Pèrez",
+    "contact_id": "735815812319",
+    "firstname": "Fernando",
+    "lastname": "Romojaro Pèrez",
+    "email": null,
+    "jobtitle": "Jefe de ventas",
+    "company_name": "Automoviles Axel (Lexus Madrid)",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "otro",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto está abierto a la conversación y ha compartido detalles operativos específicos sobre su stack tecnológico.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto confirma que gestiona un equipo de 30 comerciales y utiliza un stack complejo de tres CRMs, incluyendo uno propio desarrollado internamente."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No, la verdad es que no me suena ahora mismo. La verdad no.",
+        "note": "El prospecto no reconoce la marca ni el contacto previo."
+      }
+    ],
+    "smoke": [],
+    "real_evidence": [
+      {
+        "quote": "somos como 30 más o menos",
+        "type": "team_structure",
+        "note": "Tamaño del equipo comercial definido."
+      },
+      {
+        "quote": "Tyromotion toxico del fabricante y un una gestión comercial nuestra interna desarrollado por nosotros. Tres CRM.",
+        "type": "stack_crm",
+        "note": "Evidencia clara de un stack fragmentado y complejo (3 CRMs)."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2434,
+    "text": "SPEAKER: S1\nBuenos días. Dígame. Hola.\nSPEAKER: S2\nHola, Fernando.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, Fernando. Soy Dani. Fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nDani, el fundador de De Vocify.\nSPEAKER: S2\nNo sé si nos has visto por LinkedIn o por email.\nSPEAKER: S1\nNo, la verdad es que no me suena ahora mismo. La verdad no.\nSPEAKER: S2\nVale, tranquilo. Normal. Bueno, primero de todo esto es una llamada en frío. Vale, Sé que no te gusta recibirlas, igual que a mí tampoco hacerlas, Lo que no sé si tendrías 30 segundos. Y oye, si no te encaja, pues cortamos sin compromiso alguno.\nSPEAKER: S1\nSí, bueno, escucharte. No pierdo nada. Claro. No te preocupes.\nSPEAKER: S2\nVale, fenomenal. Muchas gracias. Básicamente, Fernando, te. O sea, te llamaba porque. Claro, como he visto que llevas tiempo en el sector de la automoción llevando equipos de ventas y demás, y justamente lo que estoy haciendo yo ahora es reuniéndome con directores comerciales porque hemos creado una solución. Vale. Básicamente para que los comerciales, en vez de que estén manualmente realizando el CRM después de cada visita o cada interacción con clientes que lo hagan con con voz vale, Y básicamente pues con IA directamente se actualice el CRM. Entonces imagino que tienes tanto equipo comercial que llevas como como CRM, verdad?\nSPEAKER: S1\nPues hombre, si tantos CRM como tantos muchos el equipo comercial, porque somos como 30 más o menos. O sea que sí, ambas cosas.\nSPEAKER: S2\nPerfecto. De curiosidad, qué utilizáis como CRM HubSpot Salesforce Next plain? Igual.\nSPEAKER: S1\nTyromotion toxico del fabricante y un una gestión comercial nuestra interna desarrollado por nosotros. Tres CRM.\nSPEAKER: S2\nTenemos a tres. Ostras. Vale, Okay. Y Y sé que es una pregunta muy abstracta, pero es que más que nada lo hablo contigo, Fernando, porque me encanta escuchar tu tu feedback vale? Y también un poco tu tu opinión. Y sabes? Y sé que es abstracto. Cuánto tiempo tarda cada comercial después de una interacción? Pues oye, mira el CRM, teclear las notas, poner qué es lo que has hablado, rellenar las los valores y demás.\nSPEAKER: S1\nPues depende, porque la verdad es que es un dato bastante, como te diría yo.\nSPEAKER: S2\nAbstracto no imagino. Espera Fernando, me me escuchas mejor? Yo creo que se ha cortado.\nSPEAKER: S1\nA ver, me escuchas ahora?\nSPEAKER: S2\nSí, ahora. Disculpa que se haya cortado, que es un dato bastante."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

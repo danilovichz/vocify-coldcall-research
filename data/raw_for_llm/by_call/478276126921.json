@@ -1,0 +1,69 @@
+{
+  "call_id": "478276126921",
+  "hubspot": {
+    "call_title": "Call with David Cuevas Gómez",
+    "contact_id": "735845120215",
+    "firstname": "David",
+    "lastname": "Cuevas Gómez",
+    "email": null,
+    "jobtitle": "Sales Manager",
+    "company_name": "GALEO",
+    "industry_raw": "IT Services and IT Consulting",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "it_saas_consulting",
+    "sector_web": null,
+    "sector_final": "it_saas_consulting",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "callback_scheduled",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "evaluate",
+    "posture_reason": "El prospecto ha aceptado una llamada de seguimiento, lo que indica una apertura mínima a escuchar la propuesta si se ajusta a su tiempo.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto muestra reticencia inicial por la llamada en frío, pero accede a una breve llamada telefónica el lunes a las 12:00 para conocer la propuesta."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No te ubico, macho. Lo siento.",
+        "note": "Fricción estándar de llamada en frío al no reconocer la marca o al vendedor."
+      },
+      {
+        "quote": "Es que me pillas ahora en medio de de un lío de curro.",
+        "note": "Excusas típicas de interrupción operativa para evitar la conversación en ese momento."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Preferiría primero hablar contigo por teléfono un ratillo, porque también tengo el lunes entero de cosas",
+        "function": "delay",
+        "note": "El prospecto pospone la reunión formal a una llamada telefónica rápida para filtrar sin comprometer tiempo de agenda."
+      }
+    ],
+    "real_evidence": [],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 1536,
+    "text": "SPEAKER: S1\nSí. Hola? David. Sí, soy yo. Hola. Perdona que te haya colgado antes. Ahora está bien. No. Sí, Sí, te escucho. Quién eres? Vale, perfecto. David, soy Danny, fundador de Vocify. No sé si me ubicas ahora mismo. Er. Perdón. De qué? Perdón. Es que no te. No te he escuchado bien. Perdón. De. De Vocify. No sé si me ubicas o de LinkedIn o de Gmail. Alguna cosita? Puf, No te ubico, macho. Lo siento. No. Sin problema. Sin problema. Eh? A ver, primero. Todo esto se llama En frío. Vale. Sé que no te gusta recibirlas, igual que a mí tampoco hacerlas, Lo que no sé si tienes 30 segundos. Y si no encaja, pues cortamos en sin compromiso alguno. Pues es que me pillas ahora en medio de de un lío de curro. Sí, puedes, sí. Podemos hablar mejor en otro momento. Por ejemplo, el lunes. Er. A mí tipo mediodía 12 o así. 12 o así. Me puede venir bien de encajar la llamada. E incluso como es referente a jaleo y hablando con directores comerciales, no sé si tendrías un hueco para una pequeña reunión de 15 o 20 minutos el lunes. No sé si sería mejor. Preferiría primero hablar contigo por teléfono un ratillo, porque también tengo el lunes entero de cosas, pero a esa hora puedo cogerte el teléfono un rato, aunque estaré por ahí en reuniones y y hablamos ahí y me explicas un poco. Vale? Vale, perfecto. Y te explico. Vale, fenomenal. Pues me lo apunto para el lunes a las. A las 12, entonces. Ok, Venga. Genial. Muchas gracias. Pues que tengas buen viernes y buen finde. Igualmente. Hasta luego. Bien. Hasta luego. Chao. Chao. Gracias."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}

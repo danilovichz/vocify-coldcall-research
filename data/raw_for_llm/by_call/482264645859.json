@@ -1,0 +1,100 @@
+{
+  "call_id": "482264645859",
+  "hubspot": {
+    "call_title": "Call with Oriol Pou",
+    "contact_id": "747130596580",
+    "firstname": "Oriol",
+    "lastname": "Pou",
+    "email": "oriol.pou@holaluz.com",
+    "jobtitle": "Head of Direct Sales",
+    "company_name": "Holaluz",
+    "industry_raw": "renewables & environment",
+    "domain": "holaluz.com",
+    "website": "holaluz.com",
+    "company_object_id": "423739360467"
+  },
+  "sector": {
+    "sector_hs": "energy_renewables",
+    "sector_web": "energy_renewables",
+    "sector_final": "energy_renewables",
+    "sector_method": "hs_web_agree",
+    "sector_agree": true,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "send_email",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "neutral",
+    "buying_posture": "fit_break",
+    "posture_reason": "El prospecto ya tiene una solución en fase de implementación con su proveedor actual de CTI que cubre la misma necesidad.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto opera en B2C con venta telefónica y está implementando una solución de IA integrada en su CTI actual para automatizar el volcado de datos al CRM."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta inicial al no reconocer al vendedor."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "Si quieres mandarme también un mail con con información de lo que tenéis y así también lo tengo ya todo en el correo, pues perfecto.",
+        "function": "delay",
+        "note": "Típica petición de información para cerrar la llamada sin compromiso real."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Es que el el tema es que yo estoy enfocado al B2C. Sí. Y no y lo hacemos todo por venta telefónica.",
+        "type": "process_control",
+        "note": "Define su modelo de negocio y canal de ventas."
+      },
+      {
+        "quote": "Estamos trabajando con ellos para que para que lo lo meta todo en el CRM, que que la gente directamente no haga nada. Ya lo estamos viendo con ellos.",
+        "type": "stack_crm",
+        "note": "Evidencia de que están en fase de implementación de una solución de automatización con su proveedor de CTI actual."
+      },
+      {
+        "quote": "De hecho, lo hacemos ya con agentes virtuales, que no son agentes reales, sino virtuales, y ya con ellos ya se está rellenando el dato.",
+        "type": "process_control",
+        "note": "Detalla su stack tecnológico actual y nivel de automatización."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": {
+    "domain": "holaluz.com",
+    "fetch_ok": true,
+    "fetch_error": null,
+    "url": "https://holaluz.com/",
+    "title": "Somos tu compañía de luz, gas y placas solares - Holaluz",
+    "meta": "Instálate placas solares y ahorra en tu factura de la luz. Saca partido a la energía solar, tarifas fijas, subvenciones, servicio de mantenimiento...",
+    "what_they_sell_llm": "Comercializan electricidad, gas y servicios de instalación de placas solares para hogares y empresas.",
+    "sector_web_llm": "energy_renewables",
+    "sales_motion_guess_llm": "inside_sales",
+    "b2b_or_b2c_llm": "both",
+    "confidence": "high",
+    "cannot_determine": false,
+    "evidence_from_page": [
+      "Somos tu compañía de luz, gas y placas solares",
+      "Instálate placas solares y ahorra en tu factura de la luz",
+      "Tarifas de Luz para empresas",
+      "Conectando personas a la energía verde"
+    ]
+  },
+  "transcript": {
+    "available": true,
+    "char_len": 6035,
+    "text": "SPEAKER: S1\nHola, buenas. ¿Hablo con Oriol?\nSPEAKER: S2\nHola.\nSPEAKER: S1\nSí, soy yo.\nSPEAKER: S2\nHola, muy buenas. Mira, soy David, el fundador de Vocify, no sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo, a ver, es normal, o sea, igual me podías ubicar de LinkedIn o de mail, pero vamos, que es normal que que no me tengas, vale. Pues, bueno, antes que nada, perdón por la hora, que sé que son las 8:20 y te estoy llamando en frío, pero si tienes 30 segundos, te lo explico así rápido, ¿te parece?\nSPEAKER: S1\nVale, dime.\nSPEAKER: S2\nMira, eh bueno, ahora estoy reuniéndome con directores comerciales así del sector y he visto un problema que parece bastante común, que es que los comerciales, cuando hay una visita, una llamada, una demo, pues a veces se se olvidan de utilizar el CRM o algún dato lo ponen mal y también pierden mucho tiempo. Entonces, no sé si a ti eso te pasa.\nSPEAKER: S1\nEs que el el tema es que yo estoy enfocado al B2C. Sí. Y no y lo hacemos todo por venta telefónica.\nSPEAKER: S2\nTodo por venta telefónica.\nSPEAKER: S1\nNo hacemos no hacemos reuniones.\nSPEAKER: S2\nAh, okay. Pero CRM tenéis, o sea, apuntáis los datos, supongo, ¿no?\nSPEAKER: S1\nEh, sí, sí, sí.\nSPEAKER: S2\nClaro, pues nosotros eso, porque también trabajamos con muchas empresas B2C y, o sea, nosotros lo que hacemos es que mandando un audio o, vamos, que puede ser por WhatsApp, en el ordenador, se implementa nuestra inteligencia artificial y mandando un audio, ya se completa todo el CRM y si tiene que mandar también alguna tarea, tipo mandar un mail o algo, también, solo mandando el audio diciendo, por ejemplo, he hablado con Daniel, tiene presupuesto X, el próximo paso es quedar con él el viernes. Pues, automáticamente con nuestra inteligencia artificial se completa todo el CRM en vez de tener que ponerlo manual.\nSPEAKER: S1\nYa. O sea, es que justamente nosotros trabaja con el CTI que trabajamos, con la centralita que recibimos la llamada.\nSPEAKER: S2\nSí.\nSPEAKER: S1\nAh, haciendo todo esto. Estamos trabajando con ellos para que para que lo lo meta todo en el CRM, que que la gente directamente no haga nada. Ya lo estamos viendo con ellos.\nSPEAKER: S2\nVale, pero y de todas formas, supongo que también se hace de forma manual.\nSPEAKER: S1\nNo, ellos terminan la llamada y la IA hace un resumen de de la llamada y ya rellena los campos del del CRM.\nSPEAKER: S2\nAh, okay, okay. Entonces ya, vale, y supongo que con eso ya lo tenéis cubierto, ¿no?\nSPEAKER: S1\nSí, sí, sí.\nSPEAKER: S2\nVale. Y aparte ya un ellos también ya son la centralita y todo, o sea, que lo tienen todo.\nSPEAKER: S1\nY ya todo el mismo proveedor.\nSPEAKER: S2\nVale, y de todas formas, o sea, no sé cómo funciona una IA así, pero tú, o sea, ¿no da alguna vez algún fallo? Porque no es lo mismo una conversación Bueno, es que lo estamos lo estamos implementando ahora, aún estamos trabajando con ellos para implementarlo.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nNo está en funcionamiento.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nPues, Lo que sí tenemos que hacer pruebas y tal. Yo si quieres me guardo tu contacto, por si no funcionase, lo hablo contigo.\nSPEAKER: S1\nClaro.\nSPEAKER: S2\nMira, si quieres, de todas formas, después de Semana Santa, que supongo que tendrás vacaciones ahora, ¿no?\nSPEAKER: S1\nMhm. Sí.\nSPEAKER: S2\nPues después de Semana Santa te puedo volver a contactar o tenemos una videollamada de unos 10, 15 minutos y lo ves bien, porque no sé cómo funcionará ese tipo de inteligencia artificial, pero o sea, por lo que yo he visto, no creo que sea perfecta, ¿sabes? Que no es lo mismo que mandar un audio y siendo más directo. Porque así se ponen todos los datos bien en el CRM y da menos fallos, que es que o sea, que una inteligencia artificial sea capaz de una llamada eh actualizar un CRM, o sea, me parece complicado, vamos, que no lo sé, eh, que igual funciona perfectamente, pero pero bueno, Bueno, debería ser igual que con un audio, porque al final la llamada es un audio. Extrae de ahí la información y y la pone. No creo que sea muy complicado. Ya, y eso De hecho, lo hacemos ya con agentes virtuales, que no son agentes reales, sino virtuales, y ya con ellos ya se está rellenando el dato. Entiendo que con los humanos va a ser lo mismo.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nNo creo que haya mucha diferencia.\nSPEAKER: S1\nVale, a ver, o sea, pero tú imagínate, eh si tú y yo ahora de esta conversación, yo tengo que rellenar un CRM, tampoco hay datos objetivos que la IA pueda utilizar. Sin embargo, si yo ahora acabo esta esta conversación contigo y digo, por ejemplo, eh reunión para la semana que viene a las 10, eh tu nombre y tal, solo con decirte eso, ya seguro que no tiene ningún fallo, es todo más objetivo, por así decirlo, para la IA y actualiza el CRM. Claro, pero nosotros la gracia es que hay muchos datos que recogemos de las llamadas en el CRM, que luego que se acuerde la gente hacer un audio contándolo todo, sería como doble trabajo. La IA ya lo puede extraer de la llamada mucho mejor.\nSPEAKER: S2\nVale, vale, sí, te entiendo, te entiendo. De todos modos, si no funcionase, eh tengo tu contacto y te te llamo y vemos a ver tu tu solución.\nSPEAKER: S1\nVale, genial.\nSPEAKER: S2\nPero de momento lo suyo me interesa más porque ya aparte de que los conozco, ya estaría todo integrado.\nSPEAKER: S1\nVale.\nSPEAKER: S2\nVale, pues sin problema. Y estamos en desarrollo con ellos.\nSPEAKER: S1\nOkay.\nSPEAKER: S2\nOkay, pues sin problema, Oriol, no no pasa nada y oye, lo que me has dicho, si si en un futuro lo ves interesante, llámame sin problema y y lo volvemos a ver, ¿vale?\nSPEAKER: S1\nVale. Si quieres mandarme también un mail con con información de lo que tenéis y así también lo tengo ya todo en el correo, pues perfecto.\nSPEAKER: S2\nVale, y No sé si lo tienes.\nSPEAKER: S1\nSí, que es oriol.pau@aulaluz.com, ¿puede ser?\nSPEAKER: S2\nEso es, sí.\nSPEAKER: S1\nVale, perfecto.\nSPEAKER: S2\nVale.\nSPEAKER: S1\nVale. Pues quedamos en eso.\nSPEAKER: S2\nGenial. Muchas gracias. Que tengas buena tarde.\nSPEAKER: S1\nHasta luego. Igualmente, chao."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": true
+  }
+}

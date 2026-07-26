@@ -1,0 +1,80 @@
+{
+  "call_id": "478576485622",
+  "hubspot": {
+    "call_title": "Call with Ainhoa Artuzamonoa",
+    "contact_id": "735871599840",
+    "firstname": "Ainhoa",
+    "lastname": "Artuzamonoa",
+    "email": null,
+    "jobtitle": "OE Sales Director",
+    "company_name": "NUADI Brakes",
+    "industry_raw": "Automotive",
+    "domain": null,
+    "website": null,
+    "company_object_id": null
+  },
+  "sector": {
+    "sector_hs": "auto_mobility",
+    "sector_web": null,
+    "sector_final": "auto_mobility",
+    "sector_method": "hubspot_industry",
+    "sector_agree": null,
+    "note": "sector_hs from HubSpot industry map; sector_web only if domain fetched; sector_final usually keeps HS"
+  },
+  "labels": {
+    "source": "LLM tags — not ground truth. Prefer transcript for quotes.",
+    "outcome_shallow_extract": "not_interested",
+    "crm_shallow_extract": "unknown",
+    "sentiment_shallow_extract": "negative",
+    "buying_posture": "kill",
+    "posture_reason": "El prospecto está satisfecho con su proceso actual y no percibe la carga administrativa como un problema que requiera una solución externa.",
+    "confidence_deep": "high",
+    "prospect_summary_llm": "El prospecto rechaza la propuesta argumentando que su equipo ya tiene un proceso eficiente de actualización del CRM en menos de 24 horas y que priorizan el valor añadido sobre la transcripción."
+  },
+  "layered_quotes": {
+    "channel_noise": [
+      {
+        "quote": "No.",
+        "note": "Respuesta directa a si conoce a Dani/Vocify."
+      },
+      {
+        "quote": "Pues seguramente me vas a llamar por un tema que no quisiera atender, pero bueno, dime.",
+        "note": "Resistencia inicial típica de cold call."
+      }
+    ],
+    "smoke": [
+      {
+        "quote": "En nuestro caso no, en menos de 24 horas está rellenado y disponible para toda la compañía.",
+        "function": "kill",
+        "note": "Afirmación de eficiencia sin detallar el método o la carga administrativa real."
+      },
+      {
+        "quote": "No, no, no, no hay ningún tipo de problema. Ya te digo que se suele realizar de manera bastante rápida sin tener que hacer absolutamente nada.",
+        "function": "kill",
+        "note": "Cierre social para terminar la llamada sin entrar en detalles operativos."
+      }
+    ],
+    "real_evidence": [
+      {
+        "quote": "Intentamos que el comercial aporte su valor añadido dentro del CRM en lugar de simplemente transcribirlo.",
+        "type": "process_control",
+        "note": "El prospecto revela su filosofía de gestión: priorizan la calidad de la entrada de datos sobre la velocidad de la misma."
+      }
+    ],
+    "eval_questions": [],
+    "business_pain_evidence": []
+  },
+  "web_enrich": null,
+  "transcript": {
+    "available": true,
+    "char_len": 2196,
+    "text": "SPEAKER: S1\nBuenos días.\nSPEAKER: S2\nHola. Buenos días. Soy yo.\nSPEAKER: S1\nSí.\nSPEAKER: S2\nHola. Soy Dani, fundador de Vocify. No sé si me ubicas ahora mismo.\nSPEAKER: S1\nNo.\nSPEAKER: S2\nNo. Vale, no hay problema. Te llamo en frío. Vale. No, te lo digo de entrada porque sé que no te gusta recibirlas. Igual que a mí tampoco hacerlas. Lo que no sé si me das 30 segundos. Y si no te encaja, cortamos sin compromiso alguno.\nSPEAKER: S1\nPues seguramente me vas a llamar por un tema que no quisiera atender, pero bueno, dime.\nSPEAKER: S2\nEs referente? Bueno, te lo comento, te lo comento y me dices tiene sentido o no? Y te llamo porque bueno, estoy riéndome ahora con directores comerciales, sobre todo del sector automovilístico, más que nada porque nosotros encontramos un problema. Vale que parece bastante común que básicamente, pues cuando hay una visita, una llamada, cualquier visita con clientes, los comerciales tardan mucho en actualizar el CRM porque da pereza.\nSPEAKER: S1\nPues mira, ya, ya, ya te corto, vale? En nuestro caso no, en menos de 24 horas está rellenado y disponible para toda la compañía. Vale, ya hemos terminado la llamada. Vale.\nSPEAKER: S2\nPero cuánto tiempo tarda el comercial en rellenarlo? Exactamente. Esa es la pregunta.\nSPEAKER: S1\nPues prácticamente nada. Y menos ahora, con las herramientas que hay.\nSPEAKER: S2\nVale, vale, vale, vale. No. O sea, más que nada te lo decía porque nosotros lo que pensamos y tú puedes decir que me equivoco y no que básicamente que en vez de escribir o apretar manualmente botones, lo que hemos pensado es que un comercial mande un audio de WhatsApp o apriete un botón en el ordenador. Habla 30 segundos. He hablado con ahí, no tenemos presupuesto.\nSPEAKER: S1\nNo, no, no, no hay ningún, no hay ningún tipo de problema. Ya te digo que se suele realizar de manera bastante rápida sin tener que hacer absolutamente nada. Intentamos que el comercial aporte su valor añadido dentro del CRM en lugar de simplemente transcribirlo.\nSPEAKER: S2\nEscribirlo. Vale. Vale.\nSPEAKER: S1\nEso es. Vale. Así que hemos acabado.\nSPEAKER: S2\nHemos acabado. Vale. Muchas gracias.\nSPEAKER: S1\nVenga. Muchas gracias. Un saludo.\nSPEAKER: S2\nHasta luego."
+  },
+  "provenance": {
+    "has_deep_tag": true,
+    "has_shallow_extract": true,
+    "has_firmographics": true,
+    "has_transcript": true,
+    "has_web": false
+  }
+}
